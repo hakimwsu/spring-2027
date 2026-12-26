@@ -13,6 +13,10 @@ SCRIPTS = [
     "03_fit_lap_model.py",
     "04_optimize_strategy.py",
     "05_make_figures.py",
+    "06_fetch_benchmark.py",
+    "07_fit_research_models.py",
+    "08_monte_carlo.py",
+    "09_research_figures.py",
 ]
 
 
@@ -21,6 +25,12 @@ def main() -> None:
     for name in SCRIPTS:
         print(f"\n===== {name} =====")
         subprocess.run([sys.executable, str(here / name)], check=True, cwd=str(here))
+    print("\n===== run_race_pipeline.py 2027 readiness check =====")
+    subprocess.run(
+        [sys.executable, str(here / "run_race_pipeline.py"), "--year", "2027", "--gp", "bahrain"],
+        check=True,
+        cwd=str(here),
+    )
 
 
 if __name__ == "__main__":

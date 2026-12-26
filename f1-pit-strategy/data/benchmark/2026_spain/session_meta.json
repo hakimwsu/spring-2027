@@ -1,0 +1,32 @@
+{
+  "source": "OpenF1 public API",
+  "source_base_url": "https://api.openf1.org/v1",
+  "session_key": 11307,
+  "meeting_key": 1287,
+  "season": 2026,
+  "session_name": "Race",
+  "meeting_name": "Barcelona Grand Prix",
+  "meeting_official_name": "FORMULA 1 MSC CRUISES GRAN PREMIO DE BARCELONA-CATALUNYA 2026",
+  "circuit": "Catalunya",
+  "location": "Barcelona",
+  "country": "Spain",
+  "date_start_utc": "2026-06-14T13:00:00+00:00",
+  "n_drivers": 22,
+  "n_laps_raw": 1241,
+  "n_stints": 70,
+  "n_pits": 48,
+  "endpoints": {
+    "sessions": "https://api.openf1.org/v1/sessions?session_key=11307",
+    "laps": "https://api.openf1.org/v1/laps?session_key=11307",
+    "stints": "https://api.openf1.org/v1/stints?session_key=11307",
+    "pit": "https://api.openf1.org/v1/pit?session_key=11307",
+    "weather": "https://api.openf1.org/v1/weather?session_key=11307",
+    "race_control": "https://api.openf1.org/v1/race_control?session_key=11307",
+    "drivers": "https://api.openf1.org/v1/drivers?session_key=11307",
+    "session_result": "https://api.openf1.org/v1/session_result?session_key=11307"
+  },
+  "slug": "2026_spain",
+  "year": 2026,
+  "gp": "Spain",
+  "prior_deg_class": "high"
+}

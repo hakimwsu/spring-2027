@@ -42,10 +42,15 @@ def sc_vsc_laps(race_control: pd.DataFrame) -> set[int]:
         lap = row.get("lap_number")
         if pd.notna(lap):
             current_lap = int(lap)
-        starts = ("SAFETY CAR DEPLOYED" in message) or ("VIRTUAL SAFETY CAR DEPLOYED" in message)
+        starts = (
+            ("SAFETY CAR DEPLOYED" in message)
+            or ("VIRTUAL SAFETY CAR DEPLOYED" in message)
+            or ("VSC DEPLOYED" in message)
+        )
         ends = (
             "SAFETY CAR IN THIS LAP" in message
             or "VIRTUAL SAFETY CAR ENDING" in message
+            or "VSC ENDING" in message
             or message.strip() == "SAFETY CAR ENDING"
         )
         if starts:

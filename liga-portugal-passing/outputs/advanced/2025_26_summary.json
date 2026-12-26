@@ -1,0 +1,207 @@
+{
+  "season": "2025-2026",
+  "n_teams": 18,
+  "n_matches": 306,
+  "mean_top1_share": 0.1193106186229803,
+  "mean_top3_share": 0.2944483062830454,
+  "mean_hhi": 0.06142960098368723,
+  "mean_gini": 0.5132087457774648,
+  "share_sums_ok": true,
+  "gini_bounds_ok": true,
+  "hhi_bounds_ok": true,
+  "season_ols": {
+    "formula": "points ~ top1_share + team_passes_attempted + team_pass_accuracy + prior_points",
+    "n": 18,
+    "r_squared": 0.817522909988804,
+    "adj_r_squared": 0.761376113062282,
+    "params": {
+      "Intercept": -139.42828994942715,
+      "top1_share": 171.08371373409244,
+      "team_passes_attempted": -0.0007378541729169148,
+      "team_pass_accuracy": 171.7270328237246,
+      "prior_points": 0.7378997975931003
+    },
+    "bse": {
+      "Intercept": 99.61025195514121,
+      "top1_share": 126.30435439848462,
+      "team_passes_attempted": 0.0023807154007327463,
+      "team_pass_accuracy": 163.28099167864775,
+      "prior_points": 0.20703049402889964
+    },
+    "pvalues": {
+      "Intercept": 0.18500069756619467,
+      "top1_share": 0.19864063072375185,
+      "team_passes_attempted": 0.761526820336367,
+      "team_pass_accuracy": 0.31208256082239605,
+      "prior_points": 0.003460959688227226
+    },
+    "ci95": {
+      "Intercept": [
+        -354.6231561356757,
+        75.76657623682138
+      ],
+      "top1_share": [
+        -101.78025468316201,
+        443.9476821513469
+      ],
+      "team_passes_attempted": [
+        -0.005881077104618194,
+        0.004405368758784364
+      ],
+      "team_pass_accuracy": [
+        -181.02010379498782,
+        524.4741694424371
+      ],
+      "prior_points": [
+        0.2906376073610585,
+        1.185161987825142
+      ]
+    }
+  },
+  "match_points_ols": {
+    "formula": "points ~ top1_played + possession_proxy + home",
+    "n": 612,
+    "r_squared": 0.07572783176533926,
+    "params": {
+      "Intercept": -0.5058109584955741,
+      "top1_played[T.True]": 0.4303555157570205,
+      "possession_proxy": 2.7338210418733566,
+      "home": 0.2513273066160935
+    },
+    "pvalues": {
+      "Intercept": 0.06943887721653653,
+      "top1_played[T.True]": 0.005550438669758458,
+      "possession_proxy": 4.727550400008382e-09,
+      "home": 0.013541555846850887
+    }
+  },
+  "match_passes_ols": {
+    "formula": "team_passes ~ top1_played + possession_proxy + home",
+    "n": 612,
+    "r_squared": 0.7357773531955725,
+    "params": {
+      "Intercept": -22.45608662138079,
+      "top1_played[T.True]": 6.031715030501772,
+      "possession_proxy": 845.082736684778,
+      "home": -0.9255666164584682
+    },
+    "pvalues": {
+      "Intercept": 0.07134227032918056,
+      "top1_played[T.True]": 0.3831813499131785,
+      "possession_proxy": 1.2413439486069937e-177,
+      "home": 0.8383973852231059
+    }
+  },
+  "vif": [
+    {
+      "term": "top1_share",
+      "vif": 1.4042005335084455
+    },
+    {
+      "term": "team_passes_attempted",
+      "vif": 7.761614286725294
+    },
+    {
+      "term": "team_pass_accuracy",
+      "vif": 7.729728061317962
+    },
+    {
+      "term": "prior_points",
+      "vif": 2.1907566418536644
+    }
+  ],
+  "loo": {
+    "n": 18,
+    "loo_rmse": 11.235828417937897
+  },
+  "ridge": {
+    "alpha": 5.62341325190349,
+    "r_squared": 0.8288706777413359,
+    "coefficients_standardised": {
+      "top1_share": 0.9982857221640145,
+      "top3_share": 0.11678678687409136,
+      "pass_hhi": 2.958118399504497,
+      "pass_gini": 2.5364126728180896,
+      "team_passes_attempted": 2.6702984211297145,
+      "team_pass_accuracy": 3.080481171483731,
+      "prior_points": 7.057037392645533
+    },
+    "intercept": 46.388888888888886
+  },
+  "top_volume_z": [
+    {
+      "player_name": "Jo\u00e3o Moutinho",
+      "team_name": "Sporting Braga",
+      "role": "Midfielder",
+      "passes_attempted_p90": 88.9334548769371,
+      "passes_attempted_p90_z": 3.855990588553105
+    },
+    {
+      "player_name": "R. Guitane",
+      "team_name": "Estoril",
+      "role": "Forward",
+      "passes_attempted_p90": 36.911764705882355,
+      "passes_attempted_p90_z": 3.3327922522131908
+    },
+    {
+      "player_name": "Pau V\u00edctor",
+      "team_name": "Sporting Braga",
+      "role": "Forward",
+      "passes_attempted_p90": 35.936535918907005,
+      "passes_attempted_p90_z": 3.151282909536119
+    },
+    {
+      "player_name": "F. Grillitsch",
+      "team_name": "Sporting Braga",
+      "role": "Midfielder",
+      "passes_attempted_p90": 78.52081488042515,
+      "passes_attempted_p90_z": 3.0862421095172037
+    },
+    {
+      "player_name": "Gon\u00e7alo In\u00e1cio",
+      "team_name": "Sporting CP",
+      "role": "Defender",
+      "passes_attempted_p90": 89.13806863527535,
+      "passes_attempted_p90_z": 2.970102118604339
+    },
+    {
+      "player_name": "G. Kochorashvili",
+      "team_name": "Sporting CP",
+      "role": "Midfielder",
+      "passes_attempted_p90": 75.88532883642496,
+      "passes_attempted_p90_z": 2.8914153053091396
+    },
+    {
+      "player_name": "J. Holsgrove",
+      "team_name": "Estoril",
+      "role": "Midfielder",
+      "passes_attempted_p90": 74.78828510938602,
+      "passes_attempted_p90_z": 2.8103169728394706
+    },
+    {
+      "player_name": "E. Barrenechea",
+      "team_name": "Benfica",
+      "role": "Midfielder",
+      "passes_attempted_p90": 71.62958843159066,
+      "passes_attempted_p90_z": 2.5768121206326136
+    },
+    {
+      "player_name": "Eduardo Quaresma",
+      "team_name": "Sporting CP",
+      "role": "Defender",
+      "passes_attempted_p90": 82.71500843170321,
+      "passes_attempted_p90_z": 2.528299318705317
+    },
+    {
+      "player_name": "Z. Debast",
+      "team_name": "Sporting CP",
+      "role": "Defender",
+      "passes_attempted_p90": 81.35938827527613,
+      "passes_attempted_p90_z": 2.4350545472526144
+    }
+  ],
+  "impact_means": {
+    "mean_points_played_minus_missed": 0.39839740350639796,
+    "teams_with_missed_matches": 18
+  }
+}

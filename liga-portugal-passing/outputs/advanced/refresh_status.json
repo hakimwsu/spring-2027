@@ -1,0 +1,18 @@
+{
+  "2026-2027": {
+    "source": "pannadata Opta GitHub release opta-latest",
+    "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+    "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+    "competition": "Primeira_Liga",
+    "season": "2026-2027",
+    "n_player_match_rows": 4239,
+    "n_matches_with_player_stats": 134,
+    "n_played_fixtures": 134,
+    "n_scheduled_fixtures": 306,
+    "n_players": 472,
+    "n_teams": 18,
+    "date_min": "2026-08-07Z",
+    "date_max": "2026-12-22Z",
+    "complete": false
+  }
+}

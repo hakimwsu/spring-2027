@@ -1,0 +1,860 @@
+{
+  "n_races": 47,
+  "n_sc_or_vsc": 39,
+  "p_sc_or_vsc": 0.8297872340425532,
+  "n_dry": 37,
+  "n_dry_sc_or_vsc": 32,
+  "p_dry_sc_or_vsc": 0.8648648648648649,
+  "mean_sc_vsc_laps_when_deployed": 6.3076923076923075,
+  "races": [
+    {
+      "year": 2025,
+      "session_key": 9693,
+      "circuit": "Melbourne",
+      "rainfall_samples": 58,
+      "dry": false,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 17,
+      "sc_vsc_laps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        34,
+        37,
+        38,
+        39,
+        40,
+        41,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9998,
+      "circuit": "Shanghai",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 10006,
+      "circuit": "Suzuka",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 10014,
+      "circuit": "Sakhir",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 3,
+      "sc_vsc_laps": [
+        32,
+        34,
+        35
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 10022,
+      "circuit": "Jeddah",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 3,
+      "sc_vsc_laps": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 10033,
+      "circuit": "Miami",
+      "rainfall_samples": 5,
+      "dry": false,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 6,
+      "sc_vsc_laps": [
+        2,
+        3,
+        29,
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9987,
+      "circuit": "Imola",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 9,
+      "sc_vsc_laps": [
+        29,
+        31,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9979,
+      "circuit": "Monte Carlo",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        2,
+        4
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9971,
+      "circuit": "Catalunya",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        55,
+        56,
+        58,
+        60
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9963,
+      "circuit": "Montreal",
+      "rainfall_samples": 1,
+      "dry": false,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        67,
+        70
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9955,
+      "circuit": "Spielberg",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9947,
+      "circuit": "Silverstone",
+      "rainfall_samples": 28,
+      "dry": false,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 12,
+      "sc_vsc_laps": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9939,
+      "circuit": "Spa-Francorchamps",
+      "rainfall_samples": 102,
+      "dry": false,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 9928,
+      "circuit": "Hungaroring",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 9920,
+      "circuit": "Zandvoort",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 15,
+      "sc_vsc_laps": [
+        23,
+        24,
+        25,
+        26,
+        31,
+        32,
+        53,
+        54,
+        55,
+        56,
+        57,
+        65,
+        66,
+        67,
+        68
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9912,
+      "circuit": "Monza",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 9904,
+      "circuit": "Baku",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9896,
+      "circuit": "Singapore",
+      "rainfall_samples": 6,
+      "dry": false,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2025,
+      "session_key": 9888,
+      "circuit": "Austin",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9877,
+      "circuit": "Mexico City",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        70,
+        71
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9869,
+      "circuit": "Interlagos",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 6,
+      "sc_vsc_laps": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9858,
+      "circuit": "Las Vegas",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9850,
+      "circuit": "Lusail",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "year": 2025,
+      "session_key": 9839,
+      "circuit": "Yas Marina Circuit",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2026,
+      "session_key": 11234,
+      "circuit": "Melbourne",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 7,
+      "sc_vsc_laps": [
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        34
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11245,
+      "circuit": "Shanghai",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11253,
+      "circuit": "Suzuka",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        22,
+        23,
+        26,
+        27
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11280,
+      "circuit": "Miami",
+      "rainfall_samples": 3,
+      "dry": false,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 6,
+      "sc_vsc_laps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11291,
+      "circuit": "Montreal",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 5,
+      "sc_vsc_laps": [
+        31,
+        32,
+        46,
+        53,
+        54
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11299,
+      "circuit": "Monte Carlo",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 18,
+      "sc_vsc_laps": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        78
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11307,
+      "circuit": "Catalunya",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 5,
+      "sc_vsc_laps": [
+        41,
+        42,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11315,
+      "circuit": "Spielberg",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        25,
+        26,
+        52,
+        53
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11326,
+      "circuit": "Silverstone",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 7,
+      "sc_vsc_laps": [
+        22,
+        39,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11334,
+      "circuit": "Spa-Francorchamps",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 7,
+      "sc_vsc_laps": [
+        1,
+        2,
+        3,
+        4,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11342,
+      "circuit": "Hungaroring",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        56,
+        57
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11353,
+      "circuit": "Zandvoort",
+      "rainfall_samples": 32,
+      "dry": false,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 3,
+      "sc_vsc_laps": [
+        55,
+        57,
+        70
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11361,
+      "circuit": "Monza",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 18,
+      "sc_vsc_laps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        19,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11369,
+      "circuit": "Madring",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        14,
+        15
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11377,
+      "circuit": "Baku",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 8,
+      "sc_vsc_laps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11731,
+      "circuit": "Kuala Lumpur",
+      "rainfall_samples": 80,
+      "dry": false,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 11,
+      "sc_vsc_laps": [
+        9,
+        10,
+        11,
+        12,
+        43,
+        45,
+        46,
+        47,
+        48,
+        50,
+        51
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11388,
+      "circuit": "Singapore",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        8,
+        9,
+        39,
+        40
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11396,
+      "circuit": "Austin",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 4,
+      "sc_vsc_laps": [
+        2,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11404,
+      "circuit": "Mexico City",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 18,
+      "sc_vsc_laps": [
+        7,
+        8,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        55,
+        56,
+        57,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11412,
+      "circuit": "Interlagos",
+      "rainfall_samples": 7,
+      "dry": false,
+      "safety_car": false,
+      "vsc": false,
+      "sc_or_vsc": false,
+      "n_sc_vsc_laps": 0,
+      "sc_vsc_laps": []
+    },
+    {
+      "year": 2026,
+      "session_key": 11420,
+      "circuit": "Las Vegas",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": true,
+      "vsc": false,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 7,
+      "sc_vsc_laps": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11428,
+      "circuit": "Lusail",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 2,
+      "sc_vsc_laps": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": 2026,
+      "session_key": 11436,
+      "circuit": "Yas Marina Circuit",
+      "rainfall_samples": 0,
+      "dry": true,
+      "safety_car": false,
+      "vsc": true,
+      "sc_or_vsc": true,
+      "n_sc_vsc_laps": 3,
+      "sc_vsc_laps": [
+        2,
+        38,
+        39
+      ]
+    }
+  ]
+}

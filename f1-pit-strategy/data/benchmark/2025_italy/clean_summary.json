@@ -1,0 +1,62 @@
+{
+  "raw_laps": 976,
+  "clean_laps": 914,
+  "removed_missing_time": 2,
+  "removed_lap_1": 20,
+  "removed_pit_out": 19,
+  "removed_pit_in": 19,
+  "sc_vsc_laps": [],
+  "removed_sc_vsc": 0,
+  "removed_outlier_107": 37,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "HARD": 491,
+    "MEDIUM": 399,
+    "SOFT": 24
+  },
+  "max_lap": 53,
+  "n_drivers": 20,
+  "pit_loss": {
+    "n_pit_events_matched": 19,
+    "n_plausible": 18,
+    "median_empirical_pit_loss_s": 24.56949999999999,
+    "mean_empirical_pit_loss_s": 25.02661111111111,
+    "std_empirical_pit_loss_s": 2.2586547568093507,
+    "median_lane_duration_s": 24.916,
+    "n_sc_vsc_stops": 0
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 9912,
+    "meeting_key": 1268,
+    "season": 2025,
+    "session_name": "Race",
+    "meeting_name": "Italian Grand Prix",
+    "meeting_official_name": "FORMULA 1 PIRELLI GRAN PREMIO D\u2019ITALIA 2025",
+    "circuit": "Monza",
+    "location": "Monza",
+    "country": "Italy",
+    "date_start_utc": "2025-09-07T13:00:00+00:00",
+    "n_drivers": 20,
+    "n_laps_raw": 976,
+    "n_stints": 39,
+    "n_pits": 19,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=9912",
+      "laps": "https://api.openf1.org/v1/laps?session_key=9912",
+      "stints": "https://api.openf1.org/v1/stints?session_key=9912",
+      "pit": "https://api.openf1.org/v1/pit?session_key=9912",
+      "weather": "https://api.openf1.org/v1/weather?session_key=9912",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=9912",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=9912",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=9912"
+    },
+    "slug": "2025_italy",
+    "year": 2025,
+    "gp": "Italy",
+    "prior_deg_class": "low"
+  },
+  "slug": "2025_italy",
+  "prior_deg_class": "low"
+}

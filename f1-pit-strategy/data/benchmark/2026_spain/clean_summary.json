@@ -1,0 +1,68 @@
+{
+  "raw_laps": 1241,
+  "clean_laps": 1004,
+  "removed_missing_time": 7,
+  "removed_lap_1": 22,
+  "removed_pit_out": 48,
+  "removed_pit_in": 48,
+  "sc_vsc_laps": [
+    41,
+    42,
+    63,
+    64,
+    65
+  ],
+  "removed_sc_vsc": 74,
+  "removed_outlier_107": 141,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "HARD": 630,
+    "MEDIUM": 252,
+    "SOFT": 122
+  },
+  "max_lap": 66,
+  "n_drivers": 22,
+  "pit_loss": {
+    "n_pit_events_matched": 48,
+    "n_plausible": 40,
+    "median_empirical_pit_loss_s": 25.071500000000015,
+    "mean_empirical_pit_loss_s": 24.745825000000007,
+    "std_empirical_pit_loss_s": 1.6260888247650063,
+    "median_lane_duration_s": 22.737499999999997,
+    "n_sc_vsc_stops": 1
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 11307,
+    "meeting_key": 1287,
+    "season": 2026,
+    "session_name": "Race",
+    "meeting_name": "Barcelona Grand Prix",
+    "meeting_official_name": "FORMULA 1 MSC CRUISES GRAN PREMIO DE BARCELONA-CATALUNYA 2026",
+    "circuit": "Catalunya",
+    "location": "Barcelona",
+    "country": "Spain",
+    "date_start_utc": "2026-06-14T13:00:00+00:00",
+    "n_drivers": 22,
+    "n_laps_raw": 1241,
+    "n_stints": 70,
+    "n_pits": 48,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=11307",
+      "laps": "https://api.openf1.org/v1/laps?session_key=11307",
+      "stints": "https://api.openf1.org/v1/stints?session_key=11307",
+      "pit": "https://api.openf1.org/v1/pit?session_key=11307",
+      "weather": "https://api.openf1.org/v1/weather?session_key=11307",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=11307",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=11307",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=11307"
+    },
+    "slug": "2026_spain",
+    "year": 2026,
+    "gp": "Spain",
+    "prior_deg_class": "high"
+  },
+  "slug": "2026_spain",
+  "prior_deg_class": "high"
+}

@@ -1,0 +1,55 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 points   R-squared:                       0.076
+Model:                            OLS   Adj. R-squared:                  0.071
+Method:                 Least Squares   F-statistic:                     16.60
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):           2.22e-10
+Time:                        01:36:21   Log-Likelihood:                -1004.7
+No. Observations:                 612   AIC:                             2017.
+Df Residuals:                     608   BIC:                             2035.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+Intercept              -0.5058      0.278     -1.819      0.069      -1.052       0.040
+top1_played[T.True]     0.4304      0.155      2.783      0.006       0.127       0.734
+possession_proxy        2.7338      0.460      5.943      0.000       1.830       3.637
+home                    0.2513      0.101      2.476      0.014       0.052       0.451
+==============================================================================
+Omnibus:                     6639.747   Durbin-Watson:                   2.894
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               60.136
+Skew:                           0.255   Prob(JB):                     8.74e-14
+Kurtosis:                       1.551   Cond. No.                         15.7
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            team_passes   R-squared:                       0.736
+Model:                            OLS   Adj. R-squared:                  0.734
+Method:                 Least Squares   F-statistic:                     564.4
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):          3.21e-175
+Time:                        01:36:21   Log-Likelihood:                -3330.3
+No. Observations:                 612   AIC:                             6669.
+Df Residuals:                     608   BIC:                             6686.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+Intercept             -22.4561     12.431     -1.806      0.071     -46.869       1.957
+top1_played[T.True]     6.0317      6.912      0.873      0.383      -7.542      19.605
+possession_proxy      845.0827     20.563     41.097      0.000     804.699     885.466
+home                   -0.9256      4.536     -0.204      0.838      -9.834       7.983
+==============================================================================
+Omnibus:                       26.663   Durbin-Watson:                   1.157
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               46.266
+Skew:                           0.308   Prob(JB):                     8.99e-11
+Kurtosis:                       4.198   Cond. No.                         15.7
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

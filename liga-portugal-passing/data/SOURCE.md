@@ -49,3 +49,7 @@ Missing Opta count fields on a played appearance were treated as zero.
 | `fixtures_2025_2026.csv` | All 306 played fixtures |
 
 League points, goals, and goal difference were computed from the Opta fixture scores (3 points for a win, 1 for a draw).
+
+## Live 2026-27 extract
+
+`data/2026_2027/` holds the in-progress 2026-27 season, kept separate from the 2025-26 baseline files in this folder. As of the 26 December 2026 refresh, Opta had 134 played matches from 7 August 2026 to 22 December 2026. Re-download and rebuild that folder with `python3 scripts/refresh_season.py --force`.

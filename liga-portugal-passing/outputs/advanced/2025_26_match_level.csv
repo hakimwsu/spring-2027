@@ -1,0 +1,613 @@
+match_id,match_date,team_name,opponent,home,goals_for,goals_against,goal_difference,points,team_passes,opp_passes,possession_proxy,top1_player_id,top1_player,top1_minutes,top1_passes,top1_median_passes,top1_played,top1_above_median
+1m12j4ox24un8p5s5mbhvjy1g,2025-09-29Z,Arouca,Porto,1,0.0,4.0,-4.0,0,353.0,393.0,0.47319034852546915,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,,,65.5,False,False
+1m12j4ox24un8p5s5mbhvjy1g,2025-09-29Z,Porto,Arouca,0,4.0,0.0,4.0,3,393.0,353.0,0.5268096514745308,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,71.0,78.0,True,False
+1mdtv0owly06owxl02b3hb76c,2025-09-28Z,Famalicão,Rio Ave,1,0.0,0.0,0.0,1,484.0,354.0,0.5775656324582339,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,71.0,62.0,True,True
+1mdtv0owly06owxl02b3hb76c,2025-09-28Z,Rio Ave,Famalicão,0,0.0,0.0,0.0,1,354.0,484.0,0.4224343675417661,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+1n5ju2qrseogptkzq0g3ha238,2025-09-28Z,Sporting Braga,Nacional,1,0.0,1.0,-1.0,0,610.0,411.0,0.5974534769833496,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,45.0,35.0,67.0,True,False
+1n5ju2qrseogptkzq0g3ha238,2025-09-28Z,Nacional,Sporting Braga,0,1.0,0.0,1.0,3,411.0,610.0,0.40254652301665034,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,50.0,41.5,True,True
+1lo8bfqovycw6nh4ije0q5c0k,2025-09-28Z,Alverca,Vitória Guimarães,1,2.0,0.0,2.0,3,314.0,397.0,0.44163150492264414,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,48.0,55.5,True,False
+1lo8bfqovycw6nh4ije0q5c0k,2025-09-28Z,Vitória Guimarães,Alverca,0,0.0,2.0,-2.0,0,397.0,314.0,0.5583684950773559,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,60.0,55.0,True,True
+1lbj735pndro4xu6vo3v8ng9g,2025-09-27Z,Estoril,Sporting CP,1,0.0,1.0,-1.0,0,370.0,602.0,0.38065843621399176,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,63.0,66.0,True,False
+1lbj735pndro4xu6vo3v8ng9g,2025-09-27Z,Sporting CP,Estoril,0,1.0,0.0,1.0,3,602.0,370.0,0.6193415637860082,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,122.0,83.0,True,True
+1nv0xziu7sw8ogqtkvg62gqvo,2025-09-27Z,Estrela,AVS,1,3.0,0.0,3.0,3,448.0,362.0,0.5530864197530864,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,66.0,46.0,True,True
+1nv0xziu7sw8ogqtkvg62gqvo,2025-09-27Z,AVS,Estrela,0,0.0,3.0,-3.0,0,362.0,448.0,0.4469135802469136,7snj7sr1st43ehs0azitra0yy,C. Devenish,45.0,29.0,32.0,True,False
+1mqqhyv6uu74so5mw2m4e0qvo,2025-09-27Z,Santa Clara,Tondela,1,1.0,2.0,-1.0,0,380.0,342.0,0.5263157894736842,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,67.0,24.0,44.0,True,False
+1mqqhyv6uu74so5mw2m4e0qvo,2025-09-27Z,Tondela,Santa Clara,0,2.0,1.0,1.0,3,342.0,380.0,0.47368421052631576,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,50.0,38.0,True,True
+1o7qjj39esuqojn5fhdts95w4,2025-09-27Z,Moreirense,Casa Pia,1,2.0,1.0,1.0,3,418.0,338.0,0.5529100529100529,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,54.0,54.0,True,True
+1o7qjj39esuqojn5fhdts95w4,2025-09-27Z,Casa Pia,Moreirense,0,1.0,2.0,-1.0,0,338.0,418.0,0.4470899470899471,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,45.0,36.5,True,True
+1nie1ox543c01q8t98j4zz4t0,2025-09-26Z,Benfica,Gil Vicente,1,2.0,1.0,1.0,3,362.0,398.0,0.4763157894736842,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,56.0,62.5,True,False
+1nie1ox543c01q8t98j4zz4t0,2025-09-26Z,Gil Vicente,Benfica,0,1.0,2.0,-1.0,0,398.0,362.0,0.5236842105263158,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,44.0,45.0,True,False
+12j0ujh4b193p0i92xtg6htlg,2025-09-23Z,Benfica,Rio Ave,1,1.0,1.0,0.0,1,552.0,259.0,0.6806411837237978,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,90.0,62.5,True,True
+12j0ujh4b193p0i92xtg6htlg,2025-09-23Z,Rio Ave,Benfica,0,1.0,1.0,0.0,1,259.0,552.0,0.3193588162762022,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,21.0,43.0,True,False
+1klylglne2u6rpgqznqwk39ck,2025-09-22Z,Sporting CP,Moreirense,1,3.0,0.0,3.0,3,588.0,373.0,0.6118626430801248,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,105.0,83.0,True,True
+1klylglne2u6rpgqznqwk39ck,2025-09-22Z,Moreirense,Sporting CP,0,0.0,3.0,-3.0,0,373.0,588.0,0.3881373569198751,19mq6gsvnfvnzugpbfwniqj1l,Maracás,,,54.0,False,False
+1ihjmqtkqoff2qd5d1jq4cvf8,2025-09-21Z,Casa Pia,Famalicão,1,1.0,1.0,0.0,1,354.0,313.0,0.5307346326836582,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,52.0,36.5,True,True
+1ihjmqtkqoff2qd5d1jq4cvf8,2025-09-21Z,Famalicão,Casa Pia,0,1.0,1.0,0.0,1,313.0,354.0,0.46926536731634183,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,43.0,62.0,True,False
+1iu84dk54zmqyj89ptkh2pgk4,2025-09-21Z,Gil Vicente,Estoril,1,2.0,0.0,2.0,3,343.0,332.0,0.5081481481481481,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,36.0,45.0,True,False
+1iu84dk54zmqyj89ptkh2pgk4,2025-09-21Z,Estoril,Gil Vicente,0,0.0,2.0,-2.0,0,332.0,343.0,0.4918518518518519,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,50.0,66.0,True,False
+1j72u2igwbi6c3ndm7zuftr84,2025-09-21Z,Tondela,Estrela,1,0.0,0.0,0.0,1,370.0,315.0,0.5401459854014599,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,38.0,38.0,True,True
+1j72u2igwbi6c3ndm7zuftr84,2025-09-21Z,Estrela,Tondela,0,0.0,0.0,0.0,1,315.0,370.0,0.45985401459854014,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,45.0,46.0,True,False
+1kyom5jgtw4f858l4vwe5cil0,2025-09-20Z,Vitória Guimarães,Sporting Braga,1,1.0,1.0,0.0,1,337.0,557.0,0.3769574944071588,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,41.0,55.0,True,False
+1kyom5jgtw4f858l4vwe5cil0,2025-09-20Z,Sporting Braga,Vitória Guimarães,0,1.0,1.0,0.0,1,557.0,337.0,0.6230425055928411,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,70.0,67.0,True,True
+1i37c1e6316c51f3l1yo88f10,2025-09-20Z,AVS,Benfica,1,0.0,3.0,-3.0,0,303.0,530.0,0.3637454981992797,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,36.0,32.0,True,True
+1i37c1e6316c51f3l1yo88f10,2025-09-20Z,Benfica,AVS,0,3.0,0.0,3.0,3,530.0,303.0,0.6362545018007203,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,90.0,62.5,True,True
+1jwgs5qwkx9uarvmr25lh5d04,2025-09-20Z,Nacional,Arouca,1,1.0,2.0,-1.0,0,349.0,251.0,0.5816666666666667,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,58.0,41.5,True,True
+1jwgs5qwkx9uarvmr25lh5d04,2025-09-20Z,Arouca,Nacional,0,2.0,1.0,1.0,3,251.0,349.0,0.41833333333333333,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,85.0,21.0,65.5,True,False
+1jjutnka6zjkbjc2hjz4nqf4k,2025-09-20Z,Santa Clara,Alverca,1,2.0,1.0,1.0,3,411.0,348.0,0.541501976284585,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,52.0,44.0,True,True
+1jjutnka6zjkbjc2hjz4nqf4k,2025-09-20Z,Alverca,Santa Clara,0,1.0,2.0,-1.0,0,348.0,411.0,0.45849802371541504,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,51.0,55.5,True,False
+1k974c72rj7rgmnj0sc4c5hxw,2025-09-19Z,Rio Ave,Porto,1,0.0,3.0,-3.0,0,451.0,492.0,0.4782608695652174,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,62.0,43.0,True,True
+1k974c72rj7rgmnj0sc4c5hxw,2025-09-19Z,Porto,Rio Ave,0,3.0,0.0,3.0,3,492.0,451.0,0.5217391304347826,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,63.0,78.0,True,False
+1gpcqvjq3l4knd8jk59z8249g,2025-09-14Z,Sporting Braga,Gil Vicente,1,0.0,1.0,-1.0,0,553.0,308.0,0.6422764227642277,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,85.0,67.0,True,True
+1gpcqvjq3l4knd8jk59z8249g,2025-09-14Z,Gil Vicente,Sporting Braga,0,1.0,0.0,1.0,3,308.0,553.0,0.35772357723577236,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,36.0,45.0,True,False
+1fnhtrt2lvkfetcmt6bdhrhg4,2025-09-14Z,Arouca,Casa Pia,1,0.0,2.0,-2.0,0,423.0,219.0,0.6588785046728972,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,64.0,65.5,True,False
+1fnhtrt2lvkfetcmt6bdhrhg4,2025-09-14Z,Casa Pia,Arouca,0,2.0,0.0,2.0,3,219.0,423.0,0.3411214953271028,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,29.0,36.5,True,False
+1eyhkf8yn6oxd380yiilsqt5g,2025-09-14Z,Estrela,Vitória Guimarães,1,0.0,2.0,-2.0,0,389.0,265.0,0.5948012232415902,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,64.0,46.0,True,True
+1eyhkf8yn6oxd380yiilsqt5g,2025-09-14Z,Vitória Guimarães,Estrela,0,2.0,0.0,2.0,3,265.0,389.0,0.40519877675840976,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,28.0,55.0,True,False
+1g0275yppqkjss2579v31e3h0,2025-09-13Z,Famalicão,Sporting CP,1,1.0,2.0,-1.0,0,354.0,469.0,0.43013365735115433,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,50.0,62.0,True,False
+1g0275yppqkjss2579v31e3h0,2025-09-13Z,Sporting CP,Famalicão,0,2.0,1.0,1.0,3,469.0,354.0,0.5698663426488457,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,86.0,83.0,True,True
+1hqu75o9jjfj7gslkoraqy68k,2025-09-13Z,Porto,Nacional,1,1.0,0.0,1.0,3,528.0,236.0,0.6910994764397905,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,88.0,78.0,True,True
+1hqu75o9jjfj7gslkoraqy68k,2025-09-13Z,Nacional,Porto,0,0.0,1.0,-1.0,0,236.0,528.0,0.3089005235602094,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,38.0,41.5,True,False
+1he91thb1n6cbctaxwlcc1q1g,2025-09-13Z,Estoril,AVS,1,3.0,1.0,2.0,3,417.0,389.0,0.5173697270471465,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,71.0,40.0,66.0,True,False
+1he91thb1n6cbctaxwlcc1q1g,2025-09-13Z,AVS,Estoril,0,1.0,3.0,-2.0,0,389.0,417.0,0.4826302729528536,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,51.0,32.0,True,True
+1gcm21cavv4mc4hp2k6vsi5uc,2025-09-13Z,Moreirense,Rio Ave,1,3.0,1.0,2.0,3,497.0,415.0,0.5449561403508771,19mq6gsvnfvnzugpbfwniqj1l,Maracás,86.0,53.0,54.0,True,False
+1gcm21cavv4mc4hp2k6vsi5uc,2025-09-13Z,Rio Ave,Moreirense,0,1.0,3.0,-2.0,0,415.0,497.0,0.4550438596491228,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+1h1rfc8u160noob9mgc3x1w5w,2025-09-12Z,Benfica,Santa Clara,1,1.0,1.0,0.0,1,727.0,209.0,0.7767094017094017,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,97.0,62.5,True,True
+1h1rfc8u160noob9mgc3x1w5w,2025-09-12Z,Santa Clara,Benfica,0,1.0,1.0,0.0,1,209.0,727.0,0.2232905982905983,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,16.0,44.0,True,False
+1fay1nuyvo0nz8oah2aiw2sr8,2025-09-12Z,Alverca,Tondela,1,1.0,0.0,1.0,3,357.0,356.0,0.5007012622720898,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,33.0,55.5,True,False
+1fay1nuyvo0nz8oah2aiw2sr8,2025-09-12Z,Tondela,Alverca,0,0.0,1.0,-1.0,0,356.0,357.0,0.4992987377279102,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,50.0,38.0,True,True
+1b2chhfsohmulm85sb95y189g,2025-09-06Z,Estoril,Santa Clara,1,0.0,1.0,-1.0,0,471.0,307.0,0.6053984575835476,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,90.0,66.0,True,True
+1b2chhfsohmulm85sb95y189g,2025-09-06Z,Santa Clara,Estoril,0,1.0,0.0,1.0,3,307.0,471.0,0.39460154241645246,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,43.0,44.0,True,False
+1em2btb4gi4kplubykf3sa9ec,2025-08-31Z,Rio Ave,Sporting Braga,1,2.0,2.0,0.0,1,263.0,661.0,0.2846320346320346,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+1em2btb4gi4kplubykf3sa9ec,2025-08-31Z,Sporting Braga,Rio Ave,0,2.0,2.0,0.0,1,661.0,263.0,0.7153679653679653,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,103.0,67.0,True,True
+1d4mfo0kiah7hcmpa96it3cb8,2025-08-31Z,Santa Clara,Estrela,1,0.0,0.0,0.0,1,411.0,353.0,0.5379581151832461,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,54.0,44.0,True,True
+1d4mfo0kiah7hcmpa96it3cb8,2025-08-31Z,Estrela,Santa Clara,0,0.0,0.0,0.0,1,353.0,411.0,0.4620418848167539,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,41.0,46.0,True,False
+1cft3gv5fcv81qxh3d27rtel0,2025-08-31Z,Alverca,Benfica,1,1.0,2.0,-1.0,0,420.0,493.0,0.4600219058050383,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,,,55.5,False,False
+1cft3gv5fcv81qxh3d27rtel0,2025-08-31Z,Benfica,Alverca,0,2.0,1.0,1.0,3,493.0,420.0,0.5399780941949617,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,46.0,62.5,True,False
+1dh5fukefcl0ynnlv6s5do2z8,2025-08-31Z,Tondela,Estoril,1,2.0,2.0,0.0,1,327.0,321.0,0.5046296296296297,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,31.0,38.0,True,False
+1dh5fukefcl0ynnlv6s5do2z8,2025-08-31Z,Estoril,Tondela,0,2.0,2.0,0.0,1,321.0,327.0,0.49537037037037035,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,46.0,66.0,True,False
+1e9it04z4epy2etdxsffe7m6s,2025-08-30Z,Sporting CP,Porto,1,1.0,2.0,-1.0,0,455.0,332.0,0.5781448538754765,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,71.0,83.0,True,False
+1e9it04z4epy2etdxsffe7m6s,2025-08-30Z,Porto,Sporting CP,0,2.0,1.0,1.0,3,332.0,455.0,0.4218551461245235,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,54.0,78.0,True,False
+1dwv69hbvugytxq6drcg4953o,2025-08-30Z,Vitória Guimarães,Arouca,1,1.0,1.0,0.0,1,429.0,360.0,0.5437262357414449,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,73.0,55.0,True,True
+1dwv69hbvugytxq6drcg4953o,2025-08-30Z,Arouca,Vitória Guimarães,0,1.0,1.0,0.0,1,360.0,429.0,0.45627376425855515,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,73.0,65.5,True,True
+1br5g88o5idtjxka1fr6zg4k4,2025-08-30Z,AVS,Famalicão,1,0.0,1.0,-1.0,0,303.0,376.0,0.44624447717231225,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,44.0,32.0,True,True
+1br5g88o5idtjxka1fr6zg4k4,2025-08-30Z,Famalicão,AVS,0,1.0,0.0,1.0,3,376.0,303.0,0.5537555228276878,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,54.0,62.0,True,False
+1c3brg861e1lm5ytuxl0b4mj8,2025-08-30Z,Casa Pia,Nacional,1,0.0,2.0,-2.0,0,460.0,285.0,0.6174496644295302,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+1c3brg861e1lm5ytuxl0b4mj8,2025-08-30Z,Nacional,Casa Pia,0,2.0,0.0,2.0,3,285.0,460.0,0.3825503355704698,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,24.0,41.5,True,False
+1cs6aigq7opqtuqu9k0370mqc,2025-08-29Z,Gil Vicente,Moreirense,1,2.0,0.0,2.0,3,396.0,473.0,0.45569620253164556,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,54.0,45.0,True,True
+1cs6aigq7opqtuqu9k0370mqc,2025-08-29Z,Moreirense,Gil Vicente,0,0.0,2.0,-2.0,0,473.0,396.0,0.5443037974683544,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,98.0,54.0,True,True
+1apld7eleurfhc4t26riyc6j8,2025-08-25Z,Estrela,Alverca,1,2.0,2.0,0.0,1,303.0,241.0,0.5569852941176471,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,54.0,15.0,46.0,True,False
+1apld7eleurfhc4t26riyc6j8,2025-08-25Z,Alverca,Estrela,0,2.0,2.0,0.0,1,241.0,303.0,0.4430147058823529,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,62.0,24.0,55.5,True,False
+19z7hjvofi35n5l02flvk4ljo,2025-08-24Z,Sporting Braga,AVS,1,2.0,2.0,0.0,1,677.0,219.0,0.7555803571428571,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,110.0,67.0,True,True
+19z7hjvofi35n5l02flvk4ljo,2025-08-24Z,AVS,Sporting Braga,0,2.0,2.0,0.0,1,219.0,677.0,0.24441964285714285,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,19.0,32.0,True,False
+1ac04azolhcb433mjbshjbuhg,2025-08-24Z,Porto,Casa Pia,1,4.0,0.0,4.0,3,571.0,307.0,0.6503416856492027,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,74.0,84.0,78.0,True,True
+1ac04azolhcb433mjbshjbuhg,2025-08-24Z,Casa Pia,Porto,0,0.0,4.0,-4.0,0,307.0,571.0,0.34965831435079725,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+19acr774exp61casal7954glw,2025-08-24Z,Famalicão,Gil Vicente,1,0.0,0.0,0.0,1,349.0,421.0,0.45324675324675323,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,60.0,62.0,True,False
+19acr774exp61casal7954glw,2025-08-24Z,Gil Vicente,Famalicão,0,0.0,0.0,0.0,1,421.0,349.0,0.5467532467532468,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,49.0,45.0,True,True
+19mqqrbf5koszp919n048u3o4,2025-08-23Z,Benfica,Tondela,1,3.0,0.0,3.0,3,547.0,282.0,0.6598311218335344,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,70.0,62.5,True,True
+19mqqrbf5koszp919n048u3o4,2025-08-23Z,Tondela,Benfica,0,0.0,3.0,-3.0,0,282.0,547.0,0.3401688781664656,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,28.0,38.0,True,False
+18wb5v9cb5l1ggupl7yb6v0gk,2025-08-23Z,Arouca,Rio Ave,1,3.0,3.0,0.0,1,474.0,393.0,0.5467128027681661,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,83.0,65.5,True,True
+18wb5v9cb5l1ggupl7yb6v0gk,2025-08-23Z,Rio Ave,Arouca,0,3.0,3.0,0.0,1,393.0,474.0,0.4532871972318339,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+18jxmz4unealer2wel0lgl2xg,2025-08-23Z,Nacional,Sporting CP,1,1.0,4.0,-3.0,0,179.0,499.0,0.2640117994100295,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,11.0,41.5,True,False
+18jxmz4unealer2wel0lgl2xg,2025-08-23Z,Sporting CP,Nacional,0,4.0,1.0,3.0,3,499.0,179.0,0.7359882005899705,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,83.0,83.0,True,True
+1bepzecvfnfca0uw85gllb1n8,2025-08-23Z,Moreirense,Vitória Guimarães,1,2.0,0.0,2.0,3,367.0,379.0,0.49195710455764075,19mq6gsvnfvnzugpbfwniqj1l,Maracás,80.0,53.0,54.0,True,False
+1bepzecvfnfca0uw85gllb1n8,2025-08-23Z,Vitória Guimarães,Moreirense,0,0.0,2.0,-2.0,0,379.0,367.0,0.5080428954423593,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,64.0,55.0,True,True
+164zu4mjdwykjf9wn127wm6fo,2025-08-18Z,Gil Vicente,Porto,1,0.0,2.0,-2.0,0,330.0,492.0,0.40145985401459855,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,37.0,45.0,True,False
+164zu4mjdwykjf9wn127wm6fo,2025-08-18Z,Porto,Gil Vicente,0,2.0,0.0,2.0,3,492.0,330.0,0.5985401459854015,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,93.0,78.0,True,True
+17innstxhjmqiwytsq66z5ogk,2025-08-17Z,Sporting CP,Arouca,1,6.0,0.0,6.0,3,567.0,423.0,0.5727272727272728,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,101.0,83.0,True,True
+17innstxhjmqiwytsq66z5ogk,2025-08-17Z,Arouca,Sporting CP,0,0.0,6.0,-6.0,0,423.0,567.0,0.42727272727272725,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,54.0,65.5,True,False
+16hafm6u7s3fa99n9jhyoidqs,2025-08-17Z,Santa Clara,Moreirense,1,0.0,1.0,-1.0,0,475.0,355.0,0.572289156626506,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,56.0,44.0,True,True
+16hafm6u7s3fa99n9jhyoidqs,2025-08-17Z,Moreirense,Santa Clara,0,1.0,0.0,1.0,3,355.0,475.0,0.42771084337349397,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,42.0,54.0,True,False
+15smh9a8uqca5ue84w71xs0es,2025-08-17Z,Alverca,Sporting Braga,1,0.0,3.0,-3.0,0,288.0,593.0,0.32690124858115777,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,49.0,55.5,True,False
+15smh9a8uqca5ue84w71xs0es,2025-08-17Z,Sporting Braga,Alverca,0,3.0,0.0,3.0,3,593.0,288.0,0.6730987514188422,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,,,67.0,False,False
+16tljp3dawwu380qcvxplkpas,2025-08-17Z,Rio Ave,Nacional,1,1.0,1.0,0.0,1,441.0,250.0,0.638205499276411,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+16tljp3dawwu380qcvxplkpas,2025-08-17Z,Nacional,Rio Ave,0,1.0,1.0,0.0,1,250.0,441.0,0.361794500723589,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,35.0,41.5,True,False
+187mz4v2pxrc9clxfirft11ck,2025-08-16Z,Estrela,Benfica,1,0.0,1.0,-1.0,0,275.0,365.0,0.4296875,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,34.0,46.0,True,False
+187mz4v2pxrc9clxfirft11ck,2025-08-16Z,Benfica,Estrela,0,1.0,0.0,1.0,3,365.0,275.0,0.5703125,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,55.0,62.5,True,False
+1764dhufyrk9c774ddhzddus4,2025-08-16Z,Vitória Guimarães,Estoril,1,3.0,2.0,1.0,3,403.0,332.0,0.5482993197278911,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,50.0,55.0,True,False
+1764dhufyrk9c774ddhzddus4,2025-08-16Z,Estoril,Vitória Guimarães,0,2.0,3.0,-1.0,0,332.0,403.0,0.45170068027210886,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,60.0,66.0,True,False
+17v38mya968dk2vp6kfd66nf8,2025-08-16Z,Tondela,Famalicão,1,0.0,1.0,-1.0,0,358.0,371.0,0.49108367626886146,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,50.0,38.0,True,True
+17v38mya968dk2vp6kfd66nf8,2025-08-16Z,Famalicão,Tondela,0,1.0,0.0,1.0,3,371.0,358.0,0.5089163237311386,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,60.0,62.0,True,False
+15g95huctahjjcjhxxho756ac,2025-08-15Z,AVS,Casa Pia,1,0.0,2.0,-2.0,0,314.0,293.0,0.5172981878088962,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,39.0,32.0,True,True
+15g95huctahjjcjhxxho756ac,2025-08-15Z,Casa Pia,AVS,0,2.0,0.0,2.0,3,293.0,314.0,0.4827018121911038,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+153x89l7f00674uhpd8fpq978,2025-08-11Z,Porto,Vitória Guimarães,1,3.0,0.0,3.0,3,400.0,406.0,0.49627791563275436,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,65.0,50.0,78.0,True,False
+153x89l7f00674uhpd8fpq978,2025-08-11Z,Vitória Guimarães,Porto,0,0.0,3.0,-3.0,0,406.0,400.0,0.5037220843672456,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+13dglg1ou9f1h4pj6nrtb3zmc,2025-08-11Z,Estoril,Estrela,1,1.0,1.0,0.0,1,509.0,266.0,0.6567741935483871,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,79.0,76.0,66.0,True,True
+13dglg1ou9f1h4pj6nrtb3zmc,2025-08-11Z,Estrela,Estoril,0,1.0,1.0,0.0,1,266.0,509.0,0.3432258064516129,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,31.0,46.0,True,False
+13snxi2xhd3wp7uht0xrvusd0,2025-08-10Z,Moreirense,Alverca,1,2.0,1.0,1.0,3,504.0,368.0,0.5779816513761468,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,70.0,54.0,True,True
+13snxi2xhd3wp7uht0xrvusd0,2025-08-10Z,Alverca,Moreirense,0,1.0,2.0,-1.0,0,368.0,504.0,0.42201834862385323,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,60.0,55.5,True,True
+123p2vejmy5t3kh5g9dw8bhn8,2025-08-10Z,Sporting Braga,Tondela,1,3.0,0.0,3.0,3,624.0,281.0,0.6895027624309392,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,,,67.0,False,False
+123p2vejmy5t3kh5g9dw8bhn8,2025-08-10Z,Tondela,Sporting Braga,0,0.0,3.0,-3.0,0,281.0,624.0,0.3104972375690608,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,,,38.0,False,False
+14oq9lrp4758a2o5ef1ccauqc,2025-08-10Z,Famalicão,Santa Clara,1,3.0,0.0,3.0,3,381.0,434.0,0.46748466257668714,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,59.0,62.0,True,False
+14oq9lrp4758a2o5ef1ccauqc,2025-08-10Z,Santa Clara,Famalicão,0,0.0,3.0,-3.0,0,434.0,381.0,0.5325153374233129,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,65.0,44.0,True,True
+12y944ytjjg5uawsyczna0sgk,2025-08-09Z,Arouca,AVS,1,3.0,1.0,2.0,3,447.0,386.0,0.5366146458583433,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,82.0,65.5,True,True
+12y944ytjjg5uawsyczna0sgk,2025-08-09Z,AVS,Arouca,0,1.0,3.0,-2.0,0,386.0,447.0,0.46338535414165666,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,65.0,32.0,True,True
+1482hm4g4tmijhgwbtft0qp78,2025-08-09Z,Nacional,Gil Vicente,1,0.0,2.0,-2.0,0,277.0,195.0,0.586864406779661,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,,,41.5,False,False
+1482hm4g4tmijhgwbtft0qp78,2025-08-09Z,Gil Vicente,Nacional,0,2.0,0.0,2.0,3,195.0,277.0,0.413135593220339,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,15.0,45.0,True,False
+11l4pqak0nzvaua30a7zj3gno,2025-08-08Z,Casa Pia,Sporting CP,1,0.0,2.0,-2.0,0,268.0,552.0,0.32682926829268294,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+11l4pqak0nzvaua30a7zj3gno,2025-08-08Z,Sporting CP,Casa Pia,0,2.0,0.0,2.0,3,552.0,268.0,0.6731707317073171,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,86.0,83.0,True,True
+22jz1jcja1fjbid1g713djh1w,2025-11-30Z,Porto,Estoril,1,1.0,0.0,1.0,3,443.0,473.0,0.4836244541484716,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,65.0,78.0,True,False
+22jz1jcja1fjbid1g713djh1w,2025-11-30Z,Estoril,Porto,0,0.0,1.0,-1.0,0,473.0,443.0,0.5163755458515283,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,84.0,66.0,True,True
+22wwg5j45sj8lzgrymwc0yj9w,2025-11-30Z,Sporting CP,Estrela,1,4.0,0.0,4.0,3,589.0,355.0,0.6239406779661016,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,95.0,83.0,True,True
+22wwg5j45sj8lzgrymwc0yj9w,2025-11-30Z,Estrela,Sporting CP,0,0.0,4.0,-4.0,0,355.0,589.0,0.3760593220338983,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,45.0,46.0,True,False
+23zdhzntt40qt2stg3mi26tqs,2025-11-30Z,Rio Ave,Santa Clara,1,1.0,1.0,0.0,1,453.0,312.0,0.592156862745098,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+23zdhzntt40qt2stg3mi26tqs,2025-11-30Z,Santa Clara,Rio Ave,0,1.0,1.0,0.0,1,312.0,453.0,0.40784313725490196,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,33.0,44.0,True,False
+21u0o6sgdcacse54qxlkv8ahg,2025-11-29Z,Gil Vicente,Tondela,1,0.0,1.0,-1.0,0,467.0,268.0,0.6353741496598639,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,86.0,45.0,True,True
+21u0o6sgdcacse54qxlkv8ahg,2025-11-29Z,Tondela,Gil Vicente,0,1.0,0.0,1.0,3,268.0,467.0,0.36462585034013606,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,25.0,38.0,True,False
+24c6sa29hzvlubn7kc1l42g44,2025-11-29Z,Nacional,Benfica,1,1.0,2.0,-1.0,0,265.0,595.0,0.3081395348837209,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,27.0,41.5,True,False
+24c6sa29hzvlubn7kc1l42g44,2025-11-29Z,Benfica,Nacional,0,2.0,1.0,1.0,3,595.0,265.0,0.6918604651162791,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,69.0,62.5,True,True
+23mia01c4km78omt6mg6immms,2025-11-29Z,Moreirense,Famalicão,1,2.0,2.0,0.0,1,392.0,409.0,0.4893882646691635,19mq6gsvnfvnzugpbfwniqj1l,Maracás,88.0,72.0,54.0,True,True
+23mia01c4km78omt6mg6immms,2025-11-29Z,Famalicão,Moreirense,0,2.0,2.0,0.0,1,409.0,392.0,0.5106117353308365,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,61.0,62.0,True,False
+239m9y3wirwetme1frcsipb10,2025-11-29Z,Casa Pia,Alverca,1,0.0,2.0,-2.0,0,463.0,431.0,0.5178970917225951,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+239m9y3wirwetme1frcsipb10,2025-11-29Z,Alverca,Casa Pia,0,2.0,0.0,2.0,3,431.0,463.0,0.48210290827740493,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,75.0,55.5,True,True
+2272umjua50na11u62p28hez8,2025-11-28Z,Vitória Guimarães,AVS,1,4.0,0.0,4.0,3,340.0,414.0,0.4509283819628647,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,36.0,55.0,True,False
+2272umjua50na11u62p28hez8,2025-11-28Z,AVS,Vitória Guimarães,0,0.0,4.0,-4.0,0,414.0,340.0,0.5490716180371353,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,71.0,32.0,True,True
+20dr62zkzsi7mhyjn23v96exg,2025-11-09Z,Benfica,Casa Pia,1,2.0,2.0,0.0,1,562.0,292.0,0.65807962529274,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,,,62.5,False,False
+20dr62zkzsi7mhyjn23v96exg,2025-11-09Z,Casa Pia,Benfica,0,2.0,2.0,0.0,1,292.0,562.0,0.34192037470725994,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,26.0,36.5,True,False
+200wxbuejk2kydkizhjc406qc,2025-11-09Z,Sporting Braga,Moreirense,1,2.0,1.0,1.0,3,488.0,431.0,0.5310119695321001,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,67.0,44.0,67.0,True,False
+200wxbuejk2kydkizhjc406qc,2025-11-09Z,Moreirense,Sporting Braga,0,1.0,2.0,-1.0,0,431.0,488.0,0.4689880304678999,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,61.0,54.0,True,True
+1zb7qr7u870qka2w7jdsowk5w,2025-11-09Z,Famalicão,Porto,1,0.0,1.0,-1.0,0,376.0,444.0,0.4585365853658537,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,,,62.0,False,False
+1zb7qr7u870qka2w7jdsowk5w,2025-11-09Z,Porto,Famalicão,0,1.0,0.0,1.0,3,444.0,376.0,0.5414634146341464,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,19.0,21.0,78.0,True,False
+1ylkcmrp8v8kal93ywdab53x0,2025-11-09Z,Estrela,Nacional,1,1.0,1.0,0.0,1,443.0,271.0,0.6204481792717087,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,62.0,46.0,True,True
+1ylkcmrp8v8kal93ywdab53x0,2025-11-09Z,Nacional,Estrela,0,1.0,1.0,0.0,1,271.0,443.0,0.3795518207282913,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,,,41.5,False,False
+1y8w1ps1ll9bm6hn9c0zsm42c,2025-11-09Z,AVS,Gil Vicente,1,1.0,1.0,0.0,1,342.0,434.0,0.44072164948453607,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,64.0,32.0,True,True
+1y8w1ps1ll9bm6hn9c0zsm42c,2025-11-09Z,Gil Vicente,AVS,0,1.0,1.0,0.0,1,434.0,342.0,0.5592783505154639,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,57.0,45.0,True,True
+1zo4oxxv3ijln5m5eyzj52hhw,2025-11-08Z,Santa Clara,Sporting CP,1,1.0,2.0,-1.0,0,237.0,662.0,0.26362625139043383,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,16.0,44.0,True,False
+1zo4oxxv3ijln5m5eyzj52hhw,2025-11-08Z,Sporting CP,Santa Clara,0,2.0,1.0,1.0,3,662.0,237.0,0.7363737486095662,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,108.0,83.0,True,True
+214orha5rajjnoqaeykvrh444,2025-11-08Z,Tondela,Vitória Guimarães,1,0.0,1.0,-1.0,0,389.0,391.0,0.4987179487179487,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,57.0,38.0,True,True
+214orha5rajjnoqaeykvrh444,2025-11-08Z,Vitória Guimarães,Tondela,0,1.0,0.0,1.0,3,391.0,389.0,0.5012820512820513,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,66.0,55.0,True,True
+1yyfmgyr9as9abz6sxu0zq6fo,2025-11-08Z,Alverca,Rio Ave,1,1.0,1.0,0.0,1,484.0,379.0,0.5608342989571263,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,62.0,55.5,True,True
+1yyfmgyr9as9abz6sxu0zq6fo,2025-11-08Z,Rio Ave,Alverca,0,1.0,1.0,0.0,1,379.0,484.0,0.4391657010428737,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,37.0,43.0,True,False
+20qd784drgkwucww1784cvhg4,2025-11-07Z,Estoril,Arouca,1,4.0,3.0,1.0,3,397.0,485.0,0.4501133786848073,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,63.0,66.0,True,False
+20qd784drgkwucww1784cvhg4,2025-11-07Z,Arouca,Estoril,0,3.0,4.0,-1.0,0,485.0,397.0,0.5498866213151927,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,65.0,65.5,True,False
+1x6uysoud5kpz5swe9b1i893o,2025-11-03Z,Gil Vicente,Santa Clara,1,1.0,0.0,1.0,3,328.0,538.0,0.3787528868360277,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,43.0,45.0,True,False
+1x6uysoud5kpz5swe9b1i893o,2025-11-03Z,Santa Clara,Gil Vicente,0,0.0,1.0,-1.0,0,538.0,328.0,0.6212471131639723,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,100.0,44.0,True,True
+1xjjg3h99n0cvwevo9ootiu50,2025-11-02Z,Porto,Sporting Braga,1,2.0,1.0,1.0,3,305.0,678.0,0.31027466937945064,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,39.0,78.0,True,False
+1xjjg3h99n0cvwevo9ootiu50,2025-11-02Z,Sporting Braga,Porto,0,1.0,2.0,-1.0,0,678.0,305.0,0.6897253306205493,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,28.0,49.0,67.0,True,False
+1vqjfjhegjad5pvet37kuqk2c,2025-11-02Z,Arouca,Moreirense,1,0.0,2.0,-2.0,0,563.0,409.0,0.5792181069958847,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,86.0,65.5,True,True
+1vqjfjhegjad5pvet37kuqk2c,2025-11-02Z,Moreirense,Arouca,0,2.0,0.0,2.0,3,409.0,563.0,0.4207818930041152,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,39.0,54.0,True,False
+1v1cyb3yxnu150ea9uyf4l3pw,2025-11-02Z,AVS,Tondela,1,2.0,2.0,0.0,1,385.0,313.0,0.5515759312320917,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,35.0,32.0,True,True
+1v1cyb3yxnu150ea9uyf4l3pw,2025-11-02Z,Tondela,AVS,0,2.0,2.0,0.0,1,313.0,385.0,0.4484240687679083,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,,,38.0,False,False
+1xwcpx0vcl881oksziytt39xw,2025-11-01Z,Vitória Guimarães,Benfica,1,0.0,3.0,-3.0,0,279.0,552.0,0.33574007220216606,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,35.0,55.0,True,False
+1xwcpx0vcl881oksziytt39xw,2025-11-01Z,Benfica,Vitória Guimarães,0,3.0,0.0,3.0,3,552.0,279.0,0.6642599277978339,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,93.0,62.5,True,True
+1w32uz8w3pkoenhwlo76brhuc,2025-11-01Z,Rio Ave,Estoril,1,0.0,4.0,-4.0,0,437.0,607.0,0.4185823754789272,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,54.0,43.0,True,True
+1w32uz8w3pkoenhwlo76brhuc,2025-11-01Z,Estoril,Rio Ave,0,4.0,0.0,4.0,3,607.0,437.0,0.5814176245210728,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,67.0,90.0,66.0,True,True
+1vdxmp2f2jg0af9lc54urfk0k,2025-11-01Z,Casa Pia,Estrela,1,3.0,5.0,-2.0,0,369.0,303.0,0.5491071428571429,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,45.0,36.5,True,True
+1vdxmp2f2jg0af9lc54urfk0k,2025-11-01Z,Estrela,Casa Pia,0,5.0,3.0,2.0,3,303.0,369.0,0.45089285714285715,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,50.0,46.0,True,True
+1wu7vsc8iese5178fepjzx1qs,2025-11-01Z,Nacional,Famalicão,1,0.0,1.0,-1.0,0,284.0,359.0,0.4416796267496112,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,63.0,31.0,41.5,True,False
+1wu7vsc8iese5178fepjzx1qs,2025-11-01Z,Famalicão,Nacional,0,1.0,0.0,1.0,3,359.0,284.0,0.5583203732503889,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,,,62.0,False,False
+1whiyzswtd1wrmdpgccalzoyc,2025-10-31Z,Sporting CP,Alverca,1,2.0,0.0,2.0,3,636.0,323.0,0.6631908237747653,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,117.0,83.0,True,True
+1whiyzswtd1wrmdpgccalzoyc,2025-10-31Z,Alverca,Sporting CP,0,0.0,2.0,-2.0,0,323.0,636.0,0.3368091762252346,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,40.0,55.5,True,False
+1t94asocl99wye2vz8e16dbmc,2025-10-27Z,Moreirense,Porto,1,1.0,2.0,-1.0,0,303.0,483.0,0.38549618320610685,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,34.0,54.0,True,False
+1t94asocl99wye2vz8e16dbmc,2025-10-27Z,Porto,Moreirense,0,2.0,1.0,1.0,3,483.0,303.0,0.6145038167938931,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,97.0,78.0,True,True
+1tm78khvn359nom4y1emn9yj8,2025-10-26Z,Sporting Braga,Casa Pia,1,4.0,0.0,4.0,3,558.0,358.0,0.6091703056768559,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,32.0,38.0,67.0,True,False
+1tm78khvn359nom4y1emn9yj8,2025-10-26Z,Casa Pia,Sporting Braga,0,0.0,4.0,-4.0,0,358.0,558.0,0.39082969432314413,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,38.0,36.5,True,True
+1uoh8iiv1oy7brbn3mfgl41lg,2025-10-26Z,Tondela,Sporting CP,1,0.0,3.0,-3.0,0,277.0,555.0,0.3329326923076923,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,26.0,38.0,True,False
+1uoh8iiv1oy7brbn3mfgl41lg,2025-10-26Z,Sporting CP,Tondela,0,3.0,0.0,3.0,3,555.0,277.0,0.6670673076923077,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,71.0,83.0,True,False
+1swd2txdprbm0nyafng8gqgic,2025-10-26Z,Famalicão,Vitória Guimarães,1,2.0,0.0,2.0,3,356.0,344.0,0.5085714285714286,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,62.0,62.0,True,True
+1swd2txdprbm0nyafng8gqgic,2025-10-26Z,Vitória Guimarães,Famalicão,0,0.0,2.0,-2.0,0,344.0,356.0,0.49142857142857144,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,55.0,55.0,True,True
+1rtputfk72xeuwv0y4zwu347o,2025-10-26Z,Estoril,Nacional,1,1.0,1.0,0.0,1,401.0,270.0,0.5976154992548435,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,60.0,66.0,True,False
+1rtputfk72xeuwv0y4zwu347o,2025-10-26Z,Nacional,Estoril,0,1.0,1.0,0.0,1,270.0,401.0,0.40238450074515647,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,25.0,41.5,True,False
+1ubqaivilvvu5sfmckxpxb5lg,2025-10-25Z,Benfica,Arouca,1,5.0,0.0,5.0,3,466.0,406.0,0.5344036697247706,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,67.0,62.5,True,True
+1ubqaivilvvu5sfmckxpxb5lg,2025-10-25Z,Arouca,Benfica,0,0.0,5.0,-5.0,0,406.0,466.0,0.46559633027522934,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,72.0,65.5,True,True
+1s6o19t6zkffc9igs8b9bsnpw,2025-10-25Z,Estrela,Rio Ave,1,1.0,2.0,-1.0,0,424.0,332.0,0.5608465608465608,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,64.0,46.0,True,True
+1s6o19t6zkffc9igs8b9bsnpw,2025-10-25Z,Rio Ave,Estrela,0,2.0,1.0,1.0,3,332.0,424.0,0.43915343915343913,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,42.0,43.0,True,False
+1tz11uj6vn36f0eye26kjzb4k,2025-10-25Z,Santa Clara,AVS,1,2.0,0.0,2.0,3,484.0,309.0,0.6103404791929382,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,71.0,44.0,True,True
+1tz11uj6vn36f0eye26kjzb4k,2025-10-25Z,AVS,Santa Clara,0,0.0,2.0,-2.0,0,309.0,484.0,0.3896595208070618,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,34.0,32.0,True,True
+1sjfzqylshp9km67ce4rbhzpw,2025-10-24Z,Alverca,Gil Vicente,1,0.0,4.0,-4.0,0,400.0,317.0,0.5578800557880056,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,74.0,58.0,55.5,True,True
+1sjfzqylshp9km67ce4rbhzpw,2025-10-24Z,Gil Vicente,Alverca,0,4.0,0.0,4.0,3,317.0,400.0,0.4421199442119944,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,45.0,17.0,45.0,True,False
+1rfik65yoji6aonzdp17vn5ec,2025-10-05Z,Porto,Benfica,1,0.0,0.0,0.0,1,430.0,417.0,0.5076741440377804,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,89.0,78.0,True,True
+1rfik65yoji6aonzdp17vn5ec,2025-10-05Z,Benfica,Porto,0,0.0,0.0,0.0,1,417.0,430.0,0.4923258559622196,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,58.0,62.5,True,False
+1r2sf80z2l90cozsuu6tr7i1g,2025-10-05Z,Sporting CP,Sporting Braga,1,1.0,1.0,0.0,1,429.0,542.0,0.44181256436663235,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,65.0,83.0,True,False
+1r2sf80z2l90cozsuu6tr7i1g,2025-10-05Z,Sporting Braga,Sporting CP,0,1.0,1.0,0.0,1,542.0,429.0,0.5581874356333677,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,54.0,49.0,67.0,True,False
+1pnnzphbidjb0glzn9t7hg7bo,2025-10-05Z,Rio Ave,Tondela,1,3.0,0.0,3.0,3,374.0,401.0,0.48258064516129034,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,27.0,43.0,True,False
+1pnnzphbidjb0glzn9t7hg7bo,2025-10-05Z,Tondela,Rio Ave,0,0.0,3.0,-3.0,0,401.0,374.0,0.5174193548387097,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,46.0,38.0,True,True
+1pa57f5hdtwp6au0hl3ts8mxg,2025-10-05Z,Arouca,Famalicão,1,1.0,1.0,0.0,1,310.0,346.0,0.4725609756097561,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,84.0,59.0,65.5,True,False
+1pa57f5hdtwp6au0hl3ts8mxg,2025-10-05Z,Famalicão,Arouca,0,1.0,1.0,0.0,1,346.0,310.0,0.5274390243902439,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,55.0,62.0,True,False
+1qpz5fjrmg1os1j4cr8e5wvtg,2025-10-04Z,Vitória Guimarães,Santa Clara,1,2.0,1.0,1.0,3,410.0,410.0,0.5,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,49.0,55.0,True,False
+1qpz5fjrmg1os1j4cr8e5wvtg,2025-10-04Z,Santa Clara,Vitória Guimarães,0,1.0,2.0,-1.0,0,410.0,410.0,0.5,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,45.0,44.0,True,True
+1okhlgmo3sxgwvspyw4e6cc2c,2025-10-04Z,AVS,Alverca,1,1.0,3.0,-2.0,0,425.0,447.0,0.4873853211009174,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+1okhlgmo3sxgwvspyw4e6cc2c,2025-10-04Z,Alverca,AVS,0,3.0,1.0,2.0,3,447.0,425.0,0.5126146788990825,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,64.0,55.5,True,True
+1qdasfnz3senhv52r22dm8ems,2025-10-04Z,Nacional,Moreirense,1,3.0,2.0,1.0,3,362.0,265.0,0.5773524720893142,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,60.0,41.5,True,True
+1qdasfnz3senhv52r22dm8ems,2025-10-04Z,Moreirense,Nacional,0,2.0,3.0,-1.0,0,265.0,362.0,0.4226475279106858,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,41.0,54.0,True,False
+1q0hubix975p6nytk77w8fj10,2025-10-04Z,Gil Vicente,Estrela,1,2.0,0.0,2.0,3,322.0,405.0,0.44291609353507566,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,27.0,45.0,True,False
+1q0hubix975p6nytk77w8fj10,2025-10-04Z,Estrela,Gil Vicente,0,0.0,2.0,-2.0,0,405.0,322.0,0.5570839064649243,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,70.0,46.0,True,True
+1ox987qh3hf9qrufx5b7q47pw,2025-10-03Z,Casa Pia,Estoril,1,2.0,2.0,0.0,1,385.0,378.0,0.5045871559633027,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,50.0,36.5,True,True
+1ox987qh3hf9qrufx5b7q47pw,2025-10-03Z,Estoril,Casa Pia,0,2.0,2.0,0.0,1,378.0,385.0,0.4954128440366973,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,63.0,66.0,True,False
+2ttiomdvbh3xbh92kn9924tuc,2026-01-31Z,Alverca,Estrela,1,1.0,1.0,0.0,1,400.0,301.0,0.5706134094151213,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,59.0,55.5,True,True
+2ttiomdvbh3xbh92kn9924tuc,2026-01-31Z,Estrela,Alverca,0,1.0,1.0,0.0,1,301.0,400.0,0.42938659058487877,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,40.0,46.0,True,False
+2rzgcewow9krlfa3j57vzwlxw,2026-01-31Z,Rio Ave,Arouca,1,0.0,3.0,-3.0,0,436.0,404.0,0.5190476190476191,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+2rzgcewow9krlfa3j57vzwlxw,2026-01-31Z,Arouca,Rio Ave,0,3.0,0.0,3.0,3,404.0,436.0,0.48095238095238096,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,66.0,65.5,True,True
+2u6gh4pes9p3dkp50nk0dgahg,2026-01-31Z,Santa Clara,Estoril,1,2.0,4.0,-2.0,0,331.0,288.0,0.5347334410339257,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,37.0,44.0,True,False
+2u6gh4pes9p3dkp50nk0dgahg,2026-01-31Z,Estoril,Santa Clara,0,4.0,2.0,2.0,3,288.0,331.0,0.46526655896607433,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,50.0,66.0,True,False
+2ujecroockoim9e91m6v5kx78,2026-01-30Z,Vitória Guimarães,Moreirense,1,1.0,0.0,1.0,3,364.0,484.0,0.42924528301886794,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,60.0,55.0,True,True
+2ujecroockoim9e91m6v5kx78,2026-01-30Z,Moreirense,Vitória Guimarães,0,0.0,1.0,-1.0,0,484.0,364.0,0.5707547169811321,19mq6gsvnfvnzugpbfwniqj1l,Maracás,,,54.0,False,False
+2p4pd1j32v26nwll56yrarh90,2026-01-26Z,Porto,Gil Vicente,1,3.0,0.0,3.0,3,442.0,323.0,0.5777777777777777,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,94.0,78.0,True,True
+2p4pd1j32v26nwll56yrarh90,2026-01-26Z,Gil Vicente,Porto,0,0.0,3.0,-3.0,0,323.0,442.0,0.4222222222222222,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,27.0,45.0,True,False
+2orl12wbxmskon8nmf9srsutw,2026-01-25Z,Sporting Braga,Alverca,1,5.0,0.0,5.0,3,746.0,346.0,0.6831501831501832,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,80.0,117.0,67.0,True,True
+2orl12wbxmskon8nmf9srsutw,2026-01-25Z,Alverca,Sporting Braga,0,0.0,5.0,-5.0,0,346.0,746.0,0.31684981684981683,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,61.0,55.5,True,True
+2r9tjko3al8ya4hhchq8k3310,2026-01-25Z,Benfica,Estrela,1,4.0,0.0,4.0,3,465.0,245.0,0.6549295774647887,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,59.0,62.5,True,False
+2r9tjko3al8ya4hhchq8k3310,2026-01-25Z,Estrela,Benfica,0,0.0,4.0,-4.0,0,245.0,465.0,0.34507042253521125,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,31.0,46.0,True,False
+2qwyf776wdosbnvbyg7zdt4pg,2026-01-25Z,Famalicão,Tondela,1,3.0,0.0,3.0,3,498.0,299.0,0.6248431618569636,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,96.0,62.0,True,True
+2qwyf776wdosbnvbyg7zdt4pg,2026-01-25Z,Tondela,Famalicão,0,0.0,3.0,-3.0,0,299.0,498.0,0.3751568381430364,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,44.0,38.0,True,True
+2pufhc0jsgphhzka192rma7f8,2026-01-25Z,Nacional,Rio Ave,1,4.0,0.0,4.0,3,347.0,403.0,0.46266666666666667,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,44.0,41.5,True,True
+2pufhc0jsgphhzka192rma7f8,2026-01-25Z,Rio Ave,Nacional,0,0.0,4.0,-4.0,0,403.0,347.0,0.5373333333333333,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,60.0,43.0,True,True
+2q7ht18xesx7fm7ndzx4zznro,2026-01-24Z,Estoril,Vitória Guimarães,1,4.0,2.0,2.0,3,456.0,363.0,0.5567765567765568,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,81.0,66.0,True,True
+2q7ht18xesx7fm7ndzx4zznro,2026-01-24Z,Vitória Guimarães,Estoril,0,2.0,4.0,-2.0,0,363.0,456.0,0.4432234432234432,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,56.0,55.0,True,True
+2qk8ko5x87jpydyedrp89as5w,2026-01-24Z,Arouca,Sporting CP,1,1.0,2.0,-1.0,0,333.0,615.0,0.3512658227848101,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,27.0,65.5,True,False
+2qk8ko5x87jpydyedrp89as5w,2026-01-24Z,Sporting CP,Arouca,0,2.0,1.0,1.0,3,615.0,333.0,0.6487341772151899,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,111.0,83.0,True,True
+2phjby9mojvgy1mwkliqjay38,2026-01-24Z,Moreirense,Santa Clara,1,1.0,0.0,1.0,3,372.0,390.0,0.4881889763779528,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,36.0,54.0,True,False
+2phjby9mojvgy1mwkliqjay38,2026-01-24Z,Santa Clara,Moreirense,0,0.0,1.0,-1.0,0,390.0,372.0,0.5118110236220472,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,44.0,44.0,True,True
+2obwsfgg64xb2vrheelji69zo,2026-01-23Z,Casa Pia,AVS,1,3.0,3.0,0.0,1,212.0,277.0,0.4335378323108384,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,23.0,36.5,True,False
+2obwsfgg64xb2vrheelji69zo,2026-01-23Z,AVS,Casa Pia,0,3.0,3.0,0.0,1,277.0,212.0,0.5664621676891616,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+2mjjiy956ciwvpeoc71ws172s,2026-01-19Z,Estrela,Estoril,1,0.0,5.0,-5.0,0,350.0,543.0,0.3919372900335946,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,45.0,46.0,True,False
+2mjjiy956ciwvpeoc71ws172s,2026-01-19Z,Estoril,Estrela,0,5.0,0.0,5.0,3,543.0,350.0,0.6080627099664053,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,78.0,81.0,66.0,True,True
+2nz45idd98sb4f4ae4ldpg104,2026-01-18Z,Vitória Guimarães,Porto,1,0.0,1.0,-1.0,0,368.0,382.0,0.49066666666666664,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,54.0,55.0,True,False
+2nz45idd98sb4f4ae4ldpg104,2026-01-18Z,Porto,Vitória Guimarães,0,1.0,0.0,1.0,3,382.0,368.0,0.5093333333333333,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,2.0,0.0,78.0,True,False
+2lfsk2z9vst2z1ogel8n8k104,2026-01-18Z,Tondela,Sporting Braga,1,0.0,1.0,-1.0,0,290.0,576.0,0.3348729792147806,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,36.0,38.0,True,False
+2lfsk2z9vst2z1ogel8n8k104,2026-01-18Z,Sporting Braga,Tondela,0,1.0,0.0,1.0,3,576.0,290.0,0.6651270207852193,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,87.0,67.0,True,True
+2nm602ox2307mre2fogp94cno,2026-01-18Z,Santa Clara,Famalicão,1,0.0,1.0,-1.0,0,382.0,382.0,0.5,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,,,44.0,False,False
+2nm602ox2307mre2fogp94cno,2026-01-18Z,Famalicão,Santa Clara,0,1.0,0.0,1.0,3,382.0,382.0,0.5,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,53.0,62.0,True,False
+2lsrmmyta4a1ngbe3srcdsems,2026-01-17Z,Rio Ave,Benfica,1,0.0,2.0,-2.0,0,351.0,599.0,0.36947368421052634,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,41.0,43.0,True,False
+2lsrmmyta4a1ngbe3srcdsems,2026-01-17Z,Benfica,Rio Ave,0,2.0,0.0,2.0,3,599.0,351.0,0.6305263157894737,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,74.0,62.5,True,True
+2mw82dutov1q1ui9yuucmyxw4,2026-01-17Z,Alverca,Moreirense,1,2.0,1.0,1.0,3,369.0,538.0,0.40683572216097025,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,54.0,55.5,True,False
+2mw82dutov1q1ui9yuucmyxw4,2026-01-17Z,Moreirense,Alverca,0,1.0,2.0,-1.0,0,538.0,369.0,0.5931642778390298,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,77.0,54.0,True,True
+2m5iht9jjcwq20l5v5d2do8ic,2026-01-17Z,AVS,Arouca,1,0.0,1.0,-1.0,0,345.0,591.0,0.3685897435897436,7snj7sr1st43ehs0azitra0yy,C. Devenish,5.0,3.0,32.0,True,False
+2m5iht9jjcwq20l5v5d2do8ic,2026-01-17Z,Arouca,AVS,0,1.0,0.0,1.0,3,591.0,345.0,0.6314102564102564,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,,,65.5,False,False
+2n9a8k0jwen49b3s3f0hfro5w,2026-01-17Z,Gil Vicente,Nacional,1,2.0,1.0,1.0,3,362.0,300.0,0.5468277945619335,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,38.0,45.0,True,False
+2n9a8k0jwen49b3s3f0hfro5w,2026-01-17Z,Nacional,Gil Vicente,0,1.0,2.0,-1.0,0,300.0,362.0,0.45317220543806647,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,42.0,41.5,True,True
+2l2tmcob7w73gasyn6nlfqm8k,2026-01-16Z,Sporting CP,Casa Pia,1,3.0,0.0,3.0,3,488.0,309.0,0.6122961104140527,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,75.0,83.0,True,False
+2l2tmcob7w73gasyn6nlfqm8k,2026-01-16Z,Casa Pia,Sporting CP,0,0.0,3.0,-3.0,0,309.0,488.0,0.3877038895859473,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,36.0,36.5,True,False
+2f5obm1445xp05n0k5l6uzthw,2026-01-11Z,Moreirense,Tondela,1,1.0,0.0,1.0,3,560.0,390.0,0.5894736842105263,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,96.0,54.0,True,True
+2f5obm1445xp05n0k5l6uzthw,2026-01-11Z,Tondela,Moreirense,0,0.0,1.0,-1.0,0,390.0,560.0,0.4105263157894737,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,60.0,38.0,True,True
+2h3q9yle7ald5pymjqhfiwpas,2026-01-11Z,Nacional,Santa Clara,1,3.0,3.0,0.0,1,348.0,401.0,0.46461949265687585,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,41.0,41.5,True,False
+2h3q9yle7ald5pymjqhfiwpas,2026-01-11Z,Santa Clara,Nacional,0,3.0,3.0,0.0,1,401.0,348.0,0.5353805073431241,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,50.0,44.0,True,True
+2i7b04e8q1wu6d8x9osw7o1sk,2026-01-04Z,Alverca,Famalicão,1,1.0,0.0,1.0,3,385.0,493.0,0.438496583143508,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,61.0,55.5,True,True
+2i7b04e8q1wu6d8x9osw7o1sk,2026-01-04Z,Famalicão,Alverca,0,0.0,1.0,-1.0,0,493.0,385.0,0.5615034168564921,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,67.0,62.0,True,True
+2iwnllkoexoshmcwypl0hg6j8,2026-01-04Z,Santa Clara,Porto,1,0.0,1.0,-1.0,0,322.0,428.0,0.42933333333333334,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,26.0,44.0,True,False
+2iwnllkoexoshmcwypl0hg6j8,2026-01-04Z,Porto,Santa Clara,0,1.0,0.0,1.0,3,428.0,322.0,0.5706666666666667,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,73.0,78.0,True,False
+2k0mgrbne5zpmnnbkmn2m6mms,2026-01-04Z,Rio Ave,Casa Pia,1,3.0,1.0,2.0,3,343.0,327.0,0.5119402985074627,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,31.0,43.0,True,False
+2k0mgrbne5zpmnnbkmn2m6mms,2026-01-04Z,Casa Pia,Rio Ave,0,1.0,3.0,-2.0,0,327.0,343.0,0.4880597014925373,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,44.0,36.5,True,True
+2huk26vpjuvk6nre4zykcesyc,2026-01-03Z,AVS,Moreirense,1,0.0,2.0,-2.0,0,353.0,526.0,0.40159271899886234,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,68.0,32.0,True,True
+2huk26vpjuvk6nre4zykcesyc,2026-01-03Z,Moreirense,AVS,0,2.0,0.0,2.0,3,526.0,353.0,0.5984072810011376,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,75.0,54.0,True,True
+2kq0j29hk6icghzry91c8avis,2026-01-03Z,Estrela,Sporting Braga,1,3.0,3.0,0.0,1,366.0,501.0,0.42214532871972316,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,59.0,46.0,True,True
+2kq0j29hk6icghzry91c8avis,2026-01-03Z,Sporting Braga,Estrela,0,3.0,3.0,0.0,1,501.0,366.0,0.5778546712802768,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,68.0,54.0,67.0,True,False
+2j9eo9kkf4jevli5lodviaxhw,2026-01-03Z,Benfica,Estoril,1,3.0,1.0,2.0,3,415.0,403.0,0.5073349633251834,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,56.0,62.5,True,False
+2j9eo9kkf4jevli5lodviaxhw,2026-01-03Z,Estoril,Benfica,0,1.0,3.0,-2.0,0,403.0,415.0,0.49266503667481665,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,78.0,66.0,True,True
+2kd8r3ti4kk7cvlvoqr1gmb6c,2026-01-03Z,Tondela,Arouca,1,3.0,1.0,2.0,3,237.0,577.0,0.29115479115479115,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,17.0,38.0,True,False
+2kd8r3ti4kk7cvlvoqr1gmb6c,2026-01-03Z,Arouca,Tondela,0,1.0,3.0,-2.0,0,577.0,237.0,0.7088452088452089,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,61.0,65.5,True,False
+2jm8n8nltdzhumhet9nltg07o,2026-01-02Z,Vitória Guimarães,Nacional,1,2.0,1.0,1.0,3,391.0,308.0,0.5593705293276109,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,46.0,55.0,True,False
+2jm8n8nltdzhumhet9nltg07o,2026-01-02Z,Nacional,Vitória Guimarães,0,1.0,2.0,-1.0,0,308.0,391.0,0.4406294706723891,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,40.0,41.5,True,False
+2ik2yl4ah1z9dgtri6hpn9gd0,2026-01-02Z,Gil Vicente,Sporting CP,1,1.0,1.0,0.0,1,251.0,464.0,0.35104895104895106,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,,,45.0,False,False
+2ik2yl4ah1z9dgtri6hpn9gd0,2026-01-02Z,Sporting CP,Gil Vicente,0,1.0,1.0,0.0,1,464.0,251.0,0.6489510489510489,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,79.0,89.0,83.0,True,True
+2fifw4p2jh39s00hek9f47578,2025-12-29Z,Porto,AVS,1,2.0,0.0,2.0,3,559.0,242.0,0.6978776529338327,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,97.0,78.0,True,True
+2fifw4p2jh39s00hek9f47578,2025-12-29Z,AVS,Porto,0,0.0,2.0,-2.0,0,242.0,559.0,0.3021223470661673,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,26.0,32.0,True,False
+2gkygtk6snjvftcj08ue0fcpg,2025-12-28Z,Sporting CP,Rio Ave,1,4.0,0.0,4.0,3,583.0,405.0,0.590080971659919,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,68.0,81.0,83.0,True,False
+2gkygtk6snjvftcj08ue0fcpg,2025-12-28Z,Rio Ave,Sporting CP,0,0.0,4.0,-4.0,0,405.0,583.0,0.409919028340081,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,38.0,43.0,True,False
+2hhq44fwqnoxdfftq6n0rm9sk,2025-12-28Z,Sporting Braga,Benfica,1,2.0,2.0,0.0,1,488.0,500.0,0.4939271255060729,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,77.0,38.0,67.0,True,False
+2hhq44fwqnoxdfftq6n0rm9sk,2025-12-28Z,Benfica,Sporting Braga,0,2.0,2.0,0.0,1,500.0,488.0,0.5060728744939271,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,65.0,62.5,True,True
+2er42lkyp12ix7g4zwndf27mc,2025-12-28Z,Arouca,Gil Vicente,1,2.0,2.0,0.0,1,301.0,343.0,0.4673913043478261,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,19.0,65.5,True,False
+2er42lkyp12ix7g4zwndf27mc,2025-12-28Z,Gil Vicente,Arouca,0,2.0,2.0,0.0,1,343.0,301.0,0.532608695652174,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,,,45.0,False,False
+2eebmk7va31gno166857vojys,2025-12-28Z,Casa Pia,Vitória Guimarães,1,0.0,0.0,0.0,1,284.0,361.0,0.44031007751937984,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,32.0,36.5,True,False
+2eebmk7va31gno166857vojys,2025-12-28Z,Vitória Guimarães,Casa Pia,0,0.0,0.0,0.0,1,361.0,284.0,0.5596899224806201,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,53.0,55.0,True,False
+2g7w4d8aa8r4so352fqp5sff8,2025-12-27Z,Estoril,Alverca,1,4.0,1.0,3.0,3,622.0,335.0,0.6499477533960293,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,108.0,66.0,True,True
+2g7w4d8aa8r4so352fqp5sff8,2025-12-27Z,Alverca,Estoril,0,1.0,4.0,-3.0,0,335.0,622.0,0.3500522466039707,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,61.0,55.5,True,True
+2fv8161oefwrrgq7e82iaazv8,2025-12-27Z,Famalicão,Estrela,1,2.0,3.0,-1.0,0,439.0,293.0,0.5997267759562842,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,63.0,62.0,True,True
+2fv8161oefwrrgq7e82iaazv8,2025-12-27Z,Estrela,Famalicão,0,3.0,2.0,1.0,3,293.0,439.0,0.40027322404371585,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,35.0,46.0,True,False
+2cz7ianbe7v3bt1glr6zphkb8,2025-12-23Z,Vitória Guimarães,Sporting CP,1,1.0,4.0,-3.0,0,322.0,425.0,0.43105756358768405,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,33.0,55.0,True,False
+2cz7ianbe7v3bt1glr6zphkb8,2025-12-23Z,Sporting CP,Vitória Guimarães,0,4.0,1.0,3.0,3,425.0,322.0,0.5689424364123159,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,78.0,83.0,True,False
+2cmbtn10msrcurp0jv5ishno4,2025-12-22Z,Benfica,Famalicão,1,1.0,0.0,1.0,3,521.0,428.0,0.5489989462592202,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,70.0,62.5,True,True
+2cmbtn10msrcurp0jv5ishno4,2025-12-22Z,Famalicão,Benfica,0,0.0,1.0,-1.0,0,428.0,521.0,0.45100105374077976,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,76.0,62.0,True,True
+2bwl10g5aj3nlugy4q0zoxdec,2025-12-22Z,Alverca,Porto,1,0.0,3.0,-3.0,0,321.0,494.0,0.39386503067484663,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,36.0,55.5,True,False
+2bwl10g5aj3nlugy4q0zoxdec,2025-12-22Z,Porto,Alverca,0,3.0,0.0,3.0,3,494.0,321.0,0.6061349693251534,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,,,78.0,False,False
+2dotokdjbnvqeukhk71rliwic,2025-12-21Z,Santa Clara,Arouca,1,0.0,0.0,0.0,1,427.0,384.0,0.5265104808877928,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,42.0,44.0,True,False
+2dotokdjbnvqeukhk71rliwic,2025-12-21Z,Arouca,Santa Clara,0,0.0,0.0,0.0,1,384.0,427.0,0.47348951911220716,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,48.0,65.5,True,False
+2dc1dwyqofzzgg8m2nnnxqtqs,2025-12-21Z,Tondela,Casa Pia,1,1.0,2.0,-1.0,0,315.0,372.0,0.4585152838427948,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,38.0,38.0,True,True
+2dc1dwyqofzzgg8m2nnnxqtqs,2025-12-21Z,Casa Pia,Tondela,0,2.0,1.0,1.0,3,372.0,315.0,0.5414847161572053,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,62.0,36.5,True,True
+2b71lh0z4o8h8oeh81g49tx5g,2025-12-21Z,AVS,Nacional,1,2.0,2.0,0.0,1,252.0,458.0,0.35492957746478876,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,22.0,32.0,True,False
+2b71lh0z4o8h8oeh81g49tx5g,2025-12-21Z,Nacional,AVS,0,2.0,2.0,0.0,1,458.0,252.0,0.6450704225352113,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,72.0,41.5,True,True
+2bjutz7ca8kzjgmqjwaj9a9zo,2025-12-20Z,Estrela,Moreirense,1,0.0,0.0,0.0,1,386.0,397.0,0.4929757343550447,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,61.0,46.0,True,True
+2bjutz7ca8kzjgmqjwaj9a9zo,2025-12-20Z,Moreirense,Estrela,0,0.0,0.0,0.0,1,397.0,386.0,0.5070242656449553,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,44.0,54.0,True,False
+2c9cdtb1yd4cqhfvxs14b34t0,2025-12-20Z,Gil Vicente,Rio Ave,1,2.0,2.0,0.0,1,366.0,321.0,0.5327510917030568,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,,,45.0,False,False
+2c9cdtb1yd4cqhfvxs14b34t0,2025-12-20Z,Rio Ave,Gil Vicente,0,2.0,2.0,0.0,1,321.0,366.0,0.4672489082969432,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,40.0,43.0,True,False
+2e1mzas2imyr91xju2cflhul0,2025-12-19Z,Estoril,Sporting Braga,1,1.0,0.0,1.0,3,317.0,686.0,0.3160518444666002,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,49.0,66.0,True,False
+2e1mzas2imyr91xju2cflhul0,2025-12-19Z,Sporting Braga,Estoril,0,0.0,1.0,-1.0,0,686.0,317.0,0.6839481555333998,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,83.0,74.0,67.0,True,True
+29q8csl28eo1g4d3n3jag1x5g,2025-12-15Z,Porto,Estrela,1,3.0,1.0,2.0,3,552.0,293.0,0.6532544378698225,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,95.0,78.0,True,True
+29q8csl28eo1g4d3n3jag1x5g,2025-12-15Z,Estrela,Porto,0,1.0,3.0,-2.0,0,293.0,552.0,0.3467455621301775,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,38.0,46.0,True,False
+28nt27qu1x8qdl3o42vlb6z2s,2025-12-15Z,Sporting Braga,Santa Clara,1,1.0,0.0,1.0,3,770.0,372.0,0.6742556917688266,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,59.0,87.0,67.0,True,True
+28nt27qu1x8qdl3o42vlb6z2s,2025-12-15Z,Santa Clara,Sporting Braga,0,0.0,1.0,-1.0,0,372.0,770.0,0.3257443082311734,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,76.0,34.0,44.0,True,False
+28b5a4ez7egoxq626x2ltypec,2025-12-15Z,Nacional,Tondela,1,3.0,1.0,2.0,3,292.0,354.0,0.4520123839009288,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,42.0,41.5,True,True
+28b5a4ez7egoxq626x2ltypec,2025-12-15Z,Tondela,Nacional,0,1.0,3.0,-2.0,0,354.0,292.0,0.5479876160990712,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,45.0,20.0,38.0,True,False
+2a2zqx8kvjrih0clr83tmfoyc,2025-12-14Z,Arouca,Alverca,1,1.0,0.0,1.0,3,605.0,276.0,0.6867196367763905,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,21.0,23.0,65.5,True,False
+2a2zqx8kvjrih0clr83tmfoyc,2025-12-14Z,Alverca,Arouca,0,0.0,1.0,-1.0,0,276.0,605.0,0.3132803632236095,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,47.0,55.5,True,False
+2ahhp9toew9thhp0os2frcq38,2025-12-14Z,Moreirense,Benfica,1,0.0,4.0,-4.0,0,530.0,475.0,0.527363184079602,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,76.0,54.0,True,True
+2ahhp9toew9thhp0os2frcq38,2025-12-14Z,Benfica,Moreirense,0,4.0,0.0,4.0,3,475.0,530.0,0.472636815920398,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,68.0,62.5,True,True
+29d9elmyhj0rkjcl8jvmuzaj8,2025-12-14Z,Famalicão,Estoril,1,4.0,0.0,4.0,3,439.0,359.0,0.550125313283208,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,72.0,62.0,True,True
+29d9elmyhj0rkjcl8jvmuzaj8,2025-12-14Z,Estoril,Famalicão,0,0.0,4.0,-4.0,0,359.0,439.0,0.449874686716792,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,62.0,66.0,True,False
+290j2uju84hvnrh0mydo3wl5g,2025-12-13Z,Sporting CP,AVS,1,6.0,0.0,6.0,3,530.0,263.0,0.6683480453972257,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,45.0,46.0,83.0,True,False
+290j2uju84hvnrh0mydo3wl5g,2025-12-13Z,AVS,Sporting CP,0,0.0,6.0,-6.0,0,263.0,530.0,0.3316519546027743,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,31.0,32.0,True,False
+2au8w9kwwrbvkj7znecao1fro,2025-12-13Z,Rio Ave,Vitória Guimarães,1,0.0,1.0,-1.0,0,371.0,483.0,0.4344262295081967,b1ocx3l7d0ksd590093b88yj9,J. Brabec,45.0,28.0,43.0,True,False
+2au8w9kwwrbvkj7znecao1fro,2025-12-13Z,Vitória Guimarães,Rio Ave,0,1.0,0.0,1.0,3,483.0,371.0,0.5655737704918032,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,73.0,55.0,True,True
+27yg0nhcwcv1v1r8ihlr1bmz8,2025-12-13Z,Casa Pia,Gil Vicente,1,1.0,1.0,0.0,1,251.0,483.0,0.3419618528610354,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,37.0,36.5,True,True
+27yg0nhcwcv1v1r8ihlr1bmz8,2025-12-13Z,Gil Vicente,Casa Pia,0,1.0,1.0,0.0,1,483.0,251.0,0.6580381471389646,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,60.0,45.0,True,True
+26jafw3k16pozns7c6oh5uj9w,2025-12-08Z,Vitória Guimarães,Gil Vicente,1,0.0,0.0,0.0,1,347.0,318.0,0.5218045112781955,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,66.0,55.0,True,True
+26jafw3k16pozns7c6oh5uj9w,2025-12-08Z,Gil Vicente,Vitória Guimarães,0,0.0,0.0,0.0,1,318.0,347.0,0.4781954887218045,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,47.0,45.0,True,True
+278ren17pdp3aye00n1ghiadw,2025-12-07Z,Tondela,Porto,1,0.0,2.0,-2.0,0,220.0,648.0,0.2534562211981567,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,22.0,38.0,True,False
+278ren17pdp3aye00n1ghiadw,2025-12-07Z,Porto,Tondela,0,2.0,0.0,2.0,3,648.0,220.0,0.7465437788018433,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,157.0,78.0,True,True
+26vvx9uws8b781jrbyzj3mihg,2025-12-07Z,Estrela,Arouca,1,3.0,1.0,2.0,3,457.0,263.0,0.6347222222222222,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,71.0,46.0,True,True
+26vvx9uws8b781jrbyzj3mihg,2025-12-07Z,Arouca,Estrela,0,1.0,3.0,-2.0,0,263.0,457.0,0.36527777777777776,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,,,65.5,False,False
+25f8yaqh58g78opq6zht1qcd0,2025-12-07Z,Alverca,Nacional,1,1.0,0.0,1.0,3,419.0,427.0,0.49527186761229314,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,75.0,55.5,True,True
+25f8yaqh58g78opq6zht1qcd0,2025-12-07Z,Nacional,Alverca,0,0.0,1.0,-1.0,0,427.0,419.0,0.5047281323877069,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,60.0,41.5,True,True
+2521pdrb75uva4mufk8ssja50,2025-12-07Z,Estoril,Moreirense,1,3.0,3.0,0.0,1,392.0,495.0,0.4419391206313416,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,,,66.0,False,False
+2521pdrb75uva4mufk8ssja50,2025-12-07Z,Moreirense,Estoril,0,3.0,3.0,0.0,1,495.0,392.0,0.5580608793686584,19mq6gsvnfvnzugpbfwniqj1l,Maracás,,,54.0,False,False
+27lpife9hbu4yjxewx3banvo4,2025-12-06Z,Famalicão,Sporting Braga,1,1.0,2.0,-1.0,0,353.0,471.0,0.42839805825242716,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,52.0,62.0,True,False
+27lpife9hbu4yjxewx3banvo4,2025-12-06Z,Sporting Braga,Famalicão,0,2.0,1.0,1.0,3,471.0,353.0,0.5716019417475728,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,54.0,38.0,67.0,True,False
+24p42t8fhhhxneimed3tbw2z8,2025-12-06Z,AVS,Rio Ave,1,1.0,2.0,-1.0,0,239.0,423.0,0.3610271903323263,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,33.0,32.0,True,True
+24p42t8fhhhxneimed3tbw2z8,2025-12-06Z,Rio Ave,AVS,0,2.0,1.0,1.0,3,423.0,239.0,0.6389728096676737,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+25ts5h8wn27zt4hz5jcfrdlp0,2025-12-06Z,Santa Clara,Casa Pia,1,1.0,0.0,1.0,3,286.0,384.0,0.42686567164179107,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,32.0,44.0,True,False
+25ts5h8wn27zt4hz5jcfrdlp0,2025-12-06Z,Casa Pia,Santa Clara,0,0.0,1.0,-1.0,0,384.0,286.0,0.573134328358209,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,34.0,20.0,36.5,True,False
+266j3z15ukjlybb5okd65tgk4,2025-12-05Z,Benfica,Sporting CP,1,1.0,1.0,0.0,1,355.0,521.0,0.4052511415525114,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,50.0,62.5,True,False
+266j3z15ukjlybb5okd65tgk4,2025-12-05Z,Sporting CP,Benfica,0,1.0,1.0,0.0,1,521.0,355.0,0.5947488584474886,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,96.0,83.0,True,True
+21hdwdx6i7tec95fabz3i3n6c,2025-12-01Z,Arouca,Sporting Braga,1,0.0,4.0,-4.0,0,174.0,933.0,0.15718157181571815,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,15.0,2.0,65.5,True,False
+21hdwdx6i7tec95fabz3i3n6c,2025-12-01Z,Sporting Braga,Arouca,0,4.0,0.0,4.0,3,933.0,174.0,0.8428184281842819,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,30.0,60.0,67.0,True,False
+3gtnzumh3jm7bc4jq6zdrysyc,2026-03-22Z,Sporting Braga,Porto,1,1.0,2.0,-1.0,0,493.0,297.0,0.6240506329113924,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,86.0,55.0,67.0,True,False
+3gtnzumh3jm7bc4jq6zdrysyc,2026-03-22Z,Porto,Sporting Braga,0,2.0,1.0,1.0,3,297.0,493.0,0.3759493670886076,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,56.0,78.0,True,False
+3fpcihyc20h9dmig1uisttgk4,2026-03-22Z,Alverca,Sporting CP,1,1.0,4.0,-3.0,0,312.0,702.0,0.3076923076923077,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,34.0,55.5,True,False
+3fpcihyc20h9dmig1uisttgk4,2026-03-22Z,Sporting CP,Alverca,0,4.0,1.0,3.0,3,702.0,312.0,0.6923076923076923,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,72.0,71.0,83.0,True,False
+3fckg3jwks06ms7i6tnhxzqj8,2026-03-22Z,Estoril,Rio Ave,1,1.0,2.0,-1.0,0,448.0,367.0,0.5496932515337424,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,85.0,59.0,66.0,True,False
+3fckg3jwks06ms7i6tnhxzqj8,2026-03-22Z,Rio Ave,Estoril,0,2.0,1.0,1.0,3,367.0,448.0,0.4503067484662577,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,38.0,43.0,True,False
+3ea9ijalq9uubd7kobrzuny1g,2026-03-21Z,Tondela,AVS,1,0.0,0.0,0.0,1,431.0,296.0,0.5928473177441541,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,63.0,38.0,True,True
+3ea9ijalq9uubd7kobrzuny1g,2026-03-21Z,AVS,Tondela,0,0.0,0.0,0.0,1,296.0,431.0,0.40715268225584594,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+3h6sovy6565gnt9uta4sfaqz8,2026-03-21Z,Benfica,Vitória Guimarães,1,3.0,0.0,3.0,3,448.0,460.0,0.4933920704845815,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,,,62.5,False,False
+3h6sovy6565gnt9uta4sfaqz8,2026-03-21Z,Vitória Guimarães,Benfica,0,0.0,3.0,-3.0,0,460.0,448.0,0.5066079295154186,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+3gesrpwn8c8sa89mmcsp8gtn8,2026-03-21Z,Santa Clara,Gil Vicente,1,1.0,0.0,1.0,3,366.0,308.0,0.543026706231454,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,60.0,44.0,True,True
+3gesrpwn8c8sa89mmcsp8gtn8,2026-03-21Z,Gil Vicente,Santa Clara,0,0.0,1.0,-1.0,0,308.0,366.0,0.456973293768546,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,32.0,45.0,True,False
+3g25rv2hky9jp72svssob6n84,2026-03-21Z,Famalicão,Nacional,1,1.0,0.0,1.0,3,428.0,361.0,0.5424588086185045,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,83.0,62.0,True,True
+3g25rv2hky9jp72svssob6n84,2026-03-21Z,Nacional,Famalicão,0,0.0,1.0,-1.0,0,361.0,428.0,0.45754119138149557,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,51.0,41.5,True,True
+3ezqamtug08y45nnhr69t3pqs,2026-03-21Z,Moreirense,Arouca,1,0.0,1.0,-1.0,0,427.0,441.0,0.49193548387096775,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,59.0,54.0,True,True
+3ezqamtug08y45nnhr69t3pqs,2026-03-21Z,Arouca,Moreirense,0,1.0,0.0,1.0,3,441.0,427.0,0.5080645161290323,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,89.0,65.5,True,True
+3emzxdbzvhyb9q0lk73bu43ro,2026-03-20Z,Estrela,Casa Pia,1,4.0,0.0,4.0,3,413.0,359.0,0.5349740932642487,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,46.0,46.0,True,True
+3emzxdbzvhyb9q0lk73bu43ro,2026-03-20Z,Casa Pia,Estrela,0,0.0,4.0,-4.0,0,359.0,413.0,0.4650259067357513,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+3ci2n82slj8miuv63xmb7hu6s,2026-03-15Z,Porto,Moreirense,1,3.0,0.0,3.0,3,552.0,409.0,0.5744016649323621,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,98.0,78.0,True,True
+3ci2n82slj8miuv63xmb7hu6s,2026-03-15Z,Moreirense,Porto,0,0.0,3.0,-3.0,0,409.0,552.0,0.4255983350676379,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,43.0,54.0,True,False
+3be8hmedg67ixt08hoy73r2tw,2026-03-15Z,Rio Ave,Estrela,1,2.0,1.0,1.0,3,360.0,463.0,0.4374240583232078,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,41.0,43.0,True,False
+3be8hmedg67ixt08hoy73r2tw,2026-03-15Z,Estrela,Rio Ave,0,1.0,2.0,-1.0,0,463.0,360.0,0.5625759416767923,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,89.0,65.0,46.0,True,True
+3d7rmndppp1mxutdepchssh78,2026-03-15Z,AVS,Santa Clara,1,0.0,1.0,-1.0,0,314.0,367.0,0.461086637298091,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+3d7rmndppp1mxutdepchssh78,2026-03-15Z,Santa Clara,AVS,0,1.0,0.0,1.0,3,367.0,314.0,0.5389133627019089,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,45.0,44.0,True,True
+3b1it91z0olx52erbpzu5xo9g,2026-03-15Z,Nacional,Estoril,1,0.0,1.0,-1.0,0,401.0,349.0,0.5346666666666666,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,58.0,41.5,True,True
+3b1it91z0olx52erbpzu5xo9g,2026-03-15Z,Estoril,Nacional,0,1.0,0.0,1.0,3,349.0,401.0,0.4653333333333333,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,41.0,66.0,True,False
+3dkfxzy3t51mdz0ly8fopavbo,2026-03-14Z,Arouca,Benfica,1,1.0,2.0,-1.0,0,296.0,445.0,0.39946018893387314,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,49.0,65.5,True,False
+3dkfxzy3t51mdz0ly8fopavbo,2026-03-14Z,Benfica,Arouca,0,2.0,1.0,1.0,3,445.0,296.0,0.6005398110661269,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,,,62.5,False,False
+3bqwo64wx1rdarltqrd3s2cyc,2026-03-14Z,Gil Vicente,Alverca,1,2.0,2.0,0.0,1,419.0,388.0,0.5192069392812887,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,62.0,45.0,True,True
+3bqwo64wx1rdarltqrd3s2cyc,2026-03-14Z,Alverca,Gil Vicente,0,2.0,2.0,0.0,1,388.0,419.0,0.48079306071871125,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,74.0,55.5,True,True
+3c5cqnfh7r20nkkcm4nvq5slw,2026-03-14Z,Vitória Guimarães,Famalicão,1,1.0,2.0,-1.0,0,361.0,458.0,0.44078144078144077,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,68.0,55.0,True,True
+3c5cqnfh7r20nkkcm4nvq5slw,2026-03-14Z,Famalicão,Vitória Guimarães,0,2.0,1.0,1.0,3,458.0,361.0,0.5592185592185592,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,81.0,62.0,True,True
+38wiv00jaxvrvp4nmo20sjpxw,2026-03-09Z,Tondela,Rio Ave,1,0.0,1.0,-1.0,0,408.0,461.0,0.46950517836593786,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,74.0,33.0,38.0,True,False
+38wiv00jaxvrvp4nmo20sjpxw,2026-03-09Z,Rio Ave,Tondela,0,1.0,0.0,1.0,3,461.0,408.0,0.5304948216340621,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,64.0,43.0,True,True
+39yytn4tvvkvk9st8cqjuxv6c,2026-03-08Z,Santa Clara,Vitória Guimarães,1,2.0,0.0,2.0,3,296.0,459.0,0.3920529801324503,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,27.0,44.0,True,False
+39yytn4tvvkvk9st8cqjuxv6c,2026-03-08Z,Vitória Guimarães,Santa Clara,0,0.0,2.0,-2.0,0,459.0,296.0,0.6079470198675496,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,73.0,55.0,True,True
+3aou40rze4bvyky36alt5mt5g,2026-03-08Z,Benfica,Porto,1,2.0,2.0,0.0,1,444.0,313.0,0.5865257595772787,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,75.0,38.0,62.5,True,False
+3aou40rze4bvyky36alt5mt5g,2026-03-08Z,Porto,Benfica,0,2.0,2.0,0.0,1,313.0,444.0,0.4134742404227213,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,37.0,78.0,True,False
+399cs0h2d1q8lhab6tsunmln8,2026-03-08Z,Estrela,Gil Vicente,1,2.0,2.0,0.0,1,372.0,396.0,0.484375,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,45.0,52.0,46.0,True,True
+399cs0h2d1q8lhab6tsunmln8,2026-03-08Z,Gil Vicente,Estrela,0,2.0,2.0,0.0,1,396.0,372.0,0.515625,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,50.0,45.0,True,True
+3871m47uz3qatqp5s4hrvkydw,2026-03-07Z,Estoril,Casa Pia,1,0.0,0.0,0.0,1,545.0,295.0,0.6488095238095238,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,98.0,66.0,True,True
+3871m47uz3qatqp5s4hrvkydw,2026-03-07Z,Casa Pia,Estoril,0,0.0,0.0,0.0,1,295.0,545.0,0.35119047619047616,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+3ac0bd57ghpeizveqynoknpqs,2026-03-07Z,Sporting Braga,Sporting CP,1,2.0,2.0,0.0,1,659.0,343.0,0.6576846307385229,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,69.0,85.0,67.0,True,True
+3ac0bd57ghpeizveqynoknpqs,2026-03-07Z,Sporting CP,Sporting Braga,0,2.0,2.0,0.0,1,343.0,659.0,0.34231536926147704,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,47.0,83.0,True,False
+39m6o7p99gylfhfgjkmy98d90,2026-03-07Z,Moreirense,Nacional,1,1.0,1.0,0.0,1,381.0,435.0,0.46691176470588236,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,68.0,54.0,True,True
+39m6o7p99gylfhfgjkmy98d90,2026-03-07Z,Nacional,Moreirense,0,1.0,1.0,0.0,1,435.0,381.0,0.5330882352941176,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,70.0,41.5,True,True
+37u7i6jkqbjxsnj4wisjsrqc4,2026-03-07Z,Alverca,AVS,1,0.0,0.0,0.0,1,480.0,228.0,0.6779661016949152,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,,,55.5,False,False
+37u7i6jkqbjxsnj4wisjsrqc4,2026-03-07Z,AVS,Alverca,0,0.0,0.0,0.0,1,228.0,480.0,0.3220338983050847,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+38jlnk0bq8fqmtq58qvi35i50,2026-03-06Z,Famalicão,Arouca,1,1.0,0.0,1.0,3,446.0,388.0,0.5347721822541966,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,78.0,62.0,True,True
+38jlnk0bq8fqmtq58qvi35i50,2026-03-06Z,Arouca,Famalicão,0,0.0,1.0,-1.0,0,388.0,446.0,0.46522781774580335,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,71.0,65.5,True,True
+36pthyx5do2u8jwofhf1a54wk,2026-03-02Z,Gil Vicente,Benfica,1,1.0,2.0,-1.0,0,383.0,404.0,0.4866581956797967,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,39.0,45.0,True,False
+36pthyx5do2u8jwofhf1a54wk,2026-03-02Z,Benfica,Gil Vicente,0,2.0,1.0,1.0,3,404.0,383.0,0.5133418043202033,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,59.0,62.5,True,False
+35nfqc888f9ywrafm1nlh5jbo,2026-03-01Z,Rio Ave,Famalicão,1,0.0,0.0,0.0,1,335.0,401.0,0.45516304347826086,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,45.0,43.0,True,True
+35nfqc888f9ywrafm1nlh5jbo,2026-03-01Z,Famalicão,Rio Ave,0,0.0,0.0,0.0,1,401.0,335.0,0.5448369565217391,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,,,62.0,False,False
+37hbkzvw1qp7smrnlv68z95as,2026-03-01Z,Casa Pia,Moreirense,1,1.0,1.0,0.0,1,290.0,513.0,0.36114570361145704,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,53.0,36.5,True,True
+37hbkzvw1qp7smrnlv68z95as,2026-03-01Z,Moreirense,Casa Pia,0,1.0,1.0,0.0,1,513.0,290.0,0.638854296388543,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,83.0,54.0,True,True
+36071taiwy7w558t413bj3ac4,2026-03-01Z,Tondela,Santa Clara,1,2.0,2.0,0.0,1,266.0,353.0,0.4297253634894992,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,23.0,38.0,True,False
+36071taiwy7w558t413bj3ac4,2026-03-01Z,Santa Clara,Tondela,0,2.0,2.0,0.0,1,353.0,266.0,0.5702746365105008,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,50.0,44.0,True,True
+34xm0mlyi60yargjdvjii5lhw,2026-02-28Z,Vitória Guimarães,Alverca,1,1.0,1.0,0.0,1,446.0,390.0,0.5334928229665071,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,54.0,55.0,True,False
+34xm0mlyi60yargjdvjii5lhw,2026-02-28Z,Alverca,Vitória Guimarães,0,1.0,1.0,0.0,1,390.0,446.0,0.4665071770334928,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,58.0,55.5,True,True
+36cx54yu7j8ubkvz82494kphw,2026-02-28Z,Nacional,Sporting Braga,1,1.0,2.0,-1.0,0,346.0,586.0,0.37124463519313305,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,,,41.5,False,False
+36cx54yu7j8ubkvz82494kphw,2026-02-28Z,Sporting Braga,Nacional,0,2.0,1.0,1.0,3,586.0,346.0,0.628755364806867,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,23.0,31.0,67.0,True,False
+372lmdnjeqz7dnct8mbyugro4,2026-02-28Z,AVS,Estrela,1,0.0,0.0,0.0,1,276.0,425.0,0.39372325249643364,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+372lmdnjeqz7dnct8mbyugro4,2026-02-28Z,Estrela,AVS,0,0.0,0.0,0.0,1,425.0,276.0,0.6062767475035663,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,,,46.0,False,False
+34klbfrcgquo26565moeb41zo,2026-02-27Z,Sporting CP,Estoril,1,3.0,0.0,3.0,3,523.0,464.0,0.5298885511651469,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,66.0,83.0,True,False
+34klbfrcgquo26565moeb41zo,2026-02-27Z,Estoril,Sporting CP,0,0.0,3.0,-3.0,0,464.0,523.0,0.47011144883485306,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,77.0,66.0,True,True
+35ai6s3g319443m9x3jvw87x0,2026-02-27Z,Porto,Arouca,1,3.0,1.0,2.0,3,481.0,372.0,0.5638921453692849,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,93.0,78.0,True,True
+35ai6s3g319443m9x3jvw87x0,2026-02-27Z,Arouca,Porto,0,1.0,3.0,-2.0,0,372.0,481.0,0.4361078546307151,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,74.0,65.5,True,True
+31os2ulfiad8s42o7ll7aybro,2026-02-23Z,Famalicão,Casa Pia,1,2.0,0.0,2.0,3,453.0,267.0,0.6291666666666667,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,79.0,62.0,True,True
+31os2ulfiad8s42o7ll7aybro,2026-02-23Z,Casa Pia,Famalicão,0,0.0,2.0,-2.0,0,267.0,453.0,0.37083333333333335,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,79.0,29.0,36.5,True,False
+33il0p8posjhmcc60n6c26luc,2026-02-22Z,Porto,Rio Ave,1,1.0,0.0,1.0,3,471.0,398.0,0.5420023014959724,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,80.0,78.0,True,True
+33il0p8posjhmcc60n6c26luc,2026-02-22Z,Rio Ave,Porto,0,0.0,1.0,-1.0,0,398.0,471.0,0.4579976985040276,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,55.0,43.0,True,True
+321n2tyhm936cmd5hswpisphw,2026-02-22Z,Estoril,Gil Vicente,1,3.0,1.0,2.0,3,343.0,370.0,0.48106591865357645,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,44.0,66.0,True,False
+321n2tyhm936cmd5hswpisphw,2026-02-22Z,Gil Vicente,Estoril,0,1.0,3.0,-2.0,0,370.0,343.0,0.5189340813464236,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,45.0,45.0,True,True
+34809tck7iowkmwd5hab0f8r8,2026-02-21Z,Sporting Braga,Vitória Guimarães,1,3.0,2.0,1.0,3,405.0,481.0,0.45711060948081267,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,69.0,32.0,67.0,True,False
+34809tck7iowkmwd5hab0f8r8,2026-02-21Z,Vitória Guimarães,Sporting Braga,0,2.0,3.0,-1.0,0,481.0,405.0,0.5428893905191874,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+33v9z1w7wmve2f8rmcnawgkyc,2026-02-21Z,Moreirense,Sporting CP,1,0.0,3.0,-3.0,0,350.0,583.0,0.37513397642015006,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,42.0,54.0,True,False
+33v9z1w7wmve2f8rmcnawgkyc,2026-02-21Z,Sporting CP,Moreirense,0,3.0,0.0,3.0,3,583.0,350.0,0.62486602357985,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,110.0,83.0,True,True
+31c3fqx0yskocek68zjmk8npw,2026-02-21Z,Benfica,AVS,1,3.0,0.0,3.0,3,539.0,289.0,0.6509661835748792,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,45.0,42.0,62.5,True,False
+31c3fqx0yskocek68zjmk8npw,2026-02-21Z,AVS,Benfica,0,0.0,3.0,-3.0,0,289.0,539.0,0.34903381642512077,7snj7sr1st43ehs0azitra0yy,C. Devenish,45.0,9.0,32.0,True,False
+335uvhpqwjr4wsw8d1gxnciz8,2026-02-21Z,Arouca,Nacional,1,3.0,0.0,3.0,3,451.0,284.0,0.6136054421768707,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,68.0,65.5,True,True
+335uvhpqwjr4wsw8d1gxnciz8,2026-02-21Z,Nacional,Arouca,0,0.0,3.0,-3.0,0,284.0,451.0,0.38639455782312926,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,35.0,41.5,True,False
+32t5okj32tgabcsgdpyqy64gk,2026-02-21Z,Alverca,Santa Clara,1,1.0,1.0,0.0,1,349.0,431.0,0.44743589743589746,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,45.0,55.5,True,False
+32t5okj32tgabcsgdpyqy64gk,2026-02-21Z,Santa Clara,Alverca,0,1.0,1.0,0.0,1,431.0,349.0,0.5525641025641026,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,69.0,44.0,True,True
+32eiax7k94qrpnpsih6ttaas4,2026-02-20Z,Estrela,Tondela,1,0.0,2.0,-2.0,0,486.0,248.0,0.662125340599455,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,95.0,46.0,True,True
+32eiax7k94qrpnpsih6ttaas4,2026-02-20Z,Tondela,Estrela,0,2.0,0.0,2.0,3,248.0,486.0,0.33787465940054495,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,18.0,38.0,True,False
+2zjy06uaz7juf5nz118cpj4es,2026-02-16Z,Rio Ave,Moreirense,1,1.0,2.0,-1.0,0,544.0,375.0,0.5919477693144722,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,82.0,43.0,True,True
+2zjy06uaz7juf5nz118cpj4es,2026-02-16Z,Moreirense,Rio Ave,0,2.0,1.0,1.0,3,375.0,544.0,0.40805223068552776,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,36.0,54.0,True,False
+2z77bol19bbl2z69m7scx1638,2026-02-15Z,Sporting CP,Famalicão,1,1.0,0.0,1.0,3,591.0,259.0,0.6952941176470588,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,104.0,83.0,True,True
+2z77bol19bbl2z69m7scx1638,2026-02-15Z,Famalicão,Sporting CP,0,0.0,1.0,-1.0,0,259.0,591.0,0.30470588235294116,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,30.0,62.0,True,False
+30mhgr7ftp2gm8ggc3jpn7itw,2026-02-15Z,AVS,Estoril,1,3.0,0.0,3.0,3,241.0,595.0,0.28827751196172247,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,16.0,32.0,True,False
+30mhgr7ftp2gm8ggc3jpn7itw,2026-02-15Z,Estoril,AVS,0,0.0,3.0,-3.0,0,595.0,241.0,0.7117224880382775,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,103.0,66.0,True,True
+30zed3cwd4g69rfmyyv0yckr8,2026-02-15Z,Nacional,Porto,1,0.0,1.0,-1.0,0,294.0,326.0,0.47419354838709676,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,41.0,41.5,True,False
+30zed3cwd4g69rfmyyv0yckr8,2026-02-15Z,Porto,Nacional,0,1.0,0.0,1.0,3,326.0,294.0,0.5258064516129032,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,61.0,78.0,True,False
+2zww2943hg7mijzqracy8t3bo,2026-02-14Z,Gil Vicente,Sporting Braga,1,2.0,1.0,1.0,3,414.0,411.0,0.5018181818181818,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,56.0,45.0,True,True
+2zww2943hg7mijzqracy8t3bo,2026-02-14Z,Sporting Braga,Gil Vicente,0,1.0,2.0,-1.0,0,411.0,414.0,0.49818181818181817,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,80.0,40.0,67.0,True,False
+2y4nsoy8zp629tf60kvhr1ct0,2026-02-14Z,Vitória Guimarães,Estrela,1,2.0,1.0,1.0,3,431.0,383.0,0.5294840294840295,c406oul95r3jvmbebcge5oz4l,R. Abascal,16.0,9.0,55.0,True,False
+2y4nsoy8zp629tf60kvhr1ct0,2026-02-14Z,Estrela,Vitória Guimarães,0,1.0,2.0,-1.0,0,383.0,431.0,0.4705159705159705,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,52.0,46.0,True,True
+2yuei4qkyuef5vzp8f0il8tuc,2026-02-14Z,Casa Pia,Arouca,1,3.0,2.0,1.0,3,222.0,506.0,0.30494505494505497,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,27.0,36.5,True,False
+2yuei4qkyuef5vzp8f0il8tuc,2026-02-14Z,Arouca,Casa Pia,0,2.0,3.0,-1.0,0,506.0,222.0,0.695054945054945,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,95.0,65.5,True,True
+2yha6b0hxq043123futehjdw4,2026-02-13Z,Tondela,Alverca,1,1.0,1.0,0.0,1,466.0,330.0,0.585427135678392,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,76.0,52.0,38.0,True,True
+2yha6b0hxq043123futehjdw4,2026-02-13Z,Alverca,Tondela,0,1.0,1.0,0.0,1,330.0,466.0,0.41457286432160806,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,52.0,55.5,True,False
+309l3v4bdy7dj019iblip3g9g,2026-02-13Z,Santa Clara,Benfica,1,1.0,2.0,-1.0,0,440.0,385.0,0.5333333333333333,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,61.0,44.0,True,True
+309l3v4bdy7dj019iblip3g9g,2026-02-13Z,Benfica,Santa Clara,0,2.0,1.0,1.0,3,385.0,440.0,0.4666666666666667,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,50.0,62.5,True,False
+2xdg9a2wx7jo5yxsd28uir0no,2026-02-09Z,Porto,Sporting CP,1,1.0,1.0,0.0,1,387.0,462.0,0.4558303886925795,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,79.0,78.0,True,True
+2xdg9a2wx7jo5yxsd28uir0no,2026-02-09Z,Sporting CP,Porto,0,1.0,1.0,0.0,1,462.0,387.0,0.5441696113074205,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,80.0,83.0,True,False
+2uw8rckkjnvwvuul14ooue39w,2026-02-09Z,Famalicão,AVS,1,3.0,1.0,2.0,3,503.0,260.0,0.6592398427260813,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,74.0,62.0,True,True
+2uw8rckkjnvwvuul14ooue39w,2026-02-09Z,AVS,Famalicão,0,1.0,3.0,-2.0,0,260.0,503.0,0.34076015727391873,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,35.0,32.0,True,True
+2vlqptwrowhrk0m2xn4410tg4,2026-02-08Z,Benfica,Alverca,1,2.0,1.0,1.0,3,454.0,280.0,0.6185286103542235,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,58.0,62.5,True,False
+2vlqptwrowhrk0m2xn4410tg4,2026-02-08Z,Alverca,Benfica,0,1.0,2.0,-1.0,0,280.0,454.0,0.3814713896457766,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,32.0,55.5,True,False
+2xq6ijjvywsurrwsvwfjywpas,2026-02-08Z,Sporting Braga,Rio Ave,1,3.0,0.0,3.0,3,690.0,399.0,0.6336088154269972,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,100.0,67.0,True,True
+2xq6ijjvywsurrwsvwfjywpas,2026-02-08Z,Rio Ave,Sporting Braga,0,0.0,3.0,-3.0,0,399.0,690.0,0.36639118457300274,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,70.0,43.0,True,True
+2v938lh1rag9z7exygg07r7kk,2026-02-08Z,Nacional,Casa Pia,1,0.0,0.0,0.0,1,491.0,231.0,0.6800554016620498,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,69.0,41.5,True,True
+2v938lh1rag9z7exygg07r7kk,2026-02-08Z,Casa Pia,Nacional,0,0.0,0.0,0.0,1,231.0,491.0,0.31994459833795014,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,,,36.5,False,False
+2x0i19df2yuj3bntqhrgamw44,2026-02-07Z,Arouca,Vitória Guimarães,1,3.0,2.0,1.0,3,380.0,360.0,0.5135135135135135,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,73.0,65.5,True,True
+2x0i19df2yuj3bntqhrgamw44,2026-02-07Z,Vitória Guimarães,Arouca,0,2.0,3.0,-1.0,0,360.0,380.0,0.4864864864864865,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,55.0,55.0,True,True
+2wnvmkh6a09h45p6t7zgq7cpg,2026-02-07Z,Estoril,Tondela,1,2.0,2.0,0.0,1,669.0,309.0,0.6840490797546013,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,140.0,66.0,True,True
+2wnvmkh6a09h45p6t7zgq7cpg,2026-02-07Z,Tondela,Estoril,0,2.0,2.0,0.0,1,309.0,669.0,0.3159509202453988,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,42.0,38.0,True,True
+2wb1zvpgqavrp2nllvite6cd0,2026-02-07Z,Estrela,Santa Clara,1,1.0,0.0,1.0,3,361.0,442.0,0.44956413449564137,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,47.0,46.0,True,True
+2wb1zvpgqavrp2nllvite6cd0,2026-02-07Z,Santa Clara,Estrela,0,0.0,1.0,-1.0,0,442.0,361.0,0.5504358655043586,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,44.0,44.0,True,True
+2vyfsmsxglozkb8u9jf8ma0b8,2026-02-07Z,Moreirense,Gil Vicente,1,1.0,2.0,-1.0,0,377.0,500.0,0.4298745724059293,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,63.0,54.0,True,True
+2vyfsmsxglozkb8u9jf8ma0b8,2026-02-07Z,Gil Vicente,Moreirense,0,2.0,1.0,1.0,3,500.0,377.0,0.5701254275940707,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,82.0,45.0,True,True
+2tgp76g3wfeisibstecgwe978,2026-02-02Z,Casa Pia,Porto,1,2.0,1.0,1.0,3,273.0,574.0,0.32231404958677684,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,37.0,36.5,True,True
+2tgp76g3wfeisibstecgwe978,2026-02-02Z,Porto,Casa Pia,0,1.0,2.0,-1.0,0,574.0,273.0,0.6776859504132231,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,119.0,78.0,True,True
+2t249nxh3pn3t6qz6okkuw36c,2026-02-02Z,AVS,Sporting Braga,1,0.0,4.0,-4.0,0,330.0,683.0,0.32576505429417574,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False
+2t249nxh3pn3t6qz6okkuw36c,2026-02-02Z,Sporting Braga,AVS,0,4.0,0.0,4.0,3,683.0,330.0,0.6742349457058243,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,103.0,67.0,True,True
+2spcbb9dcz15fzfo1248qc07o,2026-02-01Z,Tondela,Benfica,1,0.0,0.0,0.0,1,177.0,593.0,0.22987012987012986,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,9.0,38.0,True,False
+2spcbb9dcz15fzfo1248qc07o,2026-02-01Z,Benfica,Tondela,0,0.0,0.0,0.0,1,593.0,177.0,0.7701298701298701,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,89.0,62.5,True,True
+2rmo6hjw14ay01j187nmxm3v8,2026-02-01Z,Sporting CP,Nacional,1,2.0,1.0,1.0,3,541.0,341.0,0.6133786848072562,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,,,83.0,False,False
+2rmo6hjw14ay01j187nmxm3v8,2026-02-01Z,Nacional,Sporting CP,0,1.0,2.0,-1.0,0,341.0,541.0,0.3866213151927438,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,34.0,41.5,True,False
+2sch69gsx6q6i58c5t73pu49g,2026-02-01Z,Gil Vicente,Famalicão,1,5.0,0.0,5.0,3,459.0,362.0,0.559074299634592,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,84.0,45.0,True,True
+2sch69gsx6q6i58c5t73pu49g,2026-02-01Z,Famalicão,Gil Vicente,0,0.0,5.0,-5.0,0,362.0,459.0,0.440925700365408,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,58.0,62.0,True,False
+42ow0xydi8r5h72v8jl0apvkk,2026-05-16Z,Estoril,Benfica,1,1.0,3.0,-2.0,0,432.0,466.0,0.48106904231625836,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,60.0,66.0,True,False
+42ow0xydi8r5h72v8jl0apvkk,2026-05-16Z,Benfica,Estoril,0,3.0,1.0,2.0,3,466.0,432.0,0.5189309576837416,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,60.0,62.5,True,False
+41z95nt2wjzazxpa9tatsf1n8,2026-05-16Z,Sporting CP,Gil Vicente,1,3.0,0.0,3.0,3,579.0,355.0,0.619914346895075,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,113.0,83.0,True,True
+41z95nt2wjzazxpa9tatsf1n8,2026-05-16Z,Gil Vicente,Sporting CP,0,0.0,3.0,-3.0,0,355.0,579.0,0.38008565310492504,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,25.0,45.0,True,False
+41mm3hbusdm7lgqgzvt3dquj8,2026-05-16Z,Famalicão,Alverca,1,1.0,0.0,1.0,3,412.0,431.0,0.4887307236061684,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,70.0,62.0,True,True
+41mm3hbusdm7lgqgzvt3dquj8,2026-05-16Z,Alverca,Famalicão,0,0.0,1.0,-1.0,0,431.0,412.0,0.5112692763938316,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,63.0,55.5,True,True
+444bgzz7x7p7xusgw4tcp4zkk,2026-05-16Z,Sporting Braga,Estrela,1,2.0,2.0,0.0,1,692.0,246.0,0.7377398720682303,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,113.0,67.0,True,True
+444bgzz7x7p7xusgw4tcp4zkk,2026-05-16Z,Estrela,Sporting Braga,0,2.0,2.0,0.0,1,246.0,692.0,0.2622601279317697,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,41.0,46.0,True,False
+43rjs8r4wndu8c505ln8qx5w4,2026-05-16Z,Arouca,Tondela,1,3.0,1.0,2.0,3,456.0,402.0,0.5314685314685315,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,,,65.5,False,False
+43rjs8r4wndu8c505ln8qx5w4,2026-05-16Z,Tondela,Arouca,0,1.0,3.0,-2.0,0,402.0,456.0,0.46853146853146854,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,50.0,38.0,True,True
+43eok47z403zrjjo5wz2s3sb8,2026-05-16Z,Casa Pia,Rio Ave,1,1.0,1.0,0.0,1,278.0,432.0,0.39154929577464787,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,29.0,36.5,True,False
+43eok47z403zrjjo5wz2s3sb8,2026-05-16Z,Rio Ave,Casa Pia,0,1.0,1.0,0.0,1,432.0,278.0,0.6084507042253521,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,51.0,43.0,True,True
+431wdiji7a3d6s7fdrzxvlclw,2026-05-16Z,Nacional,Vitória Guimarães,1,2.0,0.0,2.0,3,219.0,406.0,0.3504,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,23.0,41.5,True,False
+431wdiji7a3d6s7fdrzxvlclw,2026-05-16Z,Vitória Guimarães,Nacional,0,0.0,2.0,-2.0,0,406.0,219.0,0.6496,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,71.0,55.0,True,True
+42bzx3w9v7b4yo5o2v003zb4k,2026-05-16Z,Porto,Santa Clara,1,1.0,0.0,1.0,3,394.0,348.0,0.5309973045822103,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,77.0,78.0,True,False
+42bzx3w9v7b4yo5o2v003zb4k,2026-05-16Z,Santa Clara,Porto,0,0.0,1.0,-1.0,0,348.0,394.0,0.46900269541778977,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,38.0,44.0,True,False
+419wuqupsisgofbbf0ej7vcwk,2026-05-16Z,Moreirense,AVS,1,0.0,0.0,0.0,1,541.0,308.0,0.6372202591283863,19mq6gsvnfvnzugpbfwniqj1l,Maracás,,,54.0,False,False
+419wuqupsisgofbbf0ej7vcwk,2026-05-16Z,AVS,Moreirense,0,0.0,0.0,0.0,1,308.0,541.0,0.3627797408716137,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,34.0,32.0,True,True
+40x1rmm9232kep8ce0ol95udw,2026-05-11Z,Benfica,Sporting Braga,1,2.0,2.0,0.0,1,469.0,443.0,0.5142543859649122,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,,,62.5,False,False
+40x1rmm9232kep8ce0ol95udw,2026-05-11Z,Sporting Braga,Benfica,0,2.0,2.0,0.0,1,443.0,469.0,0.4857456140350877,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,56.0,67.0,True,False
+40kfmqf6vza6oiate8efcxclw,2026-05-11Z,Santa Clara,Nacional,1,2.0,0.0,2.0,3,304.0,451.0,0.40264900662251657,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,42.0,44.0,True,False
+40kfmqf6vza6oiate8efcxclw,2026-05-11Z,Nacional,Santa Clara,0,0.0,2.0,-2.0,0,451.0,304.0,0.5973509933774834,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,,,41.5,False,False
+407ta3kcujy38lsypr6spffo4,2026-05-11Z,Rio Ave,Sporting CP,1,1.0,4.0,-3.0,0,299.0,535.0,0.35851318944844124,b1ocx3l7d0ksd590093b88yj9,J. Brabec,35.0,9.0,43.0,True,False
+407ta3kcujy38lsypr6spffo4,2026-05-11Z,Sporting CP,Rio Ave,0,4.0,1.0,3.0,3,535.0,299.0,0.6414868105515588,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,80.0,83.0,True,False
+3zgr9f6ljwa0t4e80b3agr7dg,2026-05-11Z,Estrela,Famalicão,1,0.0,0.0,0.0,1,305.0,475.0,0.391025641025641,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,40.0,46.0,True,False
+3zgr9f6ljwa0t4e80b3agr7dg,2026-05-11Z,Famalicão,Estrela,0,0.0,0.0,0.0,1,475.0,305.0,0.6089743589743589,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,75.0,62.0,True,True
+3yra9y053h4futc7e4qcsdu6s,2026-05-11Z,Tondela,Moreirense,1,2.0,0.0,2.0,3,365.0,538.0,0.40420819490586934,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,44.0,38.0,True,True
+3yra9y053h4futc7e4qcsdu6s,2026-05-11Z,Moreirense,Tondela,0,0.0,2.0,-2.0,0,538.0,365.0,0.5957918050941307,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,83.0,54.0,True,True
+3ye9r1jdvvr7kj864yv4x8ges,2026-05-11Z,Gil Vicente,Arouca,1,1.0,3.0,-2.0,0,354.0,453.0,0.43866171003717475,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,64.0,45.0,True,True
+3ye9r1jdvvr7kj864yv4x8ges,2026-05-11Z,Arouca,Gil Vicente,0,3.0,1.0,2.0,3,453.0,354.0,0.5613382899628253,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,98.0,65.5,True,True
+3y1mbpld0ta92pg56v2irhedw,2026-05-11Z,Vitória Guimarães,Casa Pia,1,0.0,1.0,-1.0,0,499.0,207.0,0.7067988668555241,c406oul95r3jvmbebcge5oz4l,R. Abascal,90.0,65.0,55.0,True,True
+3y1mbpld0ta92pg56v2irhedw,2026-05-11Z,Casa Pia,Vitória Guimarães,0,1.0,0.0,1.0,3,207.0,499.0,0.29320113314447593,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,18.0,36.5,True,False
+3zv8o956o1171sp96qwovzok4,2026-05-10Z,Alverca,Estoril,1,1.0,1.0,0.0,1,356.0,495.0,0.418331374853114,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,57.0,55.5,True,True
+3zv8o956o1171sp96qwovzok4,2026-05-10Z,Estoril,Alverca,0,1.0,1.0,0.0,1,495.0,356.0,0.581668625146886,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,92.0,66.0,True,True
+3z40ustqd9w2hb1cyi48j9rf8,2026-05-10Z,AVS,Porto,1,3.0,1.0,2.0,3,251.0,550.0,0.31335830212234705,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,24.0,32.0,True,False
+3z40ustqd9w2hb1cyi48j9rf8,2026-05-10Z,Porto,AVS,0,1.0,3.0,-2.0,0,550.0,251.0,0.686641697877653,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,,,78.0,False,False
+3wmgrfhqthzb418h57evifeok,2026-05-04Z,Sporting CP,Vitória Guimarães,1,5.0,1.0,4.0,3,490.0,455.0,0.5185185185185185,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,82.0,58.0,83.0,True,False
+3wmgrfhqthzb418h57evifeok,2026-05-04Z,Vitória Guimarães,Sporting CP,0,1.0,5.0,-4.0,0,455.0,490.0,0.48148148148148145,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+3vx25jd7wqh1avd92g3atz190,2026-05-03Z,Rio Ave,Gil Vicente,1,0.0,0.0,0.0,1,336.0,429.0,0.4392156862745098,b1ocx3l7d0ksd590093b88yj9,J. Brabec,,,43.0,False,False
+3vx25jd7wqh1avd92g3atz190,2026-05-03Z,Gil Vicente,Rio Ave,0,0.0,0.0,0.0,1,429.0,336.0,0.5607843137254902,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,50.0,45.0,True,True
+3xoxj1k7wr93t2n311ynrj7ys,2026-05-03Z,Sporting Braga,Estoril,1,1.0,1.0,0.0,1,478.0,481.0,0.4984358706986444,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,70.0,55.0,67.0,True,False
+3xoxj1k7wr93t2n311ynrj7ys,2026-05-03Z,Estoril,Sporting Braga,0,1.0,1.0,0.0,1,481.0,478.0,0.5015641293013556,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,68.0,66.0,True,True
+3wzbu28cd492yf0mvpsuknuhg,2026-05-03Z,Casa Pia,Tondela,1,0.0,1.0,-1.0,0,353.0,404.0,0.4663143989431968,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,41.0,36.5,True,True
+3wzbu28cd492yf0mvpsuknuhg,2026-05-03Z,Tondela,Casa Pia,0,1.0,0.0,1.0,3,404.0,353.0,0.5336856010568032,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,34.0,38.0,True,False
+3vkd6kb6dytpj1qig1sinysyc,2026-05-02Z,Porto,Alverca,1,1.0,0.0,1.0,3,437.0,339.0,0.5631443298969072,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,70.0,78.0,True,False
+3vkd6kb6dytpj1qig1sinysyc,2026-05-02Z,Alverca,Porto,0,0.0,1.0,-1.0,0,339.0,437.0,0.4368556701030928,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,89.0,47.0,55.5,True,False
+3w9t593tm90o11gwziiarnjmc,2026-05-02Z,Famalicão,Benfica,1,2.0,2.0,0.0,1,395.0,319.0,0.5532212885154062,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,74.0,62.0,True,True
+3w9t593tm90o11gwziiarnjmc,2026-05-02Z,Benfica,Famalicão,0,2.0,2.0,0.0,1,319.0,395.0,0.44677871148459386,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,55.0,41.0,62.5,True,False
+3xc6nuu4llf0d9aey1897jgno,2026-05-02Z,Arouca,Santa Clara,1,2.0,2.0,0.0,1,427.0,404.0,0.5138387484957883,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,85.0,65.5,True,True
+3xc6nuu4llf0d9aey1897jgno,2026-05-02Z,Santa Clara,Arouca,0,2.0,2.0,0.0,1,404.0,427.0,0.4861612515042118,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,64.0,44.0,True,True
+3v7j74sofoy1pt5or5iiumh3o,2026-05-02Z,Moreirense,Estrela,1,3.0,2.0,1.0,3,562.0,286.0,0.6627358490566038,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,78.0,54.0,True,True
+3v7j74sofoy1pt5or5iiumh3o,2026-05-02Z,Estrela,Moreirense,0,2.0,3.0,-1.0,0,286.0,562.0,0.33726415094339623,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,35.0,46.0,True,False
+3ut3oo9jbwns415pevvycuk9g,2026-05-02Z,Nacional,AVS,1,1.0,2.0,-1.0,0,434.0,202.0,0.6823899371069182,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,69.0,41.5,True,True
+3ut3oo9jbwns415pevvycuk9g,2026-05-02Z,AVS,Nacional,0,2.0,1.0,1.0,3,202.0,434.0,0.31761006289308175,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,20.0,32.0,True,False
+3dx7iucj7bd6m93rpkoobi8es,2026-04-29Z,Sporting CP,Tondela,1,2.0,2.0,0.0,1,708.0,379.0,0.6513339466421343,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,,,83.0,False,False
+3dx7iucj7bd6m93rpkoobi8es,2026-04-29Z,Tondela,Sporting CP,0,2.0,2.0,0.0,1,379.0,708.0,0.3486660533578657,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,31.0,38.0,True,False
+3rlhxitscu09ojw22kbdzdous,2026-04-27Z,Gil Vicente,Casa Pia,1,2.0,1.0,1.0,3,393.0,326.0,0.5465924895688457,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,38.0,45.0,True,False
+3rlhxitscu09ojw22kbdzdous,2026-04-27Z,Casa Pia,Gil Vicente,0,1.0,2.0,-1.0,0,326.0,393.0,0.4534075104311544,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,39.0,36.5,True,True
+3so0p7gu4819v6puxpmufztas,2026-04-26Z,AVS,Sporting CP,1,1.0,1.0,0.0,1,197.0,596.0,0.2484237074401009,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,18.0,32.0,True,False
+3so0p7gu4819v6puxpmufztas,2026-04-26Z,Sporting CP,AVS,0,1.0,1.0,0.0,1,596.0,197.0,0.7515762925598991,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,,,83.0,False,False
+3tdfrbl2ls0ks18un8xzjskk4,2026-04-26Z,Estrela,Porto,1,1.0,2.0,-1.0,0,348.0,401.0,0.46461949265687585,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,,,46.0,False,False
+3tdfrbl2ls0ks18un8xzjskk4,2026-04-26Z,Porto,Estrela,0,2.0,1.0,1.0,3,401.0,348.0,0.5353805073431241,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,63.0,78.0,True,False
+3sbb2zkqvnbyvq8clwaavzgno,2026-04-26Z,Santa Clara,Sporting Braga,1,2.0,1.0,1.0,3,287.0,520.0,0.355638166047088,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,21.0,44.0,True,False
+3sbb2zkqvnbyvq8clwaavzgno,2026-04-26Z,Sporting Braga,Santa Clara,0,1.0,2.0,-1.0,0,520.0,287.0,0.644361833952912,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,,,67.0,False,False
+3t0phfpk95fyuhjp3pxgrwmqc,2026-04-26Z,Estoril,Famalicão,1,0.0,1.0,-1.0,0,440.0,366.0,0.5459057071960298,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,74.0,66.0,True,True
+3t0phfpk95fyuhjp3pxgrwmqc,2026-04-26Z,Famalicão,Estoril,0,1.0,0.0,1.0,3,366.0,440.0,0.45409429280397023,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,50.0,62.0,True,False
+3ug5f0vonc4pr7ba7nirbq8t0,2026-04-25Z,Vitória Guimarães,Rio Ave,1,2.0,0.0,2.0,3,491.0,378.0,0.5650172612197929,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+3ug5f0vonc4pr7ba7nirbq8t0,2026-04-25Z,Rio Ave,Vitória Guimarães,0,0.0,2.0,-2.0,0,378.0,491.0,0.43498273878020716,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,54.0,43.0,True,True
+3u3486tumfra8noeg727o8vmc,2026-04-25Z,Benfica,Moreirense,1,4.0,1.0,3.0,3,485.0,359.0,0.5746445497630331,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,69.0,62.5,True,True
+3u3486tumfra8noeg727o8vmc,2026-04-25Z,Moreirense,Benfica,0,1.0,4.0,-3.0,0,359.0,485.0,0.4253554502369668,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,37.0,54.0,True,False
+3ryhmh4y5iaul24karl2ktafo,2026-04-25Z,Tondela,Nacional,1,0.0,2.0,-2.0,0,450.0,277.0,0.6189821182943603,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,,,38.0,False,False
+3ryhmh4y5iaul24karl2ktafo,2026-04-25Z,Nacional,Tondela,0,2.0,0.0,2.0,3,277.0,450.0,0.3810178817056396,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,25.0,41.5,True,False
+3tqblr0ydegp6wskkkbohxqms,2026-04-24Z,Alverca,Arouca,1,2.0,1.0,1.0,3,320.0,592.0,0.3508771929824561,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,42.0,55.5,True,False
+3tqblr0ydegp6wskkkbohxqms,2026-04-24Z,Arouca,Alverca,0,1.0,2.0,-1.0,0,592.0,320.0,0.6491228070175439,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,103.0,65.5,True,True
+3cuxhd23drdny0gzkoti1jdw4,2026-04-23Z,Casa Pia,Sporting Braga,1,0.0,1.0,-1.0,0,312.0,731.0,0.29913710450623204,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,41.0,36.5,True,True
+3cuxhd23drdny0gzkoti1jdw4,2026-04-23Z,Sporting Braga,Casa Pia,0,1.0,0.0,1.0,3,731.0,312.0,0.700862895493768,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,71.0,94.0,67.0,True,True
+3oozy5bb1k89y36387huke9zo,2026-04-20Z,Moreirense,Estoril,1,1.0,0.0,1.0,3,395.0,531.0,0.4265658747300216,19mq6gsvnfvnzugpbfwniqj1l,Maracás,,,54.0,False,False
+3oozy5bb1k89y36387huke9zo,2026-04-20Z,Estoril,Moreirense,0,0.0,1.0,-1.0,0,531.0,395.0,0.5734341252699784,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,37.0,47.0,66.0,True,False
+3r8hqu46o9gwqp8avmh5qosus,2026-04-19Z,Sporting Braga,Famalicão,1,2.0,2.0,0.0,1,745.0,337.0,0.6885397412199631,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,73.0,67.0,67.0,True,True
+3r8hqu46o9gwqp8avmh5qosus,2026-04-19Z,Famalicão,Sporting Braga,0,2.0,2.0,0.0,1,337.0,745.0,0.31146025878003697,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,61.0,62.0,True,False
+3qvejd81xx1xl2ukqj2jciihg,2026-04-19Z,Porto,Tondela,1,2.0,0.0,2.0,3,503.0,341.0,0.5959715639810427,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,103.0,78.0,True,True
+3qvejd81xx1xl2ukqj2jciihg,2026-04-19Z,Tondela,Porto,0,0.0,2.0,-2.0,0,341.0,503.0,0.4040284360189573,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,36.0,38.0,True,False
+3pr6w7wehj7676r0lyziypixg,2026-04-19Z,Sporting CP,Benfica,1,1.0,2.0,-1.0,0,491.0,303.0,0.6183879093198993,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,90.0,67.0,83.0,True,False
+3pr6w7wehj7676r0lyziypixg,2026-04-19Z,Benfica,Sporting CP,0,2.0,1.0,1.0,3,303.0,491.0,0.38161209068010077,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,22.0,62.5,True,False
+3qilwfhxg53t2ql18qvcpmdck,2026-04-19Z,Arouca,Estrela,1,1.0,0.0,1.0,3,377.0,379.0,0.49867724867724866,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,63.0,65.5,True,False
+3qilwfhxg53t2ql18qvcpmdck,2026-04-19Z,Estrela,Arouca,0,0.0,1.0,-1.0,0,379.0,377.0,0.5013227513227513,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,67.0,35.0,46.0,True,False
+3q3zn92axhu386bs3u4elb0us,2026-04-18Z,Gil Vicente,Vitória Guimarães,1,0.0,1.0,-1.0,0,378.0,352.0,0.5178082191780822,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,45.0,45.0,True,True
+3q3zn92axhu386bs3u4elb0us,2026-04-18Z,Vitória Guimarães,Gil Vicente,0,1.0,0.0,1.0,3,352.0,378.0,0.4821917808219178,c406oul95r3jvmbebcge5oz4l,R. Abascal,6.0,2.0,55.0,True,False
+3peiw3o2hjxe7kbj814pbljpw,2026-04-18Z,Casa Pia,Santa Clara,1,0.0,0.0,0.0,1,196.0,421.0,0.31766612641815234,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,21.0,36.5,True,False
+3peiw3o2hjxe7kbj814pbljpw,2026-04-18Z,Santa Clara,Casa Pia,0,0.0,0.0,0.0,1,421.0,196.0,0.6823338735818476,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,61.0,44.0,True,True
+3p1oyms2vfncnkkb6kdlybevo,2026-04-18Z,Nacional,Alverca,1,1.0,0.0,1.0,3,402.0,395.0,0.5043914680050188,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,47.0,41.5,True,True
+3p1oyms2vfncnkkb6kdlybevo,2026-04-18Z,Alverca,Nacional,0,0.0,1.0,-1.0,0,395.0,402.0,0.49560853199498117,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,62.0,55.5,True,True
+3oc6va1us3cuoqps1kht6u044,2026-04-17Z,Rio Ave,AVS,1,2.0,2.0,0.0,1,484.0,246.0,0.663013698630137,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,67.0,43.0,True,True
+3oc6va1us3cuoqps1kht6u044,2026-04-17Z,AVS,Rio Ave,0,2.0,2.0,0.0,1,246.0,484.0,0.336986301369863,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,22.0,32.0,True,False
+3lgpsj4epzytpwfbyte2fjklw,2026-04-13Z,Tondela,Gil Vicente,1,2.0,2.0,0.0,1,413.0,372.0,0.5261146496815287,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,58.0,38.0,True,True
+3lgpsj4epzytpwfbyte2fjklw,2026-04-13Z,Gil Vicente,Tondela,0,2.0,2.0,0.0,1,372.0,413.0,0.47388535031847134,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,46.0,45.0,True,True
+3m7rf31mw4ms7cf8f4ir46sk4,2026-04-12Z,Estoril,Porto,1,1.0,3.0,-2.0,0,458.0,367.0,0.5551515151515152,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,77.0,66.0,66.0,True,True
+3m7rf31mw4ms7cf8f4ir46sk4,2026-04-12Z,Porto,Estoril,0,3.0,1.0,2.0,3,367.0,458.0,0.4448484848484848,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,43.0,78.0,True,False
+3nzir3viinm8sur7se5oief4k,2026-04-12Z,Benfica,Nacional,1,2.0,0.0,2.0,3,466.0,355.0,0.5676004872107187,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,72.0,62.5,True,True
+3nzir3viinm8sur7se5oief4k,2026-04-12Z,Nacional,Benfica,0,0.0,2.0,-2.0,0,355.0,466.0,0.43239951278928135,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,43.0,41.5,True,True
+3l40fhybv9y6oxbovgu7s3xuc,2026-04-12Z,Sporting Braga,Arouca,1,1.0,0.0,1.0,3,649.0,374.0,0.6344086021505376,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,76.0,95.0,67.0,True,True
+3l40fhybv9y6oxbovgu7s3xuc,2026-04-12Z,Arouca,Sporting Braga,0,0.0,1.0,-1.0,0,374.0,649.0,0.3655913978494624,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,62.0,65.5,True,False
+3mxfc4kh3l9hzlq21j4104efo,2026-04-12Z,Alverca,Casa Pia,1,3.0,1.0,2.0,3,370.0,239.0,0.6075533661740559,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,59.0,55.5,True,True
+3mxfc4kh3l9hzlq21j4104efo,2026-04-12Z,Casa Pia,Alverca,0,1.0,3.0,-2.0,0,239.0,370.0,0.3924466338259442,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,82.0,23.0,36.5,True,False
+3mkh9beu88mepbbpw1sg9yxas,2026-04-11Z,Estrela,Sporting CP,1,0.0,1.0,-1.0,0,289.0,584.0,0.33104238258877433,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,,,46.0,False,False
+3mkh9beu88mepbbpw1sg9yxas,2026-04-11Z,Sporting CP,Estrela,0,1.0,0.0,1.0,3,584.0,289.0,0.6689576174112256,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,,,83.0,False,False
+3nmykfogosfx4wot7ccrond3o,2026-04-11Z,Santa Clara,Rio Ave,1,0.0,2.0,-2.0,0,404.0,342.0,0.5415549597855228,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,44.0,44.0,True,True
+3nmykfogosfx4wot7ccrond3o,2026-04-11Z,Rio Ave,Santa Clara,0,2.0,0.0,2.0,3,342.0,404.0,0.4584450402144772,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,43.0,43.0,True,True
+3lv78dctdj8hx0kop89gc1zis,2026-04-11Z,AVS,Vitória Guimarães,1,1.0,1.0,0.0,1,276.0,422.0,0.3954154727793696,7snj7sr1st43ehs0azitra0yy,C. Devenish,90.0,29.0,32.0,True,False
+3lv78dctdj8hx0kop89gc1zis,2026-04-11Z,Vitória Guimarães,AVS,0,1.0,1.0,0.0,1,422.0,276.0,0.6045845272206304,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+3na83k8pcwwm761ck6o3mfh1w,2026-04-10Z,Famalicão,Moreirense,1,1.0,1.0,0.0,1,508.0,312.0,0.6195121951219512,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,83.0,62.0,True,True
+3na83k8pcwwm761ck6o3mfh1w,2026-04-10Z,Moreirense,Famalicão,0,1.0,1.0,0.0,1,312.0,508.0,0.3804878048780488,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,46.0,54.0,True,False
+3k1wttysbzdw9ew4akft8a5g4,2026-04-06Z,Casa Pia,Benfica,1,1.0,1.0,0.0,1,159.0,605.0,0.2081151832460733,4v5t4x6emwd5wl7cuxl02xd2i,David Sousa,90.0,9.0,36.5,True,False
+3k1wttysbzdw9ew4akft8a5g4,2026-04-06Z,Benfica,Casa Pia,0,1.0,1.0,0.0,1,605.0,159.0,0.7918848167539267,x32fbvwwxkda9ruezw67b3dh,N. Otamendi,90.0,83.0,62.5,True,True
+3kemwubzpmga0nwhtc0o0vgno,2026-04-06Z,Arouca,Estoril,1,3.0,2.0,1.0,3,417.0,489.0,0.4602649006622517,32pfghvfogjnpbgsj5mk2jhpm,José Fontán,90.0,57.0,65.5,True,False
+3kemwubzpmga0nwhtc0o0vgno,2026-04-06Z,Estoril,Arouca,0,2.0,3.0,-1.0,0,489.0,417.0,0.5397350993377483,egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,90.0,92.0,66.0,True,True
+3iz6gcq7o6q459a7t51mt1l3o,2026-04-04Z,Porto,Famalicão,1,2.0,2.0,0.0,1,419.0,409.0,0.5060386473429952,1tbc8iokapjgu8zjrc1knq28l,J. Bednarek,90.0,91.0,78.0,True,True
+3iz6gcq7o6q459a7t51mt1l3o,2026-04-04Z,Famalicão,Porto,0,2.0,2.0,0.0,1,409.0,419.0,0.4939613526570048,1hpdh3zi8zwjmsajy592mukfd,J. de Haas,90.0,51.0,62.0,True,False
+3jp4em1ploknea13u4wq8fklw,2026-04-04Z,Moreirense,Sporting Braga,1,0.0,1.0,-1.0,0,410.0,637.0,0.39159503342884433,19mq6gsvnfvnzugpbfwniqj1l,Maracás,90.0,50.0,54.0,True,False
+3jp4em1ploknea13u4wq8fklw,2026-04-04Z,Sporting Braga,Moreirense,0,1.0,0.0,1.0,3,637.0,410.0,0.6084049665711557,9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,90.0,104.0,67.0,True,True
+3ik1y33kkncgm4dgvgpkte9sk,2026-04-04Z,Rio Ave,Alverca,1,1.0,2.0,-1.0,0,436.0,406.0,0.517814726840855,b1ocx3l7d0ksd590093b88yj9,J. Brabec,90.0,66.0,43.0,True,True
+3ik1y33kkncgm4dgvgpkte9sk,2026-04-04Z,Alverca,Rio Ave,0,2.0,1.0,1.0,3,406.0,436.0,0.4821852731591449,1aqa3uuf7b14yl9gl71qzsi6s,Kaiky Naves,90.0,47.0,55.5,True,False
+3i1oc2tr8idla093kl7xaj6l0,2026-04-04Z,Nacional,Estrela,1,2.0,0.0,2.0,3,314.0,331.0,0.4868217054263566,4xx1a0gslcsf2zartt5nbonx0,Zé Vitor,90.0,26.0,41.5,True,False
+3i1oc2tr8idla093kl7xaj6l0,2026-04-04Z,Estrela,Nacional,0,0.0,2.0,-2.0,0,331.0,314.0,0.5131782945736434,6hknd2raz8p9o3s6i7j683vje,Luan Patrick,90.0,47.0,46.0,True,True
+3jc0n80qmreca9vgx4xp4v5lg,2026-04-03Z,Sporting CP,Santa Clara,1,4.0,2.0,2.0,3,546.0,222.0,0.7109375,cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,,,83.0,False,False
+3jc0n80qmreca9vgx4xp4v5lg,2026-04-03Z,Santa Clara,Sporting CP,0,2.0,4.0,-2.0,0,222.0,546.0,0.2890625,ca1yl6rf2gz4cs5omm9clf2sp,Sidney Lima,90.0,22.0,44.0,True,False
+3krc8c8m5eac1h2uxdq6c6bys,2026-04-03Z,Vitória Guimarães,Tondela,1,5.0,0.0,5.0,3,390.0,375.0,0.5098039215686274,c406oul95r3jvmbebcge5oz4l,R. Abascal,,,55.0,False,False
+3krc8c8m5eac1h2uxdq6c6bys,2026-04-03Z,Tondela,Vitória Guimarães,0,0.0,5.0,-5.0,0,375.0,390.0,0.49019607843137253,dv9gm9ueox7uah9yt3fstc8dm,Christian Marques,90.0,56.0,38.0,True,True
+3hl24xticx1ud5458ne4ycxec,2026-04-03Z,Gil Vicente,AVS,1,3.0,0.0,3.0,3,488.0,334.0,0.5936739659367397,aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,90.0,82.0,45.0,True,True
+3hl24xticx1ud5458ne4ycxec,2026-04-03Z,AVS,Gil Vicente,0,0.0,3.0,-3.0,0,334.0,488.0,0.40632603406326034,7snj7sr1st43ehs0azitra0yy,C. Devenish,,,32.0,False,False

@@ -8,3 +8,4 @@ requests>=2.31
 pyarrow>=15.0
 beautifulsoup4>=4.12
 lxml>=5.0
+pytest>=8.0
