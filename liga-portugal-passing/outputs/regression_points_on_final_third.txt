@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 points   R-squared:                       0.667
+Model:                            OLS   Adj. R-squared:                  0.646
+Method:                 Least Squares   F-statistic:                     32.00
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):           3.57e-05
+Time:                        01:20:29   Log-Likelihood:                -68.576
+No. Observations:                  18   AIC:                             141.2
+Df Residuals:                      16   BIC:                             142.9
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+Intercept                      2.6218      8.205      0.320      0.753     -14.772      20.015
+team_final_third_completed     0.0177      0.003      5.657      0.000       0.011       0.024
+==============================================================================
+Omnibus:                       15.747   Durbin-Watson:                   1.941
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               17.366
+Skew:                           1.402   Prob(JB):                     0.000169
+Kurtosis:                       6.910   Cond. No.                     7.87e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 7.87e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

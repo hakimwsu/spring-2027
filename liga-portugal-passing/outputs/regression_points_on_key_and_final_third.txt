@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 points   R-squared:                       0.733
+Model:                            OLS   Adj. R-squared:                  0.698
+Method:                 Least Squares   F-statistic:                     20.61
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):           4.97e-05
+Time:                        01:20:29   Log-Likelihood:                -66.572
+No. Observations:                  18   AIC:                             139.1
+Df Residuals:                      15   BIC:                             141.8
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+Intercept                    -16.6940     12.537     -1.332      0.203     -43.417      10.029
+team_key_passes                0.1350      0.070      1.934      0.072      -0.014       0.284
+team_final_third_completed     0.0097      0.005      1.925      0.073      -0.001       0.020
+==============================================================================
+Omnibus:                       15.837   Durbin-Watson:                   2.205
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               15.044
+Skew:                           1.606   Prob(JB):                     0.000541
+Kurtosis:                       6.121   Cond. No.                     1.31e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.31e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

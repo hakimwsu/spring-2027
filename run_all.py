@@ -1,0 +1,20 @@
+"""Run both Spring 2027 project pipelines. Authored by Grok Bot."""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+
+def main() -> None:
+    for project in ("f1-pit-strategy", "liga-portugal-passing"):
+        print(f"\n########## {project} ##########")
+        script = ROOT / project / "scripts" / "run_all.py"
+        subprocess.run([sys.executable, str(script)], check=True)
+
+
+if __name__ == "__main__":
+    main()
