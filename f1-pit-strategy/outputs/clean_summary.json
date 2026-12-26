@@ -1,0 +1,18 @@
+{
+  "raw_laps": 1369,
+  "clean_laps": 1289,
+  "removed_missing_time": 1,
+  "removed_lap_1": 20,
+  "removed_pit_out": 29,
+  "removed_pit_in": 29,
+  "sc_vsc_laps": [],
+  "removed_sc_vsc": 0,
+  "removed_outlier_107": 50,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "HARD": 724,
+    "MEDIUM": 522,
+    "SOFT": 43
+  },
+  "max_lap": 70
+}

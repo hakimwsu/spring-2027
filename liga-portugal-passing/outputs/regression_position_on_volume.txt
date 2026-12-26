@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               position   R-squared:                       0.649
+Model:                            OLS   Adj. R-squared:                  0.627
+Method:                 Least Squares   F-statistic:                     29.57
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):           5.48e-05
+Time:                        01:20:29   Log-Likelihood:                -45.757
+No. Observations:                  18   AIC:                             95.51
+Df Residuals:                      16   BIC:                             97.29
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                31.4353      4.107      7.655      0.000      22.730      40.141
+team_passes_attempted    -0.0016      0.000     -5.437      0.000      -0.002      -0.001
+==============================================================================
+Omnibus:                        0.732   Durbin-Watson:                   1.929
+Prob(Omnibus):                  0.694   Jarque-Bera (JB):                0.738
+Skew:                          -0.377   Prob(JB):                        0.692
+Kurtosis:                       2.355   Cond. No.                     7.49e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 7.49e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,15 @@
+{
+  "source": "pannadata Opta GitHub release opta-latest",
+  "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+  "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+  "competition": "Primeira_Liga",
+  "season": "2025-2026",
+  "n_player_match_rows": 9591,
+  "n_matches": 306,
+  "n_players": 574,
+  "n_teams": 18,
+  "date_min": "2025-08-08Z",
+  "date_max": "2026-05-16Z",
+  "fbref_note": "FBref live pages returned HTTP 403; Internet Archive snapshots of the 2025-26 passing table had empty pass cells. Opta counts are used instead.",
+  "progressive_note": "This Opta player_stats extract does not include FBref progressive-pass counts. Successful final-third passes and key passes are used as the available progression/chance-creation measures."
+}

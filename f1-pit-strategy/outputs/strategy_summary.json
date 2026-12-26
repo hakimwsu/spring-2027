@@ -1,0 +1,126 @@
+{
+  "race": "FORMULA 1 LENOVO HUNGARIAN GRAND PRIX 2025",
+  "n_laps": 70,
+  "pit_loss_s": 20.93599999999998,
+  "best_1stop": {
+    "stops": 1,
+    "pit_laps": "37",
+    "compounds": "HARD-MEDIUM",
+    "stint_lengths": "37-33",
+    "predicted_race_time_s": 5788.847892940626
+  },
+  "best_2stop": {
+    "stops": 2,
+    "pit_laps": "25,46",
+    "compounds": "HARD-MEDIUM-HARD",
+    "stint_lengths": "25-21-24",
+    "predicted_race_time_s": 5788.568934457802
+  },
+  "delta_2stop_minus_1stop_s": -0.27895848282332736,
+  "preferred_stops": 2,
+  "compound_set": [
+    "MEDIUM",
+    "HARD"
+  ],
+  "observed_stop_counts": {
+    "1": 11,
+    "2": 9
+  },
+  "undercut": {
+    "medium_to_hard_1lap_first_positive_pit_lap": 8,
+    "medium_to_hard_1lap_positive_share": 1.0,
+    "best_medium_to_hard_1lap_gain_s": 2.96239491063686,
+    "best_medium_to_hard_1lap_pit_lap": 58
+  },
+  "top5_1stop": [
+    {
+      "stops": 1,
+      "pit_laps": "37",
+      "compounds": "HARD-MEDIUM",
+      "stint_lengths": "37-33",
+      "predicted_race_time_s": 5788.847892940626
+    },
+    {
+      "stops": 1,
+      "pit_laps": "33",
+      "compounds": "MEDIUM-HARD",
+      "stint_lengths": "33-37",
+      "predicted_race_time_s": 5788.847892940628
+    },
+    {
+      "stops": 1,
+      "pit_laps": "36",
+      "compounds": "HARD-MEDIUM",
+      "stint_lengths": "36-34",
+      "predicted_race_time_s": 5788.887787273782
+    },
+    {
+      "stops": 1,
+      "pit_laps": "34",
+      "compounds": "MEDIUM-HARD",
+      "stint_lengths": "34-36",
+      "predicted_race_time_s": 5788.887787273783
+    },
+    {
+      "stops": 1,
+      "pit_laps": "38",
+      "compounds": "HARD-MEDIUM",
+      "stint_lengths": "38-32",
+      "predicted_race_time_s": 5788.904189921331
+    }
+  ],
+  "top5_2stop": [
+    {
+      "stops": 2,
+      "pit_laps": "25,46",
+      "compounds": "HARD-MEDIUM-HARD",
+      "stint_lengths": "25-21-24",
+      "predicted_race_time_s": 5788.568934457802
+    },
+    {
+      "stops": 2,
+      "pit_laps": "24,45",
+      "compounds": "HARD-MEDIUM-HARD",
+      "stint_lengths": "24-21-25",
+      "predicted_race_time_s": 5788.568934457803
+    },
+    {
+      "stops": 2,
+      "pit_laps": "24,49",
+      "compounds": "HARD-HARD-MEDIUM",
+      "stint_lengths": "24-25-21",
+      "predicted_race_time_s": 5788.568934457804
+    },
+    {
+      "stops": 2,
+      "pit_laps": "25,49",
+      "compounds": "HARD-HARD-MEDIUM",
+      "stint_lengths": "25-24-21",
+      "predicted_race_time_s": 5788.568934457804
+    },
+    {
+      "stops": 2,
+      "pit_laps": "21,46",
+      "compounds": "MEDIUM-HARD-HARD",
+      "stint_lengths": "21-25-24",
+      "predicted_race_time_s": 5788.568934457804
+    }
+  ],
+  "sensitivity_including_soft": {
+    "best_1stop": {
+      "stops": 1,
+      "pit_laps": "32",
+      "compounds": "HARD-SOFT",
+      "stint_lengths": "32-38",
+      "predicted_race_time_s": 5782.048384983848
+    },
+    "best_2stop": {
+      "stops": 2,
+      "pit_laps": "22,47",
+      "compounds": "HARD-SOFT-HARD",
+      "stint_lengths": "22-25-23",
+      "predicted_race_time_s": 5786.055533683884
+    },
+    "note": "Soft coefficients are weakly identified (43 clean laps; Soft deg p=0.17). Primary recommendations use Medium and Hard only."
+  }
+}

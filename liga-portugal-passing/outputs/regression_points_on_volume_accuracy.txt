@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 points   R-squared:                       0.607
+Model:                            OLS   Adj. R-squared:                  0.555
+Method:                 Least Squares   F-statistic:                     11.60
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):           0.000904
+Time:                        01:20:29   Log-Likelihood:                -70.052
+No. Observations:                  18   AIC:                             146.1
+Df Residuals:                      15   BIC:                             148.8
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept              -211.6617    127.668     -1.658      0.118    -483.781      60.457
+team_passes_attempted     0.0014      0.003      0.493      0.629      -0.005       0.008
+team_pass_accuracy      293.1003    201.373      1.456      0.166    -136.117     722.317
+==============================================================================
+Omnibus:                        3.488   Durbin-Watson:                   2.261
+Prob(Omnibus):                  0.175   Jarque-Bera (JB):                2.237
+Skew:                           0.863   Prob(JB):                        0.327
+Kurtosis:                       2.990   Cond. No.                     1.09e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.09e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

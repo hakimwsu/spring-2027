@@ -1,0 +1,49 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           lap_duration   R-squared:                       0.699
+Model:                            OLS   Adj. R-squared:                  0.693
+Method:                 Least Squares   F-statistic:                     117.3
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):               0.00
+Time:                        01:20:14   Log-Likelihood:                -1330.0
+No. Observations:                1289   AIC:                             2712.
+Df Residuals:                    1263   BIC:                             2846.
+Df Model:                          25                                         
+Covariance Type:            nonrobust                                         
+================================================================================================
+                                   coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                       83.3759      0.229    364.268      0.000      82.927      83.825
+C(driver_number)[T.4]           -1.1065      0.121     -9.182      0.000      -1.343      -0.870
+C(driver_number)[T.5]           -0.1377      0.121     -1.134      0.257      -0.376       0.100
+C(driver_number)[T.6]            0.2237      0.121      1.851      0.064      -0.013       0.461
+C(driver_number)[T.10]           0.7072      0.121      5.823      0.000       0.469       0.946
+C(driver_number)[T.12]           0.0413      0.122      0.339      0.735      -0.198       0.280
+C(driver_number)[T.14]          -0.3048      0.121     -2.510      0.012      -0.543      -0.067
+C(driver_number)[T.16]          -0.4280      0.120     -3.557      0.000      -0.664      -0.192
+C(driver_number)[T.18]          -0.1429      0.121     -1.181      0.238      -0.380       0.094
+C(driver_number)[T.22]           0.6334      0.125      5.078      0.000       0.389       0.878
+C(driver_number)[T.23]           0.5356      0.124      4.335      0.000       0.293       0.778
+C(driver_number)[T.27]           0.0786      0.127      0.618      0.537      -0.171       0.328
+C(driver_number)[T.30]          -0.1190      0.121     -0.981      0.327      -0.357       0.119
+C(driver_number)[T.31]           0.4620      0.124      3.714      0.000       0.218       0.706
+C(driver_number)[T.43]           0.4667      0.121      3.862      0.000       0.230       0.704
+C(driver_number)[T.44]           0.1536      0.121      1.271      0.204      -0.083       0.391
+C(driver_number)[T.55]           0.5014      0.124      4.055      0.000       0.259       0.744
+C(driver_number)[T.63]          -0.7009      0.120     -5.824      0.000      -0.937      -0.465
+C(driver_number)[T.81]          -1.0116      0.120     -8.407      0.000      -1.248      -0.776
+C(driver_number)[T.87]           0.6988      0.135      5.166      0.000       0.433       0.964
+C(compound)[T.MEDIUM]           -0.0387      0.218     -0.178      0.859      -0.467       0.389
+C(compound)[T.HARD]             -0.1518      0.222     -0.684      0.494      -0.587       0.284
+tyre_age:C(compound)[SOFT]       0.0357      0.026      1.363      0.173      -0.016       0.087
+tyre_age:C(compound)[MEDIUM]     0.0491      0.004     13.931      0.000       0.042       0.056
+tyre_age:C(compound)[HARD]       0.0471      0.003     16.599      0.000       0.042       0.053
+lap_number                      -0.0486      0.001    -34.840      0.000      -0.051      -0.046
+==============================================================================
+Omnibus:                      292.933   Durbin-Watson:                   0.970
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              808.633
+Skew:                           1.166   Prob(JB):                    2.56e-176
+Kurtosis:                       6.102   Cond. No.                         926.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

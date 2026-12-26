@@ -1,0 +1,276 @@
+{
+  "n_players": 574,
+  "n_teams": 18,
+  "accuracy_minutes_threshold": 900,
+  "top_passer_attempted": {
+    "player_name": "Gon\u00e7alo In\u00e1cio",
+    "teams": "Sporting CP",
+    "passes_attempted": 2482.0,
+    "passes_completed": 2237.0,
+    "pass_accuracy": 0.9012892828364223
+  },
+  "top_passer_completed": {
+    "player_name": "Gon\u00e7alo In\u00e1cio",
+    "teams": "Sporting CP",
+    "passes_completed": 2237.0,
+    "passes_attempted": 2482.0,
+    "pass_accuracy": 0.9012892828364223
+  },
+  "top_accuracy": {
+    "player_name": "Eduardo Quaresma",
+    "teams": "Sporting CP",
+    "pass_accuracy": 0.9486238532110092,
+    "passes_attempted": 1090.0,
+    "minutes": 1186.0
+  },
+  "top_key_passer": {
+    "player_name": "Trinc\u00e3o",
+    "teams": "Sporting CP",
+    "key_passes": 86.0,
+    "passes_attempted": 1351.0
+  },
+  "top_final_third": {
+    "player_name": "Trinc\u00e3o",
+    "teams": "Sporting CP",
+    "final_third_passes_completed": 542.0
+  },
+  "mean_top1_share": 0.1193106186229803,
+  "mean_top3_share": 0.2944483062830454,
+  "regressions": {
+    "points_on_volume": {
+      "formula": "points ~ team_passes_attempted",
+      "n": 18,
+      "r_squared": 0.5517631921017226,
+      "adj_r_squared": 0.5237483916080803,
+      "params": {
+        "Intercept": -27.370640343143684,
+        "team_passes_attempted": 0.005357662085875298
+      },
+      "bse": {
+        "Intercept": 16.919124361942387,
+        "team_passes_attempted": 0.0012072375155689787
+      },
+      "pvalues": {
+        "Intercept": 0.1252617563851512,
+        "team_passes_attempted": 0.00041337680935146103
+      }
+    },
+    "points_on_accuracy": {
+      "formula": "points ~ team_pass_accuracy",
+      "n": 18,
+      "r_squared": 0.600859144504748,
+      "adj_r_squared": 0.5759128410362947,
+      "params": {
+        "Intercept": -265.81151020460743,
+        "team_pass_accuracy": 384.2442366377705
+      },
+      "bse": {
+        "Intercept": 63.68377365615611,
+        "team_pass_accuracy": 78.2932146499948
+      },
+      "pvalues": {
+        "Intercept": 0.0007165265361100665,
+        "team_pass_accuracy": 0.00015770160763617168
+      }
+    },
+    "points_on_key_passes": {
+      "formula": "points ~ team_key_passes",
+      "n": 18,
+      "r_squared": 0.66730084754616,
+      "adj_r_squared": 0.6465071505177951,
+      "params": {
+        "Intercept": -24.55453586334223,
+        "team_key_passes": 0.24500799031852658
+      },
+      "bse": {
+        "Intercept": 12.816943053658537,
+        "team_key_passes": 0.04324991574132729
+      },
+      "pvalues": {
+        "Intercept": 0.07343753297576204,
+        "team_key_passes": 3.515482241930738e-05
+      }
+    },
+    "points_on_final_third": {
+      "formula": "points ~ team_final_third_completed",
+      "n": 18,
+      "r_squared": 0.666663869380716,
+      "adj_r_squared": 0.6458303612170107,
+      "params": {
+        "Intercept": 2.621829176929541,
+        "team_final_third_completed": 0.017730623757995768
+      },
+      "bse": {
+        "Intercept": 8.204770928238332,
+        "team_final_third_completed": 0.003134380800841662
+      },
+      "pvalues": {
+        "Intercept": 0.7534444487815861,
+        "team_final_third_completed": 3.571140509615963e-05
+      }
+    },
+    "points_on_volume_accuracy": {
+      "formula": "points ~ team_passes_attempted + team_pass_accuracy",
+      "n": 18,
+      "r_squared": 0.6072348048330888,
+      "adj_r_squared": 0.5548661121441674,
+      "params": {
+        "Intercept": -211.66165965787042,
+        "team_passes_attempted": 0.001445843652211851,
+        "team_pass_accuracy": 293.10026544942315
+      },
+      "bse": {
+        "Intercept": 127.66848645786253,
+        "team_passes_attempted": 0.0029300809260774394,
+        "team_pass_accuracy": 201.37320581939903
+      },
+      "pvalues": {
+        "Intercept": 0.11809773228829228,
+        "team_passes_attempted": 0.6288421366947582,
+        "team_pass_accuracy": 0.1661378257586175
+      }
+    },
+    "points_on_top_passers": {
+      "formula": "points ~ top1_share + top3_share + team_passes_attempted",
+      "n": 18,
+      "r_squared": 0.6332197666896371,
+      "adj_r_squared": 0.5546240024088451,
+      "params": {
+        "Intercept": -56.77921985106681,
+        "top1_share": 59.994896417376964,
+        "top3_share": 113.04617668311171,
+        "team_passes_attempted": 0.004556062980248756
+      },
+      "bse": {
+        "Intercept": 24.472268096096983,
+        "top1_share": 319.1753959821556,
+        "top3_share": 163.52064262442704,
+        "team_passes_attempted": 0.0012543676072945301
+      },
+      "pvalues": {
+        "Intercept": 0.03594899425027419,
+        "top1_share": 0.8535986350304866,
+        "top3_share": 0.5006641709288435,
+        "team_passes_attempted": 0.0027193614670944326
+      }
+    },
+    "gd_on_volume_accuracy": {
+      "formula": "goal_difference ~ team_passes_attempted + team_pass_accuracy",
+      "n": 18,
+      "r_squared": 0.6321789903099935,
+      "adj_r_squared": 0.5831361890179927,
+      "params": {
+        "Intercept": -260.2462267239418,
+        "team_passes_attempted": 0.005600573225509942,
+        "team_pass_accuracy": 225.4047568414021
+      },
+      "bse": {
+        "Intercept": 187.58936997290783,
+        "team_passes_attempted": 0.004305307050647271,
+        "team_pass_accuracy": 295.8872142778453
+      },
+      "pvalues": {
+        "Intercept": 0.18561298787894243,
+        "team_passes_attempted": 0.21293841770459482,
+        "team_pass_accuracy": 0.4579948818850554
+      }
+    },
+    "points_on_key_and_final_third": {
+      "formula": "points ~ team_key_passes + team_final_third_completed",
+      "n": 18,
+      "r_squared": 0.7332130835410537,
+      "adj_r_squared": 0.6976414946798609,
+      "params": {
+        "Intercept": -16.693959455801913,
+        "team_key_passes": 0.1349600330469431,
+        "team_final_third_completed": 0.009724513367927795
+      },
+      "bse": {
+        "Intercept": 12.537309620835957,
+        "team_key_passes": 0.06977026047867946,
+        "team_final_third_completed": 0.005051513168455947
+      },
+      "pvalues": {
+        "Intercept": 0.20289287624576274,
+        "team_key_passes": 0.07216218532831789,
+        "team_final_third_completed": 0.07339762713423674
+      }
+    },
+    "position_on_volume": {
+      "formula": "position ~ team_passes_attempted",
+      "n": 18,
+      "r_squared": 0.6488580100005954,
+      "adj_r_squared": 0.6269116356256326,
+      "params": {
+        "Intercept": 31.43530997157538,
+        "team_passes_attempted": -0.0015933124817937958
+      },
+      "bse": {
+        "Intercept": 4.106697129644745,
+        "team_passes_attempted": 0.0002930269164010924
+      },
+      "pvalues": {
+        "Intercept": 9.78342978246577e-07,
+        "team_passes_attempted": 5.477769491134164e-05
+      }
+    }
+  },
+  "points_correlations": [
+    {
+      "metric": "team_passes_attempted",
+      "pearson_r": 0.7428076413861954,
+      "pearson_p": 0.00041337680935146185,
+      "spearman_r": 0.8852138891909451,
+      "spearman_p": 1.0509922777337546e-06
+    },
+    {
+      "metric": "team_passes_completed",
+      "pearson_r": 0.7551381261225539,
+      "pearson_p": 0.00029120230352151983,
+      "spearman_r": 0.8852138891909451,
+      "spearman_p": 1.0509922777337546e-06
+    },
+    {
+      "metric": "team_pass_accuracy",
+      "pearson_r": 0.7751510462514695,
+      "pearson_p": 0.0001577016076361726,
+      "spearman_r": 0.896589301318399,
+      "spearman_p": 4.7325520183339725e-07
+    },
+    {
+      "metric": "team_key_passes",
+      "pearson_r": 0.8168848435037586,
+      "pearson_p": 3.515482241930749e-05,
+      "spearman_r": 0.6701151871445473,
+      "spearman_p": 0.00234296540248406
+    },
+    {
+      "metric": "team_final_third_completed",
+      "pearson_r": 0.8164948679451183,
+      "pearson_p": 3.571140509615943e-05,
+      "spearman_r": 0.8779749905643837,
+      "spearman_p": 1.6741637305921477e-06
+    },
+    {
+      "metric": "top1_share",
+      "pearson_r": 0.5087779917501152,
+      "pearson_p": 0.031066198686983022,
+      "spearman_r": 0.541883268616887,
+      "spearman_p": 0.020182666260952577
+    },
+    {
+      "metric": "top3_share",
+      "pearson_r": 0.5299210760852484,
+      "pearson_p": 0.02369856200551029,
+      "spearman_r": 0.5739412482488021,
+      "spearman_p": 0.012749338778865025
+    },
+    {
+      "metric": "pass_hhi",
+      "pearson_r": 0.5644926712761921,
+      "pearson_p": 0.014665072222464229,
+      "spearman_r": 0.6390913358878553,
+      "spearman_p": 0.00429909797160539
+    }
+  ]
+}
