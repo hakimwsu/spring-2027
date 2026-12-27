@@ -50,6 +50,8 @@ python3 liga-portugal-passing/scripts/06_multiseason_maxout.py
 | `README.md` | Project overview and link to this manifest |
 | `GROK_BOT.md` | This attribution and collaboration file |
 | `HANDOFF_FOR_CHATGPT.md` | Finalization guide for ChatGPT |
+| `REFERENCES.bib` | Verified data-source and method citations |
+| `PRESENTATION_OUTLINE.md` | Slide-by-slide outline with figure paths |
 | `requirements.txt` | Python dependencies |
 | `run_all.py` | Runs both project pipelines and verification tests |
 | `tests/test_invariants.py` | Baseline, benchmark, concentration, power, and prior checks |
@@ -89,6 +91,8 @@ Benchmark source: ten dry OpenF1 races.
 | `f1-pit-strategy/scripts/08_monte_carlo.py` | 2,000-draw strategy simulator |
 | `f1-pit-strategy/scripts/09_research_figures.py` | Publication figures 07–12 |
 | `f1-pit-strategy/scripts/10_preseason_maxout.py` | Team pits, dirty air, traffic undercuts, 2027 priors |
+| `f1-pit-strategy/scripts/11_oos_validation.py` | Cross-validated and temporal holdout RMSE/MAE |
+| `f1-pit-strategy/outputs/research/oos_validation.csv` | Out-of-sample model comparison |
 | `f1-pit-strategy/scripts/run_race_pipeline.py` | 2027 one-command race pipeline |
 | `f1-pit-strategy/outputs/research/` | Diagnostics, Monte Carlo, team pits, dirty air |
 | `f1-pit-strategy/figures/01_*.png` to `15_*.png` | Baseline and research figures |
@@ -108,6 +112,8 @@ Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 
 | `liga-portugal-passing/scripts/refresh_season.py` | One-command 2026-27 refresh |
 | `liga-portugal-passing/scripts/04_advanced_analysis.py` | Gini, z-scores, match impact, OLS/Ridge |
 | `liga-portugal-passing/scripts/06_multiseason_maxout.py` | Panel, style, empirical Bayes, power |
+| `liga-portugal-passing/scripts/07_oos_validation.py` | Predict 2025-26 points from earlier seasons |
+| `liga-portugal-passing/outputs/advanced/oos_points_validation.csv` | Held-out RMSE and MAE for points models |
 | `liga-portugal-passing/outputs/advanced/` | Advanced tables, style models, tracker CSV |
 | `liga-portugal-passing/figures/01_*.png` to `13_*.png` | Baseline and advanced figures |
 
@@ -127,6 +133,7 @@ Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 
 - Team pit-loss medians: Aston Martin 23.265 s, Cadillac 26.880 s.
 - On Hungary 2025, Cadillac pit draws cut `P(2-stop faster)` from 0.479 to 0.095.
 - 2027 calendar: 24 rounds; 21 circuits have a quantitative degradation prior. Miami, Algarve, and Istanbul do not.
+- Out-of-sample: piecewise wins mean 5-fold CV RMSE (0.624 s); linear wins mean temporal-holdout RMSE (0.775 s).
 
 ### Liga Portugal
 
@@ -136,6 +143,7 @@ Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 
 - 2026-27 leading-passer effect +0.435 points, `p = 0.132`. 80% power needs 923 team-matches.
 - Player per-90 volume stability: r = 0.887 from 2024-25 to 2025-26.
 - Historical promoted-club mean: 38.75 points across 8 club-seasons.
+- Out-of-sample 2025-26 points: combined OLS RMSE 8.286 beats prior-points RMSE 10.231 and passing-only RMSE 11.703.
 
 ## Open Questions / Handoff Ideas for Other AIs (e.g., GPT)
 

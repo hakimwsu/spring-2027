@@ -18,6 +18,7 @@ SCRIPTS = [
     "08_monte_carlo.py",
     "09_research_figures.py",
     "10_preseason_maxout.py",
+    "11_oos_validation.py",
 ]
 
 

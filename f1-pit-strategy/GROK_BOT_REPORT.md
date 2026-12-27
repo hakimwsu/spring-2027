@@ -126,7 +126,17 @@ Linear driver-fixed-effect diagnostics:
 | 2026 Hungary | 1,276 | 0.809 | 0.805 | 0.727 | 2863.1 | 3007.3 | 0.743 |
 | 2026 Australia | 805 | 0.771 | 0.764 | 0.808 | 1993.0 | 2115.0 | 0.838 |
 
-Piecewise AIC is lowest on five races. Australia is the exception: quadratic AIC 1972.4 beats piecewise 1973.4. Cross-validation agrees with AIC on every race.
+Piecewise AIC is lowest on five of the original six races. Australia is the exception: quadratic AIC 1972.4 beats piecewise 1973.4.
+
+Out-of-sample validation across all ten benchmark races is in `outputs/research/oos_validation.csv`. Mean errors:
+
+| Model | 5-fold CV RMSE | 5-fold CV MAE | Temporal holdout RMSE | Temporal holdout MAE |
+| --- | ---: | ---: | ---: | ---: |
+| Linear | 0.634 | 0.442 | 0.775 | 0.561 |
+| Quadratic | 0.628 | 0.434 | 0.975 | 0.651 |
+| Piecewise | 0.624 | 0.432 | 1.165 | 0.703 |
+
+The temporal holdout trains on the first 70% of race laps and tests on the last 30%. Piecewise wins shuffled cross-validation, but the linear model wins the late-race holdout. Hungary 2026 is the clearest failure: piecewise holdout RMSE is 4.162 s. Model selection for late-race strategy should therefore not rest on AIC alone.
 
 2025 Hungary linear coefficients, Soft as reference:
 

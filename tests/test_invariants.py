@@ -80,6 +80,11 @@ def test_f1_preseason_maxout() -> None:
     team_mc = json.loads((F1 / "outputs" / "research" / "team_pit_monte_carlo.json").read_text())
     assert team_mc["available"]
     assert team_mc["n_sims"] >= 2000
+    oos = pd.read_csv(F1 / "outputs" / "research" / "oos_validation.csv")
+    assert set(oos["model"]) >= {"linear", "quadratic", "piecewise"}
+    assert oos["race"].nunique() == 10
+    assert oos[["cv_rmse", "cv_mae", "holdout_rmse", "holdout_mae"]].notna().all().all()
+    assert (oos[["cv_rmse", "cv_mae", "holdout_rmse", "holdout_mae"]] > 0).all().all()
 
 
 def test_liga_original_and_advanced() -> None:
@@ -127,7 +132,21 @@ def test_liga_multiseason_and_power() -> None:
     assert hist["2024-2025"]["n_played_fixtures"] == 306
     style = json.loads((LIGA / "outputs" / "advanced" / "passing_style_summary.json").read_text())
     assert "totalLongBalls" in style["available_columns"]
+    oos = pd.read_csv(LIGA / "outputs" / "advanced" / "oos_points_validation.csv")
+    assert set(oos["model"]) >= {
+        "prior_points_baseline",
+        "passing_volume_concentration",
+        "combined_ols",
+        "combined_ridge",
+    }
+    assert oos[["rmse", "mae"]].notna().all().all()
+    assert (oos["n"] >= 10).all()
+    preds = pd.read_csv(LIGA / "outputs" / "advanced" / "oos_points_predictions.csv")
+    assert preds["predicted_points_2025_26"].notna().all()
     assert (ROOT / "HANDOFF_FOR_CHATGPT.md").exists()
+    assert (ROOT / "REFERENCES.bib").exists()
+    assert (ROOT / "PRESENTATION_OUTLINE.md").exists()
+    assert "f1-pit-strategy/figures/15_2027_circuit_priors.png" in (ROOT / "PRESENTATION_OUTLINE.md").read_text()
     assert not (ROOT / "claude").exists()
 
 

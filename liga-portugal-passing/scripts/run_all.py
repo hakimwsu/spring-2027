@@ -15,6 +15,7 @@ SCRIPTS = [
     "04_advanced_analysis.py",
     "05_advanced_figures.py",
     "06_multiseason_maxout.py",
+    "07_oos_validation.py",
 ]
 
 

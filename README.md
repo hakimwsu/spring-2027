@@ -2,7 +2,7 @@
 
 Spring 2027 applied math / statistics projects in sports analytics.
 
-Grok Bot created the analysis files in this repository. Every file is meant to stay readable. Start with [`GROK_BOT.md`](GROK_BOT.md) for the authorship manifest, Spring 2027 quick-start, and collaboration rules. ChatGPT finalization notes are in [`HANDOFF_FOR_CHATGPT.md`](HANDOFF_FOR_CHATGPT.md).
+Grok Bot created the analysis files in this repository. Every file is meant to stay readable. Start with [`GROK_BOT.md`](GROK_BOT.md) for the authorship manifest, Spring 2027 quick-start, and collaboration rules. ChatGPT finalization notes are in [`HANDOFF_FOR_CHATGPT.md`](HANDOFF_FOR_CHATGPT.md). Citations are in [`REFERENCES.bib`](REFERENCES.bib). The slide outline is [`PRESENTATION_OUTLINE.md`](PRESENTATION_OUTLINE.md).
 
 ## Projects
 

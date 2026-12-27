@@ -162,6 +162,17 @@ Passing-style models use real Opta columns: total passes, accuracy, completed fi
 
 Power calculation for the 2026–27 leading-passer effect of 0.435 points (SE 0.288, \(n = 268\)): 923 team-matches are needed for 80% power at \(\alpha = 0.05\). That is 328 additional fixtures, or about 37 matchweeks. Only 172 fixtures remain, so the live-season test is unlikely to reach 80% power unless the effect grows. Tracker: `MATCHWEEK_TRACKER.md`.
 
+Out-of-sample prediction of 2025–26 points uses 2022–23→2023–24 and 2023–24→2024–25 transitions for training (\(n = 30\)) and 2024–25 features to predict 2025–26 (\(n = 16\)). Alverca and Tondela are excluded because they had no 2024–25 Primeira Liga season.
+
+| Model | RMSE | MAE |
+| --- | ---: | ---: |
+| Combined OLS | 8.286 | 7.135 |
+| Combined Ridge | 8.373 | 7.189 |
+| Prior-points baseline | 10.231 | 8.181 |
+| Passing volume and concentration | 11.703 | 10.581 |
+
+The combined model beats both the prior-points baseline and the passing-only model on held-out 2025–26 points. Table: `outputs/advanced/oos_points_validation.csv`.
+
 ## 6. Limitations and Spring 2027 plan
 
 Season regressions have \(n = 18\). They can show association, not a causal effect of concentration. The possession proxy is pass share, not official possession. 2026–27 is incomplete: 172 fixtures remain. Position labels for substitutes are recovered from non-substitute appearances when possible.

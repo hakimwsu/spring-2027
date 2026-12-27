@@ -1,0 +1,48 @@
+{
+  "train_transitions": [
+    "2022-2023->2023-2024",
+    "2023-2024->2024-2025"
+  ],
+  "test_transition": "2024-2025->2025-2026",
+  "train_n": 30,
+  "test_n": 16,
+  "excluded_2025_26_teams_without_prior_season": [
+    "Alverca",
+    "Tondela"
+  ],
+  "models": [
+    {
+      "model": "combined_ols",
+      "n": 16,
+      "rmse": 8.285827708689315,
+      "mae": 7.1349043167218404,
+      "train_n": 30,
+      "test_season": "2025-2026"
+    },
+    {
+      "model": "combined_ridge",
+      "n": 16,
+      "rmse": 8.373084764673026,
+      "mae": 7.18851972674462,
+      "train_n": 30,
+      "test_season": "2025-2026"
+    },
+    {
+      "model": "prior_points_baseline",
+      "n": 16,
+      "rmse": 10.2305255988974,
+      "mae": 8.180734156165942,
+      "train_n": 30,
+      "test_season": "2025-2026"
+    },
+    {
+      "model": "passing_volume_concentration",
+      "n": 16,
+      "rmse": 11.70296115015314,
+      "mae": 10.580643980983858,
+      "train_n": 30,
+      "test_season": "2025-2026"
+    }
+  ],
+  "best_rmse_model": "combined_ols"
+}

@@ -37,6 +37,7 @@ Research:
 - Team pits: `f1-pit-strategy/outputs/research/team_pit_loss_distributions.csv`
 - Dirty air: `f1-pit-strategy/outputs/research/dirty_air_model.json`
 - 2027 priors: `f1-pit-strategy/data/priors/circuit_priors_2027.csv`
+- Out-of-sample: `f1-pit-strategy/outputs/research/oos_validation.csv`
 
 Verified headlines:
 
@@ -54,6 +55,9 @@ Verified headlines:
 | Cadillac median pit loss | 26.880 s |
 | 2027 rounds listed | 24 |
 | 2027 circuits with a deg prior | 21 |
+| Mean 5-fold CV RMSE, piecewise | 0.624 s |
+| Mean temporal-holdout RMSE, linear | 0.775 s |
+| Mean temporal-holdout RMSE, piecewise | 1.165 s |
 
 Core equation:
 
@@ -71,6 +75,7 @@ Bahrain 2026 was cancelled. Miami 2025–2026 races were wet. Algarve and Istanb
 - Historical: `liga-portugal-passing/data/historical/`
 - Tracker: `liga-portugal-passing/MATCHWEEK_TRACKER.md`
 - Power: `liga-portugal-passing/outputs/advanced/power_analysis_2026_27.json`
+- Out-of-sample points: `liga-portugal-passing/outputs/advanced/oos_points_validation.csv`
 
 | Quantity | Value |
 | --- | --- |
@@ -83,6 +88,9 @@ Bahrain 2026 was cancelled. Miami 2025–2026 races were wet. Algarve and Istanb
 | Team-matches needed for 80% power | 923 |
 | Player per-90 stability, 2024–25 to 2025–26 | \(r = 0.887\) |
 | Historical promoted-club mean points | 38.75 |
+| OOS 2025-26 combined OLS RMSE / MAE | 8.286 / 7.135 |
+| OOS 2025-26 prior-points RMSE / MAE | 10.231 / 8.181 |
+| OOS 2025-26 passing-only RMSE / MAE | 11.703 / 10.581 |
 
 Concentration definitions:
 
@@ -99,15 +107,16 @@ Copy tables from the two `GROK_BOT_REPORT.md` files. Do not recompute by hand un
 
 1. Write a one-page abstract for each project using only the verified headlines above.
 2. Add a short literature review: race strategy simulation, dirty air, concentration indices, and football passing networks. Cite sources; do not invent coefficients from papers.
-3. Draft a 10-slide presentation outline: question, data, model, diagnostics, strategy result, limitation, 2027 plan.
-4. Proofread against this rubric:
+3. Turn `PRESENTATION_OUTLINE.md` into slides. Keep the listed figure paths and verified numbers.
+4. Use `REFERENCES.bib` for citations. Do not invent papers or DOIs.
+5. Proofread against this rubric:
    - every number appears in a committed CSV/JSON
    - 2025–26 and 2026–27 stay separated
    - Claude game numbers are excluded
    - causal language is avoided
    - equations match the reports
-5. After the first 2027 Grand Prix, run `run_race_pipeline.py` and grade the circuit prior.
-6. After each Liga matchweek, refresh Opta and update `MATCHWEEK_TRACKER.md`.
+6. After the first 2027 Grand Prix, run `run_race_pipeline.py` and grade the circuit prior.
+7. After each Liga matchweek, refresh Opta and update `MATCHWEEK_TRACKER.md`.
 
 ## Do not
 
