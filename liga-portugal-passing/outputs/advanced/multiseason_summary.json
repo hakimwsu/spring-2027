@@ -1,0 +1,90 @@
+{
+  "historical_status": {
+    "2022-2023": {
+      "source": "pannadata Opta GitHub release opta-latest",
+      "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+      "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+      "competition": "Primeira_Liga",
+      "season": "2022-2023",
+      "n_player_match_rows": 9551,
+      "n_matches_with_player_stats": 306,
+      "n_played_fixtures": 306,
+      "n_scheduled_fixtures": 306,
+      "n_players": 578,
+      "n_teams": 18,
+      "date_min": "2022-08-05Z",
+      "date_max": "2023-05-27Z",
+      "complete": true
+    },
+    "2023-2024": {
+      "source": "pannadata Opta GitHub release opta-latest",
+      "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+      "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+      "competition": "Primeira_Liga",
+      "season": "2023-2024",
+      "n_player_match_rows": 9573,
+      "n_matches_with_player_stats": 306,
+      "n_played_fixtures": 306,
+      "n_scheduled_fixtures": 306,
+      "n_players": 526,
+      "n_teams": 18,
+      "date_min": "2023-08-11Z",
+      "date_max": "2024-05-18Z",
+      "complete": true
+    },
+    "2024-2025": {
+      "source": "pannadata Opta GitHub release opta-latest",
+      "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+      "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+      "competition": "Primeira_Liga",
+      "season": "2024-2025",
+      "n_player_match_rows": 9571,
+      "n_matches_with_player_stats": 306,
+      "n_played_fixtures": 306,
+      "n_scheduled_fixtures": 306,
+      "n_players": 568,
+      "n_teams": 18,
+      "date_min": "2024-08-09Z",
+      "date_max": "2025-05-17Z",
+      "complete": true
+    }
+  },
+  "n_panel_rows": 90,
+  "player_stability": [
+    {
+      "season_t": "2024-2025",
+      "season_t1": "2025-2026",
+      "n_players": 181,
+      "pearson_r": 0.8873781084509662,
+      "pearson_p": 4.322826950596727e-62
+    },
+    {
+      "season_t": "2025-2026",
+      "season_t1": "2026-2027",
+      "n_players": 155,
+      "pearson_r": 0.8830105630796159,
+      "pearson_p": 3.9956307647582306e-52
+    }
+  ],
+  "n_eb_teams": 18,
+  "style_models": [
+    "2025-2026",
+    "2026-2027",
+    "2024-2025"
+  ],
+  "power": {
+    "n_team_matches": 268,
+    "coef_top1_played": 0.43478306349879836,
+    "se_top1_played": 0.2878610023322495,
+    "p_top1_played": 0.13213929058607143,
+    "alpha": 0.05,
+    "power": 0.8,
+    "n_team_matches_needed": 923,
+    "additional_team_matches_needed": 655,
+    "additional_fixtures_needed": 328,
+    "additional_matchweeks_needed": 37,
+    "matches_played": 134,
+    "matches_remaining_in_season": 172,
+    "refresh_note": "2026-27 refresh on 27 December 2026 still showed 134 played matches through 22 December 2026."
+  }
+}

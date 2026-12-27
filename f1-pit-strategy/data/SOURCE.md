@@ -43,3 +43,24 @@ OpenF1 weather recorded zero rainfall samples. Race control recorded no Safety C
 | `session_result.csv` | Official classification |
 
 All numbers in these files were downloaded from OpenF1. None were invented.
+
+## Multi-race benchmark added later by Grok Bot
+
+The original files above remain the 2025 Hungarian Grand Prix baseline. A later Grok Bot upgrade added ten dry races under `data/benchmark/`:
+
+| Slug | Year | Circuit | `session_key` |
+| --- | ---: | --- | ---: |
+| `2025_hungary` | 2025 | Hungaroring | 9928 |
+| `2025_spain` | 2025 | Catalunya | 9971 |
+| `2025_italy` | 2025 | Monza | 9912 |
+| `2026_spain` | 2026 | Catalunya | 11307 |
+| `2026_hungary` | 2026 | Hungaroring | 11342 |
+| `2026_australia` | 2026 | Albert Park | 11234 |
+| `2025_bahrain` | 2025 | Sakhir | 10014 |
+| `2025_japan` | 2025 | Suzuka | 10006 |
+| `2026_qatar` | 2026 | Lusail | 11428 |
+| `2026_abudhabi` | 2026 | Yas Marina Circuit | 11436 |
+
+Bahrain 2026 (`session_key=11261`) was cancelled and has no OpenF1 laps. Each benchmark folder also stores `intervals.csv` from the OpenF1 intervals endpoint.
+
+Each slug folder contains the same raw and cleaned tables as the baseline race. `catalog.json` records the selection rule. `sc_vsc_census_2025_2026.json` records Safety Car / VSC incidence for every completed 2025 and 2026 race.

@@ -1,25 +1,45 @@
 # GROK_BOT.md
 
-Authored by Grok Bot on 26 December 2026.
+Authored by Grok Bot on 26 December 2026. Updated 27 December 2026 after the pre-season max-out.
 
 This file is the attribution manifest for `hakimwsu/spring-2027`. It lists the files Grok Bot created, the data sources, and the verified findings. Every file in this repository is open and readable.
 
 ## How to tell Grok Bot work from other work
 
 - Grok Bot analysis files live in the paths listed below.
-- Findings written by Grok Bot are in files named `GROK_BOT_FINDINGS.md`.
+- Baseline findings written by Grok Bot are in files named `GROK_BOT_FINDINGS.md`.
+- University-style reports written by Grok Bot are in files named `GROK_BOT_REPORT.md`.
 - Scripts include the line `Authored by Grok Bot`.
-- If another assistant or person adds work, put it in a new file or folder, for example `GPT_NOTES.md`, `CLAUDE_NOTES.md`, or `contrib/<name>/`.
-- Do not overwrite `GROK_BOT_FINDINGS.md` or this manifest unless you are correcting a documented error. Add a new notes file instead.
+- Claude's work lives only under `claude/`. Claude noted that the HTML games use invented numbers and must not be used as analysis data.
+- ChatGPT finalization notes belong in `HANDOFF_FOR_CHATGPT.md` for reading, and any new ChatGPT writing should go in `GPT_NOTES.md` or `contrib/chatgpt/`.
+- Do not overwrite `GROK_BOT_FINDINGS.md`, `GROK_BOT_REPORT.md`, or this manifest unless you are correcting a documented error. Add a new notes file instead.
 
 ## Collaboration guidelines
 
-1. Anyone, including GPT and other AIs, may read every file at any time.
-2. Keep files as plain text, CSV, PNG, JSON, or Markdown so they stay easy to open.
-3. Log new analysis, questions, or corrections in a separate notes file or folder.
+1. Anyone, including GPT, Claude, and other AIs, may read every file at any time.
+2. Keep files as plain text, CSV, PNG, JSON, HTML, or Markdown so they stay easy to open.
+3. Stay in your lane: Grok Bot analysis stays in the two project folders; Claude stays in `claude/`; ChatGPT polish goes in a new notes file.
 4. If you re-run a pipeline, write new outputs to a new folder or clearly dated files rather than silently replacing Grok Bot findings.
 5. Do not invent sports data. If a source is blocked, document the block and use another public source.
 6. The repository owner can change any file. Other collaborators should treat Grok Bot findings as a baseline, not as a lock.
+
+## Spring 2027 Quick-Start
+
+The 2027 Formula 1 season has not started. OpenF1 lists 24 rounds, including Bahrain `session_key=92713105`, but those sessions have no published laps yet. Liga Portugal 2026-27 is live: a 27 December 2026 refresh still showed 134 of 306 matches through 22 December 2026.
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 run_all.py
+
+# First finished 2027 Grand Prix
+python3 f1-pit-strategy/scripts/run_race_pipeline.py --year 2027 --gp bahrain
+python3 f1-pit-strategy/scripts/run_race_pipeline.py --session-key <key>
+
+# New Primeira Liga matchweeks
+python3 liga-portugal-passing/scripts/refresh_season.py --force
+python3 liga-portugal-passing/scripts/04_advanced_analysis.py
+python3 liga-portugal-passing/scripts/06_multiseason_maxout.py
+```
 
 ## Repository layout created by Grok Bot
 
@@ -29,112 +49,110 @@ This file is the attribution manifest for `hakimwsu/spring-2027`. It lists the f
 | --- | --- |
 | `README.md` | Project overview and link to this manifest |
 | `GROK_BOT.md` | This attribution and collaboration file |
+| `HANDOFF_FOR_CHATGPT.md` | Finalization guide for ChatGPT |
+| `REFERENCES.bib` | Verified data-source and method citations |
+| `PRESENTATION_OUTLINE.md` | Slide-by-slide outline with figure paths |
 | `requirements.txt` | Python dependencies |
-| `run_all.py` | Runs both project pipelines |
-| `.gitignore` | Ignores caches and large parquet downloads |
+| `run_all.py` | Runs both project pipelines and verification tests |
+| `tests/test_invariants.py` | Baseline, benchmark, concentration, power, and prior checks |
+| `.gitignore` | Ignores caches, pipeline scratch output, and large parquet downloads |
 
 ### Project 1: `f1-pit-strategy/`
 
-Data source: OpenF1 public API, 2025 Hungarian Grand Prix race, `session_key=9928`.
+Baseline source: OpenF1, 2025 Hungarian Grand Prix, `session_key=9928`.
+
+Benchmark source: ten dry OpenF1 races.
+
+| Slug | `session_key` |
+| --- | ---: |
+| `2025_hungary` | 9928 |
+| `2025_spain` | 9971 |
+| `2025_italy` | 9912 |
+| `2026_spain` | 11307 |
+| `2026_hungary` | 11342 |
+| `2026_australia` | 11234 |
+| `2025_bahrain` | 10014 |
+| `2025_japan` | 10006 |
+| `2026_qatar` | 11428 |
+| `2026_abudhabi` | 11436 |
 
 | Path | Role |
 | --- | --- |
-| `f1-pit-strategy/GROK_BOT_FINDINGS.md` | Equations, coefficients, pit windows, next steps |
-| `f1-pit-strategy/data/SOURCE.md` | Race citation and file dictionary |
-| `f1-pit-strategy/data/session_meta.json` | Session identifiers and endpoint URLs |
-| `f1-pit-strategy/data/laps_raw.csv` | Raw OpenF1 laps |
-| `f1-pit-strategy/data/laps_flagged.csv` | Laps with cleaning flags |
-| `f1-pit-strategy/data/laps_clean.csv` | Model sample |
-| `f1-pit-strategy/data/stints.csv` | Tyre stints |
-| `f1-pit-strategy/data/pits.csv` | Pit events |
-| `f1-pit-strategy/data/drivers.csv` | Drivers and teams |
-| `f1-pit-strategy/data/weather.csv` | Weather samples |
-| `f1-pit-strategy/data/race_control.csv` | Race-control messages |
-| `f1-pit-strategy/data/session_result.csv` | Classification |
-| `f1-pit-strategy/scripts/paths.py` | Shared paths |
-| `f1-pit-strategy/scripts/01_fetch_data.py` | Download OpenF1 tables |
-| `f1-pit-strategy/scripts/02_clean_laps.py` | Filter pit, lap-1, SC/VSC, and outlier laps |
-| `f1-pit-strategy/scripts/03_fit_lap_model.py` | Fit fuel and degradation model; estimate pit loss |
-| `f1-pit-strategy/scripts/04_optimize_strategy.py` | Search pit windows and undercut swings |
-| `f1-pit-strategy/scripts/05_make_figures.py` | Write figures |
-| `f1-pit-strategy/scripts/run_all.py` | Run the F1 pipeline |
-| `f1-pit-strategy/outputs/clean_summary.json` | Cleaning counts |
-| `f1-pit-strategy/outputs/lap_model.json` | Fitted coefficients |
-| `f1-pit-strategy/outputs/lap_model_summary.txt` | Full OLS summary |
-| `f1-pit-strategy/outputs/laps_with_fit.csv` | Clean laps with fitted values |
-| `f1-pit-strategy/outputs/pit_loss_events.csv` | Stop-level pit-loss estimates |
-| `f1-pit-strategy/outputs/strategy_1stop.csv` | Medium/Hard 1-stop search |
-| `f1-pit-strategy/outputs/strategy_2stop.csv` | Medium/Hard 2-stop search |
-| `f1-pit-strategy/outputs/strategy_1stop_including_soft.csv` | Sensitivity search including Soft |
-| `f1-pit-strategy/outputs/strategy_2stop_including_soft.csv` | Sensitivity search including Soft |
-| `f1-pit-strategy/outputs/undercut_windows.csv` | Undercut pace swings |
-| `f1-pit-strategy/outputs/observed_strategies.csv` | Actual driver strategies |
-| `f1-pit-strategy/outputs/strategy_summary.json` | Best strategies and undercut summary |
-| `f1-pit-strategy/figures/01_clean_lap_times.png` | Clean lap times by compound |
-| `f1-pit-strategy/figures/02_tyre_degradation.png` | Median pace versus tyre age |
-| `f1-pit-strategy/figures/03_pit_window_1stop.png` | 1-stop pit window |
-| `f1-pit-strategy/figures/04_pit_window_2stop.png` | 2-stop pit-lap heatmap |
-| `f1-pit-strategy/figures/05_undercut_window.png` | Medium-to-Hard undercut swings |
-| `f1-pit-strategy/figures/06_observed_stop_counts.png` | Observed stop counts |
+| `f1-pit-strategy/GROK_BOT_FINDINGS.md` | Original single-race findings |
+| `f1-pit-strategy/GROK_BOT_REPORT.md` | Multi-race research report and 2027 priors |
+| `f1-pit-strategy/data/SOURCE.md` | Race citation, session keys, file dictionary |
+| `f1-pit-strategy/data/*` | Original Hungary raw and cleaned tables |
+| `f1-pit-strategy/data/benchmark/` | Ten-race cleaned extracts, intervals, SC/VSC census |
+| `f1-pit-strategy/data/priors/circuit_priors_2027.csv` | 2027 calendar mapped to deg and SC/VSC priors |
+| `f1-pit-strategy/scripts/01_fetch_data.py` to `05_make_figures.py` | Original Hungary pipeline |
+| `f1-pit-strategy/scripts/f1_lib.py` | Shared fetch, clean, and model helpers |
+| `f1-pit-strategy/scripts/06_fetch_benchmark.py` | Download and clean the benchmark |
+| `f1-pit-strategy/scripts/07_fit_research_models.py` | Linear, quadratic, and piecewise diagnostics |
+| `f1-pit-strategy/scripts/08_monte_carlo.py` | 2,000-draw strategy simulator |
+| `f1-pit-strategy/scripts/09_research_figures.py` | Publication figures 07–12 |
+| `f1-pit-strategy/scripts/10_preseason_maxout.py` | Team pits, dirty air, traffic undercuts, 2027 priors |
+| `f1-pit-strategy/scripts/11_oos_validation.py` | Cross-validated and temporal holdout RMSE/MAE |
+| `f1-pit-strategy/outputs/research/oos_validation.csv` | Out-of-sample model comparison |
+| `f1-pit-strategy/scripts/run_race_pipeline.py` | 2027 one-command race pipeline |
+| `f1-pit-strategy/outputs/research/` | Diagnostics, Monte Carlo, team pits, dirty air |
+| `f1-pit-strategy/figures/01_*.png` to `15_*.png` | Baseline and research figures |
 
 ### Project 2: `liga-portugal-passing/`
 
-Data source: pannadata Opta release `opta-latest`, Primeira Liga 2025-2026. FBref live pages returned HTTP 403, and archived FBref passing cells were empty, so those blocked sources were not used as numbers.
+Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 is live. 2022-23 through 2024-25 are historical.
 
 | Path | Role |
 | --- | --- |
-| `liga-portugal-passing/GROK_BOT_FINDINGS.md` | Rankings, concentration, regressions, next steps |
-| `liga-portugal-passing/data/SOURCE.md` | Season citation and field definitions |
-| `liga-portugal-passing/data/SOURCE.json` | Fetch metadata |
-| `liga-portugal-passing/data/player_match_passing.csv` | Player-match passing rows |
-| `liga-portugal-passing/data/player_team_season_passing.csv` | Player-team season totals |
-| `liga-portugal-passing/data/player_season_passing.csv` | Player season totals |
-| `liga-portugal-passing/data/team_season_passing_and_table.csv` | Team passing plus league table |
-| `liga-portugal-passing/data/fixtures_2025_2026.csv` | 306 fixtures |
-| `liga-portugal-passing/scripts/paths.py` | Shared paths |
-| `liga-portugal-passing/scripts/01_fetch_data.py` | Download, filter, and clean Opta tables |
-| `liga-portugal-passing/scripts/02_analyze_passing.py` | Rankings, concentration, correlations, regressions |
-| `liga-portugal-passing/scripts/03_make_figures.py` | Write figures |
-| `liga-portugal-passing/scripts/run_all.py` | Run the Liga Portugal pipeline |
-| `liga-portugal-passing/outputs/top_passes_attempted.csv` | Top 20 by attempted passes |
-| `liga-portugal-passing/outputs/top_passes_completed.csv` | Top 20 by completed passes |
-| `liga-portugal-passing/outputs/top_pass_accuracy_min900.csv` | Top 20 accuracy, 900+ minutes |
-| `liga-portugal-passing/outputs/top_key_passes.csv` | Top 20 key passes |
-| `liga-portugal-passing/outputs/top_final_third_completed.csv` | Top 20 completed final-third passes |
-| `liga-portugal-passing/outputs/team_passing_concentration.csv` | Top-1 / top-3 shares and HHI |
-| `liga-portugal-passing/outputs/correlations.csv` | Pearson and Spearman correlations |
-| `liga-portugal-passing/outputs/analysis_summary.json` | Headline results |
-| `liga-portugal-passing/outputs/regression_*.txt` | OLS summaries |
-| `liga-portugal-passing/figures/01_top_passers_volume.png` | Top passers by volume |
-| `liga-portugal-passing/figures/02_top_pass_accuracy.png` | Top accuracy |
-| `liga-portugal-passing/figures/03_team_passes_vs_points.png` | Team volume versus points |
-| `liga-portugal-passing/figures/04_passing_concentration.png` | Concentration bars |
-| `liga-portugal-passing/figures/05_accuracy_vs_points.png` | Team accuracy versus points |
-| `liga-portugal-passing/figures/06_points_correlations.png` | Passing metrics versus points |
+| `liga-portugal-passing/GROK_BOT_FINDINGS.md` | Original 2025-26 findings |
+| `liga-portugal-passing/GROK_BOT_REPORT.md` | Two-season plus longitudinal research report |
+| `liga-portugal-passing/MATCHWEEK_TRACKER.md` | 2026-27 round tracker and power note |
+| `liga-portugal-passing/data/*.csv` | Original 2025-26 cleaned tables |
+| `liga-portugal-passing/data/2026_2027/` | Live 2026-27 cleaned tables |
+| `liga-portugal-passing/data/historical/` | 2022-23, 2023-24, 2024-25 extracts |
+| `liga-portugal-passing/scripts/refresh_season.py` | One-command 2026-27 refresh |
+| `liga-portugal-passing/scripts/04_advanced_analysis.py` | Gini, z-scores, match impact, OLS/Ridge |
+| `liga-portugal-passing/scripts/06_multiseason_maxout.py` | Panel, style, empirical Bayes, power |
+| `liga-portugal-passing/scripts/07_oos_validation.py` | Predict 2025-26 points from earlier seasons |
+| `liga-portugal-passing/outputs/advanced/oos_points_validation.csv` | Held-out RMSE and MAE for points models |
+| `liga-portugal-passing/outputs/advanced/` | Advanced tables, style models, tracker CSV |
+| `liga-portugal-passing/figures/01_*.png` to `13_*.png` | Baseline and advanced figures |
 
 ## Verified findings summary
 
-### F1, 2025 Hungarian Grand Prix
+### F1 baseline, 2025 Hungarian Grand Prix
 
-- Dry race, no Safety Car or VSC, 11 one-stops and 9 two-stops.
 - Clean model sample: 1,289 laps. R² = 0.699.
-- Fuel-burn gain: 0.0486 s per lap.
-- Degradation: Medium 0.0491 s/lap, Hard 0.0471 s/lap. Soft degradation is imprecise (43 clean Soft laps).
 - Median empirical pit loss: 20.936 s.
-- Best Medium/Hard 1-stop: Hard-Medium, pit lap 37. Window within 1 s: laps 29–41.
-- Best Medium/Hard 2-stop: Hard-Medium-Hard, pits on laps 25 and 46.
-- Predicted 2-stop advantage: 0.279 s, so the strategies are effectively tied.
+- Best Medium/Hard 1-stop: Hard-Medium, pit lap 37. Best 2-stop: Hard-Medium-Hard, pits on laps 25 and 46.
 
-### Liga Portugal, 2025-26
+### F1 research upgrade
 
-- 574 players, 18 teams, 306 matches.
-- Volume leader: Gonçalo Inácio, 2,482 attempted / 2,237 completed.
-- Accuracy leader (900+ minutes): Eduardo Quaresma, 94.9%.
-- Key-pass and final-third leader: Trincão, 86 key passes and 542 completed final-third passes.
-- Mean top-1 share 11.93%; mean top-3 share 29.44%.
-- Team pass volume correlates with points at r = 0.743. Accuracy r = 0.775. Key passes r = 0.817.
-- Univariate OLS: +1,000 team passes ≈ +5.4 points; +1 percentage point of team accuracy ≈ +3.84 points.
+- Ten dry races, 10,235 pooled clean laps, pooled linear R² = 0.975.
+- Bahrain 2025: 972 clean laps, mean Medium/Hard deg 0.110 s/lap, `P(2-stop faster) = 0.989`.
+- Dirty-air penalty for gap `< 1.0 s`: 0.331 s (`p < 0.001`).
+- Team pit-loss medians: Aston Martin 23.265 s, Cadillac 26.880 s.
+- On Hungary 2025, Cadillac pit draws cut `P(2-stop faster)` from 0.479 to 0.095.
+- 2027 calendar: 24 rounds; 21 circuits have a quantitative degradation prior. Miami, Algarve, and Istanbul do not.
+- Out-of-sample: piecewise wins mean 5-fold CV RMSE (0.624 s); linear wins mean temporal-holdout RMSE (0.775 s).
+
+### Liga Portugal
+
+- 2025-26: 574 players, 18 teams, 306 matches. Gonçalo Inácio 2,482 attempts. Mean Gini 0.513.
+- 2025-26 match model: leading-passer appearance +0.430 points, `p = 0.006`.
+- 2026-27 refresh on 27 December 2026: still 134 matches through 22 December 2026.
+- 2026-27 leading-passer effect +0.435 points, `p = 0.132`. 80% power needs 923 team-matches.
+- Player per-90 volume stability: r = 0.887 from 2024-25 to 2025-26.
+- Historical promoted-club mean: 38.75 points across 8 club-seasons.
+- Out-of-sample 2025-26 points: combined OLS RMSE 8.286 beats prior-points RMSE 10.231 and passing-only RMSE 11.703.
+
+## Open Questions / Handoff Ideas for Other AIs (e.g., GPT)
+
+1. Grade the 2027 circuit priors after each finished Grand Prix.
+2. Recompute SC/VSC rates after the 2027 opener.
+3. Add official possession if a later Opta extract includes it.
+4. Keep ChatGPT writing in `GPT_NOTES.md` and leave Claude inside `claude/`.
+5. Do not pool 2026-27 with 2025-26 until the live season is complete.
 
 ## Files not authored by Grok Bot
 
-At the time of this manifest, the only pre-existing repository file was the original short `README.md` from the initial commit. Grok Bot replaced that README with the project overview above. No other contributor files were present.
+The original short `README.md` from the initial commit was replaced by Grok Bot. Claude later added `claude/CLAUDE_NOTES.md` and three HTML games under `claude/games/` on branch `claude/games`. Those files are not part of this analysis branch.

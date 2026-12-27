@@ -1,0 +1,986 @@
+{
+  "n_sims": 2000,
+  "seed": 2027,
+  "races": {
+    "2025_hungary": {
+      "slug": "2025_hungary",
+      "n_laps": 70,
+      "n_sims": 2000,
+      "pit_loss_median_s": 20.93599999999998,
+      "pit_loss_std_s": 3.20347817285226,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.8715,
+      "sc_pace_mult": 1.190902947790542,
+      "sc_pit_mult": 0.9979754965269294,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            37
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 5788.847892940631,
+          "distribution": {
+            "n": 2000,
+            "mean": 5875.917685862579,
+            "std": 48.46719575059585,
+            "p05": 5788.445892940631,
+            "p50": 5881.200748599849,
+            "p95": 5950.39501943147
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            25,
+            46
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5788.568934457804,
+          "distribution": {
+            "n": 2000,
+            "mean": 5876.237862631323,
+            "std": 48.18609688400754,
+            "p05": 5788.678534457804,
+            "p50": 5880.634239703042,
+            "p95": 5954.531369610606
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            35
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5876.041398854096,
+            "std": 48.4112979491388,
+            "p05": 5788.492872920798,
+            "p50": 5881.270109488083,
+            "p95": 5950.667511088065
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            39
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5876.214997743422,
+            "std": 48.48598471821378,
+            "p05": 5788.525678215895,
+            "p50": 5881.711600935159,
+            "p95": 5951.166556675537
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.521,
+        "p_undercut_beats_baseline": 0.4585,
+        "p_overcut_beats_baseline": 0.4475,
+        "p_undercut_beats_overcut": 0.512,
+        "mean_2stop_minus_1stop_s": 0.3201767687442198
+      }
+    },
+    "2025_spain": {
+      "slug": "2025_spain",
+      "n_laps": 66,
+      "n_sims": 2000,
+      "pit_loss_median_s": 22.502999999999986,
+      "pit_loss_std_s": 2.5804332328827515,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.8615,
+      "sc_pace_mult": 1.46197059766656,
+      "sc_pit_mult": 1.0216411997736277,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            30
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": 5388.5110346278425,
+          "distribution": {
+            "n": 2000,
+            "mean": 5592.962678596011,
+            "std": 118.18093595759773,
+            "p05": 5387.390484627842,
+            "p50": 5610.269984568295,
+            "p95": 5769.180977360297
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            21,
+            42
+          ],
+          "compounds": [
+            "SOFT",
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": 5381.993672090427,
+          "distribution": {
+            "n": 2000,
+            "mean": 5585.82144789567,
+            "std": 117.67855786516971,
+            "p05": 5381.131672090427,
+            "p50": 5601.712555332718,
+            "p95": 5762.110562742711
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5593.185180924033,
+            "std": 118.19473427857164,
+            "p05": 5387.472256213155,
+            "p50": 5610.9600235479775,
+            "p95": 5769.163515991534
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            32
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5593.383818078758,
+            "std": 118.32704682305804,
+            "p05": 5388.0125509838135,
+            "p50": 5610.258510047895,
+            "p95": 5770.02640536639
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.9295,
+        "p_undercut_beats_baseline": 0.4685,
+        "p_overcut_beats_baseline": 0.454,
+        "p_undercut_beats_overcut": 0.507,
+        "mean_2stop_minus_1stop_s": -7.141230700340468
+      }
+    },
+    "2025_italy": {
+      "slug": "2025_italy",
+      "n_laps": 53,
+      "n_sims": 2000,
+      "pit_loss_median_s": 24.56949999999999,
+      "pit_loss_std_s": 2.2586547568093507,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.8665,
+      "sc_pace_mult": 1.190902947790542,
+      "sc_pit_mult": 0.9979754965269294,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            26
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 4448.298489366157,
+          "distribution": {
+            "n": 2000,
+            "mean": 4535.849515425788,
+            "std": 49.68065291800326,
+            "p05": 4447.731989366157,
+            "p50": 4542.599162310231,
+            "p95": 4613.080886194971
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            18,
+            34
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 4468.523006406343,
+          "distribution": {
+            "n": 2000,
+            "mean": 4556.557044891961,
+            "std": 49.707235705358386,
+            "p05": 4467.868006406343,
+            "p50": 4562.760809098729,
+            "p95": 4632.817639549763
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            24
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 4536.020197035312,
+            "std": 49.652416448901924,
+            "p05": 4447.820336963028,
+            "p50": 4542.615606001898,
+            "p95": 4612.172430818837
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 4535.931959912697,
+            "std": 49.69032861022466,
+            "p05": 4447.770318507967,
+            "p50": 4542.63278850217,
+            "p95": 4613.445358351803
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.0,
+        "p_undercut_beats_baseline": 0.4645,
+        "p_overcut_beats_baseline": 0.476,
+        "p_undercut_beats_overcut": 0.4765,
+        "mean_2stop_minus_1stop_s": 20.707529466172005
+      }
+    },
+    "2026_spain": {
+      "slug": "2026_spain",
+      "n_laps": 66,
+      "n_sims": 2000,
+      "pit_loss_median_s": 25.071500000000015,
+      "pit_loss_std_s": 1.6260888247650063,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.8665,
+      "sc_pace_mult": 1.05,
+      "sc_pit_mult": 1.0059023036603092,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5629.649835012675,
+          "distribution": {
+            "n": 2000,
+            "mean": 5652.964472115949,
+            "std": 13.753262256703314,
+            "p05": 5628.640335012675,
+            "p50": 5653.745175423106,
+            "p95": 5674.653337683908
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            18,
+            42
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD",
+            "HARD"
+          ],
+          "green_time": 5596.60299718809,
+          "distribution": {
+            "n": 2000,
+            "mean": 5619.5090757629,
+            "std": 13.616112493166774,
+            "p05": 5595.4625971880905,
+            "p50": 5620.4349099269075,
+            "p95": 5641.2168125432
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            26
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5653.613656374599,
+            "std": 13.648126048491362,
+            "p05": 5629.581338575445,
+            "p50": 5654.577892778041,
+            "p95": 5675.152454384505
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            30
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5653.6506968847925,
+            "std": 13.677583500516048,
+            "p05": 5629.601794117613,
+            "p50": 5654.322250397012,
+            "p95": 5675.29549115343
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 1.0,
+        "p_undercut_beats_baseline": 0.374,
+        "p_overcut_beats_baseline": 0.361,
+        "p_undercut_beats_overcut": 0.501,
+        "mean_2stop_minus_1stop_s": -33.45539635305016
+      }
+    },
+    "2026_hungary": {
+      "slug": "2026_hungary",
+      "n_laps": 70,
+      "n_sims": 2000,
+      "pit_loss_median_s": 22.564000000000007,
+      "pit_loss_std_s": 2.769351717159331,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.861,
+      "sc_pace_mult": 1.05,
+      "sc_pit_mult": 0.9967297997002317,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 6081.855919062011,
+          "distribution": {
+            "n": 2000,
+            "mean": 6105.440949764284,
+            "std": 13.797927969793765,
+            "p05": 6081.52286906201,
+            "p50": 6106.406644487494,
+            "p95": 6127.571883948066
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            26,
+            44
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 6076.729852941098,
+          "distribution": {
+            "n": 2000,
+            "mean": 6100.51849909635,
+            "std": 13.90085228518293,
+            "p05": 6076.241452941099,
+            "p50": 6101.104164294489,
+            "p95": 6122.3787286343495
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            26
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 6105.703491805635,
+            "std": 13.835526461819084,
+            "p05": 6081.584044841565,
+            "p50": 6106.661763292299,
+            "p95": 6127.84163191459
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            30
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 6105.9563355609935,
+            "std": 13.837633107990468,
+            "p05": 6081.6937455057205,
+            "p50": 6106.7228819149905,
+            "p95": 6127.3576921578015
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.864,
+        "p_undercut_beats_baseline": 0.474,
+        "p_overcut_beats_baseline": 0.4225,
+        "p_undercut_beats_overcut": 0.542,
+        "mean_2stop_minus_1stop_s": -4.9224506679343465
+      }
+    },
+    "2026_australia": {
+      "slug": "2026_australia",
+      "n_laps": 58,
+      "n_sims": 2000,
+      "pit_loss_median_s": 26.750500000000002,
+      "pit_loss_std_s": 7.90405314801632,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.853,
+      "sc_pace_mult": 1.1942728473073658,
+      "sc_pit_mult": 0.99846973774471,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            17
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": 4967.818050854563,
+          "distribution": {
+            "n": 2000,
+            "mean": 5057.723872746082,
+            "std": 53.943221932179995,
+            "p05": 4963.0215508545625,
+            "p50": 5060.880909793093,
+            "p95": 5142.5121553853205
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            17,
+            41
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 4988.377858079273,
+          "distribution": {
+            "n": 2000,
+            "mean": 5078.500161251384,
+            "std": 54.472042399126515,
+            "p05": 4985.886858079273,
+            "p50": 5080.97055510378,
+            "p95": 5165.210847776
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            15
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5057.739469740879,
+            "std": 53.72752219334138,
+            "p05": 4963.103114176938,
+            "p50": 5060.478002510463,
+            "p95": 5141.226775331849
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            19
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5057.855976157751,
+            "std": 53.79202898313271,
+            "p05": 4964.379455125447,
+            "p50": 5060.487343458973,
+            "p95": 5142.307333364761
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.0525,
+        "p_undercut_beats_baseline": 0.4145,
+        "p_overcut_beats_baseline": 0.4205,
+        "p_undercut_beats_overcut": 0.5785,
+        "mean_2stop_minus_1stop_s": 20.77628850530118
+      }
+    },
+    "2025_bahrain": {
+      "slug": "2025_bahrain",
+      "n_laps": 57,
+      "n_sims": 2000,
+      "pit_loss_median_s": 23.861999999999966,
+      "pit_loss_std_s": 1.6008367123123999,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.858,
+      "sc_pace_mult": 1.2785321324616343,
+      "sc_pit_mult": 0.9929885358531623,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            30
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5654.794186026297,
+          "distribution": {
+            "n": 2000,
+            "mean": 5805.190597694302,
+            "std": 88.05901090433701,
+            "p05": 5654.482186026297,
+            "p50": 5817.72341357675,
+            "p95": 5952.955523610449
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            20,
+            40
+          ],
+          "compounds": [
+            "MEDIUM",
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5647.9212827248775,
+          "distribution": {
+            "n": 2000,
+            "mean": 5797.9590685704125,
+            "std": 87.69616312553302,
+            "p05": 5647.487232724877,
+            "p50": 5810.088211197604,
+            "p95": 5945.479260170324
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5805.671388921582,
+            "std": 88.06479542905846,
+            "p05": 5654.945597496142,
+            "p50": 5818.536600706923,
+            "p95": 5954.585177123923
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            32
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5805.6788322031625,
+            "std": 88.08737655509958,
+            "p05": 5654.898934264513,
+            "p50": 5818.220828123807,
+            "p95": 5954.539782307394
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.989,
+        "p_undercut_beats_baseline": 0.407,
+        "p_overcut_beats_baseline": 0.4065,
+        "p_undercut_beats_overcut": 0.4925,
+        "mean_2stop_minus_1stop_s": -7.2315291238899455
+      }
+    },
+    "2025_japan": {
+      "slug": "2025_japan",
+      "n_laps": 53,
+      "n_sims": 2000,
+      "pit_loss_median_s": 24.46799999999999,
+      "pit_loss_std_s": 2.291726368399826,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.86,
+      "sc_pace_mult": 1.190902947790542,
+      "sc_pit_mult": 0.9979754965269294,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            22
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 4967.846590868615,
+          "distribution": {
+            "n": 2000,
+            "mean": 5065.126399273119,
+            "std": 56.932419473626666,
+            "p05": 4967.608590868615,
+            "p50": 5072.589722827189,
+            "p95": 5162.184677049866
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            16,
+            32
+          ],
+          "compounds": [
+            "MEDIUM",
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 4983.0564383120845,
+          "distribution": {
+            "n": 2000,
+            "mean": 5080.121535610037,
+            "std": 56.83201804677152,
+            "p05": 4981.870438312085,
+            "p50": 5085.897447678493,
+            "p95": 5176.754812903292
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            20
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5065.369681639247,
+            "std": 56.9786696365612,
+            "p05": 4967.75371180464,
+            "p50": 5072.007905104962,
+            "p95": 5162.8653268224825
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            24
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5065.128667935895,
+            "std": 56.93391053381387,
+            "p05": 4967.697065369082,
+            "p50": 5071.730488101228,
+            "p95": 5161.950172637192
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.0,
+        "p_undercut_beats_baseline": 0.445,
+        "p_overcut_beats_baseline": 0.476,
+        "p_undercut_beats_overcut": 0.4475,
+        "mean_2stop_minus_1stop_s": 14.995136336918804
+      }
+    },
+    "2026_qatar": {
+      "slug": "2026_qatar",
+      "n_laps": 58,
+      "n_sims": 2000,
+      "pit_loss_median_s": 27.52400000000003,
+      "pit_loss_std_s": 1.5719269624841388,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.866,
+      "sc_pace_mult": 1.1361347563617132,
+      "sc_pit_mult": 0.9979754965269294,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            21
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5220.494827593574,
+          "distribution": {
+            "n": 2000,
+            "mean": 5286.95955605678,
+            "std": 37.782050873055525,
+            "p05": 5220.051827593574,
+            "p50": 5292.154592953433,
+            "p95": 5344.312585093473
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            23,
+            36
+          ],
+          "compounds": [
+            "HARD",
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": 5228.484789216203,
+          "distribution": {
+            "n": 2000,
+            "mean": 5294.833180188893,
+            "std": 37.69519848893949,
+            "p05": 5227.9127392162045,
+            "p50": 5299.374409650801,
+            "p95": 5352.868663648779
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            19
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5287.279959874274,
+            "std": 37.71933727159659,
+            "p05": 5220.393129743276,
+            "p50": 5292.603922760335,
+            "p95": 5345.295522772174
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            23
+          ],
+          "compounds": [
+            "MEDIUM",
+            "HARD"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5287.233094047283,
+            "std": 37.71436699407716,
+            "p05": 5220.354221380064,
+            "p50": 5292.318789308081,
+            "p95": 5345.077627695108
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.001,
+        "p_undercut_beats_baseline": 0.4215,
+        "p_overcut_beats_baseline": 0.43,
+        "p_undercut_beats_overcut": 0.467,
+        "mean_2stop_minus_1stop_s": 7.873624132113231
+      }
+    },
+    "2026_abudhabi": {
+      "slug": "2026_abudhabi",
+      "n_laps": 58,
+      "n_sims": 2000,
+      "pit_loss_median_s": 23.647500000000008,
+      "pit_loss_std_s": 2.2514042197969535,
+      "p_sc_or_vsc_dry": 0.8648648648648649,
+      "sc_share_in_sims": 0.8605,
+      "sc_pace_mult": 1.190902947790542,
+      "sc_pit_mult": 0.9827171694261737,
+      "strategies": {
+        "one_stop": {
+          "stops": 1,
+          "pit_laps": [
+            30
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": 5275.957825988826,
+          "distribution": {
+            "n": 2000,
+            "mean": 5370.250741640279,
+            "std": 54.077914013781935,
+            "p05": 5275.6393259888255,
+            "p50": 5378.34551720514,
+            "p95": 5451.406486479091
+          }
+        },
+        "two_stop": {
+          "stops": 2,
+          "pit_laps": [
+            21,
+            42
+          ],
+          "compounds": [
+            "SOFT",
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": 5273.396222482567,
+          "distribution": {
+            "n": 2000,
+            "mean": 5367.758868513115,
+            "std": 53.75766313412015,
+            "p05": 5273.4080224825675,
+            "p50": 5374.654609901712,
+            "p95": 5448.823833856781
+          }
+        },
+        "undercut": {
+          "stops": 1,
+          "pit_laps": [
+            28
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5370.524591319072,
+            "std": 54.091430124971026,
+            "p05": 5275.931305749688,
+            "p50": 5378.455481538734,
+            "p95": 5452.895500714074
+          }
+        },
+        "overcut": {
+          "stops": 1,
+          "pit_laps": [
+            32
+          ],
+          "compounds": [
+            "SOFT",
+            "MEDIUM"
+          ],
+          "green_time": null,
+          "distribution": {
+            "n": 2000,
+            "mean": 5370.498785497603,
+            "std": 54.08047967611055,
+            "p05": 5275.779780735578,
+            "p50": 5378.426346391464,
+            "p95": 5451.432912307681
+          }
+        }
+      },
+      "comparisons": {
+        "p_2stop_beats_1stop": 0.7665,
+        "p_undercut_beats_baseline": 0.4375,
+        "p_overcut_beats_baseline": 0.459,
+        "p_undercut_beats_overcut": 0.483,
+        "mean_2stop_minus_1stop_s": -2.491873127164738
+      }
+    }
+  }
+}

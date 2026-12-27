@@ -1,0 +1,67 @@
+{
+  "raw_laps": 1204,
+  "clean_laps": 997,
+  "removed_missing_time": 2,
+  "removed_lap_1": 19,
+  "removed_pit_out": 54,
+  "removed_pit_in": 54,
+  "sc_vsc_laps": [
+    55,
+    56,
+    58,
+    60
+  ],
+  "removed_sc_vsc": 68,
+  "removed_outlier_107": 163,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "SOFT": 533,
+    "MEDIUM": 458,
+    "HARD": 6
+  },
+  "max_lap": 66,
+  "n_drivers": 19,
+  "pit_loss": {
+    "n_pit_events_matched": 54,
+    "n_plausible": 39,
+    "median_empirical_pit_loss_s": 22.502999999999986,
+    "mean_empirical_pit_loss_s": 22.841410256410256,
+    "std_empirical_pit_loss_s": 2.5804332328827515,
+    "median_lane_duration_s": 22.162,
+    "n_sc_vsc_stops": 10
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 9971,
+    "meeting_key": 1262,
+    "season": 2025,
+    "session_name": "Race",
+    "meeting_name": "Spanish Grand Prix",
+    "meeting_official_name": "FORMULA 1 ARAMCO GRAN PREMIO DE ESPA\u00d1A 2025",
+    "circuit": "Catalunya",
+    "location": "Barcelona",
+    "country": "Spain",
+    "date_start_utc": "2025-06-01T13:00:00+00:00",
+    "n_drivers": 19,
+    "n_laps_raw": 1204,
+    "n_stints": 73,
+    "n_pits": 54,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=9971",
+      "laps": "https://api.openf1.org/v1/laps?session_key=9971",
+      "stints": "https://api.openf1.org/v1/stints?session_key=9971",
+      "pit": "https://api.openf1.org/v1/pit?session_key=9971",
+      "weather": "https://api.openf1.org/v1/weather?session_key=9971",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=9971",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=9971",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=9971"
+    },
+    "slug": "2025_spain",
+    "year": 2025,
+    "gp": "Spain",
+    "prior_deg_class": "high"
+  },
+  "slug": "2025_spain",
+  "prior_deg_class": "high"
+}

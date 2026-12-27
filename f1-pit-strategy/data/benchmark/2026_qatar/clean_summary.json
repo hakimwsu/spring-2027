@@ -1,0 +1,66 @@
+{
+  "raw_laps": 1135,
+  "clean_laps": 996,
+  "removed_missing_time": 4,
+  "removed_lap_1": 22,
+  "removed_pit_out": 41,
+  "removed_pit_in": 41,
+  "sc_vsc_laps": [
+    11,
+    12
+  ],
+  "removed_sc_vsc": 44,
+  "removed_outlier_107": 85,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "HARD": 647,
+    "MEDIUM": 349
+  },
+  "max_lap": 58,
+  "n_drivers": 22,
+  "pit_loss": {
+    "n_pit_events_matched": 41,
+    "n_plausible": 26,
+    "median_empirical_pit_loss_s": 27.52400000000003,
+    "mean_empirical_pit_loss_s": 27.64715384615385,
+    "std_empirical_pit_loss_s": 1.5719269624841388,
+    "median_lane_duration_s": 28.645,
+    "n_sc_vsc_stops": 7
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 11428,
+    "meeting_key": 1301,
+    "season": 2026,
+    "session_name": "Race",
+    "meeting_name": "Qatar Grand Prix",
+    "meeting_official_name": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
+    "circuit": "Lusail",
+    "location": "Lusail",
+    "country": "Qatar",
+    "date_start_utc": "2026-11-29T16:00:00+00:00",
+    "n_drivers": 22,
+    "n_laps_raw": 1135,
+    "n_stints": 63,
+    "n_pits": 41,
+    "n_intervals": 27987,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=11428",
+      "laps": "https://api.openf1.org/v1/laps?session_key=11428",
+      "stints": "https://api.openf1.org/v1/stints?session_key=11428",
+      "pit": "https://api.openf1.org/v1/pit?session_key=11428",
+      "weather": "https://api.openf1.org/v1/weather?session_key=11428",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=11428",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=11428",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=11428",
+      "intervals": "https://api.openf1.org/v1/intervals?session_key=11428"
+    },
+    "slug": "2026_qatar",
+    "year": 2026,
+    "gp": "Qatar",
+    "prior_deg_class": "high"
+  },
+  "slug": "2026_qatar",
+  "prior_deg_class": "high"
+}

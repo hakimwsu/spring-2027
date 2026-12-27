@@ -11,6 +11,11 @@ SCRIPTS = [
     "01_fetch_data.py",
     "02_analyze_passing.py",
     "03_make_figures.py",
+    "refresh_season.py",
+    "04_advanced_analysis.py",
+    "05_advanced_figures.py",
+    "06_multiseason_maxout.py",
+    "07_oos_validation.py",
 ]
 
 

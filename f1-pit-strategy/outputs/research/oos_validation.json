@@ -1,0 +1,109 @@
+{
+  "n_races": 10,
+  "mean_by_model": [
+    {
+      "model": "linear",
+      "cv_rmse": 0.6343429929670112,
+      "cv_mae": 0.4424344866346811,
+      "holdout_rmse": 0.7747528069700531,
+      "holdout_mae": 0.5612339713400619
+    },
+    {
+      "model": "quadratic",
+      "cv_rmse": 0.6281067751302638,
+      "cv_mae": 0.4344213909056996,
+      "holdout_rmse": 0.9748687837471618,
+      "holdout_mae": 0.6513533080932514
+    },
+    {
+      "model": "piecewise",
+      "cv_rmse": 0.6238776640485666,
+      "cv_mae": 0.4317523984350358,
+      "holdout_rmse": 1.1649476382839514,
+      "holdout_mae": 0.7031202370614713
+    }
+  ],
+  "preferred_by_holdout_rmse": [
+    {
+      "race": "2025_bahrain",
+      "model": "piecewise",
+      "holdout_rmse": 0.5370888790561831,
+      "holdout_mae": 0.4434597266410468,
+      "cv_rmse": 0.5387758043614885,
+      "cv_mae": 0.38789353610944144
+    },
+    {
+      "race": "2025_hungary",
+      "model": "linear",
+      "holdout_rmse": 0.9227978941905319,
+      "holdout_mae": 0.7011407926593966,
+      "cv_rmse": 0.6932033120211265,
+      "cv_mae": 0.5114948526907879
+    },
+    {
+      "race": "2025_italy",
+      "model": "linear",
+      "holdout_rmse": 0.5438774191750761,
+      "holdout_mae": 0.3577612217821183,
+      "cv_rmse": 0.3993775068825666,
+      "cv_mae": 0.2658959093662495
+    },
+    {
+      "race": "2025_japan",
+      "model": "piecewise",
+      "holdout_rmse": 0.4970193021437078,
+      "holdout_mae": 0.2871285009496356,
+      "cv_rmse": 0.4180461645315858,
+      "cv_mae": 0.25892392353917904
+    },
+    {
+      "race": "2025_spain",
+      "model": "linear",
+      "holdout_rmse": 0.9018653521043409,
+      "holdout_mae": 0.6757140446857769,
+      "cv_rmse": 0.6643984381149288,
+      "cv_mae": 0.4796729979850327
+    },
+    {
+      "race": "2026_abudhabi",
+      "model": "linear",
+      "holdout_rmse": 0.8175779442862934,
+      "holdout_mae": 0.6443694108348531,
+      "cv_rmse": 0.6467798605624906,
+      "cv_mae": 0.4251789113771379
+    },
+    {
+      "race": "2026_australia",
+      "model": "linear",
+      "holdout_rmse": 0.873254495696395,
+      "holdout_mae": 0.578320044594895,
+      "cv_rmse": 0.8380823921151442,
+      "cv_mae": 0.5863915728843377
+    },
+    {
+      "race": "2026_hungary",
+      "model": "linear",
+      "holdout_rmse": 0.8825740735743179,
+      "holdout_mae": 0.663944322331982,
+      "cv_rmse": 0.7430214683729195,
+      "cv_mae": 0.5435914905114358
+    },
+    {
+      "race": "2026_qatar",
+      "model": "piecewise",
+      "holdout_rmse": 0.7162452027617261,
+      "holdout_mae": 0.5028967993992055,
+      "cv_rmse": 0.6563119044576909,
+      "cv_mae": 0.45784085080177866
+    },
+    {
+      "race": "2026_spain",
+      "model": "piecewise",
+      "holdout_rmse": 0.9786911960606103,
+      "holdout_mae": 0.6532688536546761,
+      "cv_rmse": 0.6987712503756787,
+      "cv_mae": 0.4596086540004739
+    }
+  ],
+  "best_mean_holdout_model": "linear"
+}

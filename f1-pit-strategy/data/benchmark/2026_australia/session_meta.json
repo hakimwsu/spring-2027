@@ -1,0 +1,32 @@
+{
+  "source": "OpenF1 public API",
+  "source_base_url": "https://api.openf1.org/v1",
+  "session_key": 11234,
+  "meeting_key": 1279,
+  "season": 2026,
+  "session_name": "Race",
+  "meeting_name": "Australian Grand Prix",
+  "meeting_official_name": "FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX 2026",
+  "circuit": "Melbourne",
+  "location": "Melbourne",
+  "country": "Australia",
+  "date_start_utc": "2026-03-08T04:00:00+00:00",
+  "n_drivers": 22,
+  "n_laps_raw": 1008,
+  "n_stints": 53,
+  "n_pits": 26,
+  "endpoints": {
+    "sessions": "https://api.openf1.org/v1/sessions?session_key=11234",
+    "laps": "https://api.openf1.org/v1/laps?session_key=11234",
+    "stints": "https://api.openf1.org/v1/stints?session_key=11234",
+    "pit": "https://api.openf1.org/v1/pit?session_key=11234",
+    "weather": "https://api.openf1.org/v1/weather?session_key=11234",
+    "race_control": "https://api.openf1.org/v1/race_control?session_key=11234",
+    "drivers": "https://api.openf1.org/v1/drivers?session_key=11234",
+    "session_result": "https://api.openf1.org/v1/session_result?session_key=11234"
+  },
+  "slug": "2026_australia",
+  "year": 2026,
+  "gp": "Australia",
+  "prior_deg_class": "low"
+}

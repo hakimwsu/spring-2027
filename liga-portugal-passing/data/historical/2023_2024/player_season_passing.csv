@@ -1,0 +1,527 @@
+player_id,player_name,teams,position,matches,minutes,passes_attempted,passes_completed,key_passes,final_third_passes_completed,progressive_carries,assists,pass_accuracy
+10k53pv13mw9hzllv70umgzbp,Ricardo Esgaio,Sporting CP,Midfielder,28,1502.0,744.0,605.0,28.0,220.0,0.0,4.0,0.8131720430107527
+10va1tucy0kb83wllaudp7e95,Pedrão,Portimonense,Defender,30,2634.0,1442.0,1127.0,10.0,142.0,8.0,1.0,0.7815533980582524
+110maz3wmyhfk670un6ieloet,Josué Sá,Rio Ave,Defender,24,1966.0,1167.0,1005.0,8.0,122.0,12.0,1.0,0.8611825192802056
+12oo0syi7lvkf1ydzhjd607op,Filipe Soares,Famalicão,Substitute,8,165.0,71.0,56.0,3.0,17.0,4.0,1.0,0.7887323943661971
+12uvfzb3xe7bk4h6xl6c8cet,Thiago Rodrigues,Arouca,Goalkeeper,2,180.0,102.0,84.0,0.0,0.0,0.0,0.0,0.8235294117647058
+16li0eub4gg46ejpiud7hk2dw,Rafael Pontelo,Sporting CP,Substitute,1,1.0,3.0,2.0,0.0,0.0,0.0,0.0,0.6666666666666666
+17e9rercxaanx9ltwmoph9n56,Otávio,Famalicão / Porto,Defender,29,2460.0,1703.0,1462.0,9.0,168.0,65.0,1.0,0.8584850264239577
+17zcm8ikgfdl5o4c7o5yhulpm,Rildo,Portimonense,Forward,11,508.0,97.0,71.0,3.0,23.0,0.0,1.0,0.7319587628865979
+18heb65l2cvbr2jmmjo6l22hg,A. Varela,Porto,Midfielder,30,2236.0,1685.0,1520.0,29.0,373.0,2.0,3.0,0.9020771513353115
+18mddnpa54ygoaefaj0c5obf9,M. Ristić,Benfica,Substitute,1,1.0,7.0,7.0,3.0,6.0,0.0,0.0,1.0
+19mq6gsvnfvnzugpbfwniqj1l,Maracás,Moreirense,Defender,29,2563.0,1514.0,1292.0,2.0,46.0,6.0,0.0,0.8533685601056803
+19s3ei718jouszy30uxli8xd5,Z. Sanusi,Porto,Defender,5,290.0,154.0,113.0,5.0,26.0,0.0,0.0,0.7337662337662337
+1a1cur7ima2n6hxas3fqlplhw,Joel Silva,Boavista,Midfielder,14,363.0,135.0,107.0,6.0,16.0,0.0,0.0,0.7925925925925926
+1ae28xpmct0z53oy9wld9tvmy,Erivaldo Almeida,Estrela,Defender,7,484.0,247.0,190.0,1.0,8.0,0.0,1.0,0.7692307692307693
+1arszie3v8bks90bcetskhwfe,Adrián Butzke,Vitória Guimarães,Forward,17,360.0,106.0,57.0,4.0,16.0,0.0,0.0,0.5377358490566038
+1blngn7afc8verjkysdegb0tl,Zé Pedro,Porto,Defender,12,926.0,761.0,680.0,2.0,97.0,0.0,0.0,0.8935611038107752
+1bnn3tokzwvl4vvw34yxsq9gq,Nico González,Porto,Midfielder,25,1711.0,1116.0,994.0,21.0,323.0,0.0,1.0,0.8906810035842294
+1bpopqr7cuikh6s6sk4ij31ed,Héctor Hernández,Chaves,Forward,32,2608.0,554.0,433.0,9.0,94.0,2.0,1.0,0.7815884476534296
+1c8ki3i0dz0axlnd0vauzw9d6,Rafael Brito,Casa Pia,Midfielder,9,342.0,169.0,130.0,5.0,37.0,2.0,2.0,0.7692307692307693
+1dbqn5cjyvqlpylc1jazos3it,Rodrigo Pinho,Estrela,Forward,8,314.0,48.0,37.0,6.0,10.0,0.0,1.0,0.7708333333333334
+1e965ic8iol2hfmoc1pu2vgtl,S. Petrov,Vizela,Forward,9,515.0,92.0,69.0,3.0,32.0,3.0,0.0,0.75
+1g46yyjzlu0vqpk3w51scv1ed,Ukra,Rio Ave,Forward,6,78.0,22.0,21.0,0.0,2.0,0.0,0.0,0.9545454545454546
+1g8xr073jl9jwmh5yrco855d6,Dário Essugo,Chaves / Sporting CP,Midfielder,18,1195.0,519.0,441.0,1.0,48.0,0.0,0.0,0.8497109826589595
+1gx85dtnyr6xob7j929vill,Léo Cordeiro,Estrela,Midfielder,32,2613.0,1150.0,980.0,20.0,200.0,1.0,0.0,0.8521739130434782
+1hpdh3zi8zwjmsajy592mukfd,J. de Haas,Famalicão,Defender,22,1597.0,1003.0,859.0,1.0,46.0,42.0,0.0,0.8564307078763709
+1iiuew9proxpdyxlh3nbwbpbd,Wallisson,Moreirense,Midfielder,11,191.0,68.0,49.0,1.0,7.0,0.0,0.0,0.7205882352941176
+1jgi1rhbubqxs5yy3tecs4fai,D. Jurásek,Benfica,Defender,6,257.0,143.0,115.0,7.0,34.0,1.0,0.0,0.8041958041958042
+1jvpqpf5rak11gh8gilldpgtm,A. Marqués,Estoril,Forward,31,1354.0,179.0,143.0,9.0,38.0,1.0,1.0,0.7988826815642458
+1kn0x4n8grpc1cx46ctnmajth,Luís Neto,Sporting CP,Defender,7,132.0,106.0,100.0,0.0,26.0,0.0,0.0,0.9433962264150944
+1l93qv71yu7ohs9ida8cx2zqi,Bruno Rodrigues,Chaves,Defender,17,1354.0,582.0,475.0,0.0,30.0,3.0,0.0,0.8161512027491409
+1lb9n598k4fo56ehkdw4uqtjo,Afonso Rodrigues,Famalicão,Midfielder,8,229.0,36.0,22.0,2.0,12.0,6.0,0.0,0.6111111111111112
+1ldbn0jnfzcvj7edwlq1z4q8l,Rúben Fernandes,Gil Vicente,Defender,29,2610.0,1720.0,1469.0,7.0,90.0,0.0,0.0,0.8540697674418605
+1lfgypbvhswb7oiqw9zd846j8,K. Shinga,Estrela,Defender,10,516.0,213.0,163.0,1.0,19.0,0.0,0.0,0.7652582159624414
+1lja4p58klyunssccl9oo0uz9,Vinícius Silvestre,Portimonense,Goalkeeper,14,1260.0,405.0,257.0,0.0,13.0,0.0,0.0,0.6345679012345679
+1nd8l0ofw9x779c0ufwbbo4ph,Toni Martínez,Porto,Forward,20,509.0,95.0,63.0,5.0,32.0,1.0,0.0,0.6631578947368421
+1ni0afs55daxlb5ocaqb2o8vd,J. Opoku,Arouca,Defender,2,135.0,48.0,37.0,0.0,1.0,0.0,0.0,0.7708333333333334
+1nqpxso2a9qw8w8g6u4sb60ut,Oriol Busquets,Arouca,Midfielder,18,425.0,293.0,260.0,2.0,48.0,0.0,0.0,0.8873720136518771
+1ocxh5s9uo0s8ag79j7iv6acp,Daniel Figueira,Estoril,Goalkeeper,12,1080.0,263.0,193.0,0.0,3.0,0.0,0.0,0.7338403041825095
+1q1restw4b2sd5jcqjhr2vh1w,Luan,Portimonense,Forward,16,458.0,89.0,61.0,6.0,21.0,1.0,0.0,0.6853932584269663
+1qcf5gb8wf8f4tu94xh96yqy,Dani Silva,Vitória Guimarães,Midfielder,16,702.0,370.0,318.0,13.0,80.0,0.0,2.0,0.8594594594594595
+1qva22ouiudjynfrfoeduq9sk,André Luiz,Estrela,Forward,27,1190.0,242.0,175.0,9.0,69.0,0.0,0.0,0.7231404958677686
+1r5rimffgkwb7r6wifj90fai,N. Jović,Estoril,Substitute,3,13.0,3.0,2.0,0.0,0.0,0.0,0.0,0.6666666666666666
+1rdadi8uuu161wj8o7gbcn8wl,Guima,Chaves,Midfielder,22,1254.0,538.0,452.0,10.0,81.0,0.0,1.0,0.8401486988847584
+1rn4qptr6959e85myhn419ono,Alemão,Portimonense,Defender,27,2371.0,1120.0,912.0,5.0,54.0,9.0,0.0,0.8142857142857143
+1ry9a1tgmc7n101tky0b29i7e,Nathan Santos,Famalicão,Defender,28,1840.0,594.0,463.0,12.0,94.0,65.0,0.0,0.7794612794612794
+1snfzcqv7e3y7zdailebyoct1,E. Cabaco,Estoril,Defender,6,334.0,178.0,145.0,0.0,13.0,0.0,0.0,0.8146067415730337
+1swp008ttj3pd57fz5uw8mctm,Y. Moses,Arouca,Substitute,3,69.0,34.0,26.0,0.0,4.0,0.0,0.0,0.7647058823529411
+1u12u8adgqxh2aaobf9xdo91x,Joca,Rio Ave,Forward,28,1722.0,498.0,360.0,13.0,140.0,0.0,2.0,0.7228915662650602
+1wfv3kr6x72sqza67pn5ogq8l,Mika,Moreirense,Substitute,1,13.0,11.0,8.0,0.0,0.0,0.0,0.0,0.7272727272727273
+1wtikted5kmtz3bpu17enlvc9,Víctor Gómez,Sporting Braga,Defender,30,2049.0,1040.0,850.0,37.0,265.0,6.0,2.0,0.8173076923076923
+1xixbjht4goxynsfcxuasohgq,Paulo Victor,Chaves,Forward,22,812.0,174.0,122.0,12.0,62.0,0.0,1.0,0.7011494252873564
+1xruon30s04okjq684c3v4s4q,F. Cáseres,Farense,Midfielder,21,1110.0,406.0,356.0,3.0,35.0,0.0,0.0,0.8768472906403941
+1zf9egrh7cjofd7td62oc5tk9,Fran Navarro,Porto,Forward,6,169.0,21.0,17.0,2.0,7.0,0.0,0.0,0.8095238095238095
+1ziaf8ivlizetjhinr9ua6uax,Jota Silva,Vitória Guimarães,Forward,33,2791.0,598.0,403.0,33.0,189.0,9.0,5.0,0.6739130434782609
+1zteujk5u3rpr028priato4bt,Riccieli,Famalicão,Defender,24,1776.0,1011.0,853.0,4.0,35.0,11.0,1.0,0.8437190900098912
+22ctb2x9iztmzylscpwyqtrhm,M. Lacava,Vizela,Midfielder,20,1347.0,318.0,258.0,20.0,107.0,7.0,4.0,0.8113207547169812
+23d0t7gqlra3jkskn18bh752i,Álvaro Djaló,Sporting Braga,Midfielder,30,1801.0,464.0,350.0,27.0,179.0,6.0,5.0,0.7543103448275862
+2456sb5oj15equsuu5npj43my,Tomás Händel,Vitória Guimarães,Midfielder,31,2525.0,1220.0,1071.0,31.0,281.0,11.0,1.0,0.8778688524590164
+2485mivi2vcv9r4tnjwi1nutx,Miguel Carvalho,Farense,Goalkeeper,2,180.0,41.0,26.0,0.0,0.0,0.0,0.0,0.6341463414634146
+25n2vrjnz5qsm5pigyn3ps8vd,I. de Arruabarrena,Arouca,Goalkeeper,31,2790.0,966.0,664.0,0.0,15.0,0.0,0.0,0.6873706004140787
+26t2dvwvx2wqzf5hj59ws5all,L. Ofori,Moreirense,Midfielder,31,2466.0,1344.0,1222.0,17.0,220.0,3.0,1.0,0.9092261904761905
+26z3fzljxrdcg82yrabii2lsl,Igor Rossi,Farense,Defender,13,1013.0,435.0,352.0,1.0,22.0,0.0,0.0,0.8091954022988506
+28d418ajrp2wn77h3nqwee295,Gaizka Larrazabal,Casa Pia,Midfielder,32,2521.0,917.0,705.0,25.0,153.0,12.0,1.0,0.7688113413304253
+28di7m86rlpzjuq6m4kg9vhbe,O. Lebedenko,Vizela,Defender,23,1447.0,558.0,440.0,11.0,95.0,5.0,1.0,0.7885304659498208
+293inynsy3ai0aawkdzpl7cnp,Maurício,Portimonense,Midfielder,7,453.0,203.0,169.0,2.0,31.0,0.0,0.0,0.8325123152709359
+29m8py8czo6w0zf2arwolirjd,J. Sánchez,Porto,Defender,14,557.0,352.0,302.0,8.0,73.0,4.0,2.0,0.8579545454545454
+29zdptn1qw7mfwioylxsfz8r8,Hélio Varela,Portimonense,Forward,33,2753.0,675.0,551.0,31.0,211.0,5.0,3.0,0.8162962962962963
+2accix9saahg900cja5e9iw9h,Bruno Varela,Vitória Guimarães,Goalkeeper,27,2385.0,710.0,487.0,1.0,28.0,0.0,0.0,0.6859154929577465
+2amti8wga8jpons4mizksjd1x,Bruno Wilson,Vizela,Defender,16,1406.0,795.0,680.0,2.0,93.0,0.0,0.0,0.8553459119496856
+2apqk2zobhs8ypnaw0bzkch9m,Rodrigo Gomes,Estoril,Midfielder,30,2446.0,694.0,522.0,35.0,195.0,4.0,7.0,0.7521613832853026
+2b4soa2ddbbmdwm0ur760jh05,João Teixeira,Rio Ave,Midfielder,13,726.0,326.0,259.0,9.0,60.0,0.0,2.0,0.7944785276073619
+2bcmmp79pna25rq6czttrwxuy,Ronald,Estrela,Forward,17,1327.0,308.0,216.0,18.0,88.0,0.0,2.0,0.7012987012987013
+2bdwdmbf1ty0nwmu6hjysupk9,Alan,Moreirense,Midfielder,33,2471.0,1020.0,876.0,70.0,300.0,8.0,4.0,0.8588235294117647
+2cs8bo4l70gbkudh3gqazb105,André André,Vitória Guimarães,Midfielder,18,652.0,369.0,324.0,6.0,89.0,0.0,3.0,0.8780487804878049
+2d88v343jmj0g4krvrfgl59lh,Marco Matias,Farense,Midfielder,33,2315.0,463.0,364.0,32.0,132.0,0.0,5.0,0.7861771058315334
+2h53oe0l0skqnd8644zegq8d1,R. Carrillo,Portimonense,Forward,25,1312.0,302.0,206.0,15.0,81.0,1.0,0.0,0.6821192052980133
+2htuct5gfuihhhvx9trpkmj56,Y. Soma,Casa Pia,Forward,32,1897.0,410.0,301.0,26.0,96.0,0.0,3.0,0.7341463414634146
+2isngoircmiogkzdp9xs7mj1l,K. Kodisang,Moreirense,Midfielder,31,1624.0,327.0,240.0,25.0,102.0,2.0,3.0,0.7339449541284404
+2j8v4lkqeg1bcqp77ezseo8vd,Galeno,Porto,Midfielder,31,2242.0,745.0,587.0,47.0,327.0,7.0,7.0,0.7879194630872484
+2jl9lfqd2q74iwamx7g0xva50,Rafael Fernandes,Arouca,Defender,11,743.0,419.0,379.0,3.0,40.0,0.0,0.0,0.9045346062052506
+2jskw42u7twkcsxa15hcysiy1,Pedro Álvaro,Estoril,Defender,20,1788.0,923.0,795.0,5.0,44.0,7.0,1.0,0.8613217768147345
+2kvb94ocyvs7x1sbq73rr22nd,Gonçalo Costa,Portimonense,Midfielder,33,1711.0,649.0,470.0,22.0,131.0,4.0,5.0,0.724191063174114
+2l9ummqm6d3zth3lqz5iz79ck,Paulinho,Portimonense,Forward,8,165.0,33.0,21.0,0.0,4.0,0.0,0.0,0.6363636363636364
+2lazx19wotf1b8jqx9mqeg4tm,Chiquinho,Famalicão,Midfielder,27,1753.0,246.0,169.0,29.0,90.0,38.0,2.0,0.6869918699186992
+2lf9z8t0gt5mwi46w7esxg3dg,Tiago Morais,Boavista,Midfielder,17,1383.0,383.0,269.0,23.0,94.0,0.0,2.0,0.7023498694516971
+2otwqf0chdohkxa10f9bc2c8a,R. N'Do,Estrela,Forward,23,987.0,324.0,243.0,15.0,86.0,5.0,1.0,0.75
+2p86mzr8qnu9iy01fusvovf56,António Silva,Benfica,Defender,30,2618.0,1734.0,1615.0,2.0,185.0,13.0,0.0,0.9313725490196079
+2psarhoauswcdof4nb22sw7ah,S. Niakaté,Sporting Braga,Defender,19,1479.0,959.0,802.0,5.0,56.0,0.0,0.0,0.8362877997914494
+2rx7uvvqkk6u44qio22qy6w6i,Talys,Farense,Defender,13,986.0,336.0,223.0,12.0,38.0,0.0,0.0,0.6636904761904762
+2u5a79zhvgasvp6yinny8kr2s,Bruno Ventura,Rio Ave,Forward,13,512.0,132.0,107.0,13.0,44.0,0.0,0.0,0.8106060606060606
+2vvr0pc9xgoiq1pmxpjysyr8q,Raúl Parra,Estoril,Defender,13,568.0,368.0,319.0,6.0,46.0,2.0,0.0,0.8668478260869565
+2wl0uylmkzi2ls7v4amgaa1yi,Evanilson,Porto,Forward,27,2069.0,489.0,389.0,29.0,159.0,4.0,3.0,0.7955010224948875
+2x44f29a52v8kpkkjsuiiywdm,Francisco Conceição,Porto,Midfielder,27,1896.0,692.0,564.0,43.0,271.0,2.0,4.0,0.815028901734104
+2ys97q3e9xsfgzpovshkjoxgq,Kiki,Casa Pia,Substitute,1,4.0,4.0,4.0,0.0,2.0,0.0,0.0,1.0
+2zmuv3h1gl14h8to0bzgi3cnp,Tiago Dias,Casa Pia,Midfielder,19,793.0,202.0,172.0,14.0,57.0,4.0,1.0,0.8514851485148515
+30achymdcr7u4no7p8c5015hw,Miro,Gil Vicente,Forward,5,155.0,24.0,17.0,0.0,4.0,0.0,0.0,0.7083333333333334
+31i957f27zym4aj6xdjxu7nit,Cassiano,Estoril,Forward,29,1622.0,216.0,131.0,10.0,48.0,0.0,3.0,0.6064814814814815
+33qmom9yrc1ft1cte9qju1djp,André Horta,Sporting Braga,Midfielder,14,548.0,509.0,456.0,13.0,167.0,0.0,1.0,0.8958742632612967
+342kh2ue733edf9q7s0a2edat,Adán,Sporting CP,Goalkeeper,22,1980.0,517.0,395.0,0.0,16.0,0.0,0.0,0.7640232108317214
+35csuq89nc1zgpc4j2mdav6jt,Alisson Safira,Vitória Guimarães,Substitute,8,137.0,46.0,31.0,2.0,20.0,0.0,0.0,0.6739130434782609
+361pxz5e33ydl2c3t63a9kzc9,Benny,Chaves,Midfielder,29,1256.0,326.0,240.0,27.0,84.0,0.0,1.0,0.7361963190184049
+36bi849x9anyfayunuudgcdbe,Miguel Nóbrega,Rio Ave,Defender,22,1624.0,994.0,811.0,4.0,84.0,5.0,0.0,0.8158953722334004
+37ao6cj3w5pd5v5ap79fqlxw5,Rafa,Benfica,Midfielder,30,2488.0,983.0,806.0,62.0,448.0,11.0,12.0,0.8199389623601221
+37l1sqw1z7gqwd6gfw7nt7j84,T. Fukui,Portimonense,Midfielder,11,596.0,163.0,122.0,6.0,36.0,0.0,1.0,0.7484662576687117
+37usxvspofewb3djlg67lp1hx,Iván Marcano,Porto,Defender,5,368.0,312.0,280.0,2.0,47.0,0.0,0.0,0.8974358974358975
+380ejwyblelr0ef3um2cwv3ai,Matheus Pereira,Vizela,Defender,30,2095.0,856.0,635.0,24.0,150.0,0.0,2.0,0.741822429906542
+38339rg6eqprxc0w976gozjmc,O. Diomande,Sporting CP,Defender,26,2117.0,1724.0,1581.0,7.0,183.0,0.0,1.0,0.9170533642691415
+3845lzar855rp3zp4stgmgul1,João Mendes,Vitória Guimarães,Forward,26,1452.0,531.0,409.0,36.0,188.0,10.0,3.0,0.7702448210922788
+3948j6ya5agm0g8xbw0ob7v85,Kewin,Moreirense,Goalkeeper,30,2687.0,1000.0,692.0,0.0,35.0,1.0,0.0,0.692
+39r1jafijuare567g9c7jcu3u,Pablo Roberto,Casa Pia,Midfielder,29,1671.0,656.0,508.0,24.0,171.0,0.0,6.0,0.774390243902439
+3batawbh7y4sjkeo4hn34svzd,R. Boženík,Boavista,Forward,31,2586.0,393.0,292.0,14.0,87.0,2.0,2.0,0.7430025445292621
+3bnphjt458z3h73qi2wwno73d,T. Borevković,Vitória Guimarães,Defender,23,2044.0,815.0,676.0,2.0,29.0,1.0,0.0,0.8294478527607362
+3cgw9le7p3c1jiayb7m8frxpm,Dinis Pinto,Moreirense,Defender,13,931.0,314.0,241.0,5.0,44.0,11.0,2.0,0.767515923566879
+3enoici51osego5k1w41fuaqd,Fábio Cardoso,Porto,Defender,18,1202.0,975.0,898.0,8.0,109.0,3.0,1.0,0.921025641025641
+3f2otwd2ozwk89319ssh9yjmd,Bruno Gaspar,Vitória Guimarães,Midfielder,28,2296.0,932.0,692.0,32.0,247.0,6.0,3.0,0.7424892703862661
+3fa2ghyan0h7o4jgltsbl62cq,K. Koindredi,Estoril / Sporting CP,Midfielder,15,593.0,272.0,229.0,9.0,49.0,2.0,0.0,0.8419117647058824
+3fo37mb4cp6lb0e86hhiyvu8l,Matheus Reis,Sporting CP,Midfielder,27,1423.0,1015.0,891.0,15.0,246.0,0.0,4.0,0.8778325123152709
+3i53phcjc5vwe7i0m9pqjo3fu,A. Trubin,Benfica,Goalkeeper,28,2520.0,604.0,495.0,0.0,7.0,0.0,0.0,0.8195364238410596
+3ipb4zd3vz7dpnkyeiw22tal1,Pedro Tiba,Gil Vicente,Midfielder,25,1500.0,808.0,661.0,19.0,151.0,0.0,2.0,0.818069306930693
+3k32vv3elrydevgh61aose3f9,André Geraldes,Casa Pia,Midfielder,16,598.0,219.0,160.0,2.0,36.0,0.0,0.0,0.730593607305936
+3mp7wghcalu9g3wxbqb9eqga,João Valido,Arouca,Goalkeeper,1,90.0,30.0,29.0,0.0,1.0,0.0,0.0,0.9666666666666667
+3o3lfyvl4c2wov8xhe6d6fc2d,Cristo González,Arouca,Forward,34,2790.0,875.0,666.0,52.0,277.0,0.0,9.0,0.7611428571428571
+3o4tq8qooplx2izq9rucgu7d,C. Tengstedt,Benfica,Forward,17,664.0,115.0,81.0,12.0,44.0,0.0,2.0,0.7043478260869566
+3pwdpzanqy3gofg4gi7wuh8bu,Tomás Ribeiro,Vitória Guimarães,Defender,29,2431.0,1107.0,874.0,5.0,96.0,3.0,1.0,0.7895212285456188
+3qbeypoqvj93wzbbqd1upx7f9,Ygor Nogueira,Chaves,Defender,21,1659.0,768.0,641.0,1.0,42.0,0.0,0.0,0.8346354166666666
+3sxd2j3a9d2bukfeu5y9824tl,Romário Baró,Porto,Midfielder,10,221.0,110.0,92.0,4.0,34.0,0.0,0.0,0.8363636363636363
+3ua1wtfakh080ts0g2ezb5p90,Miguel Rebelo,Moreirense,Substitute,1,2.0,0.0,0.0,0.0,0.0,0.0,0.0,
+3uj9aygyfvo2sm844e72oeesq,F. Winther,Estoril,Defender,2,116.0,72.0,64.0,0.0,5.0,0.0,0.0,0.8888888888888888
+3uyefywsh4tx6d9nshnkoff56,A. Awudu,Vizela,Midfielder,6,182.0,50.0,41.0,3.0,14.0,0.0,0.0,0.82
+3vln1sp3b13v1yhcsd0vl3c2x,Rafa Mújica,Arouca,Forward,30,2536.0,397.0,315.0,25.0,138.0,0.0,3.0,0.7934508816120907
+3vwbsaoy8f2vc4kkad4ipv3kl,Pedro Sá,Estrela,Midfielder,18,643.0,317.0,233.0,7.0,47.0,0.0,0.0,0.7350157728706624
+3weuuu2vlyod9x7gnk2v9r1ed,V. Sasso,Boavista,Defender,17,1272.0,636.0,563.0,6.0,36.0,2.0,0.0,0.8852201257861635
+3x1y10rgm8bbu3zgef74b05ck,Manu Silva,Vitória Guimarães,Defender,23,1773.0,904.0,736.0,5.0,67.0,3.0,0.0,0.8141592920353983
+3zslw80w4dzzwuwsf1yu9y5pm,M. Topić,Famalicão,Midfielder,32,2350.0,1210.0,1047.0,18.0,184.0,80.0,2.0,0.8652892561983471
+433k61rvy0ay7lcsyxd918r8p,A. Yakubu,Rio Ave,Forward,16,1123.0,205.0,141.0,12.0,49.0,2.0,2.0,0.6878048780487804
+43mnaysq76cz587wxk8w3job9,N. Galović,Arouca,Defender,18,1442.0,878.0,790.0,2.0,40.0,0.0,1.0,0.8997722095671982
+43xutn1unln5o3gwx3cl4lo0l,S. Banza,Sporting Braga,Forward,28,2000.0,335.0,224.0,19.0,106.0,0.0,4.0,0.6686567164179105
+4621v1ktz4h1x23o268m5ociy,Marcos Leonardo,Benfica,Forward,14,324.0,45.0,29.0,0.0,14.0,0.0,0.0,0.6444444444444445
+47wasen155qbiu6pmyp3dowr9,S. Pérez,Boavista,Midfielder,28,2204.0,1442.0,1236.0,11.0,169.0,6.0,0.0,0.8571428571428571
+47z2phkn1i9z8p32zqlu53j6x,I. Abass,Chaves,Midfielder,7,306.0,71.0,56.0,4.0,18.0,0.0,2.0,0.7887323943661971
+482oia33ewkfi8iwtz6m3nevo,Sorriso,Famalicão,Midfielder,15,851.0,204.0,156.0,12.0,61.0,22.0,2.0,0.7647058823529411
+48gi7n02q9rxj7u3ki0cp17o4,O. Liimatta,Famalicão,Midfielder,12,460.0,112.0,85.0,3.0,32.0,8.0,0.0,0.7589285714285714
+48li2iey0m9b8h8cvs6py2iy2,Gustavo Assunção,Famalicão,Midfielder,20,618.0,301.0,259.0,5.0,36.0,22.0,0.0,0.8604651162790697
+4a4kjygjq5el2ylh7k660lul0,Pedro Malheiro,Boavista,Defender,23,1974.0,866.0,686.0,17.0,126.0,9.0,2.0,0.792147806004619
+4agmh5fbf826bjrxtg3mw5at,A. Oudrhiri,Rio Ave,Midfielder,29,2231.0,1199.0,1059.0,11.0,140.0,1.0,0.0,0.8832360300250208
+4aubucuhe6ic3osisrw73xe51,Carraça,Chaves,Midfielder,20,992.0,407.0,331.0,18.0,74.0,0.0,0.0,0.8132678132678133
+4ax49niuix9tiqdv05y3vbdn9,Ricardo Mangas,Vitória Guimarães,Midfielder,23,1907.0,586.0,426.0,12.0,152.0,8.0,3.0,0.726962457337884
+4bggjgcn6zy4nttmz631xucq1,Matheus Aiás,Moreirense,Forward,18,471.0,106.0,71.0,5.0,28.0,0.0,0.0,0.6698113207547169
+4c0k6hocnavvsura4k53jn6qx,Robson Bambu,Arouca,Defender,10,883.0,597.0,527.0,0.0,14.0,0.0,0.0,0.8827470686767169
+4cbaoo2irqtme9goxuz6s3ey2,Gabriel Pereira,Gil Vicente,Defender,31,2778.0,1840.0,1577.0,4.0,89.0,0.0,0.0,0.8570652173913044
+4dh4ws8ehn6uywozt6ygczs2d,F. Aursnes,Benfica,Defender,33,2794.0,1727.0,1436.0,41.0,478.0,7.0,6.0,0.8314997104806022
+4djlfeyozz3op8uojlc4j9x0q,Michel,Estoril,Midfielder,8,296.0,172.0,137.0,1.0,27.0,0.0,0.0,0.7965116279069767
+4fjr74igamnglla1q6njvcley,A. Trezza,Arouca,Forward,24,833.0,227.0,163.0,12.0,59.0,0.0,0.0,0.7180616740088106
+4hhwub45239nculr9sowalr10,Afonso Moreira,Gil Vicente / Sporting CP,Substitute,5,62.0,23.0,19.0,1.0,10.0,0.0,0.0,0.8260869565217391
+4hmsfdolmhoohqml9quz3w5ey,Kiko,Gil Vicente,Defender,10,567.0,234.0,164.0,5.0,27.0,0.0,0.0,0.7008547008547008
+4j6h9mgau5uaxlm589qlc6rjd,André Franco,Porto,Midfielder,15,436.0,250.0,208.0,14.0,74.0,0.0,1.0,0.832
+4k2wic25asdlmuqr17e3s6nkl,Ricardo Batista,Casa Pia,Goalkeeper,31,2786.0,943.0,598.0,0.0,25.0,0.0,0.0,0.6341463414634146
+4kerne3x6ny53v04v8wneabx1,J. Velásquez,Farense,Substitute,2,23.0,9.0,9.0,0.0,3.0,0.0,0.0,1.0
+4kh6fkew5ktqq69izsqsdqmeh,Vitó,Estrela,Midfielder,9,582.0,274.0,196.0,5.0,49.0,0.0,0.0,0.7153284671532847
+4mk6bbc9a8rhtmk8f4jj6onvt,Arthur Cabral,Benfica,Forward,28,1330.0,237.0,179.0,15.0,81.0,4.0,0.0,0.7552742616033755
+4mp7ydk6ngfxzjrwpbh8whkkq,Diogo Pinto,Sporting CP,Goalkeeper,2,172.0,37.0,33.0,0.0,3.0,0.0,0.0,0.8918918918918919
+4mvqt04u92wsm1p5ja8fpilii,Tiago Araújo,Estoril,Midfielder,29,2265.0,898.0,666.0,21.0,136.0,7.0,1.0,0.7416481069042317
+4nl5hapemrmmuh1r8afne8b85,Marcelo Carné,Estoril,Goalkeeper,22,1979.0,591.0,389.0,3.0,16.0,0.0,0.0,0.6582064297800339
+4ocmdia4dhnz2jdxr3n8sf8r8,Hernâni,Moreirense,Midfielder,5,82.0,30.0,25.0,0.0,8.0,0.0,0.0,0.8333333333333334
+4ofpb9y2fqqr3d5cdfbl05c6h,E. Mihaj,Famalicão,Defender,18,1560.0,945.0,837.0,3.0,50.0,73.0,0.0,0.8857142857142857
+4prhgvywwhkr9v5dr21ubb84p,Y. Hamache,Arouca,Substitute,2,41.0,25.0,23.0,0.0,6.0,0.0,0.0,0.92
+4rikdmfghmmrokcpflpltjre2,M. Gbane,Gil Vicente,Midfielder,29,1912.0,867.0,692.0,6.0,85.0,0.0,0.0,0.798154555940023
+4tyjzyixiz32zfs37qs4u6ve2,Nelson da Luz,Vitória Guimarães,Forward,15,399.0,141.0,112.0,2.0,44.0,0.0,0.0,0.7943262411347518
+4ulufygur67krmu3ptzsuc4p,Rodrigo Escoval,Vizela,Defender,19,1372.0,647.0,512.0,6.0,66.0,6.0,1.0,0.7913446676970634
+4x1tm440b5cshi5gxkx5k9m95,M. Hjulmand,Sporting CP,Midfielder,30,2200.0,1392.0,1209.0,22.0,261.0,0.0,2.0,0.8685344827586207
+513jimgihzk9w1kuad57jrnxl,R. Guitane,Estoril,Forward,33,2719.0,986.0,787.0,59.0,292.0,7.0,3.0,0.7981744421906694
+51rs6ozeux61yyjfk9ci86311,Paulo Oliveira,Sporting Braga,Defender,20,1674.0,1139.0,970.0,4.0,68.0,6.0,2.0,0.8516242317822651
+52wsn5c0ae13el2hg0jzyj2p6,S. Jasper,Portimonense,Midfielder,24,1684.0,372.0,298.0,12.0,94.0,4.0,2.0,0.8010752688172043
+530nhsyjmbwcpb8536pgwbld5,João Queirós,Chaves,Defender,5,235.0,98.0,71.0,0.0,9.0,0.0,0.0,0.7244897959183674
+53sq02gs09i7chjvx2zfwdaz9,Rúben Lameiras,Casa Pia / Chaves,Forward,20,754.0,230.0,176.0,11.0,75.0,0.0,1.0,0.7652173913043478
+53unfq55ouhqni5jbl07fyqc5,S. Godwin,Casa Pia,Forward,4,346.0,65.0,43.0,1.0,22.0,0.0,0.0,0.6615384615384615
+54dlh5wx66prdzamwbojtpfys,J. Lomboto,Rio Ave,Substitute,2,6.0,4.0,4.0,0.0,0.0,0.0,0.0,1.0
+54ipja7wrxji6kn8yw5uhr6ga,F. Danho,Famalicão,Forward,10,234.0,46.0,26.0,2.0,13.0,9.0,0.0,0.5652173913043478
+54w62kh31qyyu7tipmjlt95g5,Juan Bernat,Benfica,Defender,3,80.0,41.0,40.0,0.0,12.0,0.0,0.0,0.975609756097561
+555qylncusktt21toxath49h,F. Ruberto,Vizela,Goalkeeper,7,565.0,221.0,132.0,0.0,11.0,0.0,0.0,0.5972850678733032
+55r9zkckjjq4txriw3jhguwnp,L. Ruiz,Rio Ave,Forward,14,746.0,205.0,156.0,2.0,30.0,0.0,0.0,0.7609756097560976
+575pl0igxsevhmf6nfmjwwyxh,Samu,Vizela,Midfielder,32,2768.0,1396.0,1131.0,58.0,411.0,4.0,2.0,0.8101719197707736
+57pi7l4h7g2jydmkc5vl6vkr9,Salvador Agra,Boavista,Midfielder,31,2478.0,860.0,704.0,45.0,186.0,4.0,2.0,0.8186046511627907
+5881z0950eh6003uukdwkuql0,Magrão,Rio Ave,Goalkeeper,7,630.0,179.0,130.0,0.0,1.0,0.0,0.0,0.7262569832402235
+58i5y98ceb55anpucpru7skb9,Pepe,Porto,Defender,22,1885.0,1605.0,1432.0,12.0,230.0,2.0,1.0,0.8922118380062305
+58r7rr6rqtji5m0bkdxmwqqui,Leonardo Lelo,Casa Pia,Midfielder,33,2944.0,1066.0,801.0,37.0,227.0,6.0,2.0,0.7514071294559099
+5966ij9cde66bhi1g39kxia51,M. Grujić,Porto,Midfielder,10,288.0,212.0,175.0,5.0,44.0,2.0,1.0,0.8254716981132075
+59ly8uun0sl324s7rtlmp6ac,H. Sylla,Chaves,Defender,7,399.0,112.0,82.0,4.0,19.0,0.0,0.0,0.7321428571428571
+5bo84b7398nyv87ztwd8wxh3p,Castro,Moreirense / Sporting Braga,Midfielder,17,577.0,325.0,252.0,5.0,56.0,0.0,1.0,0.7753846153846153
+5bpx24iyhlarqkmg09pm27lgq,Luís dos Santos,Boavista,Defender,19,671.0,254.0,205.0,7.0,45.0,3.0,1.0,0.8070866141732284
+5bqgm239kf1rnd2fn9xvu3uac,Hugo Oliveira,Vizela,Defender,14,487.0,202.0,158.0,8.0,32.0,0.0,3.0,0.7821782178217822
+5djfxgxa12bypv4g5zk5rit0q,Felippe Cardoso,Casa Pia,Forward,29,1563.0,248.0,177.0,14.0,90.0,3.0,0.0,0.7137096774193549
+5drwrn9zmqeyo7h5zhy28mb8q,Zé Carlos I,Gil Vicente,Defender,26,1927.0,891.0,692.0,13.0,111.0,0.0,2.0,0.77665544332211
+5et8gnz7fq912aownlvfzmled,Jean Felipe,Estrela,Midfielder,23,1144.0,504.0,364.0,23.0,91.0,0.0,2.0,0.7222222222222222
+5fcx7aiflhvguztjw8mp53b9x,J. Cádiz,Famalicão,Forward,30,2320.0,440.0,257.0,16.0,83.0,24.0,0.0,0.5840909090909091
+5i4g5n26blzm43qfhyu39un84,Gonçalo Sousa,Porto,Substitute,1,7.0,6.0,6.0,0.0,5.0,0.0,0.0,1.0
+5i6p36ywmaoj1i26fl54th5d6,João Victor,Benfica,Substitute,2,27.0,22.0,19.0,0.0,10.0,0.0,0.0,0.8636363636363636
+5ikeslw81x2em97k79crmhh0q,Félix Correia,Gil Vicente,Forward,30,2182.0,698.0,529.0,33.0,209.0,0.0,3.0,0.7578796561604585
+5iyutg9qg6bfnwuieghj5wktm,J. Lokilo,Vizela,Midfielder,10,707.0,235.0,197.0,8.0,79.0,7.0,1.0,0.8382978723404255
+5l9ilx0kwbny81lykqksoz9w5,Ricardo Horta,Sporting Braga,Midfielder,28,2342.0,1006.0,846.0,52.0,351.0,2.0,4.0,0.8409542743538767
+5mkvjxxs4ij4ppkmzqblqkh9m,C. Miszta,Rio Ave,Goalkeeper,1,90.0,38.0,31.0,0.0,0.0,0.0,0.0,0.8157894736842105
+5neiwdz7rtkhzj0cneic4xcoa,Eduardo Quaresma,Sporting CP,Defender,20,957.0,690.0,636.0,2.0,82.0,0.0,0.0,0.9217391304347826
+5nlzolv5bg03eiopba58rs251,Matheus,Sporting Braga,Goalkeeper,34,3060.0,1085.0,818.0,0.0,30.0,0.0,0.0,0.7539170506912443
+5qeoxuy2ymw09u7nrjmdzd8t1,António Filipe,Estrela,Goalkeeper,3,270.0,101.0,69.0,0.0,2.0,0.0,0.0,0.6831683168316832
+5t0mhodpxnqo39xmkugbnvz10,André Seruca,Farense,Substitute,6,31.0,23.0,14.0,0.0,3.0,0.0,0.0,0.6086956521739131
+5t952swvuoed4pdwgbi4yjhex,Florentino,Benfica,Midfielder,30,1683.0,1376.0,1225.0,12.0,327.0,1.0,0.0,0.8902616279069767
+5vdaexx0jnv7shichfmowutt6,Beni,Casa Pia,Midfielder,25,1471.0,697.0,624.0,8.0,85.0,0.0,3.0,0.8952654232424677
+5z4zksuzp4fjnlbggaxd1xsa2,J. Castillo,Gil Vicente,Midfielder,11,240.0,173.0,132.0,1.0,34.0,0.0,0.0,0.7630057803468208
+5zj4z2kpmw0hqr1vcnp1lk8ru,Vinícius Mingotti,Moreirense,Forward,16,486.0,70.0,44.0,1.0,12.0,0.0,0.0,0.6285714285714286
+60940z8oqztq8qtq72ry71pm,Gonçalo Franco,Moreirense,Midfielder,33,2734.0,1097.0,884.0,24.0,200.0,4.0,4.0,0.8058340929808568
+60jyy87x7db7wjur76irnisyc,Pedro Santos,Arouca,Midfielder,28,1445.0,1047.0,950.0,14.0,215.0,0.0,0.0,0.9073543457497613
+645no5b3ed0rkb64nhhdf2k0l,Alex Soares,Estoril,Midfielder,6,247.0,81.0,59.0,1.0,15.0,0.0,0.0,0.7283950617283951
+64upo0p7ealjcpfkldjiqlvit,Neto,Casa Pia,Midfielder,31,2256.0,1141.0,954.0,18.0,210.0,11.0,1.0,0.8361086765994742
+664x98r3mbynnh19u1cx984q,Andrew,Gil Vicente,Goalkeeper,32,2880.0,976.0,664.0,0.0,16.0,0.0,0.0,0.680327868852459
+66jgw85uti6qsgxmlkzz2726t,Nanu,Estrela,Midfielder,12,578.0,179.0,139.0,7.0,41.0,4.0,1.0,0.776536312849162
+66zy2v7xgwwyciv8fagok4nx0,Diogo Fonseca,Estrela,Defender,5,434.0,288.0,235.0,1.0,8.0,0.0,0.0,0.8159722222222222
+68e0gan27fw9xap7l2zhjzgno,Felipe Silva,Gil Vicente,Defender,6,270.0,164.0,141.0,2.0,6.0,0.0,1.0,0.8597560975609756
+68obui97r4hepek7p57qbiz9w,Francisco Silva,Sporting CP,Substitute,1,8.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0
+69w91rxvk8tg4m19zax3hofoq,Frederico Namora,Rio Ave,Substitute,4,28.0,25.0,19.0,0.0,11.0,0.0,0.0,0.76
+6ddxujeb3873j5evwiz8n4wt0,Luíz Júnior,Famalicão,Goalkeeper,33,2970.0,935.0,664.0,2.0,38.0,8.0,0.0,0.7101604278074867
+6ercviac7hsqpcwcapfj8sijt,Rui Costa,Farense,Forward,21,700.0,139.0,85.0,7.0,51.0,0.0,2.0,0.6115107913669064
+6fvujizi2c81rxbbble21p32t,André Pereira,Rio Ave,Forward,11,588.0,157.0,109.0,5.0,37.0,0.0,0.0,0.6942675159235668
+6hnzgiw8h1itz9l2j3sb6oeeh,J. St. Juste,Sporting CP,Defender,11,542.0,402.0,379.0,2.0,65.0,0.0,0.0,0.9427860696517413
+6kzv8xhxorlcfxc7h8scc51ey,F. Benaïssa-Yahia,Casa Pia,Substitute,1,12.0,7.0,5.0,0.0,0.0,0.0,0.0,0.7142857142857143
+6l1peb3xqu90lwythl9sti4lx,Pedro Mendes,Estrela,Defender,13,812.0,296.0,250.0,1.0,10.0,0.0,0.0,0.8445945945945946
+6pavdf2072176dag5nt8qni8k,G. Prestianni,Benfica,Substitute,1,3.0,0.0,0.0,0.0,0.0,0.0,0.0,
+6ram2zlda1gvj947zzmab68r9,M. Villanueva,Vitória Guimarães,Defender,6,458.0,254.0,201.0,0.0,24.0,6.0,0.0,0.7913385826771654
+6rwaydgc5rfvcc0v093qdvlzo,Depú,Gil Vicente,Forward,16,772.0,114.0,80.0,4.0,28.0,0.0,0.0,0.7017543859649122
+6s3dyzmxof6gtc9whatcgiz56,Miguel Reisinho,Boavista,Midfielder,31,2107.0,796.0,640.0,18.0,143.0,1.0,2.0,0.8040201005025126
+6tiupunx2lj56mxvew3280duc,Hevertton Santos,Estrela,Midfielder,29,1976.0,832.0,600.0,31.0,152.0,0.0,1.0,0.7211538461538461
+6udrxynn6611j9tjm258iu80k,Kialonda Gaspar,Estrela,Defender,27,2350.0,1482.0,1231.0,5.0,92.0,3.0,0.0,0.8306342780026991
+6vvg5on86k2ldhs4pn2kua0vd,Martín Aguirregabiria,Famalicão,Defender,24,1201.0,521.0,405.0,9.0,99.0,20.0,0.0,0.7773512476007678
+6w0np0wlqwb400yr2tdoqz3f8,Manuel Keliano,Estrela,Substitute,9,113.0,35.0,27.0,0.0,5.0,0.0,0.0,0.7714285714285715
+6w3iuh0f11tbwr037i7qb031m,I. Camará,Boavista,Midfielder,15,471.0,218.0,178.0,2.0,32.0,0.0,0.0,0.8165137614678899
+6wjwijfj7i2vvlsxzyzfb2cwl,Vasco Fernandes,Casa Pia / Chaves,Defender,27,2418.0,1024.0,863.0,5.0,71.0,0.0,0.0,0.8427734375
+6wz9pjhkwz4iprotyn6gyb9ck,Tamble Monteiro,Portimonense,Forward,5,364.0,65.0,47.0,2.0,18.0,0.0,0.0,0.7230769230769231
+6x3qvqsp90kjsps3e4wx0oxqt,M. Edwards,Sporting CP,Forward,26,1345.0,467.0,376.0,48.0,215.0,0.0,4.0,0.8051391862955032
+6ylhhspjzxqrbqj4yq35hwkr8,Martim Tavares,Boavista,Forward,22,527.0,79.0,66.0,5.0,23.0,1.0,2.0,0.8354430379746836
+70q4jqwsndosscwd5d82970tl,K. Nwakali,Chaves,Midfielder,32,2080.0,1058.0,903.0,49.0,233.0,2.0,4.0,0.8534971644612477
+7137owa2iq6cpmdiwi6uldh3p,João Pedro,Chaves,Midfielder,13,403.0,198.0,144.0,2.0,38.0,0.0,0.0,0.7272727272727273
+718mlndw4d6eewyspsc4e54wk,Samuel Justo,Casa Pia,Midfielder,21,587.0,284.0,231.0,8.0,56.0,0.0,1.0,0.8133802816901409
+73xu8dfkmgivh8l71hkqfe6sp,V. Gyökeres,Sporting CP,Forward,33,2915.0,769.0,569.0,54.0,333.0,0.0,10.0,0.7399219765929779
+74hu9pcq0b1z36871v3inexyi,Tiago Gouveia,Benfica,Midfielder,13,533.0,223.0,186.0,11.0,85.0,8.0,3.0,0.8340807174887892
+75znincjirp1z8bcw9nhztxat,Aderllan Santos,Rio Ave,Defender,32,2848.0,1805.0,1539.0,9.0,63.0,6.0,0.0,0.8526315789473684
+76w964mdux2s3max2nlih6az8,Gustavo Sá,Famalicão,Midfielder,28,1862.0,607.0,461.0,29.0,163.0,50.0,5.0,0.7594728171334432
+78v0oip5so79klfocih87htec,Gilberto Batista,Moreirense,Defender,4,226.0,123.0,111.0,2.0,5.0,0.0,0.0,0.9024390243902439
+79ir6aubulzanvonfbgngk5hx,Pedro Moreira,Arouca,Substitute,5,37.0,41.0,37.0,0.0,9.0,0.0,0.0,0.9024390243902439
+79mo2l821d5zq6dyrg9qkpf4l,E. Boateng,Rio Ave,Forward,27,1859.0,303.0,213.0,16.0,84.0,1.0,2.0,0.7029702970297029
+7a78pp4si2drs4st7dqfbhdlg,Miguel Monteiro,Gil Vicente,Forward,9,219.0,33.0,19.0,3.0,7.0,0.0,1.0,0.5757575757575758
+7aak50ydu8nrfxd9qndeygnpw,B. Onyemaechi,Boavista,Defender,24,1975.0,768.0,563.0,20.0,120.0,4.0,1.0,0.7330729166666666
+7av8231ci8kr7zt4xs9on23f9,Ronaldo Tavares,Estrela,Forward,24,1154.0,220.0,116.0,15.0,53.0,0.0,0.0,0.5272727272727272
+7bizatqq8lesywgb68x9cizmd,Tiago Silva,Vitória Guimarães,Midfielder,29,2346.0,1343.0,1111.0,65.0,388.0,13.0,5.0,0.827252419955324
+7de0uy8a51bjehkrlq6iuioh6,Diogo Nascimento,Vizela,Midfielder,34,2159.0,1278.0,1143.0,22.0,266.0,1.0,1.0,0.8943661971830986
+7e4kd4zg2dp1rtvuegp63pyj8,Guga,Portimonense,Defender,27,1534.0,377.0,286.0,9.0,60.0,3.0,1.0,0.7586206896551724
+7glxasv2ed6ey82dknto1y66t,Á. Di María,Benfica,Midfielder,28,2229.0,1213.0,949.0,80.0,489.0,0.0,10.0,0.7823577906018137
+7ieikgigejp7rmvrsra8mj1lh,Dener,Portimonense,Midfielder,26,1772.0,751.0,589.0,20.0,117.0,2.0,2.0,0.7842876165113183
+7jqin4ptb8of32u4e646mxwtm,André Silva,Vitória Guimarães,Forward,22,1781.0,478.0,350.0,22.0,145.0,2.0,2.0,0.7322175732217573
+7jtc6yk5xu4cm1an97wrgozbp,O. Vlachodimos,Benfica,Goalkeeper,1,90.0,18.0,14.0,0.0,0.0,0.0,0.0,0.7777777777777778
+7l7za33ahvrkix9ymozbr7t3o,L. Bucca,Estrela,Midfielder,15,813.0,269.0,208.0,9.0,50.0,2.0,0.0,0.7732342007434945
+7mrctww0mjpttx19dtcrltvkk,Davis,Portimonense,Substitute,1,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.5
+7nrjutc015x9nupdcl4hj3l5h,David Simão,Arouca,Midfielder,32,2577.0,1783.0,1515.0,39.0,321.0,0.0,7.0,0.8496915311273135
+7pi4j76iy3cfh0bfkxf9x8ell,David Neres,Benfica,Midfielder,24,1126.0,572.0,487.0,31.0,230.0,0.0,7.0,0.8513986013986014
+7pmigpf4yfi6dfih8e1ogdwb9,Gonçalo Guedes,Benfica,Forward,9,116.0,72.0,57.0,0.0,27.0,4.0,0.0,0.7916666666666666
+7quozy2kt3cvkbolu2m2lhln9,Z. Muscat,Farense,Defender,22,1686.0,794.0,673.0,1.0,39.0,0.0,0.0,0.8476070528967254
+7qur36snq0se8ilg6fyxy4wr9,João Camacho,Moreirense,Midfielder,29,2097.0,428.0,315.0,22.0,123.0,4.0,4.0,0.735981308411215
+7rb79mlb5frgpzniohn87nff9,Talocha,Farense,Defender,26,2060.0,794.0,571.0,19.0,144.0,0.0,1.0,0.7191435768261965
+7snj7sr1st43ehs0azitra0yy,C. Devenish,Rio Ave,Defender,1,74.0,19.0,16.0,0.0,2.0,0.0,0.0,0.8421052631578947
+803s6ja43m4i9jhl97jd37s2x,R. Pantalon,Rio Ave,Defender,19,1341.0,771.0,648.0,1.0,63.0,0.0,0.0,0.8404669260700389
+825clxaey53bu0od649tj7v8p,Ricardo Velho,Farense,Goalkeeper,32,2880.0,921.0,474.0,2.0,40.0,0.0,0.0,0.5146579804560261
+82o91md3nn11eckmgy749ewpg,João Rego,Benfica,Substitute,1,5.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0
+83ekq1r2omnsazmp41pio8s89,Trincão,Sporting CP,Forward,31,1696.0,641.0,563.0,36.0,248.0,0.0,6.0,0.8783151326053042
+84gc09o5y0v5qfn5xhrdd0mvp,João Reis,Estrela,Midfielder,19,1450.0,626.0,459.0,4.0,114.0,0.0,0.0,0.7332268370607029
+8508cu2jps76u6esioydgl5d6,Miguel Puche,Arouca,Substitute,23,286.0,90.0,70.0,10.0,34.0,0.0,0.0,0.7777777777777778
+85nq1g7zogccdqs55ie8er2ay,Nilton Varela,Estrela,Midfielder,12,553.0,154.0,87.0,4.0,24.0,0.0,0.0,0.564935064935065
+88hqy3ztjmtahcv0sz6rduv6y,S. Saatçı,Sporting Braga,Defender,17,1494.0,1065.0,941.0,6.0,60.0,0.0,2.0,0.8835680751173709
+8bcfmmsjnman2nsp2t9rsrvxm,Tomás Silva,Vizela,Defender,30,2624.0,1086.0,838.0,40.0,259.0,10.0,2.0,0.7716390423572744
+8bebq5v1q995rt76edqv9sicp,A. Busnić,Vizela,Midfielder,19,762.0,327.0,259.0,3.0,38.0,3.0,0.0,0.7920489296636085
+8cfopdu7tyfve6iu3sinme1gp,Bruno Duarte,Farense,Forward,32,2263.0,509.0,316.0,26.0,135.0,0.0,3.0,0.6208251473477406
+8dtfd9eqk70ky77qr8711cga2,Igor Formiga,Portimonense,Defender,27,1488.0,564.0,412.0,15.0,105.0,0.0,1.0,0.7304964539007093
+8esvhatpiwl4amussu6wmamfo,André Lacximicant,Casa Pia,Midfielder,13,207.0,37.0,28.0,3.0,8.0,0.0,1.0,0.7567567567567568
+8f3eqla9yo5js50fv2tdu5vjd,Domingos Quina,Vizela,Midfielder,13,733.0,258.0,214.0,8.0,66.0,1.0,3.0,0.8294573643410853
+8f8lbg182g5jwnqbj1zgjbljp,Anderson Jesus,Vizela,Defender,29,2489.0,1129.0,965.0,3.0,69.0,7.0,0.0,0.8547387068201948
+8ffuqi4wbdmvnxsy2nhi566s5,Bruno Costa,Vizela,Midfielder,8,597.0,268.0,233.0,5.0,57.0,0.0,0.0,0.8694029850746269
+8fzbg2qdd8d00nwn1kinqr71m,Geny Catamo,Sporting CP,Midfielder,27,1684.0,638.0,528.0,18.0,207.0,0.0,3.0,0.8275862068965517
+8gkc9l566rjg7nifxwsq5vdud,Al Musrati,Sporting Braga,Midfielder,11,804.0,630.0,540.0,5.0,125.0,0.0,0.0,0.8571428571428571
+8hyaww1d0p9871u8o8zk8f9at,Carlos Ponck,Moreirense,Defender,15,1028.0,751.0,675.0,1.0,33.0,0.0,0.0,0.8988015978695073
+8irlvxz7zpz7d0lur2w671m1h,M. Dominguez,Gil Vicente,Midfielder,33,2347.0,1034.0,847.0,44.0,269.0,0.0,4.0,0.8191489361702128
+8jncnpkifnmg84s5qysuk4y96,Né Lopes,Gil Vicente,Defender,5,258.0,165.0,149.0,0.0,7.0,0.0,0.0,0.9030303030303031
+8lahho5viagd48ufvp582453p,Sávio,Rio Ave,Defender,7,251.0,229.0,182.0,6.0,36.0,0.0,1.0,0.7947598253275109
+8lboyg16852lqm9gswempml90,M. Rocha,Arouca,Defender,11,559.0,369.0,331.0,0.0,17.0,0.0,0.0,0.8970189701897019
+8lv60zbly3xz43g9hm2s7oqcq,João Gonçalves,Boavista,Goalkeeper,34,3060.0,784.0,474.0,0.0,23.0,0.0,0.0,0.6045918367346939
+8lvhd97efhjcg03fj1num1bzd,D. Adeniran,Portimonense,Substitute,1,5.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0
+8mrej7ty4wu9nxkf64bb1h5d6,Jardel,Vizela,Midfielder,13,177.0,64.0,50.0,5.0,22.0,0.0,1.0,0.78125
+8n5ucdpe9xibnmk17pjqdha3u,Fran Delgado,Farense,Defender,9,493.0,181.0,141.0,3.0,36.0,0.0,0.0,0.7790055248618785
+8n7jdvcoejjp8ygvz4gvfy9rd,Vinícius Dias,Gil Vicente,Goalkeeper,2,180.0,43.0,30.0,0.0,1.0,0.0,0.0,0.6976744186046512
+8p8cip6nl1vae1j9f0gmpwez9,Rafael Barbosa,Farense,Midfielder,27,846.0,349.0,258.0,16.0,95.0,0.0,1.0,0.7392550143266475
+8pd7rkac98cx4xgnz2u12c3x1,Charles,Vitória Guimarães,Goalkeeper,8,675.0,161.0,100.0,0.0,6.0,1.0,0.0,0.6211180124223602
+8pv7ftyfjhcw2xo3qnm36caju,A. Ndour,Estrela,Substitute,9,162.0,54.0,35.0,2.0,13.0,0.0,1.0,0.6481481481481481
+8q6u0fey038njq0ubi9xzf00l,Gonçalo Silva,Farense,Defender,33,2878.0,1363.0,1091.0,2.0,71.0,0.0,0.0,0.8004402054292002
+8qqyo9093i0wtapxq219wjzzd,Úmaro Embaló,Rio Ave,Midfielder,14,799.0,250.0,202.0,8.0,53.0,5.0,1.0,0.808
+8smzjuaqx9238kylng11dgphw,Gustavo Varela,Benfica,Substitute,1,15.0,2.0,2.0,0.0,1.0,0.0,0.0,1.0
+8uj1pf52hctbd2uxjz4s4tnxm,Henrique Araújo,Famalicão,Forward,20,674.0,160.0,124.0,8.0,41.0,4.0,0.0,0.775
+8uxdtdynfnmlx0ro5iounze1,Patrick William,Rio Ave,Defender,20,1118.0,683.0,572.0,3.0,43.0,0.0,0.0,0.8374816983894583
+8y0e1y90ih393h7zv7srfot79,Otávio,Porto,Midfielder,1,90.0,51.0,38.0,2.0,9.0,0.0,0.0,0.7450980392156863
+8zt0zlypar7m1eqj4zu8ul695,João Basso,Estoril,Defender,14,1209.0,672.0,557.0,0.0,92.0,0.0,0.0,0.8288690476190477
+90ojk78yhwtwbnz0k5w1ow6hh,I. Vukotić,Boavista,Midfielder,28,995.0,433.0,371.0,5.0,78.0,2.0,0.0,0.8568129330254042
+929ho421g2zacylfc97m23uac,João Neves,Benfica,Midfielder,33,2313.0,1995.0,1794.0,25.0,385.0,12.0,1.0,0.8992481203007519
+92tbqo50d66js1i6siz84980l,J. Pius,Chaves,Defender,15,1158.0,476.0,333.0,6.0,51.0,0.0,0.0,0.6995798319327731
+94f4bxgktc859x1bhvlx6dxhx,Vítor Gonçalves,Farense,Midfielder,24,678.0,231.0,184.0,7.0,58.0,0.0,0.0,0.7965367965367965
+94sjuyq5uwlug5td0zrrrnyms,André Simões,Gil Vicente,Substitute,1,13.0,12.0,12.0,0.0,4.0,0.0,0.0,1.0
+94xmd8kr3t9wghaf95xnyphey,Pedro Amador,Moreirense,Defender,21,1134.0,446.0,335.0,10.0,64.0,0.0,1.0,0.7511210762331838
+96tuk7bpr043jh2obpegcgd4a,Masa,Boavista,Forward,13,423.0,185.0,165.0,2.0,58.0,0.0,0.0,0.8918918918918919
+97vuoqg0x9nx56dmd9u5e12hh,M. Taremi,Porto,Forward,23,1479.0,425.0,322.0,21.0,131.0,3.0,4.0,0.7576470588235295
+981rk4k07cokqqyxbh4rm7e1h,Zé Manuel,Rio Ave,Midfielder,24,573.0,149.0,113.0,8.0,47.0,0.0,0.0,0.7583892617449665
+997s9pmavupl0rgqj3u2kh59l,Léo Jabá,Estrela,Forward,31,2232.0,520.0,346.0,43.0,162.0,5.0,4.0,0.6653846153846154
+9avbe1i215rk0o2j16iq0u2nd,Afonso Freitas,Vitória Guimarães,Midfielder,13,728.0,202.0,144.0,9.0,49.0,0.0,0.0,0.7128712871287128
+9avib48nsrfs3bif03so582z8,Berna,Boavista,Forward,18,305.0,133.0,109.0,5.0,25.0,0.0,0.0,0.8195488721804511
+9bvoh51vmpdkadyjlyhsjtu5l,H. Sy,Estoril,Substitute,1,11.0,9.0,7.0,0.0,1.0,0.0,0.0,0.7777777777777778
+9cju5a96bsq9fqhbl5ub6nisp,Diogo Pinto,Casa Pia,Substitute,1,8.0,4.0,3.0,0.0,3.0,0.0,0.0,0.75
+9g6ffgppmbem1n83z64vsj7it,Marcelo,Moreirense,Defender,26,2340.0,1253.0,1049.0,2.0,49.0,1.0,1.0,0.8371907422186752
+9g834yhraytmjoxb15098ey95,A. Dobre,Famalicão,Midfielder,14,341.0,85.0,66.0,4.0,23.0,19.0,0.0,0.7764705882352941
+9hbuqi8dt37uxk3ec2oj1s1zo,M. Belloumi,Farense,Midfielder,33,2083.0,558.0,347.0,26.0,172.0,0.0,4.0,0.6218637992831542
+9hqhder3adhjjovepuv4yst79,I. Zlobin,Famalicão,Goalkeeper,1,90.0,10.0,9.0,0.0,1.0,0.0,0.0,0.9
+9iqmeo87l56hr3gymmxgkxysq,David Carmo,Porto,Defender,7,610.0,422.0,360.0,2.0,43.0,0.0,0.0,0.8530805687203792
+9j0v9bomstpbku7nnmqp8n7c9,A. Bah,Benfica,Defender,19,1520.0,918.0,747.0,16.0,215.0,0.0,3.0,0.8137254901960784
+9knq8u3gvl2kho5mih512n2z9,Adrien Silva,Rio Ave,Midfielder,10,335.0,204.0,160.0,6.0,42.0,1.0,0.0,0.7843137254901961
+9kvoxdbnb5kt2dzy7kr0s7v11,João Graça,Rio Ave,Midfielder,28,1195.0,575.0,478.0,14.0,124.0,6.0,0.0,0.831304347826087
+9l70xwbhc0xr57iifzyxzot7t,M. Sylla,Arouca,Midfielder,32,2602.0,1224.0,1003.0,43.0,337.0,0.0,5.0,0.8194444444444444
+9l7ph5603tbb7xwyxpvjg22fp,João Moutinho,Sporting Braga,Midfielder,30,2110.0,1714.0,1519.0,41.0,393.0,14.0,1.0,0.8862310385064177
+9m66crpktao9g80wc8zi9y5ex,João Correia,Chaves,Midfielder,30,2104.0,608.0,422.0,14.0,97.0,6.0,1.0,0.694078947368421
+9o2rku9m1sgnhqncy7wfx92lm,Iker Unzueta,Vizela,Substitute,2,24.0,14.0,9.0,0.0,2.0,0.0,0.0,0.6428571428571429
+9odomn9tqscg75iwdu9o8zpp1,Mansur,Estrela,Defender,20,1405.0,859.0,708.0,5.0,75.0,0.0,1.0,0.8242142025611175
+9ol3wyx7gs29bpbhg4osrwovd,K. Krygård,Casa Pia,Substitute,3,56.0,36.0,31.0,0.0,8.0,0.0,0.0,0.8611111111111112
+9pi6sf9sdni4dn6db7rej0r85,Osama Rashid,Vizela,Substitute,7,25.0,28.0,24.0,1.0,6.0,0.0,0.0,0.8571428571428571
+9pxrix58fwq7zu9gkwtn698et,Miguel Lopes,Estrela,Defender,17,1329.0,667.0,573.0,3.0,34.0,1.0,0.0,0.8590704647676162
+9qp4xdwqq8odu20tto0zztz4k,M. Tanlongo,Rio Ave,Midfielder,12,613.0,285.0,240.0,6.0,29.0,0.0,1.0,0.8421052631578947
+9rsb1aobamti72d8wm5y6qz56,Jajá,Casa Pia,Forward,12,421.0,108.0,65.0,2.0,35.0,2.0,0.0,0.6018518518518519
+9sfjkb99h1b1obdmedrecag9h,Vitor Gomes,Rio Ave,Midfielder,17,316.0,187.0,146.0,1.0,29.0,0.0,0.0,0.7807486631016043
+9uc54rlxmahbfppv97zi81yhh,F. Buntić,Vizela,Goalkeeper,28,2495.0,791.0,564.0,0.0,20.0,6.0,0.0,0.7130214917825537
+9wek84cn7z0ou46623nlo876y,Leandro Sanca,Chaves,Forward,31,1465.0,346.0,269.0,24.0,112.0,3.0,3.0,0.7774566473988439
+a1hkhgqplptwawsq1t3htvd1x,Fernando Andrade,Casa Pia,Forward,20,527.0,110.0,86.0,3.0,36.0,0.0,0.0,0.7818181818181819
+a1uu2n2uyvrcxxc2l8i2e1wtm,Kikas,Estrela,Forward,31,1561.0,297.0,195.0,22.0,69.0,0.0,1.0,0.6565656565656566
+a4kw8u4dqsslfwe1ux08lbmc,Álvaro Carreras,Benfica,Defender,11,563.0,342.0,278.0,8.0,78.0,0.0,1.0,0.8128654970760234
+a4nxfhy5n3xsbml9dgo8ynfmx,T. Oakley-Boothe,Estrela,Substitute,2,55.0,31.0,27.0,2.0,3.0,0.0,0.0,0.8709677419354839
+a51eg58wutnjyutrtt1rga579,Fabrício Isidoro,Farense,Midfielder,32,1667.0,665.0,550.0,14.0,126.0,0.0,1.0,0.8270676691729323
+a5khss74h3wf4hwg7sil90gve,J. Omurwa,Estrela,Defender,15,1140.0,629.0,519.0,2.0,32.0,0.0,0.0,0.8251192368839427
+a6r2hqalh9ydoy2a8uv9rztux,Pepê,Porto,Midfielder,34,2857.0,1273.0,1008.0,46.0,446.0,4.0,6.0,0.7918303220738413
+a6r7abntbrgsp8s69b0a8ngt1,Carlinhos,Portimonense,Midfielder,32,2848.0,1305.0,1050.0,56.0,335.0,10.0,6.0,0.8045977011494253
+a7v4ux70y4r0s1douvd6bvf1l,Madson,Moreirense,Midfielder,25,1337.0,329.0,235.0,18.0,100.0,1.0,1.0,0.7142857142857143
+a93ob65i91gil00p1d83oxw45,Berto,Portimonense,Forward,16,848.0,190.0,141.0,10.0,50.0,0.0,2.0,0.7421052631578947
+a9a5fpe130f0ndqiknyls6ymt,Nélson Oliveira,Vitória Guimarães,Forward,15,601.0,141.0,111.0,7.0,47.0,0.0,2.0,0.7872340425531915
+a9htjxrpgqlcv577x4kvlkh5h,S. Coates,Sporting CP,Defender,29,2280.0,1745.0,1554.0,6.0,121.0,0.0,0.0,0.8905444126074499
+a9ozu4hjaylfr4299ceryskid,Nuno Santos,Sporting CP,Midfielder,31,2070.0,1055.0,880.0,61.0,290.0,0.0,10.0,0.8341232227488151
+aa43uokg23dh0ls3pgzu4b74l,Jonathan Buatu,Gil Vicente,Defender,5,450.0,218.0,190.0,1.0,6.0,0.0,0.0,0.8715596330275229
+aa7j9iapqibvw2xfjpuy4say2,Pastor,Farense,Defender,30,2480.0,875.0,656.0,18.0,139.0,0.0,2.0,0.7497142857142857
+ag5ozuf1o3ixkdrdb39g9dasp,Lucas Paes,Casa Pia,Goalkeeper,4,272.0,81.0,61.0,0.0,3.0,0.0,0.0,0.7530864197530864
+aissbbcnwyr06fhgfamxo9j2t,Bruno Lourenço,Boavista,Midfielder,32,2025.0,489.0,377.0,16.0,151.0,3.0,1.0,0.7709611451942741
+al4hlh2zl0fcdk54iqjxxpjx0,Dida,Estrela,Goalkeeper,5,431.0,150.0,112.0,0.0,7.0,0.0,0.0,0.7466666666666667
+alz3emnuh5bnaa64oia9pgsq2,Pedro Ortiz,Vizela,Midfielder,15,920.0,496.0,430.0,2.0,69.0,0.0,0.0,0.8669354838709677
+ao7rd6rdo0vfrcap14cxihd2i,Théo Fonseca,Famalicão,Midfielder,14,651.0,105.0,77.0,3.0,25.0,20.0,0.0,0.7333333333333333
+ap2l08x0nj8xqvvrfp796rmj9,Filipe Ferreira,Boavista,Defender,26,1735.0,899.0,716.0,10.0,96.0,0.0,1.0,0.796440489432703
+apjgf0d7fwwdsb06vdlsjyc45,Hernâni,Rio Ave,Forward,12,335.0,49.0,35.0,12.0,13.0,0.0,1.0,0.7142857142857143
+apusqhva0hdbf7zqb3twgeoa2,S. Mvoué,Portimonense,Midfielder,3,68.0,19.0,12.0,2.0,3.0,0.0,0.0,0.631578947368421
+ar0g6o07dm7nwcf2dyzux8ay2,Leonardo Buta,Gil Vicente,Defender,29,2187.0,943.0,754.0,14.0,174.0,0.0,2.0,0.799575821845175
+arpoe2kjx9pbacgpuv17yl33d,Iván Jaime,Porto,Midfielder,21,553.0,269.0,234.0,12.0,96.0,1.0,0.0,0.8698884758364313
+as0t8xi6k6nl4l06g23u3jcru,Tomás Araújo,Benfica,Defender,13,476.0,421.0,378.0,6.0,39.0,9.0,0.0,0.8978622327790974
+asg0277qek5q1z0m43bs8y415,R. Baturina,Gil Vicente,Forward,15,712.0,149.0,95.0,4.0,30.0,0.0,0.0,0.6375838926174496
+asoisrxtnm0zynx35ueum4v6d,Adrián Marín,Sporting Braga,Defender,8,318.0,182.0,145.0,3.0,55.0,0.0,0.0,0.7967032967032966
+av46u8e0diu2saln3peeavg9g,Pedro Pinho,Chaves,Midfielder,10,243.0,122.0,89.0,0.0,16.0,0.0,0.0,0.7295081967213115
+av5ng2yhu8q1lqacekmxci0ut,Wendell,Porto,Defender,25,2105.0,1262.0,1080.0,36.0,349.0,0.0,2.0,0.8557844690966719
+avrafbh1kctz4io6h1fthedih,Weverson,Arouca,Defender,26,2007.0,921.0,738.0,19.0,155.0,0.0,1.0,0.8013029315960912
+avugx69mdi4p8c25p9fetmq22,Gonçalo Pinto,Chaves,Goalkeeper,1,90.0,27.0,13.0,0.0,3.0,0.0,0.0,0.48148148148148145
+awu6zsiy6l8e3p1athc733jkl,Jô Batista,Chaves,Forward,27,1010.0,181.0,107.0,8.0,41.0,0.0,2.0,0.5911602209944752
+ax7r077a3ckxraxm2ab3rdbhm,Vinicius Zanocelo,Estoril,Midfielder,15,1121.0,597.0,516.0,9.0,72.0,0.0,0.0,0.864321608040201
+axeygxw5crichqm4hqprm3mdw,Wagner Pina,Estoril,Midfielder,22,1092.0,354.0,268.0,3.0,70.0,1.0,0.0,0.7570621468926554
+ay10c4r23f0tlyuqytje0ack4,Hélder Sá,Rio Ave,Substitute,4,38.0,19.0,13.0,2.0,5.0,0.0,1.0,0.6842105263157895
+b02ounhiuxi8s4z3aoac83evo,Volnei Feltes,Estoril,Defender,21,1474.0,789.0,645.0,5.0,80.0,0.0,2.0,0.8174904942965779
+b7ri94n62dr73s1hb10br7lrd,Lucas Ventura,Portimonense,Midfielder,28,1924.0,663.0,566.0,10.0,46.0,1.0,1.0,0.8536953242835595
+bax0ggbhejk7kpcezkyg3hai2,R. Zalazar,Sporting Braga,Midfielder,32,1825.0,1084.0,941.0,55.0,285.0,5.0,6.0,0.8680811808118081
+bcjc4ole1m65l48zpcptweh62,J. De Santis,Boavista,Substitute,12,144.0,37.0,28.0,3.0,14.0,0.0,1.0,0.7567567567567568
+bdgqvvkpadpthmlm40wa6dcyx,B. Milovanov,Arouca,Defender,22,1199.0,496.0,347.0,5.0,72.0,0.0,0.0,0.6995967741935484
+bemy2m2fx3onuy6yt1yl5ksgk,Gustavo Marques,Benfica,Substitute,1,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0
+bf62jywvtibdvh7ky0pgirr9x,Mattheus Oliveira,Farense,Midfielder,32,2242.0,935.0,769.0,35.0,180.0,0.0,1.0,0.8224598930481284
+bf6s84lavpij33riqec7y8445,S. Essende,Vizela,Forward,31,2671.0,458.0,331.0,16.0,116.0,3.0,0.0,0.722707423580786
+bhn8sr2g7gjv6bx1zrxpoxi50,Alcobia,Portimonense,Defender,3,202.0,138.0,100.0,2.0,10.0,0.0,0.0,0.7246376811594203
+bljvhirrui29i12tysjdtmnd,Nuno Moreira,Casa Pia / Vizela,Forward,30,2006.0,649.0,509.0,42.0,232.0,0.0,3.0,0.7842835130970724
+bnye47o0oc74drzut86hv77it,Jason,Arouca,Midfielder,34,2590.0,751.0,541.0,50.0,213.0,0.0,5.0,0.7203728362183754
+bocgbpxctelmsucqoba2dujca,Morato,Benfica,Defender,21,1524.0,820.0,681.0,11.0,131.0,5.0,1.0,0.8304878048780487
+bpdzvojlyhfa8ybn6cijjq50,Rodrigo Melro,Chaves,Substitute,1,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0
+bsql6q3cmgcqgalgwfdx6lhjo,Roger Fernandes,Sporting Braga,Midfielder,14,671.0,217.0,175.0,16.0,71.0,5.0,7.0,0.8064516129032258
+bsvlql13pj2qf2z45r7no9hqs,Alberto Costa,Vitória Guimarães,Substitute,1,15.0,11.0,10.0,0.0,1.0,0.0,0.0,0.9090909090909091
+bvlwv6fwawqnv446zj516y4no,Pablo,Famalicão,Midfielder,8,192.0,44.0,35.0,3.0,10.0,5.0,0.0,0.7954545454545454
+bxcpii8qeyw2duignml45sc15,P. Musa,Benfica,Forward,14,518.0,117.0,87.0,5.0,36.0,2.0,2.0,0.7435897435897436
+bxfalki1fmd687uj0b8e0m0np,Rúben Lima,Estrela,Midfielder,14,932.0,364.0,262.0,5.0,37.0,3.0,1.0,0.7197802197802198
+bz0wspuepgtymiddqy0v67n1m,João Mendes,Porto,Defender,5,282.0,176.0,148.0,1.0,46.0,0.0,1.0,0.8409090909090909
+bz6lr2jbyxsb4qtreo00sbmxh,D. Saint-Louis,Vizela,Substitute,15,243.0,89.0,63.0,7.0,24.0,0.0,0.0,0.7078651685393258
+c01bkm7snjyn2hdvzqqmjaolw,Rodrigo Macedo,Moreirense,Substitute,5,61.0,14.0,14.0,0.0,3.0,0.0,0.0,1.0
+c01muomxuk015zrf9n21ztq7d,Vítor Carvalho,Sporting Braga,Midfielder,27,1302.0,796.0,675.0,8.0,135.0,3.0,1.0,0.8479899497487438
+c1688nxxlzv40x3ubix9xm1hw,Zinho,Portimonense,Substitute,12,135.0,40.0,27.0,2.0,16.0,2.0,0.0,0.675
+c270jephiphzfpig96q3jyz11,Paulinho,Sporting CP,Forward,31,1291.0,373.0,287.0,24.0,135.0,0.0,5.0,0.7694369973190348
+c2hmvhnurdg1vw49j45dw2jca,Y. Lawal,Arouca,Midfielder,17,218.0,96.0,81.0,9.0,38.0,0.0,1.0,0.84375
+c2wiaju4etayjlp12x9ba3kkp,C. Awaziem,Boavista,Defender,24,1951.0,1194.0,991.0,4.0,78.0,5.0,1.0,0.8299832495812395
+c3byjg1gw75b6wz0wz0bjwij9,Marlon Douglas,Gil Vicente,Midfielder,13,427.0,134.0,97.0,3.0,38.0,0.0,0.0,0.7238805970149254
+c406oul95r3jvmbebcge5oz4l,R. Abascal,Boavista,Defender,29,2482.0,1541.0,1259.0,9.0,114.0,8.0,0.0,0.8170019467878001
+c86oxcau076lijy7b1nglalm1,M. Vrousai,Rio Ave,Midfielder,14,660.0,229.0,176.0,6.0,40.0,0.0,0.0,0.7685589519650655
+c9juqy1fmkna7jcozyeg0weeh,João Carlos,Estoril,Forward,20,299.0,88.0,52.0,5.0,19.0,0.0,0.0,0.5909090909090909
+c9lykzcr3q7hr50ui74iqastm,Sandro Cruz,Chaves,Defender,24,1634.0,627.0,460.0,11.0,82.0,8.0,1.0,0.733652312599681
+c9mr6s9gur4jxrinhj5blu0vd,D. Tchamba,Casa Pia,Defender,16,1248.0,577.0,464.0,3.0,36.0,0.0,1.0,0.804159445407279
+cayu6id8xmj67n29s2x3bsbxm,Gonçalo Inácio,Sporting CP,Defender,32,2484.0,2412.0,2154.0,6.0,328.0,0.0,0.0,0.8930348258706468
+cdir3jevzi4o8edgtfwu6jfca,Gonçalo Borges,Porto,Midfielder,17,277.0,80.0,61.0,10.0,34.0,0.0,2.0,0.7625
+cdivg49mc35m5nc432jtngmsq,T. Lacoux,Famalicão,Midfielder,9,364.0,196.0,160.0,1.0,22.0,3.0,0.0,0.8163265306122449
+cdrgzx1ujljsitv7hl0je3alm,R. Wilson,Gil Vicente,Midfielder,9,117.0,54.0,50.0,0.0,6.0,0.0,0.0,0.9259259259259259
+cdy4zvw3597otzeqbppmss67e,Alberto Soro,Vizela,Midfielder,21,900.0,282.0,225.0,14.0,94.0,2.0,1.0,0.7978723404255319
+cgtz4fa0mz9poi4ju8bjtbwiy,Filipe Relvas,Portimonense,Defender,32,2799.0,1407.0,1123.0,16.0,119.0,3.0,3.0,0.7981520966595593
+chfqy504a1mnfs67pbdbk0jfu,Samuel Soares,Benfica,Goalkeeper,5,450.0,118.0,92.0,0.0,1.0,0.0,0.0,0.7796610169491526
+chwv6iayowufvu6hb1fg6ydwp,Rodrigo Moura,Chaves,Goalkeeper,7,630.0,171.0,105.0,1.0,9.0,0.0,0.0,0.6140350877192983
+ckog922pr9vqy2ry4m7o5ag2d,Jhonatan,Rio Ave,Goalkeeper,26,2340.0,814.0,587.0,1.0,25.0,0.0,0.0,0.7211302211302212
+clnli7y2s88p16yqtrbsb99sl,A. Bukia,Arouca,Substitute,10,147.0,71.0,58.0,4.0,27.0,0.0,1.0,0.8169014084507042
+cmk1bhtuo2zgpkklzn8ea7eac,Fabrício Garcia,Estoril,Forward,10,325.0,58.0,47.0,3.0,29.0,0.0,0.0,0.8103448275862069
+cmornneb7ba5wjtjv27ot5td5,G. Frimpong,Moreirense,Defender,31,2007.0,811.0,634.0,20.0,131.0,2.0,2.0,0.781750924784217
+cmxmyld8l4gjy03zxskyxf5gq,Bruno Langa,Chaves,Midfielder,15,1076.0,419.0,292.0,10.0,71.0,0.0,0.0,0.6968973747016707
+cpf5wp34pu80qzvcwakjhh905,Kosuke Nakamura,Portimonense,Goalkeeper,20,1800.0,485.0,301.0,0.0,19.0,0.0,0.0,0.6206185567010309
+cpmfjroqtibaahb1dr66pl2i1,S. Eustaquio,Porto,Midfielder,28,1522.0,973.0,822.0,26.0,235.0,7.0,2.0,0.8448098663926003
+csvbc0k1f54418nn8pjhg8ull,C. Borja,Sporting Braga,Defender,30,2456.0,1295.0,1074.0,34.0,305.0,2.0,5.0,0.8293436293436294
+ctkp6xkdg68xonlfkjwe580oa,M. Ndiaye,Estoril,Midfielder,8,245.0,118.0,96.0,0.0,7.0,0.0,0.0,0.8135593220338984
+cuc7gtr9q0465wxmzgq834ag9,F. Israel,Sporting CP,Goalkeeper,10,900.0,201.0,168.0,0.0,1.0,0.0,0.0,0.835820895522388
+cv2vn7p4ragx29bqbqn36p756,A. Ba-Sy,Vizela,Substitute,7,113.0,19.0,13.0,1.0,7.0,0.0,0.0,0.6842105263157895
+cwd95dwww2bs1d9wzjpw3ydx,Rafael Martins,Casa Pia,Substitute,2,24.0,12.0,10.0,0.0,2.0,0.0,0.0,0.8333333333333334
+cxg84pp48r8snh8i2grc59wmi,T. Segovia,Casa Pia,Midfielder,16,746.0,337.0,283.0,6.0,70.0,0.0,1.0,0.8397626112759644
+cypipec6wd6cpgcspxjwvdadx,Jorge Fernandes,Vitória Guimarães,Defender,29,2438.0,1255.0,970.0,10.0,152.0,6.0,1.0,0.7729083665338645
+czaot9rtt67egvxja6xs72ig9,Kazu,Gil Vicente,Substitute,3,54.0,44.0,34.0,2.0,7.0,0.0,0.0,0.7727272727272727
+d23u8zy63drifri71oxwe961h,Aloísio,Estrela,Midfielder,24,1496.0,627.0,487.0,11.0,95.0,3.0,1.0,0.7767145135566188
+d30uqfrs7mqb6jnj99qgyr28k,Miguel Maga,Vitória Guimarães,Midfielder,22,882.0,267.0,201.0,6.0,69.0,0.0,0.0,0.7528089887640449
+d6tc895jr5kkxotydz2jcjx1w,Mateus Fernandes,Estoril / Sporting CP,Midfielder,29,2242.0,1282.0,1074.0,39.0,261.0,10.0,2.0,0.8377535101404057
+d79vlrccz170hzdh35nhsf1ed,Diogo Costa,Porto,Goalkeeper,33,2945.0,1091.0,911.0,0.0,26.0,0.0,0.0,0.8350137488542622
+d7iib2848djm2tqh27jlhnbvt,Hugo Souza,Chaves,Goalkeeper,26,2340.0,674.0,386.0,1.0,32.0,0.0,0.0,0.5727002967359051
+d8fv3zb48n7l9ndlvlmbhzkrt,Elves Baldé,Farense,Midfielder,28,965.0,195.0,127.0,10.0,55.0,0.0,3.0,0.6512820512820513
+d92r3s9hlaq3k56b503ovjfmd,Fernando Varela,Casa Pia,Defender,24,2074.0,838.0,680.0,4.0,52.0,0.0,1.0,0.8114558472553699
+d98j4asio4xrxcwmfg1ak95yi,Francisco Moura,Famalicão,Defender,33,2970.0,1179.0,923.0,76.0,213.0,75.0,4.0,0.7828668363019508
+d9i8y5vlymc2yggwxrax8wcbu,H. Morita,Sporting CP,Midfielder,29,2144.0,1204.0,1042.0,27.0,259.0,0.0,4.0,0.8654485049833887
+d9n7upffcwdbmonxya4xbxnv8,Diogo Spencer,Benfica,Substitute,1,1.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0
+da1177fs1udbpwjoim8647pw,Miguel Menino,Sporting CP,Substitute,1,1.0,3.0,3.0,0.0,0.0,0.0,0.0,1.0
+dab180cvwl0zjcxtaal04pwr8,Thomás Luciano,Gil Vicente,Substitute,4,24.0,15.0,10.0,1.0,3.0,0.0,0.0,0.6666666666666666
+dbwqkrelivlfmvk4t8aa1beac,Gonçalo Nogueira,Vitória Guimarães,Substitute,1,4.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0
+dcj62hda8r17fx396ks6w79p1,João Nunes,Casa Pia,Defender,19,1318.0,730.0,609.0,5.0,52.0,10.0,0.0,0.8342465753424657
+dcjspovh75wwk3t33mbw9hmfp,Aparício,Moreirense,Midfielder,15,318.0,115.0,85.0,6.0,33.0,0.0,0.0,0.7391304347826086
+de1nmkgahbsrky75itebiitp1,Raphael Guzzo,Chaves,Midfielder,17,1192.0,541.0,437.0,13.0,111.0,0.0,0.0,0.8077634011090573
+deaqwqxiyros99d5zn9b58t1w,Martim Fernandes,Porto,Defender,4,258.0,149.0,123.0,2.0,29.0,0.0,1.0,0.825503355704698
+degqtleco9n5tlt0yz3q5t9ii,Costinha,Rio Ave,Midfielder,34,3051.0,1068.0,756.0,32.0,194.0,6.0,5.0,0.7078651685393258
+demp53kye0ium76t240vo8cet,Rony Lopes,Sporting Braga,Midfielder,23,354.0,172.0,134.0,6.0,65.0,0.0,0.0,0.7790697674418605
+dgqzoz9y0cj1pu62wth5boixh,Cristian Ponde,Farense,Substitute,14,219.0,81.0,59.0,5.0,21.0,0.0,1.0,0.7283950617283951
+dh3j589mllxd8rk32dw1rru95,B. Rollheiser,Benfica,Midfielder,9,152.0,129.0,114.0,2.0,41.0,0.0,0.0,0.8837209302325582
+dirz5ieaz5ewtdcs3x1ndge6t,E. Mangala,Estoril,Defender,17,1042.0,599.0,530.0,1.0,25.0,2.0,0.0,0.8848080133555927
+djb8j3hb7mnnghg9jmd15w0r9,Tiago Esgaio,Arouca,Defender,28,2284.0,1143.0,864.0,18.0,180.0,0.0,3.0,0.7559055118110236
+djbw3afgcgkbq22soig0xsjfu,O. Kökçü,Benfica,Midfielder,27,1795.0,1307.0,1107.0,52.0,401.0,6.0,8.0,0.8469778117827085
+djqbki8jap3rp8l0izzly9tzo,Fábio Ronaldo,Rio Ave,Midfielder,34,2545.0,837.0,650.0,25.0,193.0,2.0,3.0,0.7765830346475507
+dka9aakcyyvh98m2uhkvs6qz8,Iván Fresneda,Sporting CP,Substitute,5,34.0,18.0,16.0,0.0,4.0,0.0,0.0,0.8888888888888888
+dkdy6ighxc2j05suqc2odry3u,Martim Neto,Gil Vicente,Midfielder,29,1871.0,891.0,749.0,18.0,207.0,0.0,2.0,0.8406285072951739
+dl2tlggsslau0nb6cksvbwnis,Kaio César,Vitória Guimarães,Forward,12,419.0,103.0,71.0,3.0,33.0,0.0,0.0,0.6893203883495146
+dm9et2uu9ufzljmqs01c77m22,R. Bustamante,Vizela,Midfielder,12,715.0,347.0,296.0,7.0,59.0,0.0,0.0,0.8530259365994236
+dmr3lblv6081wn9egp1zpfs2x,E. Kouassi,Arouca,Midfielder,25,1347.0,791.0,688.0,10.0,87.0,0.0,0.0,0.8697850821744627
+dowh6oc93ggduous7ligguqne,João Mário,Porto,Defender,27,2075.0,1030.0,873.0,24.0,282.0,0.0,1.0,0.8475728155339806
+dprq3veihxkf2tfqlaef1e9sk,Nuno Matos,Sporting Braga,Substitute,1,10.0,4.0,2.0,0.0,2.0,0.0,0.0,0.5
+dq41kziilg4jki9erxel9d3ze,Fabiano Souza,Moreirense,Defender,25,2130.0,905.0,694.0,20.0,160.0,0.0,2.0,0.7668508287292818
+dqo8rer7fb16qhaa0x7pchlas,Midana Cassamá,Portimonense,Forward,12,282.0,50.0,40.0,2.0,13.0,0.0,0.0,0.8
+dqpkkgodtwn11fgpq2c3tlqz9,N. Zolotić,Casa Pia,Defender,31,2673.0,1444.0,1268.0,2.0,93.0,8.0,0.0,0.8781163434903048
+dqpofsnyszazhkp0t7gtlfi3u,Rodrigo Martins,Estoril / Portimonense,Midfielder,11,237.0,61.0,45.0,3.0,18.0,0.0,0.0,0.7377049180327869
+ds66cc3zwxbyl5zfzag5422g9,Quaresma,Arouca,Defender,6,300.0,141.0,116.0,3.0,26.0,0.0,1.0,0.8226950354609929
+dsd4q7s350hg4cdblysvf0hqt,André Luís,Moreirense,Forward,15,1332.0,300.0,179.0,19.0,81.0,0.0,2.0,0.5966666666666667
+dstxo7i9rklcwq64pik7jdgyc,J. Mendes,Sporting Braga,Defender,17,892.0,415.0,352.0,9.0,98.0,0.0,2.0,0.8481927710843373
+dt8iqzl2jaqwrogbho2cumluc,Ricardo Sousa,Portimonense,Substitute,2,8.0,9.0,9.0,0.0,2.0,0.0,0.0,1.0
+dteb39cg48eau1ctz92l3scet,Artur Jorge,Farense,Defender,9,490.0,180.0,142.0,1.0,7.0,0.0,0.0,0.7888888888888889
+dvxwdpad8a1iatnwcpqvy3m5l,Paulo Estrela,Portimonense,Midfielder,18,527.0,328.0,270.0,6.0,57.0,1.0,1.0,0.823170731707317
+dxnjcku8xnrbu6j68dlf7ipjp,T. Phete,Chaves,Defender,9,443.0,174.0,157.0,2.0,17.0,0.0,0.0,0.9022988505747126
+dzq4gg917idfq1rhng1coi5uc,Bernardo Vital,Estoril,Defender,29,2551.0,1571.0,1385.0,5.0,91.0,13.0,0.0,0.8816040738383195
+e0k7beubxdswouhw13td0nlk9,Z. Youssouf,Famalicão,Midfielder,32,2771.0,1319.0,1128.0,33.0,219.0,75.0,1.0,0.8551933282789992
+e211nih87ou9t8crzjbbzhexh,José Fonte,Sporting Braga,Defender,19,1515.0,1083.0,942.0,4.0,95.0,10.0,0.0,0.8698060941828255
+e5xv1rmy69kwuxjxin653ojqh,Abel Ruiz,Sporting Braga,Forward,30,1896.0,430.0,352.0,24.0,160.0,3.0,2.0,0.8186046511627907
+e6dqikolhjzdr6pusgkegoqmt,Cláudio Falcão,Farense,Midfielder,31,2605.0,883.0,651.0,12.0,91.0,0.0,1.0,0.7372593431483578
+e6ztipndwfp33c6j7yebsyx91,Guga,Rio Ave,Midfielder,15,1237.0,546.0,471.0,18.0,135.0,0.0,0.0,0.8626373626373627
+eashfd6o13lywfvpf3fy2kup6,Rúben Ismael,Moreirense,Midfielder,18,553.0,273.0,231.0,1.0,32.0,0.0,0.0,0.8461538461538461
+ebaganzllbxfacvobgmsu1045,Murilo de Souza,Gil Vicente,Midfielder,31,1998.0,576.0,456.0,28.0,159.0,0.0,5.0,0.7916666666666666
+eblsjvbkd7vws1qpx7td1eacp,A. Méndez,Vizela,Forward,12,368.0,184.0,156.0,10.0,59.0,0.0,1.0,0.8478260869565217
+ec41gm597irmtuwgj0no3p3sa,Gustavo Henrique,Estrela,Midfielder,4,128.0,39.0,30.0,3.0,14.0,0.0,0.0,0.7692307692307693
+edk9jemtelz51uoob4quyd4kq,Clayton,Casa Pia,Forward,24,1700.0,342.0,242.0,17.0,85.0,3.0,1.0,0.7076023391812866
+eee0bq4dkdn91l81e8cf1zxpm,Pote,Sporting CP,Forward,32,2591.0,1048.0,846.0,63.0,378.0,0.0,12.0,0.8072519083969466
+efbuucn9anvzy2n7dq7kxsctl,Nuno Santos,Vitória Guimarães,Forward,27,949.0,452.0,357.0,24.0,144.0,0.0,4.0,0.7898230088495575
+eg24r9plf0iezodkud8tn5rdh,Zé Luís,Farense,Forward,15,586.0,150.0,92.0,8.0,35.0,0.0,1.0,0.6133333333333333
+egf4oc47whxf2hmrjjddvtxbd,J. Holsgrove,Estoril,Midfielder,15,1177.0,920.0,835.0,12.0,128.0,0.0,2.0,0.907608695652174
+eh5vcpzxaze0ru5xdi1wbhoq2,V. Morozov,Arouca,Forward,3,145.0,11.0,7.0,2.0,5.0,0.0,0.0,0.6363636363636364
+ehbhpv43ealtggnkc4z2dtka1,Daniel Bragança,Sporting CP,Midfielder,28,1019.0,566.0,515.0,12.0,140.0,0.0,2.0,0.9098939929328622
+eika2197gwlmjq70xdvisoe09,J. Rodríguez,Famalicão,Midfielder,23,1503.0,290.0,227.0,24.0,100.0,22.0,5.0,0.7827586206896552
+ejn0jmj376teq42orjvxzkuzt,Alex Pinto,Gil Vicente,Defender,14,1070.0,455.0,345.0,6.0,76.0,0.0,0.0,0.7582417582417582
+elgb3y6p91z049awc7u549785,Pizzi,Sporting Braga,Midfielder,29,960.0,605.0,539.0,25.0,206.0,3.0,3.0,0.8909090909090909
+eo2pfyojopvqslfrqt9k0gs4q,Luís Asué,Moreirense,Forward,15,943.0,171.0,121.0,8.0,47.0,0.0,0.0,0.7076023391812866
+eoff5impogft8zbx1n5uda5t5,Javi Montero,Arouca,Defender,29,2589.0,1867.0,1573.0,6.0,115.0,0.0,1.0,0.8425281199785752
+es6pjawg9rq2io8hjxf0rqaxh,A. Alipour,Gil Vicente,Forward,19,804.0,151.0,103.0,6.0,50.0,0.0,0.0,0.6821192052980133
+eswp4t4r8ktirsnkodz26gyui,B. Michel,Arouca,Substitute,5,40.0,17.0,11.0,1.0,6.0,0.0,0.0,0.6470588235294118
+et4mglw8d0mwweghd2hmzz9jo,Hélder Morim,Chaves,Midfielder,18,650.0,207.0,154.0,6.0,37.0,2.0,0.0,0.7439613526570048
+eubzxwokg6nzftjd3myxsyfv9,Caio Secco,Moreirense,Goalkeeper,4,360.0,98.0,65.0,1.0,3.0,0.0,1.0,0.6632653061224489
+eues6hcaokjqv07zjue6abs2d,Bruno Brígido,Estrela,Goalkeeper,26,2340.0,701.0,511.0,1.0,17.0,0.0,0.0,0.7289586305278174
+evdhe2j9k1smuk1ul7woo3h0p,Vitinho,Arouca,Midfielder,7,94.0,58.0,41.0,3.0,17.0,0.0,0.0,0.7068965517241379
+exasml2zx1pe8runrm6oh5dsk,Zé Carlos II,Vitória Guimarães,Midfielder,23,405.0,233.0,186.0,8.0,59.0,0.0,0.0,0.7982832618025751
+exqo9gg5idfc2zlm1aw0dldjp,Rúben Ribeiro,Chaves,Forward,23,1684.0,732.0,628.0,26.0,157.0,8.0,1.0,0.8579234972677595
+eyllkbdemtx2seh48r9l3czbp,G. Makouta,Boavista,Midfielder,30,2333.0,1015.0,831.0,14.0,204.0,0.0,2.0,0.81871921182266
+f1t8mrqgnme63fcuz58fga1ka,Edmilson Cambila,Estrela,Substitute,1,16.0,6.0,5.0,0.0,0.0,0.0,0.0,0.8333333333333334
+f29gq7ixyjd9m22yhmb7c7oq1,Moustapha Seck,Portimonense,Defender,19,877.0,298.0,199.0,6.0,34.0,1.0,0.0,0.6677852348993288
+f3tryo4j786kmubzmu4bl3rvt,Heriberto Tavares,Estoril,Forward,32,1246.0,322.0,210.0,10.0,76.0,2.0,0.0,0.6521739130434783
+f3zl8ymo5ttze20sffzk044q1,D. Namaso,Porto,Forward,16,235.0,86.0,72.0,6.0,34.0,0.0,2.0,0.8372093023255814
+f427cs1hdfr3cjrww1zzy39t6,A. Serobyan,Casa Pia,Midfielder,2,65.0,14.0,8.0,0.0,4.0,0.0,0.0,0.5714285714285714
+f57x0lswad64sg1mpry8xiadw,João Marques,Estoril,Forward,32,1972.0,567.0,436.0,28.0,144.0,4.0,5.0,0.7689594356261023
+f8w7zz8ojbn7grsppzbulnv8,Tiago Machado,Boavista,Substitute,5,19.0,6.0,5.0,0.0,1.0,0.0,0.0,0.8333333333333334
+fvuj5umkjxxb1btu6004xjh1,João Mário,Benfica,Midfielder,31,2434.0,1600.0,1427.0,36.0,585.0,6.0,1.0,0.891875
+hrr3761wvgn1ayhsrrz4rf11,Kiko Bondoso,Vizela,Midfielder,3,192.0,69.0,53.0,6.0,27.0,0.0,0.0,0.7681159420289855
+ix6hcbfujuw3mgefzpsnp2zu,J. Antonisse,Moreirense,Midfielder,24,531.0,179.0,140.0,12.0,63.0,2.0,1.0,0.7821229050279329
+j95dlnrqf9n5x1zvt2gumvbo,I. Pavlić,Estoril,Midfielder,5,181.0,52.0,38.0,2.0,12.0,0.0,0.0,0.7307692307692307
+kvbjuvcseqk4sbr04ctkqi38,C. Ndour,Sporting Braga,Midfielder,9,204.0,115.0,100.0,1.0,23.0,0.0,0.0,0.8695652173913043
+pd5ksvrqxmxsuvfeenz0fqzu,T. Touré,Gil Vicente,Midfielder,28,1069.0,378.0,320.0,21.0,145.0,0.0,0.0,0.8465608465608465
+rzxtat0t3okt8tikf5mvdxm2,K. Fujimoto,Gil Vicente,Midfielder,33,1998.0,804.0,631.0,25.0,239.0,0.0,6.0,0.7848258706467661
+snr263or5soc0m0lho7jznu2,Óscar Aranda,Famalicão,Midfielder,21,715.0,200.0,163.0,11.0,74.0,16.0,0.0,0.815
+u5untiuhv60hb2mb4rklduui,Jota Gonçalves,Vizela,Defender,18,1447.0,939.0,799.0,3.0,88.0,14.0,0.0,0.8509052183173589
+x32fbvwwxkda9ruezw67b3dh,N. Otamendi,Benfica,Defender,31,2754.0,1872.0,1684.0,12.0,186.0,0.0,1.0,0.8995726495726496
+xbk4zraauvq1cj1w5yz08kb9,Cláudio Ramos,Porto,Goalkeeper,2,113.0,50.0,42.0,1.0,2.0,0.0,0.0,0.84
+y6esn24vphnrw3y50poje21h,Bruma,Sporting Braga,Midfielder,26,1727.0,728.0,578.0,28.0,303.0,2.0,2.0,0.7939560439560439
+yzee990gbkpl00qdgr6h3r2t,Chiquinho,Benfica,Midfielder,9,185.0,195.0,167.0,6.0,51.0,0.0,0.0,0.8564102564102564
+z6po5y26nap863d68tcekhqt,S. Vitória,Chaves,Defender,20,1346.0,468.0,368.0,4.0,23.0,6.0,0.0,0.7863247863247863

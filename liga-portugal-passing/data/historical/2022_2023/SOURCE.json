@@ -1,0 +1,16 @@
+{
+  "source": "pannadata Opta GitHub release opta-latest",
+  "player_stats_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_player_stats.parquet",
+  "fixtures_url": "https://github.com/peteowen1/pannadata/releases/download/opta-latest/opta_fixtures.parquet",
+  "competition": "Primeira_Liga",
+  "season": "2022-2023",
+  "n_player_match_rows": 9551,
+  "n_matches_with_player_stats": 306,
+  "n_played_fixtures": 306,
+  "n_scheduled_fixtures": 306,
+  "n_players": 578,
+  "n_teams": 18,
+  "date_min": "2022-08-05Z",
+  "date_max": "2023-05-27Z",
+  "complete": true
+}

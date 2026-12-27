@@ -8,3 +8,5 @@ venv/
 data/raw/
 **/cache/
 .DS_Store
+f1-pit-strategy/outputs/pipeline/
+.pytest_cache/

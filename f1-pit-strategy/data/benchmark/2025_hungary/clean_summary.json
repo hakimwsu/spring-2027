@@ -1,0 +1,62 @@
+{
+  "raw_laps": 1369,
+  "clean_laps": 1289,
+  "removed_missing_time": 1,
+  "removed_lap_1": 20,
+  "removed_pit_out": 29,
+  "removed_pit_in": 29,
+  "sc_vsc_laps": [],
+  "removed_sc_vsc": 0,
+  "removed_outlier_107": 50,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "HARD": 724,
+    "MEDIUM": 522,
+    "SOFT": 43
+  },
+  "max_lap": 70,
+  "n_drivers": 20,
+  "pit_loss": {
+    "n_pit_events_matched": 29,
+    "n_plausible": 29,
+    "median_empirical_pit_loss_s": 20.93599999999998,
+    "mean_empirical_pit_loss_s": 21.84824137931034,
+    "std_empirical_pit_loss_s": 3.20347817285226,
+    "median_lane_duration_s": 21.5,
+    "n_sc_vsc_stops": 0
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 9928,
+    "meeting_key": 1266,
+    "season": 2025,
+    "session_name": "Race",
+    "meeting_name": "Hungarian Grand Prix",
+    "meeting_official_name": "FORMULA 1 LENOVO HUNGARIAN GRAND PRIX 2025",
+    "circuit": "Hungaroring",
+    "location": "Budapest",
+    "country": "Hungary",
+    "date_start_utc": "2025-08-03T13:00:00+00:00",
+    "n_drivers": 20,
+    "n_laps_raw": 1369,
+    "n_stints": 49,
+    "n_pits": 29,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=9928",
+      "laps": "https://api.openf1.org/v1/laps?session_key=9928",
+      "stints": "https://api.openf1.org/v1/stints?session_key=9928",
+      "pit": "https://api.openf1.org/v1/pit?session_key=9928",
+      "weather": "https://api.openf1.org/v1/weather?session_key=9928",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=9928",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=9928",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=9928"
+    },
+    "slug": "2025_hungary",
+    "year": 2025,
+    "gp": "Hungary",
+    "prior_deg_class": "high"
+  },
+  "slug": "2025_hungary",
+  "prior_deg_class": "high"
+}
