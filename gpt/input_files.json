@@ -1,0 +1,205 @@
+{
+  "ref": "2f23b6307dbfe745a7ea80794e147a293b678420",
+  "files": [
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/laps_flagged.csv",
+      "sha": "7639c5d6a9bba01c052a148a7925f185c5c72311",
+      "size": 452466
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/pit_loss_events.csv",
+      "sha": "3ac308848254f384567dd70899b922ea8656eecb",
+      "size": 1879
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/pits.csv",
+      "sha": "c0b63baa0792633c1764995b5a64984fa8c5bba7",
+      "size": 2005
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/race_control.csv",
+      "sha": "852d1ef7fa45586a371b91fdde60c5eb73a27540",
+      "size": 10738
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/session_meta.json",
+      "sha": "1785ac5ba79dd111d6228ae1da48e97fa97e8980",
+      "size": 1166
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_hungary/stints.csv",
+      "sha": "b11876567d05a2aff61f285f7d587897b05c03a0",
+      "size": 1479
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/laps_flagged.csv",
+      "sha": "38b2121a00e9a7d4e444f56e193b0fa2209266be",
+      "size": 329293
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/pit_loss_events.csv",
+      "sha": "7de03f7d2e250ce04f793318c4332f4460de8988",
+      "size": 1334
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/pits.csv",
+      "sha": "568e50ce7bf8f95c4c80343d8e63bfad8ca9c13c",
+      "size": 1362
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/race_control.csv",
+      "sha": "2f10b69db03b84d92b4941347e39f5d870d6e34e",
+      "size": 8902
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/session_meta.json",
+      "sha": "153e683c2f1f183f5f74ad5622cec53f3c7c61c5",
+      "size": 1153
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_italy/stints.csv",
+      "sha": "300aeb88e2665da035cc96f55b26bd146c5d381c",
+      "size": 1190
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/laps_flagged.csv",
+      "sha": "1e0a216778797a368878c9e0454490794dfad473",
+      "size": 397983
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/pit_loss_events.csv",
+      "sha": "cfe45abd56cf1a8250eb4802d08c2eb7cc04b52d",
+      "size": 3339
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/pits.csv",
+      "sha": "7745a697b7cd064bf785f49339156127a50214b2",
+      "size": 3695
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/race_control.csv",
+      "sha": "9d9945cfb6782b146777b5b014984af368a00c19",
+      "size": 11936
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/session_meta.json",
+      "sha": "dc926a49de5a60f4000d5213720f35c62b250dd3",
+      "size": 1163
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_spain/stints.csv",
+      "sha": "0f99868f04470eb866f7b882a6c4f26a1382a2c6",
+      "size": 2140
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/laps_flagged.csv",
+      "sha": "9e4b9b0acb495f36611bdd026972087b22c66bcc",
+      "size": 352177
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/pit_loss_events.csv",
+      "sha": "81622a76775c60af8c7cc02c78b94b97e4acf5a0",
+      "size": 1667
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/pits.csv",
+      "sha": "19da413ec59546b9cfc453f822f126d62c5432fd",
+      "size": 1856
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/race_control.csv",
+      "sha": "f8963fc607be1b4d9160a9dde597a689623b5e3c",
+      "size": 18505
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/session_meta.json",
+      "sha": "eab72aaf6b68f340e78d86e7baef372da90bd63c",
+      "size": 1188
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_australia/stints.csv",
+      "sha": "79505d5fa4b5d216c26b0833c82b4128b934a59d",
+      "size": 1636
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/laps_flagged.csv",
+      "sha": "7473de1839ba00a63d596dd1dea5a8fdb51cf571",
+      "size": 481337
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/pit_loss_events.csv",
+      "sha": "d88352a13f68e499c403f7f3b0d7cae971fcfa02",
+      "size": 2865
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/pits.csv",
+      "sha": "905b7d3ef683c1e13effaffdb58b068d5a167460",
+      "size": 3058
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/race_control.csv",
+      "sha": "da88d4e6a5d25f707ed5fd2295c3a3fbe1a56cfc",
+      "size": 9358
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/session_meta.json",
+      "sha": "d226cd24f62e1803335cf1963c9dc85762f6e01a",
+      "size": 1172
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_hungary/stints.csv",
+      "sha": "7075ff930cc5491c9dedc85fea214f14ea7c56aa",
+      "size": 2041
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/laps_flagged.csv",
+      "sha": "6ca0ee2b115a1ceb8b1d7360d295336c44aeb399",
+      "size": 418283
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/pit_loss_events.csv",
+      "sha": "9c9a624a969dfa4f20f7e295c0f697d094d3f5ea",
+      "size": 3123
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/pits.csv",
+      "sha": "b8bfbd055499bbc8c6c788a2f55d49539ad110d9",
+      "size": 3303
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/race_control.csv",
+      "sha": "251dde683092e0cb34ac8da8a5f28dd08e3dc12e",
+      "size": 20665
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/session_meta.json",
+      "sha": "3c986f6df5279c42eee40e7146bc4fb9e468c805",
+      "size": 1187
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_spain/stints.csv",
+      "sha": "61171dcd1a9b6f836883695fa23072adf7934d2f",
+      "size": 2126
+    },
+    {
+      "path": "liga-portugal-passing/data/2026_2027/fixtures_2026_2027.csv",
+      "sha": "4898e6b7ce4b484e021954b1473583c8e09623a7",
+      "size": 286852
+    },
+    {
+      "path": "liga-portugal-passing/data/2026_2027/player_match_passing.csv",
+      "sha": "b2edcb7ebf7d622e4f18ba99c0e56278e6e156a3",
+      "size": 890641
+    },
+    {
+      "path": "liga-portugal-passing/data/fixtures_2025_2026.csv",
+      "sha": "ff5b8514131664d63f0d9ca1914cd300b4bc587e",
+      "size": 52817
+    },
+    {
+      "path": "liga-portugal-passing/data/player_match_passing.csv",
+      "sha": "3b27ea7fe225e8959f3b60219a280f7cf69b61d2",
+      "size": 1964982
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+official_id,round,kickoff_utc,home,away,status
+11607,16,2026-12-27T15:30Z,Santa Clara,Estrela,scheduled
+11604,16,2026-12-28T18:00Z,Marítimo,Sporting Braga,scheduled
+11603,16,2026-12-28T18:45Z,Gil Vicente,Arouca,scheduled
+11606,16,2026-12-28T20:45Z,Porto,Nacional,scheduled
+11601,16,2026-12-29T18:45Z,Casa Pia,Famalicão,scheduled
+11608,16,2026-12-29T20:45Z,Benfica,Sporting CP,scheduled
+11602,16,2026-12-30T20:15Z,Estoril,Alverca,scheduled
+11709,17,2027-01-02T20:30Z,Sporting CP,Santa Clara,scheduled
+11605,16,2027-01-03T15:30Z,Moreirense,Académico de Viseu,scheduled
+11609,16,2027-01-03T20:30Z,Vitória Guimarães,Rio Ave,scheduled
+11103,11,2027-01-04T20:15Z,Estoril,Marítimo,rescheduled
+11702,17,2027-01-10T15:30Z,Alverca,Marítimo,scheduled
+11707,17,2027-01-10T15:30Z,Nacional,Gil Vicente,scheduled
+11701,17,2027-01-10T18:00Z,Académico de Viseu,Casa Pia,provisional
+11704,17,2027-01-10T18:00Z,Arouca,Benfica,provisional
+11708,17,2027-01-10T18:00Z,Rio Ave,Moreirense,provisional
+11705,17,2027-01-10T20:30Z,Sporting Braga,Porto,provisional
+11706,17,2027-01-11T18:45Z,Famalicão,Vitória Guimarães,provisional
+11703,17,2027-01-11T20:15Z,Estrela,Estoril,provisional
+11806,18,2027-01-15T20:15Z,Alverca,Porto,scheduled
+11807,18,2027-01-16T15:30Z,Nacional,Santa Clara,scheduled
+11805,18,2027-01-16T18:00Z,Sporting Braga,Moreirense,provisional
+11801,18,2027-01-16T20:30Z,Sporting CP,Estrela,scheduled
+11804,18,2027-01-17T15:30Z,Casa Pia,Marítimo,scheduled
+11808,18,2027-01-17T18:00Z,Académico de Viseu,Benfica,scheduled
+11803,18,2027-01-17T20:30Z,Rio Ave,Gil Vicente,scheduled
+11802,18,2027-01-18T18:45Z,Famalicão,Estoril,scheduled
+11809,18,2027-01-18T20:45Z,Arouca,Vitória Guimarães,scheduled

@@ -1,0 +1,15 @@
+target,model,n,log_loss,brier,accuracy,mae,rmse,appeared,training_matches
+home_draw_away,prior,88,1.09498835,0.66501345,0.37500000,,,,260
+home_draw_away,form,88,1.03107689,0.62372288,0.45454545,,,,260
+home_draw_away,passing,88,1.03207199,0.61673103,0.47727273,,,,260
+home_draw_away,concentration,88,1.04389229,0.62268821,0.44318182,,,,260
+attempts,own,176,,,,77.25000000,93.69556602,,260
+attempts,home_form,176,,,,70.70300236,86.66886240,,260
+attempts,ridge,176,,,,63.00431948,78.89114874,,260
+accuracy,own,176,,,,0.04030956,0.05344539,,260
+accuracy,home_form,176,,,,0.03963622,0.05118623,,260
+accuracy,ridge,176,,,,0.03680463,0.04909973,,260
+top_share,own,176,,,,0.01957431,0.02405323,,260
+top_share,home_form,176,,,,0.01866817,0.02315040,,260
+top_share,ridge,176,,,,0.01861760,0.02310600,,260
+top_passer,last5_total,176,,,0.39772727,,,0.89204545,260
