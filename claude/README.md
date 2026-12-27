@@ -18,7 +18,7 @@ Ten seasons of the Portuguese league, 2.45 million passes.
 
 - The busiest passer makes 14% of his team's passes but creates only about an equal share of the danger.
 - When he does not start, teammates make up 82% of his passes.
-- Clubs that pass more are better. But when a given club passes more than usual, its results are worse, mostly because teams that are winning stop needing the ball.
+- Clubs that pass more are better. But when a given club passes more than usual, its results are worse, probably because teams that are winning stop needing the ball.
 
 ![Passing and winning](soccer/figures/3_passing_and_winning.png)
 
