@@ -1,0 +1,8 @@
+version,top,top_se,other,other_se,gap,gap_low,gap_high,chances_gap,chances_gap_low,chances_gap_high
+Main version,-0.1939,0.0406,-0.1283,0.0123,-0.0656,-0.1443,0.0131,-0.0354,-0.1007,0.0299
+Regulars start at least 17 matches,-0.1620,0.0380,-0.1150,0.0131,-0.0470,-0.1243,0.0304,-0.0380,-0.1079,0.0319
+Top passer by season total,-0.1723,0.0450,-0.1310,0.0125,-0.0412,-0.1298,0.0473,-0.0322,-0.1099,0.0455
+"Top three passers, per player",-0.1440,0.0248,-0.1297,0.0129,-0.0143,-0.0642,0.0357,-0.0167,-0.0596,0.0262
+Compared only with regulars in the same line,-0.2086,0.0405,-0.1585,0.0213,-0.0501,-0.1309,0.0307,-0.0355,-0.1019,0.0310
+Separate team level before and after New Year,-0.2185,0.0433,-0.1240,0.0135,-0.0945,-0.1793,-0.0096,-0.0494,-0.1180,0.0193
+Most dangerous passer instead of top passer,-0.1080,0.0368,-0.1353,0.0127,0.0272,-0.0459,0.1003,-0.0309,-0.0950,0.0332

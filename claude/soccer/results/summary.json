@@ -1,0 +1,290 @@
+{
+  "matches": 3059,
+  "passes": 2451647,
+  "seasons": 10,
+  "measure_checks": {
+    "club_threat_vs_goals": 0.8445164351333486,
+    "club_passes_vs_goals": 0.8058049996202056,
+    "players_compared": 2155,
+    "passes_odd_vs_even_matches": 0.9351997357652084,
+    "threat_odd_vs_even_matches": 0.6807288091932073
+  },
+  "shares": {
+    "equal_share": 0.09090909090909091,
+    "season_2025_26": {
+      "clubs": 18,
+      "top_passer_share_of_passes": 0.14622977482786947,
+      "top_passer_share_of_threat": 0.09167441274476551,
+      "top_passer_share_of_key_passes": 0.04196283883032436,
+      "top_creator_share_of_passes": 0.08458483767426822,
+      "top_creator_share_of_threat": 0.22336305373812967,
+      "top_creator_share_of_key_passes": 0.15653035237281074,
+      "top_passer_is_a_defender": 14,
+      "same_player_leads_both": 0
+    },
+    "ten_seasons": {
+      "clubs": 180,
+      "top_passer_share_of_passes": 0.13672820115872217,
+      "top_passer_share_of_threat": 0.0999634149431755,
+      "top_passer_share_of_key_passes": 0.07455082125541378,
+      "top_creator_share_of_passes": 0.09098456066364788,
+      "top_creator_share_of_threat": 0.21733025858048163,
+      "top_creator_share_of_key_passes": 0.1696721423426518,
+      "top_passer_is_a_defender": 101,
+      "same_player_leads_both": 10
+    },
+    "passes_vs_threat_correlation_2025_26": 0.15460839603988943
+  },
+  "absence": {
+    "club_seasons": 180,
+    "team_matches": 6118,
+    "matches_top_passer_missing": 1177,
+    "other_regular_absences": 16982,
+    "his_passes_per_start": 52.77640863566491,
+    "team_passes_lost": 9.30977784547791,
+    "share_replaced": 0.8235996331287573,
+    "effects": {
+      "passes": {
+        "top": -9.3098,
+        "top_se": 2.4842,
+        "other": 2.5781,
+        "other_se": 0.9054,
+        "gap": -11.8879,
+        "gap_low": -17.0671,
+        "gap_high": -6.7086
+      },
+      "pass_share": {
+        "top": -1.0573,
+        "top_se": 0.2767,
+        "other": 0.1807,
+        "other_se": 0.0964,
+        "gap": -1.238,
+        "gap_low": -1.81,
+        "gap_high": -0.6661
+      },
+      "threat": {
+        "top": -0.0099,
+        "top_se": 0.0128,
+        "other": -0.0058,
+        "other_se": 0.0047,
+        "gap": -0.0041,
+        "gap_low": -0.0299,
+        "gap_high": 0.0216
+      },
+      "chance_value": {
+        "top": -0.0343,
+        "top_se": 0.0224,
+        "other": -0.0183,
+        "other_se": 0.0083,
+        "gap": -0.016,
+        "gap_low": -0.0597,
+        "gap_high": 0.0278
+      },
+      "chance_difference": {
+        "top": -0.0766,
+        "top_se": 0.0334,
+        "other": -0.0413,
+        "other_se": 0.012,
+        "gap": -0.0354,
+        "gap_low": -0.1007,
+        "gap_high": 0.0299
+      },
+      "goal_difference": {
+        "top": -0.2373,
+        "top_se": 0.0552,
+        "other": -0.1971,
+        "other_se": 0.019,
+        "gap": -0.0402,
+        "gap_low": -0.1479,
+        "gap_high": 0.0675
+      },
+      "points": {
+        "top": -0.1939,
+        "top_se": 0.0406,
+        "other": -0.1283,
+        "other_se": 0.0123,
+        "gap": -0.0656,
+        "gap_low": -0.1443,
+        "gap_high": 0.0131
+      }
+    },
+    "shuffle_test": {
+      "shuffles": 2000,
+      "observed_gap": -0.06563045951362959,
+      "luck_low": -0.08021982996461491,
+      "luck_high": 0.07241396833038584,
+      "share_of_shuffles_at_least_as_large": 0.118
+    },
+    "checks": [
+      {
+        "version": "Main version",
+        "top": -0.19390343113325784,
+        "top_se": 0.04062636698046128,
+        "other": -0.12827297161962825,
+        "other_se": 0.012334725723658698,
+        "gap": -0.06563045951362959,
+        "gap_low": -0.14431689181509524,
+        "gap_high": 0.013055972787836073,
+        "chances_gap": -0.035364381884158226,
+        "chances_gap_low": -0.10066055960987846,
+        "chances_gap_high": 0.02993179584156202
+      },
+      {
+        "version": "Regulars start at least 17 matches",
+        "top": -0.16195368513234754,
+        "top_se": 0.03804835992736145,
+        "other": -0.11499753396906542,
+        "other_se": 0.013082558356170679,
+        "gap": -0.04695615116328211,
+        "gap_low": -0.12431911147058348,
+        "gap_high": 0.03040680914401926,
+        "chances_gap": -0.03800008234897221,
+        "chances_gap_low": -0.1078512731912846,
+        "chances_gap_high": 0.031851108493340184
+      },
+      {
+        "version": "Top passer by season total",
+        "top": -0.172256898611089,
+        "top_se": 0.04497957493479373,
+        "other": -0.13101608645010154,
+        "other_se": 0.012472288050432883,
+        "gap": -0.04124081216098746,
+        "gap_low": -0.1298218176872301,
+        "gap_high": 0.047340193365255176,
+        "chances_gap": -0.032208475801943096,
+        "chances_gap_low": -0.10993626831533945,
+        "chances_gap_high": 0.04551931671145326
+      },
+      {
+        "version": "Top three passers, per player",
+        "top": -0.1439509723517649,
+        "top_se": 0.02480697776622436,
+        "other": -0.12969217829447244,
+        "other_se": 0.012865229321235802,
+        "gap": -0.014258794057292468,
+        "gap_low": -0.06424037696071655,
+        "gap_high": 0.03572278884613162,
+        "chances_gap": -0.01673648778647968,
+        "chances_gap_low": -0.059647482582814444,
+        "chances_gap_high": 0.02617450700985508
+      },
+      {
+        "version": "Compared only with regulars in the same line",
+        "top": -0.20860235350872303,
+        "top_se": 0.04052296029172089,
+        "other": -0.15852080190219728,
+        "other_se": 0.02125546214662523,
+        "gap": -0.05008155160652575,
+        "gap_low": -0.13087307673856616,
+        "gap_high": 0.03070997352551466,
+        "chances_gap": -0.03546398184324661,
+        "chances_gap_low": -0.10190441993536342,
+        "chances_gap_high": 0.030976456248870195
+      },
+      {
+        "version": "Separate team level before and after New Year",
+        "top": -0.218494553554559,
+        "top_se": 0.04326246636616856,
+        "other": -0.12403000470819059,
+        "other_se": 0.013523477394055338,
+        "gap": -0.0944645488463684,
+        "gap_low": -0.1793114102872127,
+        "gap_high": -0.009617687405524086,
+        "chances_gap": -0.04935552009820329,
+        "chances_gap_low": -0.11804587728175592,
+        "chances_gap_high": 0.019334837085349332
+      },
+      {
+        "version": "Most dangerous passer instead of top passer",
+        "top": -0.10804355333826154,
+        "top_se": 0.03682241536623749,
+        "other": -0.13526354523756323,
+        "other_se": 0.012658302014323202,
+        "gap": 0.027219991899301688,
+        "gap_low": -0.045885852158641674,
+        "gap_high": 0.10032583595724505,
+        "chances_gap": -0.030926425346732574,
+        "chances_gap_low": -0.09503787276114606,
+        "chances_gap_high": 0.033185022067680904
+      }
+    ]
+  },
+  "passing_winning": {
+    "between_clubs": {
+      "clubs": 180,
+      "correlation_with_points": 0.8218753309915278,
+      "goals_per_match_per_point_of_share": 0.10513830941263386,
+      "low": 0.09460604707677321,
+      "high": 0.1156705717484945
+    },
+    "correlation_without_each_seasons_top_three": 0.621896082658044,
+    "within_club_goal_difference": {
+      "effect": -0.059012297823215924,
+      "low": -0.06607634972031137,
+      "high": -0.05194824592612048
+    },
+    "within_club_points": {
+      "effect": -0.053962873853125225,
+      "low": -0.059633522002925515,
+      "high": -0.048292225703324934
+    },
+    "within_club_chance_difference": {
+      "effect": 0.02597424493124123,
+      "low": 0.021841083296983206,
+      "high": 0.030107406565499255
+    },
+    "goal_lead_on_later_pass_share": {
+      "effect": -3.5240294179648393,
+      "low": -3.8686715438207595,
+      "high": -3.179387292108919
+    },
+    "first_half_share_on_second_half_goals": {
+      "effect": 0.003526462921744111,
+      "low": -0.002663961309130802,
+      "high": 0.009716887152619024
+    },
+    "first_half_share_on_second_half_goals_when_level": {
+      "effect": 0.0011085352474997142,
+      "low": -0.007794066327921623,
+      "high": 0.010011136822921051
+    },
+    "matches_level_at_half_time": 1256
+  },
+  "new_season": {
+    "matches": 134,
+    "last_date": "2026-12-22",
+    "between_clubs": {
+      "clubs": 18,
+      "correlation_with_points": 0.7391441504943178,
+      "goals_per_match_per_point_of_share": 0.11712411152167573,
+      "low": 0.0711996632789682,
+      "high": 0.16304855976438326
+    },
+    "within_club_goal_difference": {
+      "effect": -0.06339674543150883,
+      "low": -0.08799737563507601,
+      "high": -0.038796115227941665
+    },
+    "goal_lead_on_later_pass_share": {
+      "effect": -2.7946245653798623,
+      "low": -4.602475600969531,
+      "high": -0.9867735297901932
+    },
+    "top_passer_share_of_passes": 0.15375354580029546,
+    "top_passer_share_of_threat": 0.10042125631682824,
+    "same_player_leads_both": 1,
+    "clubs": 18
+  },
+  "grok_check": {
+    "grok_total_passes": 247808.0,
+    "my_total_passes": 247776.0,
+    "points_tables_match": true,
+    "players_labelled_substitute": 230,
+    "players": 574,
+    "substitutes_with_900_minutes": 36,
+    "correlations_tested": 32,
+    "clubs_behind_each_correlation": 18,
+    "passes_vs_points_all_18": 0.7428076413861957,
+    "passes_vs_points_without_top_three": 0.7761077342514606
+  }
+}
