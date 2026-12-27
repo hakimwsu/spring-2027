@@ -1,0 +1,66 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pit strategy</title>
+<style>
+body{margin:0 auto;max-width:360px;padding:8px;font-family:system-ui,sans-serif;background:#1b1d22;color:#fff;text-align:center}
+canvas{width:100%;background:#fff}
+button{font:inherit;padding:8px 12px;margin:4px}
+</style>
+<p>40 laps. Beat the best planned strategy. You must use at least two tire types.</p>
+<p>Start on <button data-s="0">Soft</button><button data-s="1">Medium</button><button data-s="2">Hard</button></p>
+<p id="info">Pick your starting tires.</p>
+<p><button data-a="1">Drive 1 lap</button><button data-a="5">Drive 5 laps</button></p>
+<p>Pit, then drive a lap: <button data-p="0">Soft</button><button data-p="1">Medium</button><button data-p="2">Hard</button></p>
+<canvas id="c" width="360" height="200"></canvas>
+<p>Lap times (lower on the chart is faster)</p>
+<script>
+const T=[{n:'Soft',o:-.9,d:.11,cliff:10},{n:'Medium',o:0,d:.06,cliff:18},{n:'Hard',o:.6,d:.035,cliff:28}],N=40,PIT=22;
+const lapTime=(k,age)=>90+T[k].o+T[k].d*age+.3*Math.max(0,age-T[k].cliff);
+function stint(k,len){let s=0;for(let a=0;a<len;a++)s+=lapTime(k,a);return s;}
+function solve(){
+  let best={t:1e9};
+  const test=(c,l)=>{
+    if(new Set(c).size<2)return;
+    const t=c.reduce((s,k,i)=>s+stint(k,l[i]),PIT*(c.length-1));
+    if(t<best.t)best={t,c,l};
+  };
+  for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let i=1;i<N;i++){
+    test([a,b],[i,N-i]);
+    for(let d=0;d<3;d++)for(let j=i+1;j<N;j++)test([a,b,d],[i,j-i,N-j]);
+  }
+  return best;
+}
+const best=solve();
+let lap,total,tire,age,used,times,sc;
+function start(k){
+  lap=0;total=0;tire=k;age=0;used=new Set([k]);times=[];sc=5+Math.floor(Math.random()*30);
+  show(`On ${T[k].n}. Watch for a safety car.`);
+}
+function drive(pitTo){
+  if(tire===undefined||lap>=N)return;
+  const safety=lap>=sc&&lap<sc+3;
+  let t=0;
+  if(pitTo!==undefined){tire=pitTo;age=0;used.add(pitTo);t+=safety?10:PIT;}
+  const run=lapTime(tire,age);times.push(run);
+  total+=t+run;age++;lap++;
+  let msg=`Lap ${lap}/${N}. ${T[tire].n}, ${age} laps old. Last lap ${run.toFixed(2)} s.`;
+  if(lap>=sc&&lap<sc+3)msg+=' Safety car: pitting is cheap now!';
+  if(lap===N){
+    const gap=total+(used.size<2?30:0)-best.t;
+    msg=`Finished ${gap<0?(-gap).toFixed(1)+' s ahead of':gap.toFixed(1)+' s behind'} the plan${used.size<2?' (includes a 30 s one-tire penalty)':''}. Plan: ${best.c.map((k,i)=>T[k].n+' '+best.l[i]+' laps').join(', ')}. Pick tires to race again.`;
+  }
+  show(msg);
+}
+function show(msg){
+  info.textContent=msg;
+  const g=c.getContext('2d');g.clearRect(0,0,360,200);g.fillStyle='#e10600';
+  times.forEach((t,i)=>{g.beginPath();g.arc(10+i*8.7,190-(t-88.5)*30,3,0,7);g.fill();});
+}
+document.onclick=e=>{
+  const d=e.target.dataset;
+  if(d.s&&(lap===undefined||lap===0||lap===N))start(+d.s);
+  else if(d.p)drive(+d.p);
+  else if(d.a)for(let i=0;i<+d.a;i++)drive();
+};
+</script>

@@ -1,0 +1,89 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chaos GP</title>
+<style>
+body{margin:0 auto;max-width:360px;padding:8px;font-family:system-ui,sans-serif;background:#14101f;color:#fff;text-align:center;user-select:none;-webkit-user-select:none}
+canvas{width:100%}
+button{font:inherit;font-size:20px;padding:16px;width:23%;touch-action:none}
+</style>
+<canvas id="c" width="360" height="460"></canvas>
+<p><button id="L">◀</button> <button id="N">Nitro</button> <button id="P">Pit</button> <button id="R">▶</button></p>
+<p>Dodge traffic. Grab yellow boosts. Pit before your tires die. Tap the track to restart.</p>
+<script>
+const g=c.getContext('2d'),keys={};
+let x,speed,dist,tires,nitro,time,cars,rain,pit,last=0,over,flash;
+let best=0;
+function reset(){x=0;speed=0;dist=0;tires=1;nitro=1;time=60;cars=[];rain=0;pit=0;over=false;flash='';}
+for(const [el,k] of [[L,'l'],[R,'r'],[N,'n']]){
+  el.onpointerdown=()=>keys[k]=1;
+  el.onpointerup=el.onpointerleave=el.onpointercancel=()=>keys[k]=0;
+}
+P.onclick=()=>{if(!over&&!pit){pit=3;flash='Pit stop!';}};
+c.onclick=()=>{if(over)reset();};
+onkeydown=onkeyup=e=>{const k={ArrowLeft:'l',ArrowRight:'r',' ':'n'}[e.key];if(k)keys[k]=e.type==='keydown'?1:0;};
+const bend=z=>Math.sin((dist+z*400)/700)*130*z*z;
+const project=(lane,z)=>{const p=1-z;return{x:180+bend(z)+(lane-x*p)*(12+150*p),y:170+290*p*p,s:.12+p};};
+function step(dt){
+  time-=dt;
+  if(pit){pit-=dt;speed=0;if(pit<=0){pit=0;tires=1;flash='Fresh tires';}return;}
+  const boost=keys.n&&nitro>0;
+  nitro=Math.max(0,Math.min(1,nitro+dt*(boost?-.5:.05)));
+  const top=(boost?420:280)*(.45+.55*tires);
+  speed+=(top-speed)*dt*1.5;
+  dist+=speed*dt;
+  tires=Math.max(0,tires-dt*(boost?.06:.03));
+  x+=((keys.r||0)-(keys.l||0))*dt*2*(rain?.6:1)*(.5+.5*tires);
+  x-=Math.cos(dist/700)*dt*.35*(speed/280);
+  x=Math.max(-1.3,Math.min(1.3,x));
+  if(Math.abs(x)>1)speed*=1-dt*2;
+  rain=Math.floor(dist/2500)%3===2;
+  if(Math.random()<dt*(1.2+dist/8000))cars.push({lane:[-.65,0,.65][Math.random()*3|0],z:1,boost:Math.random()<.18,hue:Math.random()*360|0});
+  cars.forEach(o=>{
+    o.z-=dt*speed/500;
+    if(!o.hit&&o.z<.08&&o.z>-.02&&Math.abs(o.lane-x)<.35){
+      o.hit=true;
+      if(o.boost){time+=4;nitro=1;flash='+4 seconds';}
+      else{speed*=.25;tires=Math.max(0,tires-.1);flash='Crash!';}
+    }
+  });
+  cars=cars.filter(o=>o.z>-.05&&!(o.hit&&o.boost));
+  if(time<=0){over=true;best=Math.max(best,dist);keys.n=0;}
+}
+function quad(a,b,wa,wb,color){
+  g.fillStyle=color;g.beginPath();g.moveTo(a.x-wa,a.y);g.lineTo(a.x+wa,a.y);g.lineTo(b.x+wb,b.y);g.lineTo(b.x-wb,b.y);g.fill();
+}
+function car(p,color){
+  const w=46*p.s,h=30*p.s;
+  g.fillStyle='#000';g.fillRect(p.x-w*.7,p.y-h*.7,w*1.4,h*.7);
+  g.fillStyle=color;g.fillRect(p.x-w*.4,p.y-h,w*.8,h);g.fillRect(p.x-w*.6,p.y-h*1.2,w*1.2,h*.2);
+}
+function frame(now){
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(!over)step(dt);
+  g.fillStyle=rain?'#39435a':'#5b2a86';g.fillRect(0,0,360,170);
+  g.fillStyle='#14603a';g.fillRect(0,170,360,290);
+  for(let i=30;i>0;i--){
+    const z=i/30,a=project(0,z),b=project(0,z-1/30),wa=a.s*165,wb=b.s*165,stripe=Math.floor((dist/500+z)*15)%2;
+    quad(a,b,wa*1.1,wb*1.1,stripe?'#fff':'#e10600');
+    quad(a,b,wa,wb,stripe?'#4a4a52':'#54545c');
+    if(stripe){quad(project(-.33,z),project(-.33,z-1/30),a.s*2,b.s*2,'#ddd');quad(project(.33,z),project(.33,z-1/30),a.s*2,b.s*2,'#ddd');}
+  }
+  [...cars].sort((a,b)=>b.z-a.z).forEach(o=>{
+    const p=project(o.lane,o.z);
+    if(o.boost){g.fillStyle='#ffd21f';g.beginPath();g.arc(p.x,p.y-14*p.s,14*p.s,0,7);g.fill();}
+    else car(p,`hsl(${o.hue},80%,55%)`);
+  });
+  car({x:180,y:445,s:1.3},pit?'#888':'#00d2be');
+  if(rain){g.strokeStyle='#ffffff60';for(let i=0;i<60;i++){const a=Math.random()*360,b=Math.random()*460;g.beginPath();g.moveTo(a,b);g.lineTo(a-4,b+14);g.stroke();}}
+  g.fillStyle='#fff';g.textAlign='left';g.font='16px system-ui';
+  g.fillText(`Time ${Math.max(0,Math.ceil(time))}   ${Math.round(dist/10)} m   ${Math.round(speed)} km/h`,10,22);
+  g.fillText('Tires',10,46);g.fillText('Nitro',10,68);
+  g.fillStyle=tires>.35?'#7CFC00':'#ff5a36';g.fillRect(60,36,100*tires,10);
+  g.fillStyle='#3fd0ff';g.fillRect(60,58,100*nitro,10);
+  g.fillStyle='#fff';g.textAlign='center';g.fillText(flash,180,100);
+  if(over){g.font='26px system-ui';g.fillText(`Finished: ${Math.round(dist/10)} m`,180,220);g.fillText(`Best ${Math.round(best/10)} m`,180,256);}
+  requestAnimationFrame(frame);
+}
+reset();requestAnimationFrame(frame);
+</script>

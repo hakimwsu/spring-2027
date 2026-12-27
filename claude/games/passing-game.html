@@ -1,0 +1,126 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passing game</title>
+<style>
+body{margin:0 auto;max-width:360px;padding:8px;font-family:system-ui,sans-serif;background:#10331f;color:#fff;text-align:center}
+canvas{width:100%;background:#1f7a45;touch-action:manipulation;cursor:pointer}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #ffffff40;padding:3px}
+button{font:inherit;padding:8px 16px;margin:8px}
+</style>
+<p id="season"></p><p id="hud"></p>
+<canvas id="c" width="360" height="520"></canvas>
+<p>Tap a teammate to pass. In the top half, tap the goal to shoot.</p>
+<p><label>Level <select id="level"></select></label> <button id="pause">Pause</button><button id="again">New season</button></p>
+<p id="shop" hidden>Pick an upgrade:<br><button data-u="pass">Faster passes</button><button data-u="run">Faster runs</button><button data-u="hold">Stronger on the ball</button></p>
+<button id="next" hidden>Next match</button>
+<table id="stats"></table>
+<p>Pass network (thicker line, more passes)</p>
+<canvas id="net" width="360" height="520"></canvas>
+<script>
+const g=c.getContext('2d'),names=['Ana','Beto','Caio','Duda','Edu'];
+let team,foes,keeper,ball,holder,time,goals,lost,press,clock=0,last=0,msg,paused=false,links={},match=1,points=0,against=0,done=false,up,career,half=1;
+const home=[[180,440],[70,350],[290,350],[100,200],[260,170]],roles=['DEF','MID','MID','FWD','FWD'],pace=[38,50,50,58,58];
+function kickoff(){
+  [[180,440],[70,350],[290,350],[100,200],[260,170]].forEach((p,i)=>Object.assign(team[i],{x:p[0],y:p[1],bx:p[0],by:p[1]}));
+  foes=[[180,330],[110,270],[250,260],[180,140]].map(p=>({x:p[0],y:p[1]}));
+  keeper={x:180,y:28};holder=0;ball=null;press=0;
+}
+function network(){
+  const n=net.getContext('2d');n.clearRect(0,0,360,520);n.fillStyle='#1f7a45';n.fillRect(0,0,360,520);
+  n.strokeStyle='#ffd21f';n.textAlign='center';n.font='14px system-ui';
+  Object.entries(links).forEach(([k,c])=>{const [a,b]=k.split(' to ').map(x=>home[names.indexOf(x)]);
+    n.lineWidth=Math.min(12,c*1.5);n.globalAlpha=.6;n.beginPath();n.moveTo(...a);n.lineTo(...b);n.stroke();});
+  n.globalAlpha=1;
+  team.forEach((p,i)=>{const [x,y]=home[i];n.fillStyle='#fff';n.beginPath();n.arc(x,y,10+Math.min(14,p.passes),0,7);n.fill();n.fillText(p.n+' ('+p.passes+')',x,y+40);});
+}
+function newSeason(){match=1;points=0;up={pass:0,run:0,hold:0};career={};newMatch();}
+function newMatch(){
+  against=0;done=false;half=1;shop.hidden=next.hidden=true;
+  team=names.map(n=>({n,passes:0,st:1}));time=90;goals=lost=0;msg='';links={};paused=false;pause.textContent='Pause';kickoff();table();
+}
+function table(){
+  network();
+  const all=team.reduce((s,p)=>s+p.passes,0);
+  stats.innerHTML='<tr><th>Player<th>Passes<th>Share</tr>'+[...team].sort((a,b)=>b.passes-a.passes)
+    .map(p=>`<tr><td>${p.n}<td>${p.passes}<td>${all?Math.round(100*p.passes/all):0}%</tr>`).join('')
+    +Object.entries(links).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,n])=>`<tr><td>${k}<td colspan=2>${n} times</tr>`).join('');
+}
+function move(o,x,y,v,dt){
+  const d=Math.hypot(x-o.x,y-o.y);if(d<1)return;
+  const s=Math.min(d,v*dt);o.x+=(x-o.x)/d*s;o.y+=(y-o.y)/d*s;
+}
+function turnover(text){
+  lost++;msg=text;
+  if((ball||team[holder]).y>260&&Math.random()<.5){against++;msg=text+' They score.';}
+  kickoff();
+}
+const lvl=()=>Math.min(25,+level.value+match-1);
+function finish(){
+  done=true;ball=null;
+  points+=goals>against?3:goals===against?1:0;
+  team.forEach(p=>career[p.n]=(career[p.n]||0)+p.passes);
+  const top=Object.entries(career).sort((a,b)=>b[1]-a[1])[0];
+  msg='';
+  if(match<10){next.hidden=false;shop.hidden=goals<=against;}
+  else msg=`Season over: ${points}/30 points. Top passer ${top[0]} (${top[1]})`;
+}
+c.onclick=e=>{
+  if(paused||ball||time<=0)return;
+  const r=c.getBoundingClientRect(),x=(e.clientX-r.left)*360/r.width,y=(e.clientY-r.top)*520/r.height,h=team[holder];
+  const to=team.findIndex((p,i)=>i!==holder&&Math.hypot(p.x-x,p.y-y)<32);
+  if(to>=0)ball={x:h.x,y:h.y,sx:h.x,sy:h.y,to};
+  else if(y<60&&x>110&&x<250&&h.y<260)ball={x:h.x,y:h.y,sx:h.x,sy:h.y,to:-1,tx:Math.max(135,Math.min(225,x))};
+};
+function step(dt){
+  time-=dt;clock+=dt;
+  const hard=1+.08*(lvl()-1);
+  team.forEach((p,i)=>{p.st=Math.max(0,p.st-dt*(i===holder?.02:.01));});
+  if(half===1&&time<=45){half=2;paused=true;pause.textContent='Start 2nd half';msg='Half time.';team.forEach(p=>p.st=Math.min(1,p.st+.4));kickoff();return;}
+  team.forEach((p,i)=>{if(i!==holder)move(p,p.bx+45*Math.sin(clock*.9+i*2),p.by+35*Math.cos(clock*.7+i),(pace[i]+8*up.run)*(.5+.5*p.st),dt);});
+  const h=team[holder],open=team.filter((p,i)=>i!==holder);
+  foes.forEach((f,i)=>{
+    if(i===0&&!ball)move(f,h.x,h.y,48*hard,dt);
+    else move(f,(h.x+open[i].x)/2,(h.y+open[i].y)/2,42*hard,dt);
+  });
+  move(keeper,(ball||h).x<135?135:Math.min(225,(ball||h).x),28,75*hard,dt);
+  if(ball){
+    const t=ball.to<0?{x:ball.tx,y:8}:team[ball.to];
+    move(ball,t.x,t.y,((ball.to<0?340:270)+30*up.pass)*(.7+.3*team[holder].st),dt);
+    if(ball.to<0&&Math.hypot(keeper.x-ball.x,keeper.y-ball.y)<17)return turnover('Saved!');
+    if(Math.hypot(ball.x-ball.sx,ball.y-ball.sy)>24&&foes.some(f=>Math.hypot(f.x-ball.x,f.y-ball.y)<13))return turnover('Intercepted!');
+    if(Math.hypot(t.x-ball.x,t.y-ball.y)<2){
+      if(ball.to<0){goals++;msg='Goal!';kickoff();}
+      else{team[holder].passes++;const k=names[holder]+' to '+names[ball.to];links[k]=(links[k]||0)+1;holder=ball.to;ball=null;press=0;msg='';table();}
+    }
+  }else{
+    press=foes.some(f=>Math.hypot(f.x-h.x,f.y-h.y)<17)?press+dt:0;
+    if(press>.6+.15*up.hold)turnover('Tackled!');
+  }
+}
+function dot(o,color,r,label){
+  g.fillStyle=color;g.beginPath();g.arc(o.x,o.y,r,0,7);g.fill();
+  if(label){g.fillStyle='#fff';g.fillText(label,o.x,o.y+r+13);}
+}
+function frame(now){
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(time>0&&!paused)step(dt);
+  if(time<=0&&!done)finish();
+  season.textContent=`Match ${match} of 10   Points ${points}`;
+  g.clearRect(0,0,360,520);g.strokeStyle='#ffffff80';g.lineWidth=2;g.textAlign='center';g.font='13px system-ui';
+  g.strokeRect(10,10,340,500);g.strokeRect(130,0,100,10);g.strokeRect(80,10,200,90);
+  g.beginPath();g.moveTo(10,260);g.lineTo(350,260);g.stroke();
+  team.forEach((p,i)=>{dot(p,i===holder&&!ball?'#ffd21f':'#fff',12,p.n+' '+roles[i]);g.fillStyle=p.st>.4?'#7CFC00':'#ff8c00';g.fillRect(p.x-12,p.y-18,24*p.st,3);});
+  foes.forEach(f=>dot(f,'#d62839',12));dot(keeper,'#111',12);
+  dot(ball||{x:team[holder].x+9,y:team[holder].y-9},'#ff8c00',6);
+  hud.textContent=time>0?`Level ${lvl()}   You ${goals} - ${against} Them    Time ${Math.ceil(time)}   ${msg}`:`Full time ${goals} - ${against}. ${msg}`;
+  requestAnimationFrame(frame);
+}
+for(let i=1;i<=20;i++)level.add(new Option(i,i));
+level.onchange=newSeason;
+next.onclick=()=>{match++;newMatch();};
+shop.onclick=e=>{const u=e.target.dataset.u;if(u){up[u]++;shop.hidden=true;}};
+pause.onclick=()=>{paused=!paused;pause.textContent=paused?'Resume':'Pause';};
+again.onclick=newSeason;
+newSeason();requestAnimationFrame(frame);
+</script>
