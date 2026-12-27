@@ -1,0 +1,25 @@
+round,date,race,circuit,laps_2026_rule,laps_2027,past_races,index_if_nothing_changed,index_2027,chance_two_stop,note
+1,2027-03-14,Bahrain,Bahrain,57,54,4,8.3142,8.5813,0.8338,
+2,2027-03-21,Saudi Arabian,Saudi Arabian,50,47,4,0.9361,0.9512,0.2471,
+3,2027-04-04,Australian,Australian,58,55,3,2.0234,2.0924,0.3305,
+4,2027-04-11,Japanese,Japanese,53,50,3,3.7639,3.8523,0.4807,
+5,2027-04-18,Chinese,Chinese,56,54,2,5.1360,5.4920,0.6245,
+6,2027-05-02,Miami,Miami,57,54,5,2.5819,2.6648,0.3772,
+7,2027-05-23,Canadian,Canadian,70,67,3,2.8353,2.9871,0.4046,
+8,2027-06-06,Monaco,Monaco,78,78,,,,,"no dry, uninterrupted race here since 2022"
+9,2027-06-20,Portuguese,Portimao,66,63,,,,,no race here since 2022
+10,2027-07-04,British,British,52,50,2,2.5605,2.7225,0.3820,
+11,2027-07-11,Austrian,Austrian,71,68,5,7.2714,7.6704,0.7837,
+12,2027-07-25,Belgian,Belgian,44,42,4,5.7641,6.0398,0.6692,
+13,2027-08-01,Hungarian,Hungarian,70,67,5,7.1298,7.5115,0.7739,
+14,2027-09-05,Italian,Italian,53,51,4,2.1934,2.3356,0.3500,
+15,2027-09-12,Spanish,Madrid,57,54,1,0.7774,0.8024,0.2374,
+16,2027-09-26,Azerbaijan,Azerbaijan,51,49,4,1.4859,1.5774,0.2911,
+17,2027-10-03,Turkish,Istanbul,58,55,,,,,no race here since 2022
+18,2027-10-10,Singapore,Singapore,62,59,3,3.9217,4.0840,0.5014,
+19,2027-10-24,United States,United States,56,53,5,3.8394,3.9549,0.4899,
+20,2027-10-31,Mexico City,Mexico City,71,68,3,4.3196,4.5566,0.5435,
+21,2027-11-07,São Paulo,São Paulo,71,68,2,6.2432,6.5858,0.7109,
+22,2027-11-20,Las Vegas,Las Vegas,50,47,3,1.7456,1.7737,0.3058,
+23,2027-12-05,Qatar,Qatar,57,54,,,,,a tire-life limit has forced the number of stops
+24,2027-12-12,Abu Dhabi,Abu Dhabi,58,55,5,4.4351,4.5864,0.5461,

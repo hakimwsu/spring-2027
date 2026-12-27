@@ -1,0 +1,10 @@
+version,wear_s_per_lap,stop_index,two_minus_one_s
+Main model,0.0531,6.0334,-0.2599
+Separate wear for each compound,0.0543,6.1755,-1.0645
+Traffic ignored,0.0478,5.4342,0.3431
+Clear-air laps only (gap over 2 s),0.0538,6.1132,-1.6123
+First five laps dropped,0.0558,6.3504,-1.3794
+Laps with a blue flag dropped,0.0541,6.1471,-0.5656
+Top ten finishers only,0.0494,5.6169,-0.0389
+Fuel fixed from physics (0.047 s per lap),0.0502,5.7119,0.4494
+A separate effect for every lap number,0.0482,5.4828,1.3277

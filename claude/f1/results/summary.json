@@ -1,0 +1,322 @@
+{
+  "races_total": 115,
+  "races_dry": 86,
+  "laps_total": 128206,
+  "held_out_stints": {
+    "no traffic (Grok's form)": {
+      "stints": 3885.0,
+      "typical_lap_error_s": 0.565,
+      "typical_stint_error_s": 3.969,
+      "races_better_than_no_traffic": 0,
+      "races": 86
+    },
+    "traffic, curved wear": {
+      "stints": 3885.0,
+      "typical_lap_error_s": 0.484,
+      "typical_stint_error_s": 3.293,
+      "races_better_than_no_traffic": 85,
+      "races": 86
+    },
+    "traffic, one wear rate": {
+      "stints": 3885.0,
+      "typical_lap_error_s": 0.487,
+      "typical_stint_error_s": 3.308,
+      "races_better_than_no_traffic": 85,
+      "races": 86
+    },
+    "traffic, wear by compound": {
+      "stints": 3885.0,
+      "typical_lap_error_s": 0.478,
+      "typical_stint_error_s": 3.266,
+      "races_better_than_no_traffic": 86,
+      "races": 86
+    }
+  },
+  "hungary": [
+    {
+      "year": 2023,
+      "clean_laps": 1113,
+      "track_temp_c": 48.2,
+      "r2": 0.8677,
+      "wear_s_per_lap": 0.0601,
+      "wear_se": 0.0048,
+      "fuel_s_per_lap": -0.0471,
+      "fuel_se": 0.002,
+      "gap_under_1s_cost": 0.6901,
+      "gap_under_1s_se": 0.0619,
+      "gap_1_2s_cost": 0.3238,
+      "gap_2_3s_cost": 0.1809,
+      "pit_loss_s": 22.1608,
+      "stops_timed": 33,
+      "stop_index": 6.6434,
+      "stop_index_low": 5.7552,
+      "stop_index_high": 7.839,
+      "two_minus_one_s": -4.3772,
+      "low": -9.0162,
+      "high": -0.3764,
+      "chance_two_stop_faster": 0.9885,
+      "best_one_stop": "36 Medium + 34 Hard",
+      "best_two_stop_stints": "22-24-24",
+      "finishers": 18,
+      "one_stoppers": 0,
+      "two_or_more": 18
+    },
+    {
+      "year": 2024,
+      "clean_laps": 1233,
+      "track_temp_c": 45.1,
+      "r2": 0.8506,
+      "wear_s_per_lap": 0.079,
+      "wear_se": 0.0037,
+      "fuel_s_per_lap": -0.0456,
+      "fuel_se": 0.0013,
+      "gap_under_1s_cost": 0.9225,
+      "gap_under_1s_se": 0.0799,
+      "gap_1_2s_cost": 0.5104,
+      "gap_2_3s_cost": 0.2983,
+      "pit_loss_s": 21.2584,
+      "stops_timed": 40,
+      "stop_index": 9.1099,
+      "stop_index_low": 8.3775,
+      "stop_index_high": 9.8673,
+      "two_minus_one_s": -12.1464,
+      "low": -14.9169,
+      "high": -9.1589,
+      "chance_two_stop_faster": 1.0,
+      "best_one_stop": "36 Medium + 34 Hard",
+      "best_two_stop_stints": "22-24-24",
+      "finishers": 19,
+      "one_stoppers": 1,
+      "two_or_more": 18
+    },
+    {
+      "year": 2025,
+      "clean_laps": 1289,
+      "track_temp_c": 31.5,
+      "r2": 0.8391,
+      "wear_s_per_lap": 0.0531,
+      "wear_se": 0.0031,
+      "fuel_s_per_lap": -0.0503,
+      "fuel_se": 0.0018,
+      "gap_under_1s_cost": 0.8534,
+      "gap_under_1s_se": 0.106,
+      "gap_1_2s_cost": 0.4534,
+      "gap_2_3s_cost": 0.1922,
+      "pit_loss_s": 21.5422,
+      "stops_timed": 29,
+      "stop_index": 6.0334,
+      "stop_index_low": 5.0518,
+      "stop_index_high": 6.7863,
+      "two_minus_one_s": -0.2599,
+      "low": -3.3314,
+      "high": 2.6362,
+      "chance_two_stop_faster": 0.6295,
+      "best_one_stop": "35 Medium + 35 Hard",
+      "best_two_stop_stints": "23-23-24",
+      "finishers": 19,
+      "one_stoppers": 10,
+      "two_or_more": 9
+    },
+    {
+      "year": 2026,
+      "clean_laps": 1231,
+      "track_temp_c": 50.4,
+      "r2": 0.8944,
+      "wear_s_per_lap": 0.0734,
+      "wear_se": 0.0055,
+      "fuel_s_per_lap": -0.0498,
+      "fuel_se": 0.0024,
+      "gap_under_1s_cost": 0.7097,
+      "gap_under_1s_se": 0.1123,
+      "gap_1_2s_cost": 0.267,
+      "gap_2_3s_cost": 0.1535,
+      "pit_loss_s": 22.772,
+      "stops_timed": 32,
+      "stop_index": 7.8922,
+      "stop_index_low": 6.8102,
+      "stop_index_high": 9.0146,
+      "two_minus_one_s": -8.8687,
+      "low": -13.1221,
+      "high": -4.5906,
+      "chance_two_stop_faster": 1.0,
+      "best_one_stop": "36 Medium + 34 Hard",
+      "best_two_stop_stints": "22-24-24",
+      "finishers": 19,
+      "one_stoppers": 2,
+      "two_or_more": 17
+    }
+  ],
+  "pit_window_within_1s": [
+    31,
+    39
+  ],
+  "robustness": [
+    {
+      "version": "Main model",
+      "wear_s_per_lap": 0.0531,
+      "stop_index": 6.0334,
+      "two_minus_one_s": -0.2599
+    },
+    {
+      "version": "Separate wear for each compound",
+      "wear_s_per_lap": 0.0543,
+      "stop_index": 6.1755,
+      "two_minus_one_s": -1.0645
+    },
+    {
+      "version": "Traffic ignored",
+      "wear_s_per_lap": 0.0478,
+      "stop_index": 5.4342,
+      "two_minus_one_s": 0.3431
+    },
+    {
+      "version": "Clear-air laps only (gap over 2 s)",
+      "wear_s_per_lap": 0.0538,
+      "stop_index": 6.1132,
+      "two_minus_one_s": -1.6123
+    },
+    {
+      "version": "First five laps dropped",
+      "wear_s_per_lap": 0.0558,
+      "stop_index": 6.3504,
+      "two_minus_one_s": -1.3794
+    },
+    {
+      "version": "Laps with a blue flag dropped",
+      "wear_s_per_lap": 0.0541,
+      "stop_index": 6.1471,
+      "two_minus_one_s": -0.5656
+    },
+    {
+      "version": "Top ten finishers only",
+      "wear_s_per_lap": 0.0494,
+      "stop_index": 5.6169,
+      "two_minus_one_s": -0.0389
+    },
+    {
+      "version": "Fuel fixed from physics (0.047 s per lap)",
+      "wear_s_per_lap": 0.0502,
+      "stop_index": 5.7119,
+      "two_minus_one_s": 0.4494
+    },
+    {
+      "version": "A separate effect for every lap number",
+      "wear_s_per_lap": 0.0482,
+      "stop_index": 5.4828,
+      "two_minus_one_s": 1.3277
+    }
+  ],
+  "norris_minus_piastri": {
+    "Basic pace": -0.71,
+    "Tire wear": 21.79,
+    "Pit stops": -18.7,
+    "Traffic": -5.18,
+    "Letting cars past": 0.0,
+    "First lap": 2.11,
+    "Unexplained": 0.0,
+    "Total": -0.7
+  },
+  "all_races": {
+    "little_safety_car": {
+      "races": 36,
+      "rank_correlation": 0.7972443550939794,
+      "correlation": 0.8110832328984388,
+      "exactly_right": 26,
+      "best_constant_guess_right": 18
+    },
+    "all_dry": {
+      "races": 82,
+      "rank_correlation": 0.6337671913302522,
+      "correlation": 0.4872279842361604,
+      "exactly_right": 54,
+      "best_constant_guess_right": 38
+    },
+    "only_2026": {
+      "races": 12,
+      "rank_correlation": 0.7692307692307694,
+      "correlation": 0.8372275679109502,
+      "exactly_right": 10,
+      "best_constant_guess_right": 6
+    },
+    "bands": [
+      {
+        "band": "under 3",
+        "races": 7,
+        "mean_stops": 1.167,
+        "mostly_two_or_more": 1
+      },
+      {
+        "band": "3 to 6",
+        "races": 17,
+        "mean_stops": 1.546,
+        "mostly_two_or_more": 8
+      },
+      {
+        "band": "over 6",
+        "races": 12,
+        "mean_stops": 2.123,
+        "mostly_two_or_more": 11
+      }
+    ],
+    "forecast": {
+      "pairs": 48,
+      "index_over_6_right": 34,
+      "same_as_last_year_right": 34,
+      "rank_correlation_index": 0.6406713508021589,
+      "rank_correlation_last_year": 0.643227822544174
+    },
+    "wear_change_per_degree": {
+      "pairs": 48,
+      "slope": 0.00019076543971449287,
+      "se": 0.0006848000662280845
+    }
+  },
+  "undercuts": {
+    "pairs_found": 389,
+    "pairs_used": 366,
+    "slope": 0.8550364122804417,
+    "slope_se": 0.13129742439709605,
+    "constant": 0.7573675839840347,
+    "constant_se": 0.3445989003601827,
+    "by_laps_earlier": [
+      {
+        "laps_earlier": "1 lap",
+        "pairs": 182,
+        "typical_gain": 0.839,
+        "predicted": 0.902,
+        "got_ahead": 0.368
+      },
+      {
+        "laps_earlier": "2 laps",
+        "pairs": 63,
+        "typical_gain": 1.57,
+        "predicted": 1.764,
+        "got_ahead": 0.46
+      },
+      {
+        "laps_earlier": "3 to 6 laps",
+        "pairs": 121,
+        "typical_gain": 5.533,
+        "predicted": 3.711,
+        "got_ahead": 0.752
+      }
+    ]
+  },
+  "grok_check": {
+    "laps_in_grok_data": 1369,
+    "laps_also_in_mine": 1368,
+    "lap_times_agree_within_0.01s": 1348,
+    "compounds_disagree": 0,
+    "slow_lap_rule_flagged": 50,
+    "slow_lap_rule_removed_nothing_else_did": 1,
+    "correlation_between_neighbouring_laps_errors": 0.5524616284818585,
+    "true_se_over_reported_se": {
+      "wear_HARD": 1.77,
+      "wear_MEDIUM": 2.11,
+      "fuel": 2.38
+    },
+    "one_stop_plans_tied_for_best": 2,
+    "two_stop_plans_tied_for_best": 6,
+    "share_of_undercuts_called_a_success": 1.0
+  }
+}

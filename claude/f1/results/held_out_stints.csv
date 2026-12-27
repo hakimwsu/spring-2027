@@ -1,0 +1,5 @@
+model,stints,typical_lap_error_s,typical_stint_error_s,races_better_than_no_traffic,races
+no traffic (Grok's form),3885.0000,0.5654,3.9692,0,86
+"traffic, curved wear",3885.0000,0.4843,3.2930,85,86
+"traffic, one wear rate",3885.0000,0.4868,3.3080,85,86
+"traffic, wear by compound",3885.0000,0.4784,3.2660,86,86

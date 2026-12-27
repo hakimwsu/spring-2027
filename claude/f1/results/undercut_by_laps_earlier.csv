@@ -1,0 +1,4 @@
+laps_earlier,pairs,typical_gain,predicted,got_ahead
+1 lap,182,0.8390,0.9022,0.3681
+2 laps,63,1.5700,1.7644,0.4603
+3 to 6 laps,121,5.5330,3.7114,0.7521
