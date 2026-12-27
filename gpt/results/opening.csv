@@ -1,0 +1,19 @@
+date,match_id,team,side,team_id,opponent_id,returning,opponent_returning,league_mean,prediction,actual,error_abs,baseline_abs
+2026-08-07,3bntzjn4dynezf144e4dv7axg,Estoril,home,22mo7qbsnyi8wtucpvhgvhw2q,5c0sf1eaipcxvdw9o22of2jdp,True,True,404.915,420.560,429.000,8.440,24.085
+2026-08-07,3bntzjn4dynezf144e4dv7axg,Famalicão,away,5c0sf1eaipcxvdw9o22of2jdp,22mo7qbsnyi8wtucpvhgvhw2q,True,True,404.915,394.690,433.000,38.310,28.085
+2026-08-08,3b6jf61r6ujgdg8zf97zkxtzo,Estrela,home,85nuf5511v5omdretfoh0c4k4,7catg5lpivcmpf4xhggh6d8rk,True,True,404.915,351.472,349.000,2.472,55.915
+2026-08-08,3b6jf61r6ujgdg8zf97zkxtzo,Sporting CP,away,7catg5lpivcmpf4xhggh6d8rk,85nuf5511v5omdretfoh0c4k4,True,True,404.915,471.837,446.000,25.837,41.085
+2026-08-08,3cfomqrpikh3wnzp3f3t54dg4,Marítimo,home,7kfx3xpj2c2wxinsyi16i9gaz,ewsf6evtguu9j7k6js4tlgl89,False,True,404.915,427.636,305.000,122.636,99.915
+2026-08-08,3cfomqrpikh3wnzp3f3t54dg4,Casa Pia,away,ewsf6evtguu9j7k6js4tlgl89,7kfx3xpj2c2wxinsyi16i9gaz,True,False,404.915,348.794,470.000,121.206,65.085
+2026-08-08,3ed6leyh2l3qpumxn5p0lhwyc,Vitória Guimarães,home,8gvg1ranyf93hprfkwx3ofl2y,dich5v7sw466smbqap0d9rbyj,True,True,404.915,408.502,495.000,86.498,90.085
+2026-08-08,3ed6leyh2l3qpumxn5p0lhwyc,Arouca,away,dich5v7sw466smbqap0d9rbyj,8gvg1ranyf93hprfkwx3ofl2y,True,True,404.915,392.748,380.000,12.748,24.915
+2026-08-09,3c1tbwj0pw9oy9loe2xc400es,Gil Vicente,home,bwt8yfk8rkcwiwyr0mopd7wqd,cgvbluoerzbzcr7aaxge3wkcv,True,True,404.915,412.575,487.000,74.425,82.085
+2026-08-09,3c1tbwj0pw9oy9loe2xc400es,Rio Ave,away,cgvbluoerzbzcr7aaxge3wkcv,bwt8yfk8rkcwiwyr0mopd7wqd,True,True,404.915,380.984,285.000,95.984,119.915
+2026-08-09,3ctm5pz7tk5fit2xdok6i0i6s,Moreirense,home,4a3yqn3kt1l18oklr7zxo4f1s,26t6lvlpql4w5wu1ih73qpy36,True,True,404.915,394.310,340.000,54.310,64.915
+2026-08-09,3ctm5pz7tk5fit2xdok6i0i6s,Sporting Braga,away,26t6lvlpql4w5wu1ih73qpy36,4a3yqn3kt1l18oklr7zxo4f1s,True,True,404.915,515.895,616.000,100.105,211.085
+2026-08-09,3d7jo2zvcl41btzgt392t8cgk,Porto,home,66bsnl0zjb7l5akwo00h0y5me,2f40cprg8nv4stxq2o4yxpx54,True,True,404.915,459.605,397.000,62.605,7.915
+2026-08-09,3d7jo2zvcl41btzgt392t8cgk,Alverca,away,2f40cprg8nv4stxq2o4yxpx54,66bsnl0zjb7l5akwo00h0y5me,True,True,404.915,362.204,339.000,23.204,65.915
+2026-08-09,3dz8wwgmtu7duwydyvi2dn3f8,Benfica,home,9ldqu49smv1xg2va0n2cy28zl,e7u3mygqhm9cwdarcsm03t6d1,True,False,404.915,446.930,515.000,68.070,110.085
+2026-08-09,3dz8wwgmtu7duwydyvi2dn3f8,Académico de Viseu,away,e7u3mygqhm9cwdarcsm03t6d1,9ldqu49smv1xg2va0n2cy28zl,False,True,404.915,375.324,314.000,61.324,90.915
+2026-08-10,3dlf30gnkheja959coawk03kk,Santa Clara,home,cmbqc74mshg77ra7mywec2a6b,99xu9ofwhlbp0lg1j4eiplgrg,True,True,404.915,387.958,389.000,1.042,15.915
+2026-08-10,3dlf30gnkheja959coawk03kk,Nacional,away,99xu9ofwhlbp0lg1j4eiplgrg,cmbqc74mshg77ra7mywec2a6b,True,True,404.915,365.234,373.000,7.766,31.915

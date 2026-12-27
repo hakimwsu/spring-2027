@@ -22,12 +22,13 @@ def valid(data, item):
             hashlib.sha1(header + data, usedforsecurity=False).hexdigest() == item["sha"])
 
 
-def resolve(cache, allow_download=False, checkout=HERE.parent):
+def resolve(cache, allow_download=False, checkout=HERE.parent, manifest=MANIFEST):
     """Try the cache, an exact local copy, Git history, then optional public download."""
     cache = cache.resolve()
     if cache == checkout.resolve():
         raise ValueError("Use a separate cache directory")
-    for item in MANIFEST["files"]:
+    ref = manifest["ref"]
+    for item in manifest["files"]:
         path = item["path"]
         target, original = cache / path, checkout / path
         if target.exists():
@@ -37,14 +38,14 @@ def resolve(cache, allow_download=False, checkout=HERE.parent):
         data = original.read_bytes() if original.is_file() else b""
         if not valid(data, item) and (checkout / ".git").exists():
             try:
-                data = subprocess.run(["git", "show", f"{REF}:{path}"], cwd=checkout,
+                data = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=checkout,
                                       capture_output=True, check=True).stdout
             except (FileNotFoundError, subprocess.CalledProcessError):
                 data = b""
         if not valid(data, item):
             if not allow_download:
                 raise FileNotFoundError(f"Missing {path}. Run with --download once.")
-            url = f"https://raw.githubusercontent.com/{REPO}/{REF}/{path}"
+            url = f"https://raw.githubusercontent.com/{REPO}/{ref}/{path}"
             for delay in (0, 2, 5):
                 time.sleep(delay)
                 try:

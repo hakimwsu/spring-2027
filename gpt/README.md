@@ -1,6 +1,6 @@
 # GPT · Spring 2027 sports forecasts
 
-**December 26, 2026** · [Next 28 Liga fixtures](FIXTURES.md) · [F1 lap times](LAPS.md) · [Pit windows](PIT.md) · [Portugal passing](LIGA.md) · [Season checklist](SEASON.md)
+**[Season start and rehearsal](START.md)** · [Next 28 Liga fixtures](FIXTURES.md) · [F1 lap times](LAPS.md) · [Pit windows](PIT.md) · [Portugal passing](LIGA.md) · [Season checklist](SEASON.md)
 
 **First forward test** · Santa Clara vs Estrela, December 27 at 07:30 Pacific. The model projects **416 vs 325** attempted passes. All 28 fixtures use data through December 22. The result files keep the original forecasts available for later scoring.
 
@@ -20,7 +20,7 @@ For the final review, preserve the original forecast CSVs and input identities. 
 
 ## Reproduce from the repository root
 
-The reports and CSVs open directly on GitHub. For an independent rerun use Python 3.12 in a fresh environment. The normal repository runner is unchanged.
+For the four new races and the complete readiness check, use [the season start guide](START.md). The reports and CSVs open directly on GitHub. For an independent rerun use Python 3.12 in a fresh environment. The normal repository runner is unchanged.
 
 ```sh
 python -m pip install -r gpt/requirements.txt

@@ -1,0 +1,5 @@
+event,race,status,pit_rows,pit_outs,paired,caution_laps,inconsistent_drivers,retained_losses,distance,pair,cap_1,cap_2,n_fit,scenarios,pit_q25_s,pit_median_s,pit_q75_s
+2025_bahrain,2025_session_10014,ok,42,42,42,32-35,,28,57,MEDIUM-HARD,31,30,725,63,23.376000,23.881000,25.293000
+2025_japan,2025_session_10006,ok,21,21,21,,,21,53,MEDIUM-HARD,32,38,939,63,23.850000,24.468000,25.123000
+2026_qatar,2026_session_11428,ok,41,41,41,11-12,,30,58,MEDIUM-HARD,26,27,995,69,26.739000,27.679000,29.419000
+2026_abudhabi,2026_session_11436,ok,36,36,36,2 | 38-39,30.000000,29,58,SOFT-MEDIUM,35,42,937,63,22.856000,23.658000,25.142000

@@ -5,6 +5,7 @@ from pathlib import Path
 import inputs
 import laps
 import liga
+import opening
 import pit
 import score_liga
 
@@ -23,6 +24,7 @@ def main():
     laps.run(root, args.out)
     pit.run(root, args.out)
     liga.run(root, args.out)
+    opening.run(root, args.out)
     state = score_liga.evaluate(args.out, liga.load(root / "liga-portugal-passing/data/2026_2027",
                                                    "2026_2027"))
     if not state["status"].status.eq("pending").all():

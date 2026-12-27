@@ -1,0 +1,125 @@
+{
+  "ref": "8ff64136fe534b14d2b332dae40065b2f3e472c6",
+  "files": [
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/laps_flagged.csv",
+      "sha": "3f274061fc18297fa38c4a208111c9225f40598e",
+      "size": 419181
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/pit_loss_events.csv",
+      "sha": "cb22e7d92b81e2f0e962466bc56466fdabb70bd1",
+      "size": 2829
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/pits.csv",
+      "sha": "392b510cacfa3ff9c7262e2f226748c2aa8f35f6",
+      "size": 2904
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/race_control.csv",
+      "sha": "e4595667cb607ad2f966f540b6f624e46bc8d571",
+      "size": 11217
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/session_meta.json",
+      "sha": "c02d20a1d4f9da5d2bbade294b1711cb9a94731e",
+      "size": 1264
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_bahrain/weather.csv",
+      "sha": "ca71581255a4f5e93a07ecd6216b4814f33e2070",
+      "size": 11955
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/laps_flagged.csv",
+      "sha": "c68728a1722fc3f55b5a47ae73c75cd88595d8d3",
+      "size": 381722
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/pit_loss_events.csv",
+      "sha": "544bdfd061798782601f17c8cf650eb2d9332c9a",
+      "size": 1418
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/pits.csv",
+      "sha": "7a373da6d476bb354b04ba333f067ac11b4b15fb",
+      "size": 1515
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/race_control.csv",
+      "sha": "118dffccfcca9031520ac8dde535e898476436ae",
+      "size": 2958
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/session_meta.json",
+      "sha": "4a1e130f53d7848b7a91e994ded77eaaeb4e37ec",
+      "size": 1261
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2025_japan/weather.csv",
+      "sha": "6e6e49e4b717c551c4dab7a17b99ac696d3a3b26",
+      "size": 10731
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/laps_flagged.csv",
+      "sha": "0a3fe99370fbd84abffb0b046894e9091900a6db",
+      "size": 405682
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/pit_loss_events.csv",
+      "sha": "9c4b3fa13fc548e86971d25de39a5e66997eca02",
+      "size": 2393
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/pits.csv",
+      "sha": "1f9796ed38872570b14ef0f875e93d9c4703037e",
+      "size": 2526
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/race_control.csv",
+      "sha": "bd9d68e6ff8c2b2f13347bc841f5a59adb9a00de",
+      "size": 18802
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/session_meta.json",
+      "sha": "4cd01973f5f56a676d1ad6e97bf4ac7e05d2b229",
+      "size": 1305
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_abudhabi/weather.csv",
+      "sha": "04fed60432b8774595bc0d7594a87598575ac657",
+      "size": 11589
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/laps_flagged.csv",
+      "sha": "b532bbe91d072cd75d9e38679bb3fa42b2499a60",
+      "size": 410587
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/pit_loss_events.csv",
+      "sha": "099fd788a0104dfe3594619a6f45bd1dc6c6cd69",
+      "size": 2692
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/pits.csv",
+      "sha": "4bfdacda81260521070f2521a50b5c3e9c41e410",
+      "size": 2860
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/race_control.csv",
+      "sha": "cc655fa95ad4e03d8ed41e3fbf235697be657d21",
+      "size": 14828
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/session_meta.json",
+      "sha": "bb68a13e4b0e5825244a61d9b713ded8af47daef",
+      "size": 1259
+    },
+    {
+      "path": "f1-pit-strategy/data/benchmark/2026_qatar/weather.csv",
+      "sha": "3514611362e08bd7606155b96d724ae7e41b6ed9",
+      "size": 11050
+    }
+  ]
+}
