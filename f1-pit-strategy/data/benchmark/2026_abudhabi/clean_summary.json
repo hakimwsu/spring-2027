@@ -1,0 +1,68 @@
+{
+  "raw_laps": 1157,
+  "clean_laps": 1009,
+  "removed_missing_time": 3,
+  "removed_lap_1": 22,
+  "removed_pit_out": 36,
+  "removed_pit_in": 36,
+  "sc_vsc_laps": [
+    2,
+    38,
+    39
+  ],
+  "removed_sc_vsc": 59,
+  "removed_outlier_107": 98,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "SOFT": 603,
+    "MEDIUM": 388,
+    "HARD": 18
+  },
+  "max_lap": 58,
+  "n_drivers": 22,
+  "pit_loss": {
+    "n_pit_events_matched": 36,
+    "n_plausible": 30,
+    "median_empirical_pit_loss_s": 23.647500000000008,
+    "mean_empirical_pit_loss_s": 24.32593333333334,
+    "std_empirical_pit_loss_s": 2.2514042197969535,
+    "median_lane_duration_s": 22.006500000000003,
+    "n_sc_vsc_stops": 3
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 11436,
+    "meeting_key": 1302,
+    "season": 2026,
+    "session_name": "Race",
+    "meeting_name": "Abu Dhabi Grand Prix",
+    "meeting_official_name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+    "circuit": "Yas Marina Circuit",
+    "location": "Yas Marina",
+    "country": "United Arab Emirates",
+    "date_start_utc": "2026-12-06T13:00:00+00:00",
+    "n_drivers": 22,
+    "n_laps_raw": 1157,
+    "n_stints": 58,
+    "n_pits": 36,
+    "n_intervals": 26151,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=11436",
+      "laps": "https://api.openf1.org/v1/laps?session_key=11436",
+      "stints": "https://api.openf1.org/v1/stints?session_key=11436",
+      "pit": "https://api.openf1.org/v1/pit?session_key=11436",
+      "weather": "https://api.openf1.org/v1/weather?session_key=11436",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=11436",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=11436",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=11436",
+      "intervals": "https://api.openf1.org/v1/intervals?session_key=11436"
+    },
+    "slug": "2026_abudhabi",
+    "year": 2026,
+    "gp": "Abu Dhabi",
+    "prior_deg_class": "low"
+  },
+  "slug": "2026_abudhabi",
+  "prior_deg_class": "low"
+}

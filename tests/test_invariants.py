@@ -18,8 +18,9 @@ LIGA = ROOT / "liga-portugal-passing"
 
 def test_f1_original_outputs_have_no_nans() -> None:
     model = json.loads((F1 / "outputs" / "lap_model.json").read_text())
-    assert model["n_obs"] > 1000
-    assert np.isfinite(model["r_squared"])
+    assert model["n_obs"] == 1289
+    assert abs(model["r_squared"] - 0.6989323949888328) < 1e-9
+    assert abs(model["pit_loss"]["median_empirical_pit_loss_s"] - 20.936) < 1e-6
     clean = pd.read_csv(F1 / "data" / "laps_clean.csv")
     assert clean["lap_duration"].notna().all()
     assert (F1 / "figures" / "01_clean_lap_times.png").exists()
@@ -27,13 +28,16 @@ def test_f1_original_outputs_have_no_nans() -> None:
 
 def test_f1_benchmark_and_research() -> None:
     catalog = json.loads((F1 / "data" / "benchmark" / "catalog.json").read_text())
-    assert len(catalog["races"]) >= 4
+    assert len(catalog["races"]) >= 8
+    slugs = {spec["slug"] for spec in catalog["races"]}
+    assert "2025_bahrain" in slugs
     for spec in catalog["races"]:
         clean = pd.read_csv(F1 / "data" / "benchmark" / spec["slug"] / "laps_clean.csv")
         assert len(clean) > 200
         assert clean["lap_duration"].notna().all()
         summary = json.loads((F1 / "data" / "benchmark" / spec["slug"] / "clean_summary.json").read_text())
         assert summary["rainfall_samples"] == 0
+        assert (F1 / "data" / "benchmark" / spec["slug"] / "intervals.csv").exists()
     comparison = pd.read_csv(F1 / "outputs" / "research" / "model_comparison.csv")
     assert set(comparison["model"]) >= {"linear", "quadratic", "piecewise"}
     assert comparison[["r_squared", "rmse", "aic", "bic"]].notna().all().all()
@@ -55,8 +59,27 @@ def test_f1_benchmark_and_research() -> None:
         "10_stint_curves.png",
         "11_monte_carlo_strategy.png",
         "12_undercut_overcut.png",
+        "13_team_pit_loss.png",
+        "14_dirty_air_penalty.png",
+        "15_2027_circuit_priors.png",
     ]:
         assert (F1 / "figures" / name).exists()
+
+
+def test_f1_preseason_maxout() -> None:
+    teams = pd.read_csv(F1 / "outputs" / "research" / "team_pit_loss_distributions.csv")
+    assert len(teams) >= 8
+    assert teams["median_s"].notna().all()
+    assert (teams["iqr_s"] >= 0).all()
+    dirty = json.loads((F1 / "outputs" / "research" / "dirty_air_model.json").read_text())
+    assert dirty["n_usable"] > 1000
+    assert np.isfinite(dirty["penalty_under_1_0_s"])
+    priors = pd.read_csv(F1 / "data" / "priors" / "circuit_priors_2027.csv")
+    assert len(priors) == 24
+    assert priors["session_key_2027"].notna().all()
+    team_mc = json.loads((F1 / "outputs" / "research" / "team_pit_monte_carlo.json").read_text())
+    assert team_mc["available"]
+    assert team_mc["n_sims"] >= 2000
 
 
 def test_liga_original_and_advanced() -> None:
@@ -86,8 +109,26 @@ def test_liga_original_and_advanced() -> None:
         "10_gini_hhi_2026_27.png",
         "11_position_volume_accuracy_2026_27.png",
         "12_top_passer_match_points_2026_27.png",
+        "13_longitudinal_concentration.png",
     ]:
         assert (LIGA / "figures" / name).exists()
+
+
+def test_liga_multiseason_and_power() -> None:
+    panel = pd.read_csv(LIGA / "outputs" / "advanced" / "longitudinal_concentration_panel.csv")
+    assert panel["season"].nunique() >= 4
+    assert np.allclose(panel["share_sum"], 1.0)
+    power = json.loads((LIGA / "outputs" / "advanced" / "power_analysis_2026_27.json").read_text())
+    assert power["n_team_matches"] >= 200
+    assert power["n_team_matches_needed"] > power["n_team_matches"]
+    assert (LIGA / "MATCHWEEK_TRACKER.md").exists()
+    assert (LIGA / "outputs" / "advanced" / "MATCHWEEK_TRACKER.md").exists()
+    hist = json.loads((LIGA / "data" / "historical" / "SOURCE.json").read_text())
+    assert hist["2024-2025"]["n_played_fixtures"] == 306
+    style = json.loads((LIGA / "outputs" / "advanced" / "passing_style_summary.json").read_text())
+    assert "totalLongBalls" in style["available_columns"]
+    assert (ROOT / "HANDOFF_FOR_CHATGPT.md").exists()
+    assert not (ROOT / "claude").exists()
 
 
 def test_refresh_status_documents_live_season() -> None:

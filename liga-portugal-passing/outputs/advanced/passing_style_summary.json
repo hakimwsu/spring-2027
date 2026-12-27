@@ -1,0 +1,95 @@
+{
+  "available_columns": [
+    "match_id",
+    "match_date",
+    "player_id",
+    "player_name",
+    "position",
+    "team_name",
+    "season",
+    "minsPlayed",
+    "totalPass",
+    "accuratePass",
+    "totalAttAssist",
+    "successfulFinalThirdPasses",
+    "totalFinalThirdPasses",
+    "fwdPass",
+    "totalLongBalls",
+    "accurateLongBalls",
+    "totalCross",
+    "accurateCross",
+    "touches",
+    "backwardPass",
+    "finalThirdEntries",
+    "progressiveCarries"
+  ],
+  "missing_columns": [],
+  "models": {
+    "2025-2026": {
+      "n": 18,
+      "r_squared": 0.8691910024378136,
+      "params": {
+        "Intercept": 784.6394968743351,
+        "passes": -0.0042647652151332266,
+        "accuracy": -504.31171571853594,
+        "final_third_share": 130.21327929797087,
+        "forward_share": -345.9928048423661,
+        "long_ball_share": -1014.5542797893362,
+        "backward_share": -279.28394989277376
+      },
+      "pvalues": {
+        "Intercept": 0.1179634622648747,
+        "passes": 0.13435004957328983,
+        "accuracy": 0.2723528726590627,
+        "final_third_share": 0.23855394758150922,
+        "forward_share": 0.18567609451674227,
+        "long_ball_share": 0.033413032959997736,
+        "backward_share": 0.4922907684026396
+      }
+    },
+    "2026-2027": {
+      "n": 18,
+      "r_squared": 0.7442232046608654,
+      "params": {
+        "Intercept": -721.0395438581595,
+        "passes": 0.009643948859103397,
+        "accuracy": 634.8999833752862,
+        "final_third_share": -10.802581466463408,
+        "forward_share": 481.69098671025483,
+        "long_ball_share": 289.5000758728306,
+        "backward_share": -239.87683984905192
+      },
+      "pvalues": {
+        "Intercept": 0.024222235041278888,
+        "passes": 0.14865764831511535,
+        "accuracy": 0.03776844601328028,
+        "final_third_share": 0.8971288276115584,
+        "forward_share": 0.021896619230975637,
+        "long_ball_share": 0.19932924939565722,
+        "backward_share": 0.22791064094233693
+      }
+    },
+    "2024-2025": {
+      "n": 18,
+      "r_squared": 0.9311219387055957,
+      "params": {
+        "Intercept": 645.4153619142255,
+        "passes": 0.000611223555542717,
+        "accuracy": -741.4279532207331,
+        "final_third_share": 487.6455451522271,
+        "forward_share": -331.3389344402027,
+        "long_ball_share": -550.7358816617925,
+        "backward_share": 681.3016848789299
+      },
+      "pvalues": {
+        "Intercept": 0.04044147429568517,
+        "passes": 0.8610548946971115,
+        "accuracy": 0.027050080669449375,
+        "final_third_share": 0.00031277538627106467,
+        "forward_share": 0.05105056332655368,
+        "long_ball_share": 0.06923636253447277,
+        "backward_share": 0.030440255202117815
+      }
+    }
+  }
+}

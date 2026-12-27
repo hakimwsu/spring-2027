@@ -8,6 +8,7 @@ FIGURES = ROOT / "figures"
 OUTPUTS = ROOT / "outputs"
 BENCHMARK = DATA / "benchmark"
 RESEARCH = OUTPUTS / "research"
+PRIORS = DATA / "priors"
 
-for folder in (DATA, FIGURES, OUTPUTS, BENCHMARK, RESEARCH):
+for folder in (DATA, FIGURES, OUTPUTS, BENCHMARK, RESEARCH, PRIORS):
     folder.mkdir(parents=True, exist_ok=True)

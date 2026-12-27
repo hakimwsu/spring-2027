@@ -17,6 +17,7 @@ SCRIPTS = [
     "07_fit_research_models.py",
     "08_monte_carlo.py",
     "09_research_figures.py",
+    "10_preseason_maxout.py",
 ]
 
 

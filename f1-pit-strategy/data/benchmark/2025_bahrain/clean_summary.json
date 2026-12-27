@@ -1,0 +1,68 @@
+{
+  "raw_laps": 1129,
+  "clean_laps": 972,
+  "removed_missing_time": 1,
+  "removed_lap_1": 20,
+  "removed_pit_out": 42,
+  "removed_pit_in": 42,
+  "sc_vsc_laps": [
+    32,
+    34,
+    35
+  ],
+  "removed_sc_vsc": 60,
+  "removed_outlier_107": 119,
+  "rainfall_samples": 0,
+  "compounds_clean": {
+    "MEDIUM": 455,
+    "HARD": 270,
+    "SOFT": 247
+  },
+  "max_lap": 57,
+  "n_drivers": 20,
+  "pit_loss": {
+    "n_pit_events_matched": 42,
+    "n_plausible": 27,
+    "median_empirical_pit_loss_s": 23.861999999999966,
+    "mean_empirical_pit_loss_s": 24.288888888888888,
+    "std_empirical_pit_loss_s": 1.6008367123123999,
+    "median_lane_duration_s": 24.7965,
+    "n_sc_vsc_stops": 14
+  },
+  "meta": {
+    "source": "OpenF1 public API",
+    "source_base_url": "https://api.openf1.org/v1",
+    "session_key": 10014,
+    "meeting_key": 1257,
+    "season": 2025,
+    "session_name": "Race",
+    "meeting_name": "Bahrain Grand Prix",
+    "meeting_official_name": "FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2025",
+    "circuit": "Sakhir",
+    "location": "Sakhir",
+    "country": "Bahrain",
+    "date_start_utc": "2025-04-13T15:00:00+00:00",
+    "n_drivers": 20,
+    "n_laps_raw": 1129,
+    "n_stints": 62,
+    "n_pits": 42,
+    "n_intervals": 36876,
+    "endpoints": {
+      "sessions": "https://api.openf1.org/v1/sessions?session_key=10014",
+      "laps": "https://api.openf1.org/v1/laps?session_key=10014",
+      "stints": "https://api.openf1.org/v1/stints?session_key=10014",
+      "pit": "https://api.openf1.org/v1/pit?session_key=10014",
+      "weather": "https://api.openf1.org/v1/weather?session_key=10014",
+      "race_control": "https://api.openf1.org/v1/race_control?session_key=10014",
+      "drivers": "https://api.openf1.org/v1/drivers?session_key=10014",
+      "session_result": "https://api.openf1.org/v1/session_result?session_key=10014",
+      "intervals": "https://api.openf1.org/v1/intervals?session_key=10014"
+    },
+    "slug": "2025_bahrain",
+    "year": 2025,
+    "gp": "Bahrain",
+    "prior_deg_class": "high"
+  },
+  "slug": "2025_bahrain",
+  "prior_deg_class": "high"
+}

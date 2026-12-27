@@ -1,0 +1,75 @@
+{
+  "coverage": [
+    {
+      "race": "2025_hungary",
+      "n_clean": 1289,
+      "n_with_interval": 1287,
+      "share_with_interval": 0.9984484096198604
+    },
+    {
+      "race": "2025_spain",
+      "n_clean": 997,
+      "n_with_interval": 995,
+      "share_with_interval": 0.9979939819458375
+    },
+    {
+      "race": "2025_italy",
+      "n_clean": 914,
+      "n_with_interval": 914,
+      "share_with_interval": 1.0
+    },
+    {
+      "race": "2026_spain",
+      "n_clean": 1004,
+      "n_with_interval": 990,
+      "share_with_interval": 0.9860557768924303
+    },
+    {
+      "race": "2026_hungary",
+      "n_clean": 1276,
+      "n_with_interval": 1271,
+      "share_with_interval": 0.9960815047021944
+    },
+    {
+      "race": "2026_australia",
+      "n_clean": 805,
+      "n_with_interval": 795,
+      "share_with_interval": 0.9875776397515528
+    },
+    {
+      "race": "2025_bahrain",
+      "n_clean": 972,
+      "n_with_interval": 971,
+      "share_with_interval": 0.9989711934156379
+    },
+    {
+      "race": "2025_japan",
+      "n_clean": 997,
+      "n_with_interval": 997,
+      "share_with_interval": 1.0
+    },
+    {
+      "race": "2026_qatar",
+      "n_clean": 996,
+      "n_with_interval": 994,
+      "share_with_interval": 0.9979919678714859
+    },
+    {
+      "race": "2026_abudhabi",
+      "n_clean": 1009,
+      "n_with_interval": 1009,
+      "share_with_interval": 1.0
+    }
+  ],
+  "n_usable": 9708,
+  "share_under_1_0": 0.23825710754017304,
+  "share_under_1_5": 0.3560980634528224,
+  "penalty_under_1_0_s": 0.33144007005736764,
+  "penalty_under_1_0_se": 0.021321050166566904,
+  "penalty_under_1_0_p": 7.667078811976282e-54,
+  "penalty_under_1_5_s": 0.2419886941445225,
+  "penalty_under_1_5_se": 0.019265368245568466,
+  "penalty_under_1_5_p": 6.607933264306207e-36,
+  "r_squared_1_0": 0.975566457720094,
+  "r_squared_1_5": 0.9753578767833775
+}

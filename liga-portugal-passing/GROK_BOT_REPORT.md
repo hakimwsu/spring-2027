@@ -10,7 +10,7 @@ All counts come from the pannadata Opta release `opta-latest`. No passing totals
 
 This paper asks whether a Primeira Liga team’s results depend on how concentrated its passing is, and whether the leading passer’s presence changes match outcomes after possession and squad strength are taken into account. The complete 2025–26 season (306 matches, 18 clubs) is the benchmark. The live 2026–27 season is analysed separately: 134 matches from 7 August 2026 to 22 December 2026.
 
-In 2025–26 the mean top-1 pass share is 11.93%, the mean top-3 share is 29.44%, mean HHI is 0.061, and mean Gini is 0.513. After controlling for prior-season points, top-1 share, volume, and accuracy, prior points remain the only season-level predictor with \(p < 0.05\). At match level, a team scores 0.43 more points when its season leading passer appears, after possession-proxy and home controls (\(p = 0.006\)). The same played-versus-missed contrast is positive but not significant in the incomplete 2026–27 sample.
+In 2025–26 the mean top-1 pass share is 11.93%, the mean top-3 share is 29.44%, mean HHI is 0.061, and mean Gini is 0.513. After controlling for prior-season points, top-1 share, volume, and accuracy, prior points remain the only season-level predictor with \(p < 0.05\). At match level, a team scores 0.43 more points when its season leading passer appears, after possession-proxy and home controls (\(p = 0.006\)). The same played-versus-missed contrast is positive but not significant in the incomplete 2026–27 sample. A 27 December 2026 Opta refresh still showed 134 played matches through 22 December 2026. Historical 2022–23, 2023–24, and 2024–25 extracts support a longitudinal panel. Player per-90 volume is stable year to year (\(r = 0.887\) from 2024–25 to 2025–26). The live leading-passer effect would need 923 team-matches for 80% power at \(\alpha = 0.05\), more than the 172 remaining fixtures can supply if the effect size stays at 0.435.
 
 ## 1. Research questions and mathematical definitions
 
@@ -152,9 +152,19 @@ Above-versus-below median volume splits are in `outputs/advanced/2025_26_top_pas
 
 Season OLS \(R^2 = 0.810\). Top-1 share \(p = 0.027\) and prior points \(p = 0.028\). Volume VIF is 10.00, so the live-season partial volume coefficient should not be over-interpreted. Leave-one-team-out RMSE is 6.08 points on the shorter points scale. Match-level leader presence is +0.435 points but \(p = 0.132\) on 268 team-matches.
 
-## 5. Limitations and Spring 2027 plan
+## 5. Multi-season panel, passing style, and power
 
-Season regressions have \(n = 18\). They can show association, not a causal effect of concentration. The possession proxy is pass share, not official possession. Prior points are missing for newly promoted clubs and are median-imputed. 2026–27 is incomplete: 172 fixtures remain, with the next listed round on 31 January 2027. Position labels for substitutes are recovered from non-substitute appearances when possible.
+Historical Opta extracts for 2022–23, 2023–24, and 2024–25 are in `data/historical/`. The concentration panel has 90 team-seasons. Top-1 share correlation is 0.688 from 2022–23 to 2023–24 (\(p = 0.005\)) and weaker thereafter. Player per-90 volume correlations are 0.887 (2024–25 to 2025–26, \(n = 181\)) and 0.883 (2025–26 to 2026–27, \(n = 155\)).
+
+Promoted-club priors now use the historical mean points of eight promoted-club seasons, 38.75, rather than the league median. Returning clubs are shrunk toward the 2025–26 league mean of 46.389 with weight \(34/(34+10)\). Table: `outputs/advanced/empirical_bayes_priors_2026_27.csv`.
+
+Passing-style models use real Opta columns: total passes, accuracy, completed final-third share, forward-pass share, long-ball share, and backward-pass share. In 2024–25, final-third share is positively associated with points (\(p < 0.001\)). In 2025–26, long-ball share is negatively associated (\(p = 0.033\)). In 2026–27 to date, accuracy (\(p = 0.038\)) and forward-pass share (\(p = 0.022\)) are the significant style terms. These are associations on \(n = 18\).
+
+Power calculation for the 2026–27 leading-passer effect of 0.435 points (SE 0.288, \(n = 268\)): 923 team-matches are needed for 80% power at \(\alpha = 0.05\). That is 328 additional fixtures, or about 37 matchweeks. Only 172 fixtures remain, so the live-season test is unlikely to reach 80% power unless the effect grows. Tracker: `MATCHWEEK_TRACKER.md`.
+
+## 6. Limitations and Spring 2027 plan
+
+Season regressions have \(n = 18\). They can show association, not a causal effect of concentration. The possession proxy is pass share, not official possession. 2026–27 is incomplete: 172 fixtures remain. Position labels for substitutes are recovered from non-substitute appearances when possible.
 
 Spring 2027 plan:
 
@@ -171,6 +181,7 @@ Figures:
 - `figures/10_gini_hhi_2026_27.png`
 - `figures/11_position_volume_accuracy_2026_27.png`
 - `figures/12_top_passer_match_points_2026_27.png`
+- `figures/13_longitudinal_concentration.png`
 
 ## References
 

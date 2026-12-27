@@ -1,0 +1,52 @@
+{
+  "available": true,
+  "n_sims": 2000,
+  "fast_team": "Aston Martin",
+  "slow_team": "Cadillac",
+  "fast_team_median_s": 23.265000000000015,
+  "slow_team_median_s": 26.88000000000001,
+  "races": {
+    "2025_hungary": {
+      "race_wide": {
+        "p_2stop_beats_1stop": 0.4785,
+        "mean_gap_s": 0.5584670171724925
+      },
+      "fast_team": {
+        "p_2stop_beats_1stop": 0.2755,
+        "mean_gap_s": 2.9020195171724366
+      },
+      "slow_team": {
+        "p_2stop_beats_1stop": 0.095,
+        "mean_gap_s": 5.562736517172416
+      }
+    },
+    "2026_spain": {
+      "race_wide": {
+        "p_2stop_beats_1stop": 1.0,
+        "mean_gap_s": -33.360895824585036
+      },
+      "fast_team": {
+        "p_2stop_beats_1stop": 1.0,
+        "mean_gap_s": -34.067743324584995
+      },
+      "slow_team": {
+        "p_2stop_beats_1stop": 1.0,
+        "mean_gap_s": -31.483992824585005
+      }
+    },
+    "2025_bahrain": {
+      "race_wide": {
+        "p_2stop_beats_1stop": 0.9865,
+        "mean_gap_s": -6.513151801419795
+      },
+      "fast_team": {
+        "p_2stop_beats_1stop": 0.8975,
+        "mean_gap_s": -6.581470301419777
+      },
+      "slow_team": {
+        "p_2stop_beats_1stop": 0.834,
+        "mean_gap_s": -3.961002301419812
+      }
+    }
+  }
+}

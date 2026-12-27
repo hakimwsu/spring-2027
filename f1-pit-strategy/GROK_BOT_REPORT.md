@@ -8,9 +8,9 @@ This report uses only OpenF1 public API records. No lap time, pit event, or weat
 
 ## Abstract
 
-Pit strategy is a sequential decision problem: tyre degradation raises lap time, fuel burn lowers it, and a stop buys a fresh tyre at a circuit-specific time cost. Using six dry Grands Prix from 2025 and 2026, this paper estimates compound-specific degradation with driver fixed effects, compares linear, quadratic, and piecewise “tyre cliff” specifications, and evaluates 1-stop versus 2-stop plans with a 2,000-draw Monte Carlo simulator.
+Pit strategy is a sequential decision problem: tyre degradation raises lap time, fuel burn lowers it, and a stop buys a fresh tyre at a circuit-specific time cost. Using ten dry Grands Prix from 2025 and 2026, including Bahrain 2025, this paper estimates compound-specific degradation with driver fixed effects, compares linear, quadratic, and piecewise “tyre cliff” specifications, and evaluates 1-stop versus 2-stop plans with a 2,000-draw Monte Carlo simulator. Team pit-loss distributions, OpenF1 interval gaps, and a 2027 circuit-prior table extend the pre-season analysis.
 
-Across 6,279 clean laps, a pooled linear model with race and driver fixed effects has \(R^2 = 0.854\). Piecewise models win AIC and 5-fold cross-validation on five of the six races. Empirical Medium/Hard degradation ranges from 0.012 s/lap at Albert Park 2026 to 0.157 s/lap at Catalunya 2026. Monte Carlo results follow that gradient: low-degradation races favour the 1-stop, high-degradation races favour the 2-stop, and the 2025 Hungarian Grand Prix remains essentially tied. The 2027 season has not started; `scripts/run_race_pipeline.py` is ready to ingest the first finished 2027 race.
+Across 10,235 clean laps, a pooled linear model with race and driver fixed effects has \(R^2 = 0.975\). Empirical Medium/Hard degradation ranges from 0.012 s/lap at Albert Park 2026 to 0.157 s/lap at Catalunya 2026. Bahrain 2025 is a high-degradation race: mean Medium/Hard slope 0.110 s/lap, and \(P(2\text{-stop faster}) = 0.989\). Dirty air is measurable: laps within 1.0 s of the car ahead are 0.331 s slower after driver, race, compound, tyre-age, and fuel controls. The 2027 season has not started; `scripts/run_race_pipeline.py` and `data/priors/circuit_priors_2027.csv` are ready to grade once 2027 laps publish.
 
 ## 1. Problem formulation
 
@@ -100,12 +100,16 @@ Source: OpenF1, `https://api.openf1.org/v1/`. Session keys:
 | `2026_spain` | 2026 | Spain | Catalunya | 11307 | high | 1,004 |
 | `2026_hungary` | 2026 | Hungary | Hungaroring | 11342 | high | 1,276 |
 | `2026_australia` | 2026 | Australia | Albert Park | 11234 | low | 805 |
+| `2025_bahrain` | 2025 | Bahrain | Sakhir | 10014 | high | 972 |
+| `2025_japan` | 2025 | Japan | Suzuka | 10006 | medium | 997 |
+| `2026_qatar` | 2026 | Qatar | Lusail | 11428 | high | 996 |
+| `2026_abudhabi` | 2026 | Abu Dhabi | Yas Marina | 11436 | low | 1,009 |
 
 A race entered the benchmark only if OpenF1 weather recorded zero rainfall samples. Cleaning removes missing times, lap 1, pit-in and pit-out laps, Safety Car / VSC laps, unknown compounds, and laps slower than 107% of the driver’s median remaining lap. OpenF1 2026 messages use both `VIRTUAL SAFETY CAR DEPLOYED` and `VSC DEPLOYED`; both strings are treated as VSC starts.
 
 The 2025–2026 census covers 47 completed, non-cancelled races. After recognising both VSC message styles, 39 of 47 races had a Safety Car or VSC, and 32 of 37 dry races did. Mean SC/VSC duration when deployed was 6.31 laps. Those census rates, not assumed textbook values, drive the simulator.
 
-2025 Spain used Hard for only 6 clean laps, so Hard coefficients were not identified and the strategy search used Soft and Medium. Compounds with fewer than 20 clean laps are excluded from the research models.
+2025 Spain used Hard for only 6 clean laps, so Hard coefficients were not identified and the strategy search used Soft and Medium. Bahrain 2026 was cancelled on OpenF1 and has no laps. Compounds with fewer than 20 clean laps are excluded from the research models. OpenF1 `intervals` were available for every benchmark race.
 
 Cleaned tables live in `data/benchmark/<slug>/`. The original single-race Hungarian extract remains in `data/` so the first pipeline still runs unchanged.
 
@@ -176,9 +180,55 @@ Figures:
 - `figures/11_monte_carlo_strategy.png`
 - `figures/12_undercut_overcut.png`
 
-## 5. Limitations and 2027 season plan
+## 5. Team pit-loss, dirty air, and 2027 circuit priors
 
-The simulator is a free-air pace model. It does not include dirty air, traffic, or the gap to the car ahead. Pit-loss draws ignore team-specific crew effects. Soft and Hard identification fails when a compound is barely used. Residual non-normality means percentile intervals are simulation intervals, not Gaussian prediction intervals. The dry-race SC/VSC rate is high once `VSC DEPLOYED` is counted; that rate should be recomputed after the 2027 opener.
+### Team pit-stop loss
+
+Green-flag stops with empirical loss between 12 s and 32 s were pooled across the ten benchmark races. Twelve teams had usable stops. Median loss ranges from 23.265 s (Aston Martin, 17 stops) to 26.880 s (Cadillac, 10 stops). Mercedes has the tightest IQR among high-volume teams (1.997 s). Alpine has the longest slow-stop tail: p90 minus median = 6.501 s.
+
+Team-specific 2,000-draw comparisons replace the race-median pit loss with draws from one team:
+
+| Race | Race-wide \(P(2\text{-stop faster})\) | Aston Martin | Cadillac |
+| --- | ---: | ---: | ---: |
+| 2025 Hungary | 0.479 | 0.276 | 0.095 |
+| 2026 Spain | 1.000 | 1.000 | 1.000 |
+| 2025 Bahrain | 0.987 | 0.898 | 0.834 |
+
+A slower pit crew moves a near-tied Hungary race toward the 1-stop. Catalunya 2026 still prefers the 2-stop for both teams.
+
+### Dirty-air penalty and traffic undercuts
+
+OpenF1 intervals were matched to 9,708 usable clean laps. 23.8% of those laps had a gap under 1.0 s, and 35.6% had a gap under 1.5 s. After race, driver, compound, tyre-age, and lap-number controls:
+
+\[
+\hat\delta_{<1.0} = 0.331 \text{ s}, \quad SE = 0.021, \quad p < 0.001
+\]
+
+\[
+\hat\delta_{<1.5} = 0.242 \text{ s}, \quad SE = 0.019, \quad p < 0.001
+\]
+
+Traffic-adjusted undercuts use the median gap to the car ahead around the modal 1-stop. Only Catalunya 2026 clears that median gap on the proxy pace-gain calculation. Full table: `outputs/research/traffic_undercut_windows.csv`.
+
+### 2027 pre-season circuit priors
+
+OpenF1 lists 24 rounds for 2027, from Sakhir on 14 March 2027 (`session_key=92713105`) to Yas Marina on 12 December 2027 (`session_key=92713335`). Each circuit is mapped to a 2025–2026 SC/VSC rate and, where a dry historical race exists, a fitted Medium/Hard degradation prior.
+
+- High archetype examples: Sakhir 0.110 s/lap, Shanghai 0.067, Hungaroring 0.067, Lusail 0.066
+- Low archetype examples: Melbourne 0.012, Monza 0.016, Baku 0.004
+- Unavailable: Miami (no dry 2025–2026 race), Algarve and Istanbul (no 2025–2026 OpenF1 race)
+
+The full table is `data/priors/circuit_priors_2027.csv`. These are pre-season priors, not 2027 results.
+
+Figures added:
+
+- `figures/13_team_pit_loss.png`
+- `figures/14_dirty_air_penalty.png`
+- `figures/15_2027_circuit_priors.png`
+
+## 6. Limitations and 2027 season plan
+
+The free-air simulator still ignores dirty air; the interval model estimates the penalty separately. Team pit-loss samples are small for Cadillac and Audi. Soft and Hard identification fails when a compound is barely used. Residual non-normality means percentile intervals are simulation intervals, not Gaussian prediction intervals. The dry-race SC/VSC rate is high once `VSC DEPLOYED` is counted; that rate should be recomputed after the 2027 opener. Negative fitted slopes at Montreal and Las Vegas are reported as estimated, not clipped.
 
 2027 readiness:
 
@@ -190,7 +240,7 @@ python3 f1-pit-strategy/scripts/run_race_pipeline.py --session-key <openf1_sessi
 
 As of 26 December 2026, OpenF1 lists the 2027 Bahrain race as `session_key=92713105` with no published laps. The script writes `pipeline_status.json` and exits cleanly until timed laps appear. After a 2027 race finishes, the same command fetches laps, stints, and pits, fits the three degradation models, searches pit windows, and writes tables and a figure under `outputs/pipeline/session_<key>/`.
 
-## 6. References
+## 7. References
 
 1. OpenF1 public API. https://api.openf1.org/
 2. Heilmeier, A., Graf, M., and Lienkamp, M. A race simulation for strategy decisions in circuit motorsports. *IEEE ITSC*, 2018.

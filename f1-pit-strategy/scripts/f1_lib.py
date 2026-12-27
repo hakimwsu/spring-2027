@@ -70,6 +70,38 @@ BENCHMARK_RACES = [
         "circuit": "Melbourne",
         "prior_deg_class": "low",
     },
+    {
+        "slug": "2025_bahrain",
+        "year": 2025,
+        "gp": "Bahrain",
+        "session_key": 10014,
+        "circuit": "Sakhir",
+        "prior_deg_class": "high",
+    },
+    {
+        "slug": "2025_japan",
+        "year": 2025,
+        "gp": "Japan",
+        "session_key": 10006,
+        "circuit": "Suzuka",
+        "prior_deg_class": "medium",
+    },
+    {
+        "slug": "2026_qatar",
+        "year": 2026,
+        "gp": "Qatar",
+        "session_key": 11428,
+        "circuit": "Lusail",
+        "prior_deg_class": "high",
+    },
+    {
+        "slug": "2026_abudhabi",
+        "year": 2026,
+        "gp": "Abu Dhabi",
+        "session_key": 11436,
+        "circuit": "Yas Marina Circuit",
+        "prior_deg_class": "low",
+    },
 ]
 
 
@@ -328,6 +360,7 @@ def fetch_session_tables(session_key: int) -> dict[str, Any]:
         "weather": pd.DataFrame(get_json("weather", {"session_key": session_key})),
         "race_control": pd.DataFrame(get_json("race_control", {"session_key": session_key})),
         "results": pd.DataFrame(get_json("session_result", {"session_key": session_key})),
+        "intervals": pd.DataFrame(get_json("intervals", {"session_key": session_key})),
     }
     return tables
 
@@ -354,6 +387,7 @@ def write_session_tables(dest: Path, tables: dict[str, Any], extra_meta: dict | 
         "n_laps_raw": int(len(tables["laps"])),
         "n_stints": int(len(tables["stints"])),
         "n_pits": int(len(tables["pits"])),
+        "n_intervals": int(len(tables["intervals"])) if "intervals" in tables else 0,
         "endpoints": {
             "sessions": f"{BASE}/sessions?session_key={session_key}",
             "laps": f"{BASE}/laps?session_key={session_key}",
@@ -363,6 +397,7 @@ def write_session_tables(dest: Path, tables: dict[str, Any], extra_meta: dict | 
             "race_control": f"{BASE}/race_control?session_key={session_key}",
             "drivers": f"{BASE}/drivers?session_key={session_key}",
             "session_result": f"{BASE}/session_result?session_key={session_key}",
+            "intervals": f"{BASE}/intervals?session_key={session_key}",
         },
     }
     if extra_meta:
@@ -374,6 +409,8 @@ def write_session_tables(dest: Path, tables: dict[str, Any], extra_meta: dict | 
     tables["weather"].to_csv(dest / "weather.csv", index=False)
     tables["race_control"].to_csv(dest / "race_control.csv", index=False)
     tables["results"].to_csv(dest / "session_result.csv", index=False)
+    if "intervals" in tables:
+        tables["intervals"].to_csv(dest / "intervals.csv", index=False)
     (dest / "session_meta.json").write_text(json.dumps(meta, indent=2) + "\n")
     return meta
 

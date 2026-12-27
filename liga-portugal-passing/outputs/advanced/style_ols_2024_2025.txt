@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 points   R-squared:                       0.931
+Model:                            OLS   Adj. R-squared:                  0.894
+Method:                 Least Squares   F-statistic:                     24.78
+Date:                Sun, 27 Dec 2026   Prob (F-statistic):           8.80e-06
+Time:                        02:27:42   Log-Likelihood:                -53.130
+No. Observations:                  18   AIC:                             120.3
+Df Residuals:                      11   BIC:                             126.5
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept           645.4154    277.967      2.322      0.040      33.613    1257.217
+passes                0.0006      0.003      0.179      0.861      -0.007       0.008
+accuracy           -741.4280    290.886     -2.549      0.027   -1381.665    -101.191
+final_third_share   487.6455     94.484      5.161      0.000     279.688     695.603
+forward_share      -331.3389    151.360     -2.189      0.051    -664.481       1.803
+long_ball_share    -550.7359    273.582     -2.013      0.069   -1152.885      51.413
+backward_share      681.3017    274.446      2.482      0.030      77.250    1285.353
+==============================================================================
+Omnibus:                        0.712   Durbin-Watson:                   2.533
+Prob(Omnibus):                  0.701   Jarque-Bera (JB):                0.178
+Skew:                           0.243   Prob(JB):                        0.915
+Kurtosis:                       3.022   Cond. No.                     4.66e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.66e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

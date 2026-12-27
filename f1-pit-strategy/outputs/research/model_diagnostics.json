@@ -3909,6 +3909,2442 @@
         "preferred_by_cv": "quadratic",
         "cliff_knot": 8
       }
+    },
+    "2025_bahrain": {
+      "spec": {
+        "slug": "2025_bahrain",
+        "year": 2025,
+        "gp": "Bahrain",
+        "session_key": 10014,
+        "circuit": "Sakhir",
+        "prior_deg_class": "high"
+      },
+      "n_clean": 972,
+      "linear_params": {
+        "field_average_intercept": 98.84894590562944,
+        "compound_offset_medium_vs_soft": 0.25090448035262014,
+        "compound_offset_hard_vs_soft": 0.2583460425887578,
+        "deg_soft_s_per_lap": 0.12119993833501042,
+        "deg_medium_s_per_lap": 0.10405060393277887,
+        "deg_hard_s_per_lap": 0.11598932308257875,
+        "lap_number_coef": -0.06287626936950971,
+        "fuel_gain_s_per_lap": 0.06287626936950971,
+        "n_obs": 972,
+        "r_squared": 0.7427563191934234
+      },
+      "mean_medium_hard_deg": 0.11001996350767881,
+      "pit_loss": {
+        "n_pit_events_matched": 42,
+        "n_plausible": 27,
+        "median_empirical_pit_loss_s": 23.861999999999966,
+        "mean_empirical_pit_loss_s": 24.288888888888888,
+        "std_empirical_pit_loss_s": 1.6008367123123999,
+        "median_lane_duration_s": 24.7965,
+        "n_sc_vsc_stops": 14
+      },
+      "driver_fe": {
+        "fixed_effects": "driver",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.7427563191934234,
+            "adj_r_squared": 0.7359581246689367,
+            "rmse": 0.5304736911327539,
+            "aic": 1577.9498342864679,
+            "bic": 1704.8130852024392,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.40678919862249,
+                "std_error": 0.10240617316347787,
+                "p_value": 0.0,
+                "ci95_low": 98.20581966158022,
+                "ci95_high": 98.60775873566476
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.25090448035262014,
+                "std_error": 0.08743079993376686,
+                "p_value": 0.0041994624240764234,
+                "ci95_low": 0.07932373631021869,
+                "ci95_high": 0.42248522439502156
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.2583460425887578,
+                "std_error": 0.10426239598825723,
+                "p_value": 0.013391472702251132,
+                "ci95_low": 0.05373371497811277,
+                "ci95_high": 0.4629583701994029
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.06287626936950971,
+                "std_error": 0.001715153017467548,
+                "p_value": 8.557477571905679e-184,
+                "ci95_low": -0.06624221399207508,
+                "ci95_high": -0.059510324746944336
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.12119993833501042,
+                "std_error": 0.006890810004579594,
+                "p_value": 3.942210307054224e-60,
+                "ci95_low": 0.10767689715803086,
+                "ci95_high": 0.13472297951198997
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.10405060393277887,
+                "std_error": 0.005026107670965774,
+                "p_value": 8.108813825917532e-79,
+                "ci95_low": 0.09418699414681297,
+                "ci95_high": 0.11391421371874477
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.11598932308257875,
+                "std_error": 0.005380794912827188,
+                "p_value": 3.737689523554036e-84,
+                "ci95_low": 0.10542964851272628,
+                "ci95_high": 0.12654899765243124
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.6625287584415067,
+                0.5594403277837066,
+                0.43613393487427227,
+                0.5111702123280991,
+                0.5411837884467166
+              ],
+              "mean_rmse": 0.5420914043748603,
+              "std_rmse": 0.08214327517401306
+            },
+            "residuals": {
+              "resid_mean": 1.7729941885931553e-13,
+              "resid_std": 0.5307467792801259,
+              "resid_skew": 1.3065712324843217,
+              "resid_kurtosis": 4.615268737971653,
+              "corr_abs_resid_fitted": -0.05791516529403512,
+              "jarque_bera_p": 1.6638215707565814e-245
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.745704761114703,
+            "adj_r_squared": 0.7381541071499221,
+            "rmse": 0.5274248728891939,
+            "aic": 1572.7447541850108,
+            "bic": 1714.2460725143635,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.72060610599485,
+                "std_error": 0.14080292984254913,
+                "p_value": 0.0,
+                "ci95_low": 98.44428277437088,
+                "ci95_high": 98.99692943761882
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.09049454215447206,
+                "std_error": 0.13992196673040685,
+                "p_value": 0.5179510926657348,
+                "ci95_low": -0.36508899880079065,
+                "ci95_high": 0.18409991449184654
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.012543335998532967,
+                "std_error": 0.16276937452197307,
+                "p_value": 0.9385905574594875,
+                "ci95_low": -0.30688876605045434,
+                "ci95_high": 0.3319754380475203
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.06286336078359663,
+                "std_error": 0.0017186435954891102,
+                "p_value": 4.6268588624176355e-183,
+                "ci95_low": -0.06623616932323996,
+                "ci95_high": -0.05949055224395328
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.05805098551700549,
+                "std_error": 0.021137286914198427,
+                "p_value": 0.006140477161169164,
+                "ci95_low": 0.016569422966038763,
+                "ci95_high": 0.09953254806797222
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.11405625220752164,
+                "std_error": 0.01330501810982578,
+                "p_value": 4.103633506750822e-17,
+                "ci95_low": 0.08794538267138689,
+                "ci95_high": 0.14016712174365636
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.10534868471938647,
+                "std_error": 0.017702814038974588,
+                "p_value": 3.7550791369465175e-09,
+                "ci95_low": 0.07060721620137235,
+                "ci95_high": 0.1400901532374006
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": 0.0023849988109535605,
+                "std_error": 0.0007589086048270998,
+                "p_value": 0.0017264254675431704,
+                "ci95_low": 0.0008956537077059023,
+                "ci95_high": 0.0038743439142012188
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.0004135757859309967,
+                "std_error": 0.0005238356564773045,
+                "p_value": 0.4300098913415388,
+                "ci95_low": -0.001441594265255975,
+                "ci95_high": 0.0006144426933939815
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": 0.00040833791561873875,
+                "std_error": 0.0006151540962421657,
+                "p_value": 0.506982007161919,
+                "ci95_low": -0.0007988914334143222,
+                "ci95_high": 0.0016155672646517997
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.6552735278860103,
+                0.5612294480020289,
+                0.4345050965403447,
+                0.5092625496806751,
+                0.5443274801054189
+              ],
+              "mean_rmse": 0.5409196204428957,
+              "std_rmse": 0.08035412213620477
+            },
+            "residuals": {
+              "resid_mean": 4.1413237722511517e-13,
+              "resid_std": 0.5276963915032608,
+              "resid_skew": 1.2899603073766557,
+              "resid_kurtosis": 4.754513228799025,
+              "corr_abs_resid_fitted": -0.042552485246391616,
+              "jarque_bera_p": 2.4672866847225893e-255
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.7470159656872146,
+            "adj_r_squared": 0.7395042446259654,
+            "rmse": 0.5260633537418086,
+            "aic": 1567.719933538258,
+            "bic": 1709.2212518676106,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.53412037255407,
+                "std_error": 0.10948156878348632,
+                "p_value": 0.0,
+                "ci95_low": 98.319264674086,
+                "ci95_high": 98.74897607102214
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.11901243565024267,
+                "std_error": 0.09739473462470169,
+                "p_value": 0.22202824883014757,
+                "ci95_low": -0.07212305836415445,
+                "ci95_high": 0.3101479296646398
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.16862756905798637,
+                "std_error": 0.11662597743685531,
+                "p_value": 0.14854215579700483,
+                "ci95_low": -0.06024890869209146,
+                "ci95_high": 0.39750404680806417
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.0625435363175438,
+                "std_error": 0.0017110102191599356,
+                "p_value": 6.6269171341990484e-183,
+                "ci95_low": -0.06590136448723904,
+                "ci95_high": -0.05918570814784855
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.10246607978112676,
+                "std_error": 0.008557400585344436,
+                "p_value": 7.395403459091633e-31,
+                "ci95_low": 0.0856723280997698,
+                "ci95_high": 0.11925983146248373
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.10246693740522106,
+                "std_error": 0.005552182212581737,
+                "p_value": 3.6276487893622957e-65,
+                "ci95_low": 0.09157087516788315,
+                "ci95_high": 0.11336299964255897
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.10918215068866227,
+                "std_error": 0.00689437503124735,
+                "p_value": 2.897896674815138e-50,
+                "ci95_low": 0.09565205809591783,
+                "ci95_high": 0.12271224328140672
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": 0.12713684369580203,
+                "std_error": 0.03493463089212511,
+                "p_value": 0.0002882510838395724,
+                "ci95_low": 0.058578230547905646,
+                "ci95_high": 0.1956954568436984
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": 0.011398238838736752,
+                "std_error": 0.024526247428004543,
+                "p_value": 0.6422275535853195,
+                "ci95_low": -0.03673410051754335,
+                "ci95_high": 0.05953057819501685
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": 0.039217798972657314,
+                "std_error": 0.025123081972916,
+                "p_value": 0.11885299353035296,
+                "ci95_low": -0.010085817927794838,
+                "ci95_high": 0.08852141587310947
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.6520427389826097,
+                0.5619274771868116,
+                0.43195359783541604,
+                0.5065850742722693,
+                0.5413701335303365
+              ],
+              "mean_rmse": 0.5387758043614885,
+              "std_rmse": 0.08034201249609123
+            },
+            "residuals": {
+              "resid_mean": 2.7795963975866306e-13,
+              "resid_std": 0.5263341714450709,
+              "resid_skew": 1.272105634421427,
+              "resid_kurtosis": 4.720078581179184,
+              "corr_abs_resid_fitted": -0.03985130312083346,
+              "jarque_bera_p": 6.801031034526892e-251
+            },
+            "cliff_knot": 20
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 20
+      },
+      "team_fe": {
+        "fixed_effects": "team",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.6853692694490732,
+            "adj_r_squared": 0.6804325948065377,
+            "rmse": 0.5866675428359355,
+            "aic": 1753.6871674765778,
+            "bic": 1831.756860347945,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.71366145722212,
+                "std_error": 0.09345291430104709,
+                "p_value": 0.0,
+                "ci95_low": 98.53026492283266,
+                "ci95_high": 98.89705799161158
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.22804932795590993,
+                "std_error": 0.09456861424559888,
+                "p_value": 0.016076018393717494,
+                "ci95_low": 0.04246328984921244,
+                "ci95_high": 0.4136353660626074
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.2623369434426852,
+                "std_error": 0.11363171820351053,
+                "p_value": 0.021175042413131347,
+                "ci95_low": 0.03934054497713774,
+                "ci95_high": 0.4853333419082327
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.06116901136905762,
+                "std_error": 0.0018694681207129928,
+                "p_value": 3.74650587725824e-158,
+                "ci95_low": -0.06483774633633609,
+                "ci95_high": -0.05750027640177915
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.12454835146713017,
+                "std_error": 0.00749790532292423,
+                "p_value": 1.2416266807531188e-54,
+                "ci95_low": 0.10983409818044436,
+                "ci95_high": 0.139262604753816
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.09558556796709972,
+                "std_error": 0.005429489805444949,
+                "p_value": 2.6452825761975323e-60,
+                "ci95_low": 0.08493047367422626,
+                "ci95_high": 0.10624066225997317
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.10729291970729626,
+                "std_error": 0.005745999296349511,
+                "p_value": 1.4025415298207833e-66,
+                "ci95_low": 0.09601669182894385,
+                "ci95_high": 0.11856914758564868
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.6905686827412638,
+                0.6105019034778755,
+                0.4899369710776495,
+                0.5885824259419531,
+                0.5885019131319115
+              ],
+              "mean_rmse": 0.5936183792741306,
+              "std_rmse": 0.07156428611615809
+            },
+            "residuals": {
+              "resid_mean": 2.6559093287691317e-13,
+              "resid_std": 0.5869695596090091,
+              "resid_skew": 1.0272219649885777,
+              "resid_kurtosis": 3.195598490222684,
+              "corr_abs_resid_fitted": -0.09593884648944238,
+              "jarque_bera_p": 2.833883984875672e-126
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.6884137136925668,
+            "adj_r_squared": 0.6825285582324054,
+            "rmse": 0.5838222735887779,
+            "aic": 1750.2360569526577,
+            "bic": 1842.943817237406,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.96443105668139,
+                "std_error": 0.1373706159763508,
+                "p_value": 0.0,
+                "ci95_low": 98.69484721740308,
+                "ci95_high": 99.2340148959597
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.1376612473900618,
+                "std_error": 0.1526613904778674,
+                "p_value": 0.367421565286091,
+                "ci95_low": -0.4372525643691901,
+                "ci95_high": 0.16193006958906647
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.007094556900220539,
+                "std_error": 0.17781019705715034,
+                "p_value": 0.968181521668968,
+                "ci95_low": -0.34185019554779966,
+                "ci95_high": 0.35603930934824074
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.06092009532839324,
+                "std_error": 0.0018738069292328072,
+                "p_value": 1.3096638101718006e-156,
+                "ci95_low": -0.06459735965787582,
+                "ci95_high": -0.05724283099891066
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.0692312409728606,
+                "std_error": 0.022984256652014014,
+                "p_value": 0.0026628386444936766,
+                "ci95_low": 0.02412564027966193,
+                "ci95_high": 0.11433684166605926
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.11910263487033523,
+                "std_error": 0.014558406424255745,
+                "p_value": 8.946940701513593e-16,
+                "ci95_low": 0.09053239756208463,
+                "ci95_high": 0.14767287217858582
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.10526293746729459,
+                "std_error": 0.01948734940174708,
+                "p_value": 8.34393849694593e-08,
+                "ci95_low": 0.06701986465479945,
+                "ci95_high": 0.14350601027978974
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": 0.002073925983122109,
+                "std_error": 0.0008285176263565524,
+                "p_value": 0.012474774451378625,
+                "ci95_low": 0.0004479962962274588,
+                "ci95_high": 0.003699855670016759
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.0009855866530111322,
+                "std_error": 0.0005677089756693488,
+                "p_value": 0.08287336126502517,
+                "ci95_low": -0.0020996907440930888,
+                "ci95_high": 0.00012851743807082406
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": 7.200800714818583e-05,
+                "std_error": 0.0006756658362953485,
+                "p_value": 0.9151498494588044,
+                "ci95_low": -0.00125395671189369,
+                "ci95_high": 0.0013979727261900616
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.687062183477204,
+                0.613335407215973,
+                0.48672606089145964,
+                0.5853232194735928,
+                0.5900926709131517
+              ],
+              "mean_rmse": 0.5925079083942763,
+              "std_rmse": 0.07180102372479123
+            },
+            "residuals": {
+              "resid_mean": 5.490770161359326e-13,
+              "resid_std": 0.5841228256156814,
+              "resid_skew": 1.0312365752036976,
+              "resid_kurtosis": 3.271224413632229,
+              "corr_abs_resid_fitted": -0.09446809560711304,
+              "jarque_bera_p": 8.199538492997787e-131
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 972,
+            "r_squared": 0.6887502706593718,
+            "adj_r_squared": 0.6828714719939664,
+            "rmse": 0.5835068833583371,
+            "aic": 1749.1855929609944,
+            "bic": 1841.8933532457427,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 98.84310362216635,
+                "std_error": 0.10284886335293782,
+                "p_value": 0.0,
+                "ci95_low": 98.64126721595217,
+                "ci95_high": 99.04494002838054
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.06982457654781182,
+                "std_error": 0.10852078727053818,
+                "p_value": 0.5201056155062245,
+                "ci95_low": -0.14314273284339848,
+                "ci95_high": 0.28279188593902216
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.15956839398846778,
+                "std_error": 0.130272565972999,
+                "p_value": 0.22092271687474482,
+                "ci95_low": -0.09608583190278291,
+                "ci95_high": 0.4152226198797185
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.06073243870838587,
+                "std_error": 0.00187181833202761,
+                "p_value": 3.6101100234526385e-156,
+                "ci95_low": -0.0644058005026316,
+                "ci95_high": -0.05705907691414014
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.10567513188979516,
+                "std_error": 0.009701686137151723,
+                "p_value": 4.027201108319476e-26,
+                "ci95_low": 0.08663599620755583,
+                "ci95_high": 0.12471426757203449
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.09699060272413101,
+                "std_error": 0.006213359665021961,
+                "p_value": 4.351644323309925e-49,
+                "ci95_low": 0.08479715551994878,
+                "ci95_high": 0.10918404992831325
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.10152329174289282,
+                "std_error": 0.00787983173274895,
+                "p_value": 3.935973586927452e-35,
+                "ci95_low": 0.08605946582726001,
+                "ci95_high": 0.11698711765852562
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": 0.09979489392374369,
+                "std_error": 0.033300494123418345,
+                "p_value": 0.002799002240250795,
+                "ci95_low": 0.034444127372609684,
+                "ci95_high": 0.1651456604748777
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": -0.014763116576537283,
+                "std_error": 0.023401374679417254,
+                "p_value": 0.5282798258037165,
+                "ci95_low": -0.06068729319632945,
+                "ci95_high": 0.031161060043254883
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": 0.024463072288528176,
+                "std_error": 0.02475498158528175,
+                "p_value": 0.3233015899021472,
+                "ci95_low": -0.024117498815361002,
+                "ci95_high": 0.07304364339241735
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.684952721135097,
+                0.6171912451932582,
+                0.48622167648799225,
+                0.5848591709204013,
+                0.586298043747972
+              ],
+              "mean_rmse": 0.5919045714969442,
+              "std_rmse": 0.0716716804914344
+            },
+            "residuals": {
+              "resid_mean": 3.055772370395443e-13,
+              "resid_std": 0.5838072730221767,
+              "resid_skew": 0.9971147557675026,
+              "resid_kurtosis": 3.215560689850719,
+              "corr_abs_resid_fitted": -0.08375645794056717,
+              "jarque_bera_p": 3.00552649249721e-125
+            },
+            "cliff_knot": 19
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 19
+      }
+    },
+    "2025_japan": {
+      "spec": {
+        "slug": "2025_japan",
+        "year": 2025,
+        "gp": "Japan",
+        "session_key": 10006,
+        "circuit": "Suzuka",
+        "prior_deg_class": "medium"
+      },
+      "n_clean": 997,
+      "linear_params": {
+        "field_average_intercept": 94.82972655137704,
+        "compound_offset_medium_vs_soft": -0.07925935383798959,
+        "compound_offset_hard_vs_soft": 0.09419693474682994,
+        "deg_soft_s_per_lap": 0.05895932311944488,
+        "deg_medium_s_per_lap": 0.05070499774922608,
+        "deg_hard_s_per_lap": 0.0312938613742095,
+        "lap_number_coef": -0.07689574812450269,
+        "fuel_gain_s_per_lap": 0.07689574812450269,
+        "n_obs": 997,
+        "r_squared": 0.8823473967718548
+      },
+      "mean_medium_hard_deg": 0.04099942956171779,
+      "pit_loss": {
+        "n_pit_events_matched": 21,
+        "n_plausible": 21,
+        "median_empirical_pit_loss_s": 24.46799999999999,
+        "mean_empirical_pit_loss_s": 24.542380952380956,
+        "std_empirical_pit_loss_s": 2.291726368399826,
+        "median_lane_duration_s": 23.515,
+        "n_sc_vsc_stops": 0
+      },
+      "driver_fe": {
+        "fixed_effects": "driver",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.8823473967718548,
+            "adj_r_squared": 0.8793182360296266,
+            "rmse": 0.42438525491223866,
+            "aic": 1172.2788844684605,
+            "bic": 1299.8024044874683,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 94.06089041160962,
+                "std_error": 0.13111836186543505,
+                "p_value": 0.0,
+                "ci95_low": 93.80358241363471,
+                "ci95_high": 94.31819840958453
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.07925935383798959,
+                "std_error": 0.1225817556823413,
+                "p_value": 0.5180542688440726,
+                "ci95_low": -0.31981502959637764,
+                "ci95_high": 0.16129632192039844
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.09419693474682994,
+                "std_error": 0.12072288804288771,
+                "p_value": 0.43541975410223377,
+                "ci95_low": -0.14271088037630228,
+                "ci95_high": 0.3311047498699622
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07689574812450269,
+                "std_error": 0.0012815990861888436,
+                "p_value": 0.0,
+                "ci95_low": -0.07941077111885764,
+                "ci95_high": -0.07438072513014773
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.05895932311944488,
+                "std_error": 0.011273813995451786,
+                "p_value": 2.0788053441872053e-07,
+                "ci95_low": 0.036835476638749094,
+                "ci95_high": 0.08108316960014067
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.05070499774922608,
+                "std_error": 0.0033152437398429307,
+                "p_value": 1.7854444343126756e-47,
+                "ci95_low": 0.04419912994122758,
+                "ci95_high": 0.05721086555722458
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.0312938613742095,
+                "std_error": 0.002542779947565176,
+                "p_value": 1.8929170246173535e-32,
+                "ci95_low": 0.02630388431615097,
+                "ci95_high": 0.03628383843226804
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.4646838757841963,
+                0.5309925821405993,
+                0.36032027245926496,
+                0.43947561509286626,
+                0.3628259523718532
+              ],
+              "mean_rmse": 0.43165965956975605,
+              "std_rmse": 0.07219090130288165
+            },
+            "residuals": {
+              "resid_mean": 1.53026816672426e-13,
+              "resid_std": 0.4245982462706476,
+              "resid_skew": 3.6176968753368164,
+              "resid_kurtosis": 30.840513644920765,
+              "corr_abs_resid_fitted": 0.06297914434714798,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.8897739198979653,
+            "adj_r_squared": 0.8865855622090635,
+            "rmse": 0.41077281782455277,
+            "aic": 1113.2717810503348,
+            "bic": 1255.509553379228,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 94.10539161051989,
+                "std_error": 0.18206886087859722,
+                "p_value": 0.0,
+                "ci95_low": 93.74809645659211,
+                "ci95_high": 94.46268676444767
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.05427469855954297,
+                "std_error": 0.18043276543832765,
+                "p_value": 0.7636293939097318,
+                "ci95_low": -0.29980975272885363,
+                "ci95_high": 0.4083591498479396
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.3597426195157366,
+                "std_error": 0.18006977417838543,
+                "p_value": 0.04601825798081919,
+                "ci95_low": 0.006370508698245514,
+                "ci95_high": 0.7131147303332277
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07678594067610704,
+                "std_error": 0.001245921153359629,
+                "p_value": 0.0,
+                "ci95_low": -0.07923095839151051,
+                "ci95_high": -0.07434092296070358
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.059447900914606215,
+                "std_error": 0.041358485217121134,
+                "p_value": 0.15093292243551298,
+                "ci95_low": -0.021714722230074722,
+                "ci95_high": 0.14061052405928715
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.012245701446710692,
+                "std_error": 0.010358003503176071,
+                "p_value": 0.23739868602844377,
+                "ci95_low": -0.008081027891808404,
+                "ci95_high": 0.03257243078522979
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": -0.024874401448582713,
+                "std_error": 0.008272817672979152,
+                "p_value": 0.0027086395011486873,
+                "ci95_low": -0.041109125220784755,
+                "ci95_high": -0.008639677676380672
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": 3.19958801693728e-05,
+                "std_error": 0.002106342819108444,
+                "p_value": 0.9878835279444126,
+                "ci95_low": -0.00410152853551771,
+                "ci95_high": 0.004165520295856456
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": 0.001483949885569305,
+                "std_error": 0.0003786823980644047,
+                "p_value": 9.528185680453566e-05,
+                "ci95_low": 0.000740816847589905,
+                "ci95_high": 0.002227082923548705
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": 0.0017621872446620794,
+                "std_error": 0.0002494331916221381,
+                "p_value": 3.072564403832975e-12,
+                "ci95_low": 0.0012726951362078288,
+                "ci95_high": 0.00225167935311633
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.44585322299561797,
+                0.5400767096325709,
+                0.35342399385836465,
+                0.41326010923488643,
+                0.35625571141496815
+              ],
+              "mean_rmse": 0.42177394942728164,
+              "std_rmse": 0.07683130205375556
+            },
+            "residuals": {
+              "resid_mean": 1.5542142408682312e-13,
+              "resid_std": 0.4109789773445954,
+              "resid_skew": 3.6309226122113785,
+              "resid_kurtosis": 34.54276177101308,
+              "corr_abs_resid_fitted": 0.08257647562940125,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.891453175752188,
+            "adj_r_squared": 0.8883133915797305,
+            "rmse": 0.4076318186581652,
+            "aic": 1097.9659462329453,
+            "bic": 1240.2037185618385,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 94.07733817982542,
+                "std_error": 0.1614242095257069,
+                "p_value": 0.0,
+                "ci95_low": 93.76055645497783,
+                "ci95_high": 94.394119904673
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.14062630475733592,
+                "std_error": 0.1620053025300047,
+                "p_value": 0.3855902069214688,
+                "ci95_low": -0.17729576728314614,
+                "ci95_high": 0.458548376797818
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.5123600155226189,
+                "std_error": 0.16351337280135098,
+                "p_value": 0.0017796508204535823,
+                "ci95_low": 0.19147847969939885,
+                "ci95_high": 0.8332415513458389
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07681519197261756,
+                "std_error": 0.0012343890791246589,
+                "p_value": 0.0,
+                "ci95_low": -0.07923757894150564,
+                "ci95_high": -0.07439280500372948
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.06122889724393538,
+                "std_error": 0.023955762435927463,
+                "p_value": 0.010742662354483588,
+                "ci95_low": 0.0142176851909901,
+                "ci95_high": 0.10824010929688066
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.008614170171242252,
+                "std_error": 0.009678805649190781,
+                "p_value": 0.37368518035825077,
+                "ci95_low": -0.01037968928158616,
+                "ci95_high": 0.027608029624070662
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": -0.04071560196622497,
+                "std_error": 0.009590440590019665,
+                "p_value": 2.391729643691569e-05,
+                "ci95_low": -0.059536052263495294,
+                "ci95_high": -0.02189515166895465
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": -0.002121192842396762,
+                "std_error": 0.04070101400428714,
+                "p_value": 0.958446648708165,
+                "ci95_low": -0.08199358284639122,
+                "ci95_high": 0.0777511971615977
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": 0.05909142847949941,
+                "std_error": 0.01281924680231506,
+                "p_value": 4.57464016331101e-06,
+                "ci95_low": 0.03393471174403634,
+                "ci95_high": 0.08424814521496247
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": 0.08849375367378877,
+                "std_error": 0.011443245377700894,
+                "p_value": 2.6223857180160935e-14,
+                "ci95_low": 0.06603732647954592,
+                "ci95_high": 0.11095018086803161
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.4398158231068708,
+                0.5323758279330133,
+                0.357669382076057,
+                0.40516079266017563,
+                0.35520899688181223
+              ],
+              "mean_rmse": 0.4180461645315858,
+              "std_rmse": 0.07298131314617586
+            },
+            "residuals": {
+              "resid_mean": 4.471359201764161e-13,
+              "resid_std": 0.4078364017669837,
+              "resid_skew": 3.5836505688125238,
+              "resid_kurtosis": 34.53203314794575,
+              "corr_abs_resid_fitted": 0.08290148082652257,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 9
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 9
+      },
+      "team_fe": {
+        "fixed_effects": "team",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.846276088303203,
+            "adj_r_squared": 0.8439255697757291,
+            "rmse": 0.48509883223881123,
+            "aic": 1418.8985890109727,
+            "bic": 1497.374601330362,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 95.45421094894422,
+                "std_error": 0.12981856595106672,
+                "p_value": 0.0,
+                "ci95_low": 95.19945692455045,
+                "ci95_high": 95.708964973338
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.4244667285224086,
+                "std_error": 0.1344670557691225,
+                "p_value": 0.0016445588787498088,
+                "ci95_low": -0.6883428802469582,
+                "ci95_high": -0.16059057679785893
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.242816277734637,
+                "std_error": 0.13271916633326575,
+                "p_value": 0.0676207164952089,
+                "ci95_low": -0.5032623972082702,
+                "ci95_high": 0.017629841738996233
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07717963389050017,
+                "std_error": 0.0014411990224490686,
+                "p_value": 1.8973022939787395e-293,
+                "ci95_low": -0.08000782143233204,
+                "ci95_high": -0.0743514463486683
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.06228872435746123,
+                "std_error": 0.012675107661996943,
+                "p_value": 1.0439572937413123e-06,
+                "ci95_low": 0.03741528146536113,
+                "ci95_high": 0.08716216724956133
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.05565918566937706,
+                "std_error": 0.0036969406964843295,
+                "p_value": 3.0611866756994735e-46,
+                "ci95_low": 0.04840436419238171,
+                "ci95_high": 0.06291400714637241
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.03187697521236695,
+                "std_error": 0.0028437182806014456,
+                "p_value": 1.5870631852922474e-27,
+                "ci95_low": 0.026296504723281003,
+                "ci95_high": 0.0374574457014529
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.48797539964233144,
+                0.5935226161598673,
+                0.4479483339679931,
+                0.4997628869271943,
+                0.42547046044315984
+              ],
+              "mean_rmse": 0.49093593942810915,
+              "std_rmse": 0.06470001777968162
+            },
+            "residuals": {
+              "resid_mean": -4.182010805857842e-14,
+              "resid_std": 0.4853422946542584,
+              "resid_skew": 2.8099598816546245,
+              "resid_kurtosis": 21.61277095859376,
+              "corr_abs_resid_fitted": 0.08726026426990004,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.856475725163889,
+            "adj_r_squared": 0.8538341740932858,
+            "rmse": 0.4687294018562612,
+            "aic": 1356.4505223429992,
+            "bic": 1449.640786972274,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 95.46334705161688,
+                "std_error": 0.19581025131560342,
+                "p_value": 0.0,
+                "ci95_low": 95.07909046864165,
+                "ci95_high": 95.8476036345921
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.20599646245390701,
+                "std_error": 0.2028608582655075,
+                "p_value": 0.3101392148166869,
+                "ci95_low": -0.6040891041455123,
+                "ci95_high": 0.19209617923769823
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.04943377245567931,
+                "std_error": 0.20161911326709653,
+                "p_value": 0.8063654328909688,
+                "ci95_low": -0.3462220780730009,
+                "ci95_high": 0.44508962298435956
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07676383260138642,
+                "std_error": 0.0013984020138097498,
+                "p_value": 6.2487845987454885e-301,
+                "ci95_low": -0.07950804632789926,
+                "ci95_high": -0.07401961887487357
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.053186471886826625,
+                "std_error": 0.04685290916282621,
+                "p_value": 0.2565781538471086,
+                "ci95_low": -0.0387573290959856,
+                "ci95_high": 0.14513027286963887
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.0006119903772363348,
+                "std_error": 0.01159886960052717,
+                "p_value": 0.9579315706849183,
+                "ci95_low": -0.02214954518654875,
+                "ci95_high": 0.02337352594102142
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": -0.028232263302894328,
+                "std_error": 0.009353469470999071,
+                "p_value": 0.0026072339027966,
+                "ci95_low": -0.04658744232820617,
+                "ci95_high": -0.009877084277582486
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": 0.00047583900562897616,
+                "std_error": 0.002386053965611637,
+                "p_value": 0.8419716964928057,
+                "ci95_low": -0.004206535576193317,
+                "ci95_high": 0.005158213587451269
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": 0.002084857248330346,
+                "std_error": 0.0004181550025992246,
+                "p_value": 7.295383908633501e-07,
+                "ci95_low": 0.001264272976704057,
+                "ci95_high": 0.0029054415199566354
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": 0.001868105046750585,
+                "std_error": 0.00028024600580190545,
+                "p_value": 4.387587156792896e-11,
+                "ci95_low": 0.0013181523662429196,
+                "ci95_high": 0.0024180577272582505
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.4688648839765829,
+                0.5999862356492066,
+                0.43285428257665853,
+                0.4678813364995867,
+                0.4136265189800361
+              ],
+              "mean_rmse": 0.47664265153641416,
+              "std_rmse": 0.07286862882903984
+            },
+            "residuals": {
+              "resid_mean": 1.2390668007948948e-13,
+              "resid_std": 0.4689646487477872,
+              "resid_skew": 2.805957321863852,
+              "resid_kurtosis": 24.490206009574713,
+              "corr_abs_resid_fitted": 0.11277122010907766,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 997,
+            "r_squared": 0.8569195869204153,
+            "adj_r_squared": 0.8542862050845947,
+            "rmse": 0.46800404665327716,
+            "aic": 1353.3624324148861,
+            "bic": 1446.552697044161,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 95.45976423556041,
+                "std_error": 0.1719224883723917,
+                "p_value": 0.0,
+                "ci95_low": 95.12238482117984,
+                "ci95_high": 95.79714364994099
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": -0.14972748486768048,
+                "std_error": 0.18256916344353194,
+                "p_value": 0.41235108205338356,
+                "ci95_low": -0.5079998553391594,
+                "ci95_high": 0.20854488560379839
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.1793875279335817,
+                "std_error": 0.18364273341937803,
+                "p_value": 0.32889542540069067,
+                "ci95_low": -0.18099160828551125,
+                "ci95_high": 0.5397666641526746
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.07695650603185587,
+                "std_error": 0.0013942175960956749,
+                "p_value": 1.0666665525350763e-302,
+                "ci95_low": -0.07969250828812266,
+                "ci95_high": -0.07422050377558909
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.059120880561715425,
+                "std_error": 0.027270257897468005,
+                "p_value": 0.030402180632213102,
+                "ci95_low": 0.00560592898931412,
+                "ci95_high": 0.11263583213411674
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.0032587074607504088,
+                "std_error": 0.011017036835449252,
+                "p_value": 0.7674547659062038,
+                "ci95_low": -0.01836104380589123,
+                "ci95_high": 0.02487845872739205
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": -0.041422868824301906,
+                "std_error": 0.010950800458082022,
+                "p_value": 0.00016459684757016022,
+                "ci95_low": -0.06291263831590987,
+                "ci95_high": -0.01993309933269393
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": 0.0065422167174577,
+                "std_error": 0.04637669873280296,
+                "p_value": 0.8878461490046539,
+                "ci95_low": -0.0844670724541064,
+                "ci95_high": 0.09755150588902178
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": 0.07276538042773552,
+                "std_error": 0.0144739950644733,
+                "p_value": 5.913784494382513e-07,
+                "ci95_low": 0.044361720005940165,
+                "ci95_high": 0.10116904084953088
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": 0.08973979057932048,
+                "std_error": 0.013036055512360254,
+                "p_value": 1.0392040145819007e-11,
+                "ci95_low": 0.06415793205557446,
+                "ci95_high": 0.1153216491030665
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.46516383996355853,
+                0.5924811385973078,
+                0.4467673206419788,
+                0.4641412970778988,
+                0.4118245855662408
+              ],
+              "mean_rmse": 0.476075636369397,
+              "std_rmse": 0.0685545614896394
+            },
+            "residuals": {
+              "resid_mean": 1.6169301493405369e-13,
+              "resid_std": 0.46823892950201834,
+              "resid_skew": 2.7366372802672787,
+              "resid_kurtosis": 23.898855496908563,
+              "corr_abs_resid_fitted": 0.11347351658178007,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 9
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 9
+      }
+    },
+    "2026_qatar": {
+      "spec": {
+        "slug": "2026_qatar",
+        "year": 2026,
+        "gp": "Qatar",
+        "session_key": 11428,
+        "circuit": "Lusail",
+        "prior_deg_class": "high"
+      },
+      "n_clean": 996,
+      "linear_params": {
+        "field_average_intercept": 90.28577408783353,
+        "compound_offset_medium_vs_soft": NaN,
+        "compound_offset_hard_vs_soft": 0.044839044766228575,
+        "deg_soft_s_per_lap": NaN,
+        "deg_medium_s_per_lap": 0.0850782872227243,
+        "deg_hard_s_per_lap": 0.047595696824731915,
+        "lap_number_coef": -0.0554227285559107,
+        "fuel_gain_s_per_lap": 0.0554227285559107,
+        "n_obs": 996,
+        "r_squared": 0.8487391536714376
+      },
+      "mean_medium_hard_deg": 0.06633699202372811,
+      "pit_loss": {
+        "n_pit_events_matched": 41,
+        "n_plausible": 26,
+        "median_empirical_pit_loss_s": 27.52400000000003,
+        "mean_empirical_pit_loss_s": 27.64715384615385,
+        "std_empirical_pit_loss_s": 1.5719269624841388,
+        "median_lane_duration_s": 28.645,
+        "n_sc_vsc_stops": 7
+      },
+      "driver_fe": {
+        "fixed_effects": "driver",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8487391536714376,
+            "adj_r_squared": 0.8448406782505984,
+            "rmse": 0.6572317939254921,
+            "aic": 2042.4462740019253,
+            "bic": 2169.943702699125,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 88.89860744406636,
+                "std_error": 0.11075101045926061,
+                "p_value": 0.0,
+                "ci95_low": 88.68126826262477,
+                "ci95_high": 89.11594662550795
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": 0.044839044766228575,
+                "std_error": 0.08761647805152269,
+                "p_value": 0.608931988646364,
+                "ci95_low": -0.12710063814544903,
+                "ci95_high": 0.21677872767790618
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.0554227285559107,
+                "std_error": 0.001635955745422533,
+                "p_value": 1.202225313633366e-166,
+                "ci95_low": -0.05863314876887655,
+                "ci95_high": -0.052212308342944845
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.0850782872227243,
+                "std_error": 0.008037732184158805,
+                "p_value": 7.473268530414776e-25,
+                "ci95_low": 0.06930494008749061,
+                "ci95_high": 0.10085163435795799
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.047595696824731915,
+                "std_error": 0.004374955812019643,
+                "p_value": 4.3364249144763796e-26,
+                "ci95_low": 0.039010228294155826,
+                "ci95_high": 0.056181165355308
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7132928794321842,
+                0.5792577086553353,
+                0.6509158612795312,
+                0.7027470083684602,
+                0.7347678926543516
+              ],
+              "mean_rmse": 0.6761962700779724,
+              "std_rmse": 0.06234564712208357
+            },
+            "residuals": {
+              "resid_mean": 2.0541533668148922e-13,
+              "resid_std": 0.6575619782185768,
+              "resid_skew": 1.4168468465651691,
+              "resid_kurtosis": 5.095149183149747,
+              "corr_abs_resid_fitted": 0.25491339081408376,
+              "jarque_bera_p": 6.297665385442877e-304
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8549044714686713,
+            "adj_r_squared": 0.8508573854455868,
+            "rmse": 0.6436982314129551,
+            "aic": 2004.9992652025446,
+            "bic": 2142.3041884149134,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 88.7128257648624,
+                "std_error": 0.13046201757450643,
+                "p_value": 0.0,
+                "ci95_low": 88.45680479331311,
+                "ci95_high": 88.96884673641169
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.12276180748982779,
+                "std_error": 0.1262362681728629,
+                "p_value": 0.3310564744805384,
+                "ci95_low": -0.37049009364726093,
+                "ci95_high": 0.12496647866760535
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.054977301416222965,
+                "std_error": 0.001607519279722112,
+                "p_value": 1.0332586956110607e-168,
+                "ci95_low": -0.05813192569254641,
+                "ci95_high": -0.05182267713989952
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.14300955679453292,
+                "std_error": 0.022448522300531848,
+                "p_value": 2.907439979615256e-10,
+                "ci95_low": 0.09895617945084847,
+                "ci95_high": 0.18706293413821737
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.13224333832379798,
+                "std_error": 0.015349878690886937,
+                "p_value": 2.803435760411082e-17,
+                "ci95_low": 0.10212046479579731,
+                "ci95_high": 0.16236621185179864
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.0030202672763401696,
+                "std_error": 0.001094393793921877,
+                "p_value": 0.005893538449930135,
+                "ci95_low": -0.005167925020613371,
+                "ci95_high": -0.0008726095320669685
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": -0.003553620298812135,
+                "std_error": 0.0006167998805860415,
+                "p_value": 1.1203874139042045e-08,
+                "ci95_low": -0.004764039297498416,
+                "ci95_high": -0.0023432013001258548
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7100007927035434,
+                0.5598922426171109,
+                0.6259713058082631,
+                0.6877089068419721,
+                0.7231339467369482
+              ],
+              "mean_rmse": 0.6613414389415675,
+              "std_rmse": 0.06786802605866768
+            },
+            "residuals": {
+              "resid_mean": 1.7101536608073415e-13,
+              "resid_std": 0.6440216166287395,
+              "resid_skew": 1.6220858092250694,
+              "resid_kurtosis": 5.811077707578553,
+              "corr_abs_resid_fitted": 0.26311574681543165,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8569046994332173,
+            "adj_r_squared": 0.8529134048926149,
+            "rmse": 0.6392459527825851,
+            "aic": 1991.173294056998,
+            "bic": 2128.4782172693667,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 88.80542233279172,
+                "std_error": 0.11197170115470322,
+                "p_value": 0.0,
+                "ci95_low": 88.58568708533333,
+                "ci95_high": 89.02515758025011
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.06268442186493872,
+                "std_error": 0.09423415729223472,
+                "p_value": 0.5060819809478199,
+                "ci95_low": -0.24761119941771229,
+                "ci95_high": 0.12224235568783484
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.055076385077571545,
+                "std_error": 0.0015935494515663916,
+                "p_value": 3.7903903197362225e-171,
+                "ci95_low": -0.0582035947159544,
+                "ci95_high": -0.05194917543918869
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.10183611147937396,
+                "std_error": 0.009111650623526818,
+                "p_value": 2.31536240331703e-27,
+                "ci95_low": 0.08395524708356762,
+                "ci95_high": 0.1197169758751803
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.07524142006259568,
+                "std_error": 0.006056537459492943,
+                "p_value": 5.511707262756453e-33,
+                "ci95_low": 0.0633559637939271,
+                "ci95_high": 0.08712687633126426
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": -0.14694414261864874,
+                "std_error": 0.040371123958624903,
+                "p_value": 0.00028725028433401967,
+                "ci95_low": -0.22616915056029963,
+                "ci95_high": -0.06771913467699786
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": -0.11483400645037012,
+                "std_error": 0.01786919303920186,
+                "p_value": 2.0475897675591546e-10,
+                "ci95_low": -0.14990082702966717,
+                "ci95_high": -0.07976718587107307
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7035414045488567,
+                0.5569800149502243,
+                0.6245700981504598,
+                0.6822750285246104,
+                0.714192976114304
+              ],
+              "mean_rmse": 0.6563119044576909,
+              "std_rmse": 0.065439465323043
+            },
+            "residuals": {
+              "resid_mean": 1.4240817360685864e-13,
+              "resid_std": 0.6395671012342845,
+              "resid_skew": 1.5747218191619814,
+              "resid_kurtosis": 5.523819772525984,
+              "corr_abs_resid_fitted": 0.26570792275285443,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 16
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 16
+      },
+      "team_fe": {
+        "fixed_effects": "team",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8232221395302113,
+            "adj_r_squared": 0.8206993158333947,
+            "rmse": 0.7105084350319296,
+            "aic": 2175.7108347214407,
+            "bic": 2249.2670435852096,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.51286457143041,
+                "std_error": 0.09941045436724681,
+                "p_value": 0.0,
+                "ci95_low": 90.31778297326812,
+                "ci95_high": 90.7079461695927
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.02180831344918377,
+                "std_error": 0.0933764836408911,
+                "p_value": 0.815381114456242,
+                "ci95_low": -0.2050489371379693,
+                "ci95_high": 0.16143231023960175
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.05646641259035654,
+                "std_error": 0.0017504834114407915,
+                "p_value": 3.348365187402021e-156,
+                "ci95_low": -0.059901535220406164,
+                "ci95_high": -0.05303128996030692
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.08117263759758463,
+                "std_error": 0.008556060822359941,
+                "p_value": 1.736921168898324e-20,
+                "ci95_low": 0.06438235100424963,
+                "ci95_high": 0.09796292419091962
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.04955710025281379,
+                "std_error": 0.004687875706784949,
+                "p_value": 8.239744427588242e-25,
+                "ci95_low": 0.04035768263937727,
+                "ci95_high": 0.05875651786625031
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7687705981852769,
+                0.6528119146619777,
+                0.6832361148379316,
+                0.7592187731639376,
+                0.742591873424262
+              ],
+              "mean_rmse": 0.7213258548546773,
+              "std_rmse": 0.05070529747662657
+            },
+            "residuals": {
+              "resid_mean": 7.109707735527267e-14,
+              "resid_std": 0.7108653847831742,
+              "resid_skew": 1.6764604576893378,
+              "resid_kurtosis": 6.108513141551415,
+              "corr_abs_resid_fitted": 0.21578175990197399,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8295782026091044,
+            "adj_r_squared": 0.826792963836628,
+            "rmse": 0.6976183122667738,
+            "aic": 2143.239910695532,
+            "bic": 2226.6036140744704,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.30249918467423,
+                "std_error": 0.12390317650465062,
+                "p_value": 0.0,
+                "ci95_low": 90.05935281902048,
+                "ci95_high": 90.54564555032799
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.16629181982837515,
+                "std_error": 0.13522156170786695,
+                "p_value": 0.21907758558376564,
+                "ci95_low": -0.4316492724362122,
+                "ci95_high": 0.0990656327794619
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.05600918064496059,
+                "std_error": 0.0017238860073438013,
+                "p_value": 1.0855633241772312e-157,
+                "ci95_low": -0.059392117461526235,
+                "ci95_high": -0.052626243828394946
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.1452267813170216,
+                "std_error": 0.02402067429103614,
+                "p_value": 2.110544891625794e-09,
+                "ci95_low": 0.09808884814063616,
+                "ci95_high": 0.19236471449340703
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.13343163742275876,
+                "std_error": 0.016493257323548064,
+                "p_value": 1.7551436533727993e-15,
+                "ci95_low": 0.10106543270433149,
+                "ci95_high": 0.16579784214118604
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.003329823923670285,
+                "std_error": 0.0011616672189238295,
+                "p_value": 0.0042404026462431535,
+                "ci95_low": -0.005609468161603414,
+                "ci95_high": -0.001050179685737156
+              },
+              {
+                "term": "tyre_age2:C(compound)[HARD]",
+                "estimate": -0.003520231982247721,
+                "std_error": 0.0006618594433997134,
+                "p_value": 1.295202454578186e-07,
+                "ci95_low": -0.004819058394742638,
+                "ci95_high": -0.002221405569752804
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7606314617972593,
+                0.6376983426437625,
+                0.6590410274195608,
+                0.747657467446789,
+                0.7355054885259893
+              ],
+              "mean_rmse": 0.7081067575666722,
+              "std_rmse": 0.055764200952624236
+            },
+            "residuals": {
+              "resid_mean": 3.6835505640800213e-13,
+              "resid_std": 0.697968786196075,
+              "resid_skew": 1.8748030725101532,
+              "resid_kurtosis": 6.855677661539476,
+              "corr_abs_resid_fitted": 0.2268030562502738,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 996,
+            "r_squared": 0.8313875071304917,
+            "adj_r_squared": 0.8286318381969757,
+            "rmse": 0.6939052545033736,
+            "aic": 2132.609219565841,
+            "bic": 2215.9729229447794,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.42223511907002,
+                "std_error": 0.10114092634328996,
+                "p_value": 0.0,
+                "ci95_low": 90.22375716755195,
+                "ci95_high": 90.6207130705881
+              },
+              {
+                "term": "C(compound)[T.HARD]",
+                "estimate": -0.12145167790811873,
+                "std_error": 0.10112283446835314,
+                "p_value": 0.23002959509100016,
+                "ci95_low": -0.3198941261101131,
+                "ci95_high": 0.07699077029387563
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.05615126435673844,
+                "std_error": 0.0017119358523831631,
+                "p_value": 8.526311622660846e-160,
+                "ci95_low": -0.059510750307639075,
+                "ci95_high": -0.0527917784058378
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.09888296993394452,
+                "std_error": 0.00981698720941941,
+                "p_value": 8.973888895995439e-23,
+                "ci95_low": 0.07961821152357261,
+                "ci95_high": 0.11814772834431643
+              },
+              {
+                "term": "tyre_age:C(compound)[HARD]",
+                "estimate": 0.07674723228146617,
+                "std_error": 0.00652557394488955,
+                "p_value": 5.781304261141024e-30,
+                "ci95_low": 0.06394151064247977,
+                "ci95_high": 0.08955295392045257
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": -0.1523877288993687,
+                "std_error": 0.042644684437711064,
+                "p_value": 0.00036951647097492845,
+                "ci95_low": -0.2360732350178632,
+                "ci95_high": -0.06870222278087419
+              },
+              {
+                "term": "cliff:C(compound)[HARD]",
+                "estimate": -0.11269561829066332,
+                "std_error": 0.019174849833501633,
+                "p_value": 5.714525791469088e-09,
+                "ci95_low": -0.1503241535752087,
+                "ci95_high": -0.07506708300611795
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.7545766948166641,
+                0.635151359600254,
+                0.6589666909897586,
+                0.7414224600069363,
+                0.72888037319257
+              ],
+              "mean_rmse": 0.7037995157212366,
+              "std_rmse": 0.05325741445405877
+            },
+            "residuals": {
+              "resid_mean": 1.7321262674955054e-13,
+              "resid_std": 0.6942538630430753,
+              "resid_skew": 1.8152860404961777,
+              "resid_kurtosis": 6.547459655216792,
+              "corr_abs_resid_fitted": 0.23097149742917356,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 16
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 16
+      }
+    },
+    "2026_abudhabi": {
+      "spec": {
+        "slug": "2026_abudhabi",
+        "year": 2026,
+        "gp": "Abu Dhabi",
+        "session_key": 11436,
+        "circuit": "Yas Marina Circuit",
+        "prior_deg_class": "low"
+      },
+      "n_clean": 991,
+      "linear_params": {
+        "field_average_intercept": 90.62493989160181,
+        "compound_offset_medium_vs_soft": 0.635639880471112,
+        "compound_offset_hard_vs_soft": NaN,
+        "deg_soft_s_per_lap": 0.08290782222448409,
+        "deg_medium_s_per_lap": 0.06720080467921316,
+        "deg_hard_s_per_lap": NaN,
+        "lap_number_coef": -0.04862706675257959,
+        "fuel_gain_s_per_lap": 0.04862706675257959,
+        "n_obs": 991,
+        "r_squared": 0.7845435695963617
+      },
+      "mean_medium_hard_deg": 0.06720080467921316,
+      "pit_loss": {
+        "n_pit_events_matched": 36,
+        "n_plausible": 30,
+        "median_empirical_pit_loss_s": 23.647500000000008,
+        "mean_empirical_pit_loss_s": 24.32593333333334,
+        "std_empirical_pit_loss_s": 2.2514042197969535,
+        "median_lane_duration_s": 22.006500000000003,
+        "n_sc_vsc_stops": 3
+      },
+      "driver_fe": {
+        "fixed_effects": "driver",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.7845435695963617,
+            "adj_r_squared": 0.7791906148037248,
+            "rmse": 0.6373864296491888,
+            "aic": 1969.6846630447303,
+            "bic": 2092.15252640298,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 89.48137999313201,
+                "std_error": 0.11391508041161631,
+                "p_value": 0.0,
+                "ci95_low": 89.25783044441772,
+                "ci95_high": 89.7049295418463
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.635639880471112,
+                "std_error": 0.07672783749054057,
+                "p_value": 3.936061051598022e-16,
+                "ci95_low": 0.4850674243673607,
+                "ci95_high": 0.7862123365748632
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.04862706675257959,
+                "std_error": 0.001463313066251796,
+                "p_value": 4.43299074336041e-162,
+                "ci95_low": -0.0514987056471517,
+                "ci95_high": -0.045755427858007486
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.08290782222448409,
+                "std_error": 0.004425223576901924,
+                "p_value": 4.759233974442284e-67,
+                "ci95_low": 0.07422366267333687,
+                "ci95_high": 0.09159198177563131
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.06720080467921316,
+                "std_error": 0.004131883408779196,
+                "p_value": 9.402522965772481e-53,
+                "ci95_low": 0.059092302556096175,
+                "ci95_high": 0.07530930680233015
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.588180530723441,
+                0.5375429113826606,
+                0.8017627157136255,
+                0.7796662578225696,
+                0.5267468871701563
+              ],
+              "mean_rmse": 0.6467798605624906,
+              "std_rmse": 0.13365345786086913
+            },
+            "residuals": {
+              "resid_mean": -3.4430133371543906e-14,
+              "resid_std": 0.6377082607374311,
+              "resid_skew": 3.256819775668119,
+              "resid_kurtosis": 25.149915902480114,
+              "corr_abs_resid_fitted": 0.09231098977622532,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.797256832668391,
+            "adj_r_squared": 0.7917886559561277,
+            "rmse": 0.6182956572349956,
+            "aic": 1913.4133139614564,
+            "bic": 2045.678606388366,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 89.3867718783121,
+                "std_error": 0.12360748343160118,
+                "p_value": 0.0,
+                "ci95_low": 89.14420110579505,
+                "ci95_high": 89.62934265082916
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.2778722206205245,
+                "std_error": 0.11280995093007089,
+                "p_value": 0.01394453785429085,
+                "ci95_low": 0.05649082699430161,
+                "ci95_high": 0.4992536142467474
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.04922928220183042,
+                "std_error": 0.001423888924853221,
+                "p_value": 5.240184309077182e-171,
+                "ci95_low": -0.05202356153582598,
+                "ci95_high": -0.04643500286783486
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.09313049495657036,
+                "std_error": 0.01351699420283434,
+                "p_value": 1.0070306009188023e-11,
+                "ci95_low": 0.06660436858571508,
+                "ci95_high": 0.11965662132742563
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.13197693939579835,
+                "std_error": 0.009293690476176364,
+                "p_value": 1.0620007700326204e-41,
+                "ci95_low": 0.11373874203303148,
+                "ci95_high": 0.15021513675856524
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": -0.00032209855193063514,
+                "std_error": 0.00046203732463926983,
+                "p_value": 0.4858915899944405,
+                "ci95_low": -0.0012288134825964494,
+                "ci95_high": 0.0005846163787351791
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.0014820493624384666,
+                "std_error": 0.00019175623917363848,
+                "p_value": 2.720170047277104e-14,
+                "ci95_low": -0.0018583571536819738,
+                "ci95_high": -0.0011057415711949595
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.5796100453487222,
+                0.5204959153304218,
+                0.781525973104922,
+                0.7560004617760818,
+                0.5029051843230458
+              ],
+              "mean_rmse": 0.6281075159766387,
+              "std_rmse": 0.13181588833987823
+            },
+            "residuals": {
+              "resid_mean": 2.725401023821541e-12,
+              "resid_std": 0.6186078489525585,
+              "resid_skew": 3.557229684458778,
+              "resid_kurtosis": 28.990736445852338,
+              "corr_abs_resid_fitted": 0.07700509478489909,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(driver_number) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.803739272168681,
+            "adj_r_squared": 0.7984459330363011,
+            "rmse": 0.6083307715749958,
+            "aic": 1881.2098045369644,
+            "bic": 2013.475096963874,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 89.37862208306872,
+                "std_error": 0.11356536438844173,
+                "p_value": 0.0,
+                "ci95_low": 89.15575824500564,
+                "ci95_high": 89.6014859211318
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.19063981625995996,
+                "std_error": 0.10036173672511102,
+                "p_value": 0.05779348971617044,
+                "ci95_low": -0.0063128546682091335,
+                "ci95_high": 0.38759248718812905
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.049130045650892296,
+                "std_error": 0.001399415548733701,
+                "p_value": 1.38613064086747e-174,
+                "ci95_low": -0.05187629774910405,
+                "ci95_high": -0.04638379355268054
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.0922160243157518,
+                "std_error": 0.0068345923906452865,
+                "p_value": 3.9463831360933556e-38,
+                "ci95_low": 0.07880362961268035,
+                "ci95_high": 0.10562841901882324
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.13183901995297143,
+                "std_error": 0.007826158862515024,
+                "p_value": 5.193813368760367e-56,
+                "ci95_low": 0.11648074755377694,
+                "ci95_high": 0.14719729235216591
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": -0.02002170538703063,
+                "std_error": 0.01348760772592309,
+                "p_value": 0.13801596079832087,
+                "ci95_low": -0.0464901629160972,
+                "ci95_high": 0.006446752142035935
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": -0.10293879916167598,
+                "std_error": 0.010753149554122944,
+                "p_value": 8.43955860799774e-21,
+                "ci95_low": -0.1240410797188105,
+                "ci95_high": -0.08183651860454146
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.5592781731905644,
+                0.5023343229186634,
+                0.772354081991487,
+                0.7536008173169118,
+                0.4956090593217279
+              ],
+              "mean_rmse": 0.616635290947871,
+              "std_rmse": 0.1360237077581497
+            },
+            "residuals": {
+              "resid_mean": 1.1162189011415983e-13,
+              "resid_std": 0.6086379317922834,
+              "resid_skew": 3.8082458002663873,
+              "resid_kurtosis": 31.433747469156494,
+              "corr_abs_resid_fitted": 0.051784362752619745,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 15
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 15
+      },
+      "team_fe": {
+        "fixed_effects": "team",
+        "models": {
+          "linear": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.7749483555088226,
+            "adj_r_squared": 0.7717201556903016,
+            "rmse": 0.6514246346018508,
+            "aic": 1992.8637192089873,
+            "bic": 2066.344437223937,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.55116852149915,
+                "std_error": 0.09539517651596119,
+                "p_value": 0.0,
+                "ci95_low": 90.36396526024275,
+                "ci95_high": 90.73837178275555
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.6243037928439569,
+                "std_error": 0.0772911322478186,
+                "p_value": 1.942387115481013e-15,
+                "ci95_low": 0.472627863814464,
+                "ci95_high": 0.7759797218734498
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.047764242490072675,
+                "std_error": 0.001451969502634546,
+                "p_value": 2.6312728373827352e-160,
+                "ci95_low": -0.05061358389354009,
+                "ci95_high": -0.04491490108660526
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.08145938055167061,
+                "std_error": 0.004465832294717482,
+                "p_value": 3.417324824120954e-64,
+                "ci95_low": 0.0726956421706702,
+                "ci95_high": 0.09022311893267101
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.06282471274233312,
+                "std_error": 0.0040212752143921875,
+                "p_value": 2.8097633410850933e-49,
+                "ci95_low": 0.054933372089299506,
+                "ci95_high": 0.07071605339536673
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.5923905410790028,
+                0.5526503999979329,
+                0.7993767840981061,
+                0.778416299343955,
+                0.5414487898442112
+              ],
+              "mean_rmse": 0.6528565628726416,
+              "std_rmse": 0.12583970896688418
+            },
+            "residuals": {
+              "resid_mean": 8.129297212964699e-14,
+              "resid_std": 0.6517535539030935,
+              "resid_skew": 3.2583559654885357,
+              "resid_kurtosis": 24.591206360544795,
+              "corr_abs_resid_fitted": 0.0849288369284304,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "quadratic": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + tyre_age2:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.7860747359975906,
+            "adj_r_squared": 0.782560563282972,
+            "rmse": 0.6351175607441347,
+            "aic": 1946.6168613417922,
+            "bic": 2029.895008425402,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.48829580108621,
+                "std_error": 0.11392545836546746,
+                "p_value": 0.0,
+                "ci95_low": 90.26472819002595,
+                "ci95_high": 90.71186341214647
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.2940330678030386,
+                "std_error": 0.11458724878134412,
+                "p_value": 0.010435900397598062,
+                "ci95_low": 0.06916675753697413,
+                "ci95_high": 0.5188993780691031
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.048146787045334864,
+                "std_error": 0.001419524930573601,
+                "p_value": 4.0233096890479855e-167,
+                "ci95_low": -0.05093246640201339,
+                "ci95_high": -0.04536110768865634
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.09176874640813532,
+                "std_error": 0.013725254016968481,
+                "p_value": 3.854523346545509e-11,
+                "ci95_low": 0.06483427279886345,
+                "ci95_high": 0.11870322001740718
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.12224350006051934,
+                "std_error": 0.009277454282511819,
+                "p_value": 1.3248088708892142e-36,
+                "ci95_low": 0.10403740003318207,
+                "ci95_high": 0.14044960008785662
+              },
+              {
+                "term": "tyre_age2:C(compound)[SOFT]",
+                "estimate": -0.00033722989574383943,
+                "std_error": 0.00046962862181947746,
+                "p_value": 0.4728815065375511,
+                "ci95_low": -0.0012588303050999994,
+                "ci95_high": 0.0005843705136123205
+              },
+              {
+                "term": "tyre_age2:C(compound)[MEDIUM]",
+                "estimate": -0.001376496753361316,
+                "std_error": 0.00019476417592301373,
+                "p_value": 3.0038527278680173e-12,
+                "ci95_low": -0.0017587024706430905,
+                "ci95_high": -0.0009942910360795417
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.5851700175115513,
+                0.5403346653692666,
+                0.7815169944107293,
+                0.758432279610532,
+                0.5238370562966881
+              ],
+              "mean_rmse": 0.6378582026397535,
+              "std_rmse": 0.1229468009727076
+            },
+            "residuals": {
+              "resid_mean": 2.844709107807899e-12,
+              "resid_std": 0.6354382462282117,
+              "resid_skew": 3.510253500481378,
+              "resid_kurtosis": 27.848024178784932,
+              "corr_abs_resid_fitted": 0.08238631062232563,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": null
+          },
+          "piecewise": {
+            "formula": "lap_duration ~ C(team_name) + C(compound) + lap_number + tyre_age:C(compound) + cliff:C(compound)",
+            "n_obs": 991,
+            "r_squared": 0.7930854873381827,
+            "adj_r_squared": 0.7896864809700215,
+            "rmse": 0.6246238442914133,
+            "aic": 1913.5957555570722,
+            "bic": 1996.873902640682,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "estimate": 90.53173469787696,
+                "std_error": 0.10302069771599819,
+                "p_value": 0.0,
+                "ci95_low": 90.32956661702323,
+                "ci95_high": 90.73390277873068
+              },
+              {
+                "term": "C(compound)[T.MEDIUM]",
+                "estimate": 0.15998777392679864,
+                "std_error": 0.10567210365822816,
+                "p_value": 0.13034975468447357,
+                "ci95_low": -0.047383432733567155,
+                "ci95_high": 0.36735898058716443
+              },
+              {
+                "term": "lap_number",
+                "estimate": -0.04805714677411765,
+                "std_error": 0.0013944456494361462,
+                "p_value": 8.28813804072792e-171,
+                "ci95_low": -0.05079361048530785,
+                "ci95_high": -0.04532068306292744
+              },
+              {
+                "term": "tyre_age:C(compound)[SOFT]",
+                "estimate": 0.09043336670319832,
+                "std_error": 0.0074861936247920344,
+                "p_value": 2.0892930983472684e-31,
+                "ci95_low": 0.07574244117485636,
+                "ci95_high": 0.10512429223154028
+              },
+              {
+                "term": "tyre_age:C(compound)[MEDIUM]",
+                "estimate": 0.1301512032745266,
+                "std_error": 0.008325980997720039,
+                "p_value": 2.5739104231636587e-49,
+                "ci95_low": 0.11381227685632386,
+                "ci95_high": 0.14649012969272932
+              },
+              {
+                "term": "cliff:C(compound)[SOFT]",
+                "estimate": -0.017878454923403134,
+                "std_error": 0.013500625101221903,
+                "p_value": 0.18572449171263125,
+                "ci95_low": -0.04437211617353208,
+                "ci95_high": 0.008615206326725817
+              },
+              {
+                "term": "cliff:C(compound)[MEDIUM]",
+                "estimate": -0.10237967144648656,
+                "std_error": 0.01121408226045834,
+                "p_value": 3.8729512837321254e-19,
+                "ci95_low": -0.12438621517406356,
+                "ci95_high": -0.08037312771890956
+              }
+            ],
+            "cv": {
+              "n_splits": 5,
+              "fold_rmse": [
+                0.5659095052666248,
+                0.5203436917842298,
+                0.7721010404837658,
+                0.7538484074891265,
+                0.5172807083425218
+              ],
+              "mean_rmse": 0.6258966706732537,
+              "std_rmse": 0.1267721216837394
+            },
+            "residuals": {
+              "resid_mean": 6.186238874004183e-14,
+              "resid_std": 0.624939231256368,
+              "resid_skew": 3.730620339399144,
+              "resid_kurtosis": 29.915294817413653,
+              "corr_abs_resid_fitted": 0.05976097897698933,
+              "jarque_bera_p": 0.0
+            },
+            "cliff_knot": 14
+          }
+        },
+        "preferred_by_aic": "piecewise",
+        "preferred_by_cv": "piecewise",
+        "cliff_knot": 14
+      }
     }
   },
   "degradation_ranking": [
@@ -3919,8 +6355,26 @@
       "empirical_deg_class": "high"
     },
     {
+      "slug": "2025_bahrain",
+      "mean_medium_hard_deg": 0.11001996350767881,
+      "prior_deg_class": "high",
+      "empirical_deg_class": "high"
+    },
+    {
       "slug": "2026_hungary",
       "mean_medium_hard_deg": 0.06724402790783854,
+      "prior_deg_class": "high",
+      "empirical_deg_class": "high"
+    },
+    {
+      "slug": "2026_abudhabi",
+      "mean_medium_hard_deg": 0.06720080467921316,
+      "prior_deg_class": "low",
+      "empirical_deg_class": "high"
+    },
+    {
+      "slug": "2026_qatar",
+      "mean_medium_hard_deg": 0.06633699202372811,
       "prior_deg_class": "high",
       "empirical_deg_class": "high"
     },
@@ -3928,12 +6382,18 @@
       "slug": "2025_spain",
       "mean_medium_hard_deg": 0.06432273975936847,
       "prior_deg_class": "high",
-      "empirical_deg_class": "high"
+      "empirical_deg_class": "low"
     },
     {
       "slug": "2025_hungary",
       "mean_medium_hard_deg": 0.048095656928836925,
       "prior_deg_class": "high",
+      "empirical_deg_class": "low"
+    },
+    {
+      "slug": "2025_japan",
+      "mean_medium_hard_deg": 0.04099942956171779,
+      "prior_deg_class": "medium",
       "empirical_deg_class": "low"
     },
     {
@@ -3950,11 +6410,11 @@
     }
   ],
   "pooled": {
-    "n_obs": 6279,
-    "linear_r_squared": 0.8537152971021351,
-    "linear_aic": 16319.870509801587,
-    "quadratic_r_squared": 0.8555904720350216,
-    "quadratic_aic": 16244.861769544832,
+    "n_obs": 10235,
+    "linear_r_squared": 0.9754484049220311,
+    "linear_aic": 25432.827246213288,
+    "quadratic_r_squared": 0.9756729839188775,
+    "quadratic_aic": 25344.774565373074,
     "linear_formula": "lap_duration ~ C(race_slug) + C(driver_number) + C(compound) + lap_number + tyre_age:C(compound)"
   }
 }

@@ -101,8 +101,12 @@ def fig_stint_curves() -> None:
 
 def fig_monte_carlo() -> None:
     mc = json.loads((RESEARCH / "monte_carlo_summary.json").read_text())
-    fig, axes = plt.subplots(2, 3, figsize=(12, 7.2), sharey=False)
-    for ax, spec in zip(axes.ravel(), BENCHMARK_RACES):
+    n = len(BENCHMARK_RACES)
+    ncols = 3
+    nrows = int(np.ceil(n / ncols))
+    fig, axes = plt.subplots(nrows, ncols, figsize=(12, 3.4 * nrows), sharey=False)
+    axes_flat = np.atleast_1d(axes).ravel()
+    for ax, spec in zip(axes_flat, BENCHMARK_RACES):
         draws = pd.read_csv(RESEARCH / f"{spec['slug']}_monte_carlo_draws.csv")
         data = [
             draws.loc[draws["strategy"] == "one_stop", "race_time_s"],
@@ -112,6 +116,8 @@ def fig_monte_carlo() -> None:
         p = mc["races"][spec["slug"]]["comparisons"]["p_2stop_beats_1stop"]
         ax.set_title(f"{spec['slug']}\nP(2-stop faster)={p:.2f}")
         ax.set_ylabel("Simulated race time (s)")
+    for ax in axes_flat[n:]:
+        ax.axis("off")
     fig.suptitle("Monte Carlo race-time distributions, 2,000 draws per strategy", fontweight="bold")
     fig.tight_layout()
     fig.savefig(FIGURES / "11_monte_carlo_strategy.png", dpi=160)

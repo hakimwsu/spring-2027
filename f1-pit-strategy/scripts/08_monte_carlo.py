@@ -36,18 +36,15 @@ def available_compounds(params: dict) -> tuple[str, ...]:
     }
     usable = []
     for name, deg in mapping.items():
-        offset_ok = True
-        if name == "MEDIUM" and not np.isfinite(params.get("compound_offset_medium_vs_soft", np.nan)):
-            offset_ok = False
-        if name == "HARD" and not np.isfinite(params.get("compound_offset_hard_vs_soft", np.nan)):
-            offset_ok = False
-        if deg is not None and np.isfinite(deg) and offset_ok:
+        if deg is not None and np.isfinite(deg):
             usable.append(name)
     if len(usable) < 2:
         raise RuntimeError(f"Need two identified compounds, found {usable}")
     # Prefer Medium/Hard when both are identified; otherwise use the identified dry pair.
     if "MEDIUM" in usable and "HARD" in usable:
         return ("MEDIUM", "HARD")
+    if "SOFT" in usable and "MEDIUM" in usable:
+        return ("SOFT", "MEDIUM")
     return tuple(usable)
 
 
@@ -58,9 +55,9 @@ def lap_time(params: dict, lap: int, compound: str, tyre_age: float) -> float:
         "MEDIUM": params.get("compound_offset_medium_vs_soft", np.nan),
         "HARD": params.get("compound_offset_hard_vs_soft", np.nan),
     }[compound]
-    if compound != "SOFT" and not np.isfinite(offset):
-        # Soft may be the omitted reference; if Soft is absent, treat the first identified compound as baseline.
-        offset = 0.0 if compound == "MEDIUM" else params.get("compound_offset_hard_vs_soft", 0.0)
+    if not np.isfinite(offset):
+        # Soft is the usual reference. If Soft was unused, Medium becomes the baseline.
+        offset = 0.0 if compound in {"SOFT", "MEDIUM"} else 0.0
     deg = {
         "SOFT": params["deg_soft_s_per_lap"],
         "MEDIUM": params["deg_medium_s_per_lap"],

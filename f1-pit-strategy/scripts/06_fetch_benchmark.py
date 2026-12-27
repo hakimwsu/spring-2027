@@ -35,6 +35,7 @@ def process_race(spec: dict, refresh: bool = False) -> dict:
         meta = write_session_tables(dest, tables, extra_meta=spec)
     else:
         import pandas as pd
+        from f1_lib import get_json
 
         tables = {
             "laps": pd.read_csv(dest / "laps_raw.csv"),
@@ -45,6 +46,11 @@ def process_race(spec: dict, refresh: bool = False) -> dict:
             "weather": pd.read_csv(dest / "weather.csv"),
         }
         meta = json.loads((dest / "session_meta.json").read_text())
+        if (dest / "intervals.csv").exists():
+            tables["intervals"] = pd.read_csv(dest / "intervals.csv")
+        else:
+            tables["intervals"] = pd.DataFrame(get_json("intervals", {"session_key": int(spec["session_key"])}))
+            tables["intervals"].to_csv(dest / "intervals.csv", index=False)
 
     flagged, clean, summary = clean_session_laps(
         tables["laps"],
@@ -80,9 +86,9 @@ def main() -> None:
     catalog = {
         "source": "OpenF1 public API",
         "selection_rule": (
-            "Six dry Grands Prix: zero OpenF1 rainfall samples. High-degradation "
-            "priors are Hungaroring and Catalunya; low-degradation priors are Monza "
-            "and Albert Park. 2026 races are included because OpenF1 already publishes them."
+            "Dry Grands Prix with zero OpenF1 rainfall samples. The set includes "
+            "Bahrain 2025 because Sakhir is on the 2027 calendar; Bahrain 2026 was "
+            "cancelled and has no OpenF1 laps. High/medium/low labels are priors only."
         ),
         "races": BENCHMARK_RACES,
         "summaries": summaries,
