@@ -25,7 +25,7 @@ This file is the attribution manifest for `hakimwsu/spring-2027`. It lists the f
 
 ## Spring 2027 Quick-Start
 
-The 2027 Formula 1 season has not started. OpenF1 lists 24 rounds, including Bahrain `session_key=92713105`, but those sessions have no published laps yet. Liga Portugal 2026-27 is live: a 27 December 2026 refresh still showed 134 of 306 matches through 22 December 2026.
+The 2027 Formula 1 season has not started. OpenF1 lists 24 rounds, including Bahrain `session_key=92713105`, but those sessions have no published laps yet. Liga Portugal 2026-27 is live: a 27 December 2026 refresh still showed 134 of 306 matches through 22 December 2026. The live Liga analysis is purely observational: it records real-time Opta match data as games are played, without interrupting actual play, and builds incrementally on the historical 2022-26 baseline and the in-progress 2026-27 extract after each finished matchweek. Pre-match and frozen forecasts stay separate from post-match refreshes.
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -99,7 +99,7 @@ Benchmark source: ten dry OpenF1 races.
 
 ### Project 2: `liga-portugal-passing/`
 
-Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 is live. 2022-23 through 2024-25 are historical.
+Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 is live and analysed from purely observational match data as games are played, without interrupting actual play. 2022-23 through 2024-25 are historical. After each finished 2026-27 matchweek, the live extract is refreshed incrementally on top of that historical baseline, with pre-match and frozen forecasts kept separate from post-match refreshes.
 
 | Path | Role |
 | --- | --- |
