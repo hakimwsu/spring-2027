@@ -1,0 +1,527 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401910194,4,1,12:00,0.0,0,0,False,0,2026-12-27T03:40:16Z,Zach Edey vs. Yanic Konan Niederhauser (Aaron Gordon gains possession),0
+401910194,7,1,11:49,11.0,0,0,False,0,2026-12-27T03:40:26Z,Kris Murray shooting foul,0
+401910194,9,1,11:49,11.0,1,0,True,1,2026-12-27T03:40:50Z,Brandon Ingram makes free throw 1 of 2,1
+401910194,10,1,11:49,11.0,1,0,False,0,2026-12-27T03:41:04Z,Brandon Ingram misses free throw 2 of 2,1
+401910194,11,1,11:49,11.0,1,0,False,0,2026-12-27T03:41:08Z,Kris Murray defensive rebound,1
+401910194,12,1,11:31,29.0,1,0,False,0,2026-12-27T03:41:22Z,Kris Murray misses 22-foot three point jumper,1
+401910194,13,1,11:29,31.0,1,0,False,0,2026-12-27T03:41:24Z,Aaron Gordon defensive rebound,1
+401910194,14,1,11:20,40.0,1,0,False,0,2026-12-27T03:41:33Z,Aaron Gordon misses driving layup,1
+401910194,15,1,11:18,42.0,1,0,False,0,2026-12-27T03:41:36Z,Kris Murray defensive rebound,1
+401910194,16,1,11:14,46.0,1,0,False,0,2026-12-27T03:41:40Z,Keaton Wagler shooting foul,1
+401910194,18,1,11:14,46.0,1,1,True,1,2026-12-27T03:42:09Z,Cedric Coward makes free throw 1 of 2,0
+401910194,19,1,11:14,46.0,1,2,True,1,2026-12-27T03:42:24Z,Cedric Coward makes free throw 2 of 2,-1
+401910194,20,1,11:07,53.0,1,2,False,0,2026-12-27T03:42:32Z,Zach Edey blocks Yanic Konan Niederhauser 's 1-foot reverse layup,-1
+401910194,21,1,11:05,55.0,1,2,False,0,2026-12-27T03:42:34Z,Aaron Gordon offensive rebound,-1
+401910194,23,1,11:03,57.0,1,2,False,0,2026-12-27T03:42:36Z,Keaton Wagler misses 24-foot three point jumper,-1
+401910194,24,1,11:01,59.0,1,2,False,0,2026-12-27T03:42:38Z,Yanic Konan Niederhauser offensive rebound,-1
+401910194,25,1,10:59,61.0,3,2,True,2,2026-12-27T03:42:40Z,Aaron Gordon makes layup (Yanic Konan Niederhauser assists),1
+401910194,27,1,10:47,73.0,3,2,False,0,2026-12-27T03:42:52Z,Jaylen Wells misses 23-foot three point jumper,1
+401910194,28,1,10:45,75.0,3,2,False,0,2026-12-27T03:42:54Z,Cam Spencer offensive rebound,1
+401910194,29,1,10:42,78.0,3,5,True,3,2026-12-27T03:42:57Z,Cedric Coward makes 25-foot three point jumper (Cam Spencer assists),-2
+401910194,31,1,10:29,91.0,5,5,True,2,2026-12-27T03:43:10Z,Yanic Konan Niederhauser makes 14-foot jumper (Keaton Wagler assists),0
+401910194,33,1,10:10,110.0,5,7,True,2,2026-12-27T03:43:29Z,Cam Spencer makes 17-foot driving floating jump shot,-2
+401910194,34,1,10:10,110.0,5,7,False,0,2026-12-27T03:43:29Z,Keaton Wagler shooting foul,-2
+401910194,36,1,10:10,110.0,5,8,True,1,2026-12-27T03:44:01Z,Cam Spencer makes free throw 1 of 1,-3
+401910194,38,1,9:50,130.0,5,8,False,0,2026-12-27T03:44:38Z,Keaton Wagler misses 27-foot three point pullup jump shot,-3
+401910194,39,1,9:48,132.0,5,8,False,0,2026-12-27T03:44:39Z,Kris Murray defensive rebound,-3
+401910194,40,1,9:32,148.0,5,11,True,3,2026-12-27T03:44:55Z,Cedric Coward makes 22-foot three point jumper (Kris Murray assists),-6
+401910194,42,1,9:16,164.0,5,11,False,0,2026-12-27T03:45:11Z,Zach Edey shooting foul,-6
+401910194,44,1,9:16,164.0,5,11,False,0,2026-12-27T03:45:44Z,Yanic Konan Niederhauser misses free throw 1 of 2,-6
+401910194,45,1,9:16,164.0,5,11,False,0,2026-12-27T03:45:44Z,Clippers offensive team rebound,-6
+401910194,46,1,9:16,164.0,6,11,True,1,2026-12-27T03:45:58Z,Yanic Konan Niederhauser makes free throw 2 of 2,-5
+401910194,47,1,8:57,183.0,6,14,True,3,2026-12-27T03:46:19Z,Cam Spencer makes 26-foot three point jumper (Kris Murray assists),-8
+401910194,49,1,8:40,200.0,6,14,False,0,2026-12-27T03:46:37Z,Brandon Ingram misses 15-foot pullup jump shot,-8
+401910194,50,1,8:38,202.0,6,14,False,0,2026-12-27T03:46:39Z,Keaton Wagler offensive rebound,-8
+401910194,51,1,8:25,215.0,8,14,True,2,2026-12-27T03:46:51Z,Aaron Gordon makes 8-foot fade away jump shot,-6
+401910194,52,1,8:09,231.0,8,16,True,2,2026-12-27T03:47:07Z,Cam Spencer makes 7-foot driving floating jump shot,-8
+401910194,53,1,7:49,251.0,8,16,False,0,2026-12-27T03:47:27Z,Brandon Ingram lost ball turnover (Cam Spencer steals),-8
+401910194,55,1,7:45,255.0,8,18,True,2,2026-12-27T03:47:31Z,Kris Murray makes running dunk (Cam Spencer assists),-10
+401910194,57,1,7:44,256.0,8,18,False,0,2026-12-27T03:47:32Z,Clippers Full timeout,-10
+401910194,59,1,7:44,256.0,8,18,False,0,2026-12-27T03:49:06Z,Brook Lopez enters the game for Yanic Konan Niederhauser,-10
+401910194,63,1,7:44,256.0,8,18,False,0,2026-12-27T03:49:06Z,Scotty Pippen Jr. enters the game for Cedric Coward,-10
+401910194,64,1,7:44,256.0,8,18,False,0,2026-12-27T03:49:06Z,Cameron Boozer enters the game for Kris Murray,-10
+401910194,65,1,7:44,256.0,8,18,False,0,2026-12-27T03:49:06Z,Isaiah Stewart enters the game for Zach Edey,-10
+401910194,66,1,7:28,272.0,8,18,False,0,2026-12-27T03:50:55Z,Aaron Gordon misses 24-foot three point step back jumpshot,-10
+401910194,67,1,7:26,274.0,8,18,False,0,2026-12-27T03:50:57Z,Cameron Boozer defensive rebound,-10
+401910194,69,1,7:17,283.0,8,18,False,0,2026-12-27T03:51:06Z,Keaton Wagler shooting foul,-10
+401910194,71,1,7:17,283.0,8,18,False,0,2026-12-27T03:51:35Z,Cameron Boozer misses free throw 1 of 2,-10
+401910194,72,1,7:17,283.0,8,18,False,0,2026-12-27T03:51:35Z,Grizzlies offensive team rebound,-10
+401910194,74,1,7:17,283.0,8,18,False,0,2026-12-27T03:51:43Z,Max Strus enters the game for Keaton Wagler,-10
+401910194,75,1,7:17,283.0,8,19,True,1,2026-12-27T03:51:58Z,Cameron Boozer makes free throw 2 of 2,-11
+401910194,76,1,6:56,304.0,10,19,True,2,2026-12-27T03:52:22Z,Brandon Ingram makes 3-foot two point shot,-9
+401910194,78,1,6:45,315.0,10,19,False,0,2026-12-27T03:52:33Z,Cam Spencer misses 26-foot three point pullup jump shot,-9
+401910194,79,1,6:43,317.0,10,19,False,0,2026-12-27T03:52:34Z,Baba Miller defensive rebound,-9
+401910194,80,1,6:27,333.0,10,19,False,0,2026-12-27T03:52:50Z,Brandon Ingram misses driving layup,-9
+401910194,81,1,6:25,335.0,10,19,False,0,2026-12-27T03:52:52Z,Aaron Gordon offensive rebound,-9
+401910194,82,1,6:23,337.0,10,19,False,0,2026-12-27T03:52:54Z,Aaron Gordon misses tip shot,-9
+401910194,83,1,6:23,337.0,10,19,False,0,2026-12-27T03:52:54Z,Aaron Gordon offensive rebound,-9
+401910194,84,1,6:22,338.0,10,19,False,0,2026-12-27T03:52:55Z,Aaron Gordon misses tip shot,-9
+401910194,85,1,6:22,338.0,10,19,False,0,2026-12-27T03:52:55Z,Jaylen Wells defensive rebound,-9
+401910194,86,1,6:14,346.0,10,19,False,0,2026-12-27T03:53:03Z,Jaylen Wells misses 24-foot three point jumper,-9
+401910194,87,1,6:12,348.0,10,19,False,0,2026-12-27T03:53:05Z,Clippers defensive team rebound,-9
+401910194,88,1,6:12,348.0,10,19,False,0,2026-12-27T03:53:05Z,Isaiah Stewart loose ball foul,-9
+401910194,91,1,6:12,348.0,10,19,False,0,2026-12-27T03:53:19Z,Kobe Sanders enters the game for Aaron Gordon,-9
+401910194,94,1,6:12,348.0,10,19,False,0,2026-12-27T03:53:19Z,Cedric Coward enters the game for Jaylen Wells,-9
+401910194,95,1,6:12,348.0,10,19,False,0,2026-12-27T03:53:19Z,Javon Small enters the game for Cam Spencer,-9
+401910194,96,1,5:57,363.0,10,19,False,0,2026-12-27T03:53:55Z,Max Strus misses 27-foot three point jumper,-9
+401910194,97,1,5:55,365.0,10,19,False,0,2026-12-27T03:53:57Z,Cedric Coward defensive rebound,-9
+401910194,98,1,5:44,376.0,10,21,True,2,2026-12-27T03:54:08Z,Cameron Boozer makes 11-foot driving floating jump shot,-11
+401910194,99,1,5:35,385.0,13,21,True,3,2026-12-27T03:54:16Z,Brook Lopez makes 25-foot three point jumper (Max Strus assists),-8
+401910194,101,1,5:23,397.0,13,21,False,0,2026-12-27T03:54:28Z,Scotty Pippen Jr. misses 25-foot three point jumper,-8
+401910194,102,1,5:20,400.0,13,21,False,0,2026-12-27T03:54:32Z,Baba Miller defensive rebound,-8
+401910194,103,1,5:08,412.0,13,21,False,0,2026-12-27T03:54:43Z,Brandon Ingram misses 14-foot pullup jump shot,-8
+401910194,104,1,5:07,413.0,13,21,False,0,2026-12-27T03:54:44Z,Cameron Boozer defensive rebound,-8
+401910194,105,1,5:02,418.0,13,21,False,0,2026-12-27T03:54:49Z,Cedric Coward misses 24-foot running jump shot,-8
+401910194,106,1,5:00,420.0,13,21,False,0,2026-12-27T03:54:51Z,Baba Miller defensive rebound,-8
+401910194,107,1,4:52,428.0,13,21,False,0,2026-12-27T03:54:59Z,Brook Lopez misses 26-foot three point jumper,-8
+401910194,108,1,4:49,431.0,13,21,False,0,2026-12-27T03:55:02Z,Cameron Boozer defensive rebound,-8
+401910194,109,1,4:37,443.0,13,24,True,3,2026-12-27T03:55:14Z,Cameron Boozer makes 24-foot three point jumper (Cedric Coward assists),-11
+401910194,111,1,4:10,470.0,13,24,False,0,2026-12-27T03:55:42Z,Brandon Ingram misses driving floating jump shot,-11
+401910194,112,1,4:08,472.0,13,24,False,0,2026-12-27T03:55:44Z,Brandon Ingram offensive rebound,-11
+401910194,113,1,4:07,473.0,13,24,False,0,2026-12-27T03:55:45Z,Brandon Ingram misses tip shot,-11
+401910194,114,1,4:06,474.0,13,24,False,0,2026-12-27T03:55:46Z,Javon Small defensive rebound,-11
+401910194,115,1,4:01,479.0,13,26,True,2,2026-12-27T03:55:51Z,Scotty Pippen Jr. makes two point shot (Cedric Coward assists),-13
+401910194,117,1,3:44,496.0,13,26,False,0,2026-12-27T03:56:08Z,Kobe Sanders misses 23-foot three point jumper,-13
+401910194,118,1,3:42,498.0,13,26,False,0,2026-12-27T03:56:10Z,Cedric Coward defensive rebound,-13
+401910194,119,1,3:36,504.0,13,26,False,0,2026-12-27T03:56:16Z,Scotty Pippen Jr. misses two point shot,-13
+401910194,120,1,3:34,506.0,13,26,False,0,2026-12-27T03:56:17Z,Max Strus defensive rebound,-13
+401910194,124,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:29Z,Gradey Dick enters the game for Baba Miller,-13
+401910194,125,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:29Z,Jalen Pickett enters the game for Brandon Ingram,-13
+401910194,128,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:29Z,Jerami Grant enters the game for Scotty Pippen Jr.,-13
+401910194,129,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:29Z,Taylor Hendricks enters the game for Isaiah Stewart,-13
+401910194,130,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:29Z,Grizzlies Full timeout,-13
+401910194,131,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:54Z,(03:30) [Grizzlies] COACH'S CHALLENGE (CALL OVERTURNED) [Grizzlies] retain their timeout,-13
+401910194,132,1,3:30,510.0,13,26,False,0,2026-12-27T03:56:22Z,Max Strus out of bounds lost ball turnover,-13
+401910194,133,1,3:16,524.0,13,26,False,0,2026-12-27T04:00:03Z,Brook Lopez blocks Cameron Boozer 's 5-foot driving layup,-13
+401910194,134,1,3:16,524.0,13,26,False,0,2026-12-27T04:00:03Z,Grizzlies offensive team rebound,-13
+401910194,137,1,3:06,534.0,13,26,False,0,2026-12-27T04:00:32Z,Cedric Coward misses 25-foot three point step back jumpshot,-13
+401910194,138,1,3:03,537.0,13,26,False,0,2026-12-27T04:00:34Z,Jalen Pickett defensive rebound,-13
+401910194,139,1,2:48,552.0,13,26,False,0,2026-12-27T04:00:50Z,Taylor Hendricks shooting foul,-13
+401910194,141,1,2:48,552.0,14,26,True,1,2026-12-27T04:01:19Z,Brook Lopez makes free throw 1 of 2,-12
+401910194,142,1,2:48,552.0,15,26,True,1,2026-12-27T04:01:36Z,Brook Lopez makes free throw 2 of 2,-11
+401910194,143,1,2:35,565.0,15,28,True,2,2026-12-27T04:01:50Z,Taylor Hendricks makes layup,-13
+401910194,144,1,2:24,576.0,15,28,False,0,2026-12-27T04:02:02Z,Kobe Sanders steps out of bounds turnover,-13
+401910194,145,1,2:07,593.0,15,28,False,0,2026-12-27T04:02:30Z,Cameron Boozer lost ball turnover (Jalen Pickett steals),-13
+401910194,147,1,2:04,596.0,17,28,True,2,2026-12-27T04:02:33Z,Gradey Dick makes 1-foot running dunk (Jalen Pickett assists),-11
+401910194,149,1,1:56,604.0,17,28,False,0,2026-12-27T04:02:41Z,Javon Small misses 24-foot three point pullup jump shot,-11
+401910194,150,1,1:53,607.0,17,28,False,0,2026-12-27T04:02:44Z,Brook Lopez defensive rebound,-11
+401910194,151,1,1:47,613.0,17,28,False,0,2026-12-27T04:02:50Z,Max Strus out of bounds bad pass turnover,-11
+401910194,155,1,1:47,613.0,17,28,False,0,2026-12-27T04:02:56Z,Scotty Pippen Jr. enters the game for Cameron Boozer,-11
+401910194,156,1,1:47,613.0,17,28,False,0,2026-12-27T04:02:56Z,Kris Murray enters the game for Cedric Coward,-11
+401910194,157,1,1:47,613.0,17,28,False,0,2026-12-27T04:02:56Z,Cam Spencer enters the game for Javon Small,-11
+401910194,158,1,1:34,626.0,17,30,True,2,2026-12-27T04:03:22Z,Cam Spencer makes 19-foot pullup jump shot (Scotty Pippen Jr. assists),-13
+401910194,159,1,1:24,636.0,17,30,False,0,2026-12-27T04:03:33Z,Jalen Pickett misses 18-foot step back jumpshot,-13
+401910194,160,1,1:22,638.0,17,30,False,0,2026-12-27T04:03:35Z,Scotty Pippen Jr. defensive rebound,-13
+401910194,161,1,1:11,649.0,17,30,False,0,2026-12-27T04:03:46Z,Kris Murray misses 23-foot three point jumper,-13
+401910194,162,1,1:09,651.0,17,30,False,0,2026-12-27T04:03:48Z,Jalen Pickett defensive rebound,-13
+401910194,163,1,1:00,660.0,17,30,False,0,2026-12-27T04:03:57Z,Brook Lopez misses 25-foot three point jumper,-13
+401910194,164,1,58.3,661.7,17,30,False,0,2026-12-27T04:03:59Z,Kobe Sanders offensive rebound,-13
+401910194,165,1,55.6,664.4,17,30,False,0,2026-12-27T04:04:02Z,Taylor Hendricks shooting foul,-13
+401910194,168,1,55.6,664.4,18,30,True,1,2026-12-27T04:04:28Z,Brook Lopez makes free throw 1 of 2,-12
+401910194,169,1,55.6,664.4,19,30,True,1,2026-12-27T04:04:45Z,Brook Lopez makes free throw 2 of 2,-11
+401910194,170,1,34.3,685.7,19,32,True,2,2026-12-27T04:05:12Z,Scotty Pippen Jr. makes 1-foot layup (Taylor Hendricks assists),-13
+401910194,172,1,13.4,706.6,19,32,False,0,2026-12-27T04:05:39Z,Jerami Grant blocks Brook Lopez 's 2-foot layup,-13
+401910194,173,1,12.0,708.0,19,32,False,0,2026-12-27T04:05:41Z,Brook Lopez offensive rebound,-13
+401910194,175,1,7.1,712.9,19,32,False,0,2026-12-27T04:05:46Z,Brook Lopez misses 13-foot two point shot,-13
+401910194,176,1,5.1,714.9,19,32,False,0,2026-12-27T04:05:48Z,Cam Spencer defensive rebound,-13
+401910194,177,1,0.2,719.8,19,32,False,0,2026-12-27T04:05:53Z,Scotty Pippen Jr. misses 5-foot jumper,-13
+401910194,178,1,0.0,720.0,19,32,False,0,2026-12-27T04:05:53Z,Grizzlies offensive team rebound,-13
+401910194,179,1,0.0,720.0,19,32,False,0,2026-12-27T04:05:53Z,End of the 1st Quarter,-13
+401910194,181,2,12:00,720.0,19,32,False,0,2026-12-27T04:08:43Z,Zach Edey enters the game for Taylor Hendricks,-13
+401910194,183,2,11:45,735.0,19,32,False,0,2026-12-27T04:08:58Z,"Kris Murray bad pass
+turnover (Brook Lopez steals)",-13
+401910194,185,2,11:39,741.0,19,32,False,0,2026-12-27T04:09:04Z,Zach Edey shooting foul,-13
+401910194,187,2,11:39,741.0,20,32,True,1,2026-12-27T04:09:32Z,Kobe Sanders makes free throw 1 of 2,-12
+401910194,189,2,11:39,741.0,20,32,False,0,2026-12-27T04:09:33Z,Brandon Ingram enters the game for Jalen Pickett,-12
+401910194,190,2,11:39,741.0,20,32,False,0,2026-12-27T04:10:00Z,Kobe Sanders misses free throw 2 of 2,-12
+401910194,191,2,11:39,741.0,20,32,False,0,2026-12-27T04:10:00Z,Jerami Grant defensive rebound,-12
+401910194,192,2,11:27,753.0,20,32,False,0,2026-12-27T04:10:12Z,Scotty Pippen Jr. misses 26-foot three point jumper,-12
+401910194,193,2,11:26,754.0,20,32,False,0,2026-12-27T04:10:14Z,Grizzlies offensive team rebound,-12
+401910194,194,2,11:26,754.0,20,32,False,0,2026-12-27T04:10:14Z,Brook Lopez loose ball foul,-12
+401910194,196,2,11:19,761.0,20,35,True,3,2026-12-27T04:10:40Z,Scotty Pippen Jr. makes 24-foot three point jumper (Jerami Grant assists),-15
+401910194,198,2,10:54,786.0,22,35,True,2,2026-12-27T04:11:05Z,Max Strus makes dunk (Kobe Sanders assists),-13
+401910194,200,2,10:43,797.0,22,37,True,2,2026-12-27T04:11:16Z,Zach Edey makes alley oop dunk (Cam Spencer assists),-15
+401910194,202,2,10:43,797.0,22,37,False,0,2026-12-27T04:11:16Z,Gradey Dick shooting foul,-15
+401910194,204,2,10:43,797.0,22,38,True,1,2026-12-27T04:11:38Z,Zach Edey makes free throw 1 of 1,-16
+401910194,205,2,10:29,811.0,22,38,False,0,2026-12-27T04:11:56Z,Zach Edey blocks Gradey Dick's driving layup,-16
+401910194,206,2,10:28,812.0,22,38,False,0,2026-12-27T04:11:57Z,Jerami Grant defensive rebound,-16
+401910194,208,2,10:24,816.0,22,40,True,2,2026-12-27T04:12:01Z,Scotty Pippen Jr. makes running layup (Cam Spencer assists),-18
+401910194,211,2,10:05,835.0,22,40,False,0,2026-12-27T04:12:36Z,Max Strus lost ball turnover (Scotty Pippen Jr. steals),-18
+401910194,213,2,10:01,839.0,22,40,False,0,2026-12-27T04:12:40Z,Kris Murray out of bounds lost ball turnover,-18
+401910194,214,2,9:50,850.0,22,40,False,0,2026-12-27T04:12:59Z,Kobe Sanders offensive foul,-18
+401910194,216,2,9:50,850.0,22,40,False,0,2026-12-27T04:12:59Z,Kobe Sanders offensive foul turnover,-18
+401910194,218,2,9:50,850.0,22,40,False,0,2026-12-27T04:13:14Z,Keaton Wagler enters the game for Gradey Dick,-18
+401910194,219,2,9:38,862.0,22,42,True,2,2026-12-27T04:13:32Z,Cam Spencer makes 9-foot fade away jump shot,-20
+401910194,220,2,9:24,876.0,22,42,False,0,2026-12-27T04:13:46Z,Brook Lopez misses 27-foot three point jumper,-20
+401910194,221,2,9:22,878.0,22,42,False,0,2026-12-27T04:13:47Z,Jerami Grant defensive rebound,-20
+401910194,222,2,9:13,887.0,22,42,False,0,2026-12-27T04:13:56Z,"Jerami Grant bad pass
+turnover (Max Strus steals)",-20
+401910194,224,2,9:05,895.0,22,42,False,0,2026-12-27T04:14:04Z,Cam Spencer personal foul,-20
+401910194,227,2,9:05,895.0,22,42,False,0,2026-12-27T04:14:17Z,Yanic Konan Niederhauser enters the game for Brook Lopez,-20
+401910194,228,2,9:00,900.0,24,42,True,2,2026-12-27T04:14:41Z,Brandon Ingram makes 10-foot pullup jump shot (Yanic Konan Niederhauser assists),-18
+401910194,230,2,9:00,900.0,24,42,False,0,2026-12-27T04:14:41Z,Kris Murray shooting foul,-18
+401910194,232,2,9:00,900.0,25,42,True,1,2026-12-27T04:15:10Z,Brandon Ingram makes free throw 1 of 1,-17
+401910194,233,2,8:47,913.0,25,42,False,0,2026-12-27T04:15:25Z,Scotty Pippen Jr. misses driving layup,-17
+401910194,234,2,8:46,914.0,25,42,False,0,2026-12-27T04:15:26Z,Grizzlies offensive team rebound,-17
+401910194,235,2,8:46,914.0,25,42,False,0,2026-12-27T04:15:26Z,Yanic Konan Niederhauser loose ball foul,-17
+401910194,238,2,8:46,914.0,25,42,False,0,2026-12-27T04:15:42Z,Baba Miller enters the game for Kobe Sanders,-17
+401910194,239,2,8:38,922.0,25,42,False,0,2026-12-27T04:15:59Z,Baba Miller shooting foul,-17
+401910194,241,2,8:38,922.0,25,43,True,1,2026-12-27T04:16:28Z,Jerami Grant makes free throw 1 of 3,-18
+401910194,242,2,8:38,922.0,25,44,True,1,2026-12-27T04:16:40Z,Jerami Grant makes free throw 2 of 3,-19
+401910194,243,2,8:38,922.0,25,45,True,1,2026-12-27T04:16:55Z,Jerami Grant makes free throw 3 of 3,-20
+401910194,244,2,8:25,935.0,27,45,True,2,2026-12-27T04:17:10Z,Baba Miller makes dunk (Max Strus assists),-18
+401910194,246,2,8:19,941.0,27,45,False,0,2026-12-27T04:17:16Z,Max Strus shooting foul,-18
+401910194,249,2,8:19,941.0,27,45,False,0,2026-12-27T04:17:16Z,Grizzlies Full timeout,-18
+401910194,250,2,8:19,941.0,27,45,False,0,2026-12-27T04:17:46Z,(08:19) [Grizzlies] COACH'S CHALLENGE (CALL OVERTURNED) [Grizzlies] retain their timeout,-18
+401910194,251,2,8:19,941.0,27,45,False,0,2026-12-27T04:21:01Z,Jerami Grant misses free throw 1 of 2,-18
+401910194,252,2,8:19,941.0,27,46,True,1,2026-12-27T04:21:01Z,Jerami Grant makes free throw 2 of 2,-19
+401910194,253,2,8:19,941.0,27,46,False,0,2026-12-27T04:21:01Z,Grizzlies offensive team rebound,-19
+401910194,254,2,8:00,960.0,27,46,False,0,2026-12-27T04:21:23Z,"Yanic Konan Niederhauser bad pass
+turnover (Jerami Grant steals)",-19
+401910194,256,2,7:54,966.0,27,46,False,0,2026-12-27T04:21:29Z,Baba Miller personal foul,-19
+401910194,258,2,7:54,966.0,27,46,False,0,2026-12-27T04:22:12Z,Zach Edey misses free throw 1 of 2,-19
+401910194,261,2,7:54,966.0,27,46,False,0,2026-12-27T04:22:00Z,Aaron Gordon enters the game for Max Strus,-19
+401910194,262,2,7:54,966.0,27,47,True,1,2026-12-27T04:22:12Z,Zach Edey makes free throw 2 of 2,-20
+401910194,263,2,7:54,966.0,27,47,False,0,2026-12-27T04:22:12Z,Grizzlies offensive team rebound,-20
+401910194,264,2,7:36,984.0,27,47,False,0,2026-12-27T04:22:31Z,Scotty Pippen Jr. shooting foul,-20
+401910194,266,2,7:36,984.0,28,47,True,1,2026-12-27T04:22:57Z,Brandon Ingram makes free throw 1 of 2,-19
+401910194,271,2,7:36,984.0,28,47,False,0,2026-12-27T04:23:03Z,Javon Small enters the game for Scotty Pippen Jr.,-19
+401910194,272,2,7:36,984.0,28,47,False,0,2026-12-27T04:23:03Z,Taylor Hendricks enters the game for Zach Edey,-19
+401910194,273,2,7:36,984.0,28,47,False,0,2026-12-27T04:23:03Z,Cedric Coward enters the game for Kris Murray,-19
+401910194,274,2,7:36,984.0,28,47,False,0,2026-12-27T04:23:03Z,Cameron Boozer enters the game for Cam Spencer,-19
+401910194,275,2,7:36,984.0,29,47,True,1,2026-12-27T04:23:21Z,Brandon Ingram makes free throw 2 of 2,-18
+401910194,276,2,7:23,997.0,29,47,False,0,2026-12-27T04:23:35Z,Cameron Boozer misses 26-foot three point jumper,-18
+401910194,277,2,7:21,999.0,29,47,False,0,2026-12-27T04:23:38Z,Yanic Konan Niederhauser defensive rebound,-18
+401910194,278,2,7:16,1004.0,29,47,False,0,2026-12-27T04:23:42Z,"Aaron Gordon bad pass
+turnover (Jerami Grant steals)",-18
+401910194,280,2,7:12,1008.0,29,49,True,2,2026-12-27T04:23:46Z,Jerami Grant makes driving dunk,-20
+401910194,281,2,6:56,1024.0,29,49,False,0,2026-12-27T04:24:02Z,Javon Small shooting foul,-20
+401910194,283,2,6:56,1024.0,30,49,True,1,2026-12-27T04:24:35Z,Keaton Wagler makes free throw 1 of 2,-19
+401910194,284,2,6:56,1024.0,31,49,True,1,2026-12-27T04:24:51Z,Keaton Wagler makes free throw 2 of 2,-18
+401910194,285,2,6:42,1038.0,31,49,False,0,2026-12-27T04:25:06Z,Taylor Hendricks misses 23-foot three point jumper,-18
+401910194,286,2,6:40,1040.0,31,49,False,0,2026-12-27T04:25:08Z,Aaron Gordon defensive rebound,-18
+401910194,287,2,6:34,1046.0,31,49,False,0,2026-12-27T04:25:14Z,Taylor Hendricks shooting foul,-18
+401910194,289,2,6:34,1046.0,31,49,False,0,2026-12-27T04:25:44Z,Yanic Konan Niederhauser misses free throw 1 of 2,-18
+401910194,290,2,6:34,1046.0,31,49,False,0,2026-12-27T04:25:44Z,Clippers offensive team rebound,-18
+401910194,291,2,6:34,1046.0,32,49,True,1,2026-12-27T04:26:00Z,Yanic Konan Niederhauser makes free throw 2 of 2,-17
+401910194,292,2,6:12,1068.0,32,51,True,2,2026-12-27T04:26:26Z,Javon Small makes driving layup,-19
+401910194,294,2,5:57,1083.0,34,51,True,2,2026-12-27T04:26:40Z,Baba Miller makes driving dunk (Aaron Gordon assists),-17
+401910194,296,2,5:45,1095.0,34,53,True,2,2026-12-27T04:26:52Z,Taylor Hendricks makes driving layup (Javon Small assists),-19
+401910194,298,2,5:45,1095.0,34,53,False,0,2026-12-27T04:26:52Z,Keaton Wagler shooting foul,-19
+401910194,301,2,5:45,1095.0,34,53,False,0,2026-12-27T04:27:12Z,Jalen Pickett enters the game for Keaton Wagler,-19
+401910194,303,2,5:45,1095.0,34,53,False,0,2026-12-27T04:27:12Z,Jaylen Wells enters the game for Jerami Grant,-19
+401910194,304,2,5:45,1095.0,34,54,True,1,2026-12-27T04:27:33Z,Taylor Hendricks makes free throw 1 of 1,-20
+401910194,305,2,5:31,1109.0,34,54,False,0,2026-12-27T04:27:49Z,Aaron Gordon misses driving layup,-20
+401910194,306,2,5:30,1110.0,34,54,False,0,2026-12-27T04:27:50Z,Javon Small defensive rebound,-20
+401910194,308,2,5:24,1116.0,34,57,True,3,2026-12-27T04:27:57Z,Javon Small makes 24-foot three point jumper (Jaylen Wells assists),-23
+401910194,310,2,5:05,1135.0,37,57,True,3,2026-12-27T04:28:16Z,Jalen Pickett makes 24-foot three point jumper (Aaron Gordon assists),-20
+401910194,312,2,5:02,1138.0,37,57,False,0,2026-12-27T04:28:18Z,delay of game violation,-20
+401910194,313,2,4:48,1152.0,37,59,True,2,2026-12-27T04:28:42Z,Taylor Hendricks makes driving layup (Cedric Coward assists),-22
+401910194,315,2,4:48,1152.0,37,59,False,0,2026-12-27T04:28:42Z,Yanic Konan Niederhauser shooting foul,-22
+401910194,318,2,4:48,1152.0,37,59,False,0,2026-12-27T04:29:04Z,Brook Lopez enters the game for Yanic Konan Niederhauser,-22
+401910194,319,2,4:48,1152.0,37,60,True,1,2026-12-27T04:29:23Z,Taylor Hendricks makes free throw 1 of 1,-23
+401910194,320,2,4:27,1173.0,37,60,False,0,2026-12-27T04:29:46Z,Jalen Pickett misses 24-foot three point jumper,-23
+401910194,321,2,4:25,1175.0,37,60,False,0,2026-12-27T04:29:48Z,Cedric Coward defensive rebound,-23
+401910194,322,2,4:18,1182.0,37,62,True,2,2026-12-27T04:29:55Z,Cedric Coward makes 3-foot running pullup jump shot,-25
+401910194,323,2,3:57,1203.0,37,62,False,0,2026-12-27T04:30:16Z,Cameron Boozer shooting foul,-25
+401910194,325,2,3:57,1203.0,38,62,True,1,2026-12-27T04:30:46Z,Brook Lopez makes free throw 1 of 2,-24
+401910194,329,2,3:57,1203.0,38,62,False,0,2026-12-27T04:30:55Z,Kris Murray enters the game for Javon Small,-24
+401910194,330,2,3:57,1203.0,38,62,False,0,2026-12-27T04:30:55Z,Isaiah Stewart enters the game for Taylor Hendricks,-24
+401910194,331,2,3:57,1203.0,38,62,False,0,2026-12-27T04:30:55Z,Cam Spencer enters the game for Cameron Boozer,-24
+401910194,332,2,3:57,1203.0,39,62,True,1,2026-12-27T04:31:09Z,Brook Lopez makes free throw 2 of 2,-23
+401910194,333,2,3:35,1225.0,39,64,True,2,2026-12-27T04:31:32Z,Jaylen Wells makes 11-foot pullup jump shot (Kris Murray assists),-25
+401910194,335,2,3:07,1253.0,39,64,False,0,2026-12-27T04:32:00Z,Brandon Ingram misses 22-foot three point jumper,-25
+401910194,336,2,3:05,1255.0,39,64,False,0,2026-12-27T04:32:02Z,Jaylen Wells defensive rebound,-25
+401910194,337,2,2:52,1268.0,39,66,True,2,2026-12-27T04:32:15Z,Isaiah Stewart makes layup (Cam Spencer assists),-27
+401910194,339,2,2:51,1269.0,39,66,False,0,2026-12-27T04:32:16Z,Clippers Full timeout,-27
+401910194,340,2,2:37,1283.0,39,66,False,0,2026-12-27T04:35:27Z,"Brandon Ingram bad pass
+turnover (Isaiah Stewart steals)",-27
+401910194,342,2,2:33,1287.0,39,66,False,0,2026-12-27T04:35:31Z,Cedric Coward misses running layup,-27
+401910194,343,2,2:31,1289.0,39,66,False,0,2026-12-27T04:35:33Z,Baba Miller defensive rebound,-27
+401910194,344,2,2:23,1297.0,41,66,True,2,2026-12-27T04:35:41Z,Brook Lopez makes 2-foot two point shot (Jalen Pickett assists),-25
+401910194,346,2,2:12,1308.0,41,66,False,0,2026-12-27T04:35:53Z,Isaiah Stewart misses 24-foot three point jumper,-25
+401910194,347,2,2:10,1310.0,41,66,False,0,2026-12-27T04:35:55Z,Baba Miller defensive rebound,-25
+401910194,348,2,1:56,1324.0,41,66,False,0,2026-12-27T04:36:09Z,Jaylen Wells shooting foul,-25
+401910194,350,2,1:56,1324.0,42,66,True,1,2026-12-27T04:36:44Z,Aaron Gordon makes free throw 1 of 2,-24
+401910194,351,2,1:56,1324.0,43,66,True,1,2026-12-27T04:37:01Z,Aaron Gordon makes free throw 2 of 2,-23
+401910194,352,2,1:39,1341.0,43,68,True,2,2026-12-27T04:37:20Z,Cedric Coward makes 4-foot driving floating jump shot (Jaylen Wells assists),-25
+401910194,354,2,1:27,1353.0,45,68,True,2,2026-12-27T04:37:32Z,Baba Miller makes 5-foot driving floating jump shot (Jalen Pickett assists),-23
+401910194,356,2,1:15,1365.0,45,68,False,0,2026-12-27T04:37:44Z,Cam Spencer misses 25-foot three point step back jumpshot,-23
+401910194,357,2,1:13,1367.0,45,68,False,0,2026-12-27T04:37:46Z,Clippers defensive team rebound,-23
+401910194,360,2,1:13,1367.0,45,68,False,0,2026-12-27T04:37:50Z,Max Strus enters the game for Brandon Ingram,-23
+401910194,361,2,1:02,1378.0,45,68,False,0,2026-12-27T04:38:18Z,Brook Lopez misses 25-foot three point jumper,-23
+401910194,362,2,59.6,1380.4,45,68,False,0,2026-12-27T04:38:20Z,Cedric Coward defensive rebound,-23
+401910194,363,2,45.9,1394.1,45,68,False,0,2026-12-27T04:38:34Z,Isaiah Stewart lost ball turnover (Jalen Pickett steals),-23
+401910194,365,2,34.5,1405.5,45,68,False,0,2026-12-27T04:38:45Z,Max Strus misses 26-foot three point jumper,-23
+401910194,366,2,33.0,1407.0,45,68,False,0,2026-12-27T04:38:47Z,Grizzlies defensive team rebound,-23
+401910194,368,2,26.8,1413.2,45,68,False,0,2026-12-27T04:39:08Z,Cedric Coward offensive foul,-23
+401910194,371,2,26.8,1413.2,45,68,False,0,2026-12-27T04:39:08Z,Cedric Coward offensive foul turnover,-23
+401910194,372,2,4.5,1435.5,47,68,True,2,2026-12-27T04:39:48Z,Brook Lopez makes 12-foot two point shot (Jalen Pickett assists),-21
+401910194,374,2,0.6,1439.4,47,68,False,0,2026-12-27T04:39:53Z,Cedric Coward misses 28-foot three point jumper,-21
+401910194,375,2,0.0,1440.0,47,68,False,0,2026-12-27T04:39:53Z,Grizzlies offensive team rebound,-21
+401910194,376,2,0.0,1440.0,47,68,False,0,2026-12-27T04:39:53Z,End of the 2nd Quarter,-21
+401910194,378,3,12:00,1440.0,47,68,False,0,2026-12-27T04:55:29Z,Zach Edey enters the game for Isaiah Stewart,-21
+401910194,381,3,12:00,1440.0,47,68,False,0,2026-12-27T04:55:29Z,Keaton Wagler enters the game for Max Strus,-21
+401910194,382,3,12:00,1440.0,47,68,False,0,2026-12-27T04:55:29Z,Brandon Ingram enters the game for Jalen Pickett,-21
+401910194,384,3,11:38,1462.0,47,68,False,0,2026-12-27T04:55:50Z,"Cedric Coward bad pass
+turnover (Brook Lopez steals)",-21
+401910194,386,3,11:31,1469.0,49,68,True,2,2026-12-27T04:55:57Z,Keaton Wagler makes driving layup,-19
+401910194,387,3,11:08,1492.0,49,68,False,0,2026-12-27T04:56:20Z,Zach Edey misses 6-foot two point shot,-19
+401910194,388,3,11:06,1494.0,49,68,False,0,2026-12-27T04:56:22Z,Baba Miller defensive rebound,-19
+401910194,389,3,10:57,1503.0,49,68,False,0,2026-12-27T04:56:31Z,Baba Miller misses driving floating jump shot,-19
+401910194,390,3,10:56,1504.0,49,68,False,0,2026-12-27T04:56:32Z,Baba Miller offensive rebound,-19
+401910194,392,3,10:54,1506.0,49,68,False,0,2026-12-27T04:56:34Z,Jaylen Wells personal foul,-19
+401910194,394,3,10:46,1514.0,49,68,False,0,2026-12-27T04:57:07Z,"Baba Miller bad pass
+turnover (Cam Spencer steals)",-19
+401910194,396,3,10:35,1525.0,49,70,True,2,2026-12-27T04:57:19Z,Zach Edey makes 5-foot two point shot (Cam Spencer assists),-21
+401910194,398,3,10:30,1530.0,49,70,False,0,2026-12-27T04:57:23Z,Double technical foul: Cam Spencer and Tyronn Lue,-21
+401910194,400,3,10:21,1539.0,49,70,False,0,2026-12-27T04:58:02Z,"Keaton Wagler bad pass
+turnover (Kris Murray steals)",-21
+401910194,402,3,10:17,1543.0,49,72,True,2,2026-12-27T04:58:06Z,Kris Murray makes 1-foot running dunk,-23
+401910194,403,3,9:54,1566.0,49,72,False,0,2026-12-27T04:58:29Z,Zach Edey shooting foul,-23
+401910194,405,3,9:54,1566.0,49,72,False,0,2026-12-27T04:58:56Z,Baba Miller misses free throw 1 of 2,-23
+401910194,406,3,9:54,1566.0,49,72,False,0,2026-12-27T04:58:57Z,Clippers offensive team rebound,-23
+401910194,407,3,9:54,1566.0,50,72,True,1,2026-12-27T04:59:17Z,Baba Miller makes free throw 2 of 2,-22
+401910194,408,3,9:42,1578.0,50,72,False,0,2026-12-27T04:59:31Z,Kris Murray misses 22-foot three point jumper,-22
+401910194,409,3,9:40,1580.0,50,72,False,0,2026-12-27T04:59:33Z,Zach Edey offensive rebound,-22
+401910194,410,3,9:38,1582.0,50,72,False,0,2026-12-27T04:59:35Z,Brook Lopez shooting foul,-22
+401910194,412,3,9:38,1582.0,50,72,False,0,2026-12-27T05:00:03Z,Zach Edey misses free throw 1 of 2,-22
+401910194,413,3,9:38,1582.0,50,72,False,0,2026-12-27T05:00:03Z,Grizzlies offensive team rebound,-22
+401910194,414,3,9:38,1582.0,50,73,True,1,2026-12-27T05:00:13Z,Zach Edey makes free throw 2 of 2,-23
+401910194,415,3,9:23,1597.0,50,73,False,0,2026-12-27T05:00:30Z,Brandon Ingram steps out of bounds turnover,-23
+401910194,416,3,9:07,1613.0,50,73,False,0,2026-12-27T05:00:59Z,Cam Spencer misses 28-foot three point pullup jump shot,-23
+401910194,417,3,9:05,1615.0,50,73,False,0,2026-12-27T05:01:01Z,Keaton Wagler defensive rebound,-23
+401910194,421,3,8:54,1626.0,50,73,False,0,2026-12-27T05:01:12Z,Zach Edey blocks Keaton Wagler 's 2-foot two point shot,-23
+401910194,422,3,8:53,1627.0,50,73,False,0,2026-12-27T05:01:13Z,Keaton Wagler offensive rebound,-23
+401910194,424,3,8:48,1632.0,50,73,False,0,2026-12-27T05:01:18Z,Cedric Coward shooting foul,-23
+401910194,426,3,8:48,1632.0,51,73,True,1,2026-12-27T05:01:42Z,Brandon Ingram makes free throw 1 of 3,-22
+401910194,427,3,8:48,1632.0,52,73,True,1,2026-12-27T05:01:55Z,Brandon Ingram makes free throw 2 of 3,-21
+401910194,428,3,8:48,1632.0,53,73,True,1,2026-12-27T05:02:07Z,Brandon Ingram makes free throw 3 of 3,-20
+401910194,429,3,8:39,1641.0,53,73,False,0,2026-12-27T05:02:18Z,Cedric Coward misses 24-foot three point jumper,-20
+401910194,430,3,8:38,1642.0,53,73,False,0,2026-12-27T05:02:19Z,Baba Miller defensive rebound,-20
+401910194,431,3,8:23,1657.0,53,73,False,0,2026-12-27T05:02:34Z,Jaylen Wells personal foul,-20
+401910194,433,3,8:20,1660.0,53,73,False,0,2026-12-27T05:03:02Z,Brook Lopez misses 26-foot three point jumper,-20
+401910194,434,3,8:18,1662.0,53,73,False,0,2026-12-27T05:03:03Z,Cedric Coward defensive rebound,-20
+401910194,435,3,8:11,1669.0,53,73,False,0,2026-12-27T05:03:11Z,Keaton Wagler personal foul,-20
+401910194,437,3,8:02,1678.0,53,75,True,2,2026-12-27T05:03:38Z,Zach Edey makes 3-foot two point shot (Cam Spencer assists),-22
+401910194,439,3,7:39,1701.0,53,75,False,0,2026-12-27T05:04:01Z,Zach Edey shooting foul,-22
+401910194,441,3,7:39,1701.0,54,75,True,1,2026-12-27T05:04:36Z,Brook Lopez makes free throw 1 of 2,-21
+401910194,442,3,7:39,1701.0,54,75,False,0,2026-12-27T05:04:57Z,Brook Lopez misses free throw 2 of 2,-21
+401910194,443,3,7:39,1701.0,54,75,False,0,2026-12-27T05:04:57Z,Cameron Boozer defensive rebound,-21
+401910194,447,3,7:39,1701.0,54,75,False,0,2026-12-27T05:04:57Z,Isaiah Stewart enters the game for Kris Murray,-21
+401910194,448,3,7:39,1701.0,54,75,False,0,2026-12-27T05:04:57Z,Cameron Boozer enters the game for Cedric Coward,-21
+401910194,449,3,7:39,1701.0,54,75,False,0,2026-12-27T05:04:57Z,Scotty Pippen Jr. enters the game for Zach Edey,-21
+401910194,450,3,7:26,1714.0,54,75,False,0,2026-12-27T05:05:10Z,Cameron Boozer misses 22-foot three point jumper,-21
+401910194,451,3,7:23,1717.0,54,75,False,0,2026-12-27T05:05:13Z,Cam Spencer offensive rebound,-21
+401910194,452,3,7:17,1723.0,54,75,False,0,2026-12-27T05:05:19Z,Brook Lopez blocks Cameron Boozer 's 6-foot driving floating jump shot,-21
+401910194,453,3,7:15,1725.0,54,75,False,0,2026-12-27T05:05:22Z,Aaron Gordon defensive rebound,-21
+401910194,455,3,7:08,1732.0,56,75,True,2,2026-12-27T05:05:28Z,Aaron Gordon makes 14-foot running pullup jump shot,-19
+401910194,456,3,6:53,1747.0,56,75,False,0,2026-12-27T05:05:43Z,Cameron Boozer misses driving layup,-19
+401910194,457,3,6:51,1749.0,56,75,False,0,2026-12-27T05:05:46Z,Keaton Wagler defensive rebound,-19
+401910194,458,3,6:40,1760.0,59,75,True,3,2026-12-27T05:05:57Z,Brandon Ingram makes 23-foot three point jumper (Aaron Gordon assists),-16
+401910194,461,3,6:37,1763.0,59,75,False,0,2026-12-27T05:05:59Z,Grizzlies Full timeout,-16
+401910194,462,3,6:19,1781.0,59,77,True,2,2026-12-27T05:09:17Z,Isaiah Stewart makes 1-foot dunk (Cam Spencer assists),-18
+401910194,464,3,6:00,1800.0,59,77,False,0,2026-12-27T05:09:36Z,Aaron Gordon misses 8-foot two point shot,-18
+401910194,465,3,5:58,1802.0,59,77,False,0,2026-12-27T05:09:38Z,Scotty Pippen Jr. defensive rebound,-18
+401910194,466,3,5:41,1819.0,59,77,False,0,2026-12-27T05:09:56Z,Keaton Wagler blocks Cam Spencer 's 9-foot driving floating jump shot,-18
+401910194,467,3,5:40,1820.0,59,77,False,0,2026-12-27T05:09:56Z,Clippers defensive team rebound,-18
+401910194,469,3,5:40,1820.0,59,77,False,0,2026-12-27T05:09:56Z,Cam Spencer loose ball foul,-18
+401910194,471,3,5:40,1820.0,59,77,False,0,2026-12-27T05:10:37Z,Keaton Wagler misses free throw 1 of 2,-18
+401910194,472,3,5:40,1820.0,59,77,False,0,2026-12-27T05:10:37Z,Clippers offensive team rebound,-18
+401910194,475,3,5:40,1820.0,59,77,False,0,2026-12-27T05:10:38Z,Javon Small enters the game for Cam Spencer,-18
+401910194,476,3,5:40,1820.0,59,77,False,0,2026-12-27T05:10:38Z,Cedric Coward enters the game for Jaylen Wells,-18
+401910194,477,3,5:40,1820.0,60,77,True,1,2026-12-27T05:10:58Z,Keaton Wagler makes free throw 2 of 2,-17
+401910194,478,3,5:31,1829.0,60,77,False,0,2026-12-27T05:11:08Z,Javon Small misses 24-foot three point step back jumpshot,-17
+401910194,479,3,5:28,1832.0,60,77,False,0,2026-12-27T05:11:12Z,Baba Miller defensive rebound,-17
+401910194,480,3,5:16,1844.0,62,77,True,2,2026-12-27T05:11:23Z,Aaron Gordon makes layup,-15
+401910194,482,3,5:06,1854.0,62,79,True,2,2026-12-27T05:11:34Z,Scotty Pippen Jr. makes 11-foot driving floating jump shot,-17
+401910194,483,3,4:58,1862.0,62,79,False,0,2026-12-27T05:11:42Z,Scotty Pippen Jr. personal foul,-17
+401910194,485,3,4:58,1862.0,63,79,True,1,2026-12-27T05:12:11Z,Keaton Wagler makes free throw 1 of 2,-16
+401910194,487,3,4:58,1862.0,63,79,False,0,2026-12-27T05:12:11Z,Yanic Konan Niederhauser enters the game for Brook Lopez,-16
+401910194,488,3,4:58,1862.0,64,79,True,1,2026-12-27T05:12:30Z,Keaton Wagler makes free throw 2 of 2,-15
+401910194,489,3,4:41,1879.0,64,79,False,0,2026-12-27T05:12:48Z,Cedric Coward misses 24-foot three point pullup jump shot,-15
+401910194,490,3,4:40,1880.0,64,79,False,0,2026-12-27T05:12:49Z,Isaiah Stewart offensive rebound,-15
+401910194,491,3,4:35,1885.0,64,79,False,0,2026-12-27T05:12:54Z,Cameron Boozer misses 23-foot three point jumper,-15
+401910194,492,3,4:32,1888.0,64,79,False,0,2026-12-27T05:12:57Z,Yanic Konan Niederhauser defensive rebound,-15
+401910194,493,3,4:24,1896.0,64,79,False,0,2026-12-27T05:13:05Z,Brandon Ingram misses 9-foot pullup jump shot,-15
+401910194,494,3,4:22,1898.0,64,79,False,0,2026-12-27T05:13:07Z,Yanic Konan Niederhauser offensive rebound,-15
+401910194,495,3,4:19,1901.0,66,79,True,2,2026-12-27T05:13:10Z,Yanic Konan Niederhauser makes two point shot,-13
+401910194,496,3,4:06,1914.0,66,81,True,2,2026-12-27T05:13:23Z,Cameron Boozer makes 5-foot two point shot (Cedric Coward assists),-15
+401910194,498,3,4:06,1914.0,66,81,False,0,2026-12-27T05:13:23Z,Brandon Ingram shooting foul,-15
+401910194,502,3,4:06,1914.0,66,81,False,0,2026-12-27T05:13:44Z,Max Strus enters the game for Keaton Wagler,-15
+401910194,503,3,4:06,1914.0,66,81,False,0,2026-12-27T05:13:44Z,Kobe Sanders enters the game for Baba Miller,-15
+401910194,506,3,4:06,1914.0,66,81,False,0,2026-12-27T05:13:44Z,Taylor Hendricks enters the game for Scotty Pippen Jr.,-15
+401910194,507,3,4:06,1914.0,66,81,False,0,2026-12-27T05:13:44Z,Jerami Grant enters the game for Isaiah Stewart,-15
+401910194,508,3,4:06,1914.0,66,82,True,1,2026-12-27T05:14:12Z,Cameron Boozer makes free throw 1 of 1,-16
+401910194,510,3,3:56,1924.0,66,82,False,0,2026-12-27T05:14:25Z,Aaron Gordon double dribble turnover,-16
+401910194,511,3,3:40,1940.0,66,82,False,0,2026-12-27T05:14:55Z,Taylor Hendricks misses 24-foot three point jumper,-16
+401910194,512,3,3:39,1941.0,66,82,False,0,2026-12-27T05:14:56Z,Yanic Konan Niederhauser defensive rebound,-16
+401910194,513,3,3:34,1946.0,69,82,True,3,2026-12-27T05:15:01Z,Brandon Ingram makes 25-foot three point jumper (Kobe Sanders assists),-13
+401910194,515,3,3:23,1957.0,69,84,True,2,2026-12-27T05:15:12Z,Cedric Coward makes 10-foot pullup jump shot (Javon Small assists),-15
+401910194,517,3,3:23,1957.0,69,84,False,0,2026-12-27T05:15:12Z,Yanic Konan Niederhauser shooting foul,-15
+401910194,520,3,3:23,1957.0,69,84,False,0,2026-12-27T05:15:30Z,Jalen Pickett enters the game for Aaron Gordon,-15
+401910194,521,3,3:23,1957.0,69,85,True,1,2026-12-27T05:15:47Z,Cedric Coward makes free throw 1 of 1,-16
+401910194,522,3,3:07,1973.0,71,85,True,2,2026-12-27T05:16:04Z,Brandon Ingram makes 12-foot pullup jump shot,-14
+401910194,523,3,2:58,1982.0,71,87,True,2,2026-12-27T05:16:13Z,Taylor Hendricks makes alley oop layup (Javon Small assists),-16
+401910194,525,3,2:50,1990.0,71,87,False,0,2026-12-27T05:16:22Z,Javon Small personal foul,-16
+401910194,527,3,2:50,1990.0,71,87,False,0,2026-12-27T05:16:22Z,Clippers Full timeout,-16
+401910194,528,3,2:50,1990.0,71,87,False,0,2026-12-27T05:19:41Z,Jalen Pickett misses free throw 1 of 2,-16
+401910194,530,3,2:50,1990.0,71,87,False,0,2026-12-27T05:19:41Z,Clippers offensive team rebound,-16
+401910194,531,3,2:50,1990.0,72,87,True,1,2026-12-27T05:19:41Z,Jalen Pickett makes free throw 2 of 2,-15
+401910194,532,3,2:33,2007.0,72,89,True,2,2026-12-27T05:20:01Z,Taylor Hendricks makes 4-foot driving floating jump shot (Cameron Boozer assists),-17
+401910194,534,3,2:15,2025.0,72,89,False,0,2026-12-27T05:20:20Z,Cedric Coward shooting foul,-17
+401910194,536,3,2:15,2025.0,73,89,True,1,2026-12-27T05:20:47Z,Max Strus makes free throw 1 of 3,-16
+401910194,537,3,2:15,2025.0,74,89,True,1,2026-12-27T05:21:02Z,Max Strus makes free throw 2 of 3,-15
+401910194,538,3,2:15,2025.0,75,89,True,1,2026-12-27T05:21:16Z,Max Strus makes free throw 3 of 3,-14
+401910194,540,3,2:15,2025.0,75,89,False,0,2026-12-27T05:21:02Z,Gradey Dick enters the game for Brandon Ingram,-14
+401910194,542,3,2:15,2025.0,75,89,False,0,2026-12-27T05:21:02Z,Cam Spencer enters the game for Javon Small,-14
+401910194,543,3,1:59,2041.0,75,89,False,0,2026-12-27T05:21:37Z,Jalen Pickett shooting foul,-14
+401910194,545,3,1:59,2041.0,75,89,False,0,2026-12-27T05:21:59Z,Jerami Grant misses free throw 1 of 2,-14
+401910194,546,3,1:59,2041.0,75,89,False,0,2026-12-27T05:21:59Z,Grizzlies offensive team rebound,-14
+401910194,549,3,1:59,2041.0,75,89,False,0,2026-12-27T05:22:00Z,Scotty Pippen Jr. enters the game for Cedric Coward,-14
+401910194,550,3,1:59,2041.0,75,89,False,0,2026-12-27T05:22:00Z,Kris Murray enters the game for Cameron Boozer,-14
+401910194,551,3,1:59,2041.0,75,90,True,1,2026-12-27T05:22:20Z,Jerami Grant makes free throw 2 of 2,-15
+401910194,552,3,1:49,2051.0,75,90,False,0,2026-12-27T05:22:32Z,Max Strus misses 24-foot three point jumper,-15
+401910194,553,3,1:46,2054.0,75,90,False,0,2026-12-27T05:22:35Z,Grizzlies defensive team rebound,-15
+401910194,555,3,1:45,2055.0,75,90,False,0,2026-12-27T05:22:36Z,Kobe Sanders loose ball foul,-15
+401910194,557,3,1:45,2055.0,75,91,True,1,2026-12-27T05:23:10Z,Cam Spencer makes free throw 1 of 2,-16
+401910194,558,3,1:45,2055.0,75,92,True,1,2026-12-27T05:23:25Z,Cam Spencer makes free throw 2 of 2,-17
+401910194,559,3,1:35,2065.0,75,92,False,0,2026-12-27T05:23:38Z,"Jalen Pickett bad pass
+turnover (Cam Spencer steals)",-17
+401910194,561,3,1:14,2086.0,75,94,True,2,2026-12-27T05:23:59Z,Taylor Hendricks makes 3-foot two point shot (Cam Spencer assists),-19
+401910194,563,3,56.2,2103.8,78,94,True,3,2026-12-27T05:24:20Z,Kobe Sanders makes 25-foot three point jumper (Jalen Pickett assists),-16
+401910194,565,3,36.9,2123.1,78,97,True,3,2026-12-27T05:24:39Z,Cam Spencer makes 27-foot three pointer,-19
+401910194,566,3,12.8,2147.2,78,97,False,0,2026-12-27T05:25:07Z,Kobe Sanders misses 17-foot two point shot,-19
+401910194,567,3,10.4,2149.6,78,97,False,0,2026-12-27T05:25:09Z,Taylor Hendricks defensive rebound,-19
+401910194,568,3,2.1,2157.9,78,99,True,2,2026-12-27T05:25:17Z,Taylor Hendricks makes 1-foot dunk (Cam Spencer assists),-21
+401910194,570,3,0.6,2159.4,78,99,False,0,2026-12-27T05:25:26Z,Kobe Sanders misses heave jump shot,-21
+401910194,571,3,0.0,2160.0,78,99,False,0,2026-12-27T05:25:26Z,Clippers offensive team rebound,-21
+401910194,572,3,0.0,2160.0,78,99,False,0,2026-12-27T05:25:26Z,End of the 3rd Quarter,-21
+401910194,574,4,12:00,2160.0,78,99,False,0,2026-12-27T05:28:08Z,Zach Edey enters the game for Taylor Hendricks,-21
+401910194,576,4,11:45,2175.0,78,99,False,0,2026-12-27T05:28:23Z,Zach Edey shooting foul,-21
+401910194,578,4,11:45,2175.0,79,99,True,1,2026-12-27T05:28:50Z,Yanic Konan Niederhauser makes free throw 1 of 2,-20
+401910194,579,4,11:45,2175.0,79,99,False,0,2026-12-27T05:29:08Z,Yanic Konan Niederhauser misses free throw 2 of 2,-20
+401910194,580,4,11:45,2175.0,79,99,False,0,2026-12-27T05:29:09Z,Scotty Pippen Jr. defensive rebound,-20
+401910194,581,4,11:32,2188.0,79,99,False,0,2026-12-27T05:29:21Z,Zach Edey misses 3-foot two point shot,-20
+401910194,582,4,11:30,2190.0,79,99,False,0,2026-12-27T05:29:23Z,Jalen Pickett defensive rebound,-20
+401910194,583,4,11:22,2198.0,79,99,False,0,2026-12-27T05:29:32Z,Scotty Pippen Jr. personal foul,-20
+401910194,586,4,11:22,2198.0,79,99,False,0,2026-12-27T05:29:47Z,Baba Miller enters the game for Yanic Konan Niederhauser,-20
+401910194,587,4,11:07,2213.0,79,99,False,0,2026-12-27T05:30:13Z,Gradey Dick out of bounds lost ball turnover,-20
+401910194,588,4,10:50,2230.0,79,99,False,0,2026-12-27T05:30:37Z,Cam Spencer misses 4-foot two point shot,-20
+401910194,589,4,10:48,2232.0,79,99,False,0,2026-12-27T05:30:39Z,Max Strus defensive rebound,-20
+401910194,590,4,10:42,2238.0,79,99,False,0,2026-12-27T05:30:45Z,Baba Miller misses 24-foot three point jumper,-20
+401910194,591,4,10:40,2240.0,79,99,False,0,2026-12-27T05:30:47Z,Gradey Dick offensive rebound,-20
+401910194,592,4,10:40,2240.0,79,99,False,0,2026-12-27T05:30:47Z,Gradey Dick misses tip shot,-20
+401910194,593,4,10:38,2242.0,79,99,False,0,2026-12-27T05:30:49Z,Zach Edey defensive rebound,-20
+401910194,594,4,10:31,2249.0,79,102,True,3,2026-12-27T05:30:56Z,Cam Spencer makes 24-foot three point jumper (Jerami Grant assists),-23
+401910194,596,4,10:13,2267.0,79,102,False,0,2026-12-27T05:31:14Z,Max Strus misses 23-foot three point jumper,-23
+401910194,597,4,10:11,2269.0,79,102,False,0,2026-12-27T05:31:15Z,Zach Edey defensive rebound,-23
+401910194,598,4,9:59,2281.0,79,102,False,0,2026-12-27T05:31:27Z,Kobe Sanders personal foul,-23
+401910194,601,4,9:48,2292.0,79,102,False,0,2026-12-27T05:32:06Z,Cam Spencer misses 14-foot fade away jump shot,-23
+401910194,602,4,9:46,2294.0,79,102,False,0,2026-12-27T05:32:08Z,Max Strus defensive rebound,-23
+401910194,603,4,9:38,2302.0,79,102,False,0,2026-12-27T05:32:16Z,Baba Miller misses driving layup,-23
+401910194,604,4,9:36,2304.0,79,102,False,0,2026-12-27T05:32:18Z,Zach Edey defensive rebound,-23
+401910194,606,4,9:32,2308.0,79,102,False,0,2026-12-27T05:32:22Z,Cam Spencer misses running pullup jump shot,-23
+401910194,607,4,9:29,2311.0,79,102,False,0,2026-12-27T05:32:25Z,Baba Miller defensive rebound,-23
+401910194,608,4,9:20,2320.0,79,102,False,0,2026-12-27T05:32:33Z,Baba Miller misses 4-foot two point shot,-23
+401910194,609,4,9:19,2321.0,79,102,False,0,2026-12-27T05:32:34Z,Cam Spencer defensive rebound,-23
+401910194,610,4,9:09,2331.0,79,104,True,2,2026-12-27T05:32:44Z,Scotty Pippen Jr. makes 8-foot pullup jump shot,-25
+401910194,612,4,9:06,2334.0,79,104,False,0,2026-12-27T05:32:47Z,Clippers Full timeout,-25
+401910194,614,4,9:06,2334.0,79,104,False,0,2026-12-27T05:33:26Z,Cam Christie enters the game for Max Strus,-25
+401910194,616,4,9:06,2334.0,79,104,False,0,2026-12-27T05:33:26Z,Jaylen Wells enters the game for Kris Murray,-25
+401910194,617,4,8:54,2346.0,82,104,True,3,2026-12-27T05:35:56Z,Jalen Pickett makes 24-foot three pointer,-22
+401910194,618,4,8:36,2364.0,82,104,False,0,2026-12-27T05:36:14Z,Gradey Dick blocks Scotty Pippen Jr. 's 11-foot driving floating jump shot,-22
+401910194,619,4,8:34,2366.0,82,104,False,0,2026-12-27T05:36:16Z,Kobe Sanders defensive rebound,-22
+401910194,621,4,8:25,2375.0,82,104,False,0,2026-12-27T05:36:24Z,"Baba Miller bad pass
+turnover (Scotty Pippen Jr. steals)",-22
+401910194,623,4,8:21,2379.0,82,106,True,2,2026-12-27T05:36:29Z,Scotty Pippen Jr. makes running layup (Cam Spencer assists),-24
+401910194,625,4,8:04,2396.0,85,106,True,3,2026-12-27T05:36:45Z,Baba Miller makes 24-foot three point jumper (Cam Christie assists),-21
+401910194,627,4,7:41,2419.0,85,106,False,0,2026-12-27T05:37:09Z,Zach Edey offensive foul,-21
+401910194,629,4,7:41,2419.0,85,106,False,0,2026-12-27T05:37:09Z,Clippers Full timeout,-21
+401910194,630,4,7:41,2419.0,85,106,False,0,2026-12-27T05:37:34Z,(07:41) [Clippers] COACH'S CHALLENGE (CALL OVERTURNED) [Clippers] retain their timeout,-21
+401910194,631,4,7:41,2419.0,85,106,False,0,2026-12-27T05:37:09Z,Zach Edey offensive foul turnover,-21
+401910194,635,4,7:41,2419.0,85,106,False,0,2026-12-27T05:39:49Z,Javon Small enters the game for Zach Edey,-21
+401910194,636,4,7:41,2419.0,85,106,False,0,2026-12-27T05:39:49Z,Taylor Hendricks enters the game for Cam Spencer,-21
+401910194,637,4,7:41,2419.0,85,106,False,0,2026-12-27T05:39:49Z,Cedric Coward enters the game for Scotty Pippen Jr.,-21
+401910194,638,4,7:24,2436.0,85,106,False,0,2026-12-27T05:40:41Z,Jerami Grant blocks Kobe Sanders 's 11-foot turnaround jump shot,-21
+401910194,639,4,7:22,2438.0,85,106,False,0,2026-12-27T05:40:42Z,Taylor Hendricks defensive rebound,-21
+401910194,642,4,7:17,2443.0,85,106,False,0,2026-12-27T05:40:47Z,Baba Miller kicked ball violation,-21
+401910194,644,4,7:17,2443.0,85,106,False,0,2026-12-27T05:41:01Z,Nick Martinelli enters the game for Kobe Sanders,-21
+401910194,645,4,7:05,2455.0,85,106,False,0,2026-12-27T05:41:26Z,Baba Miller blocks Cedric Coward 's 3-foot driving layup,-21
+401910194,646,4,7:02,2458.0,85,106,False,0,2026-12-27T05:41:30Z,Gradey Dick defensive rebound,-21
+401910194,648,4,6:57,2463.0,85,106,False,0,2026-12-27T05:41:34Z,"Baba Miller bad pass
+turnover (Javon Small steals)",-21
+401910194,650,4,6:53,2467.0,85,106,False,0,2026-12-27T05:41:38Z,Cedric Coward misses running layup,-21
+401910194,651,4,6:51,2469.0,85,106,False,0,2026-12-27T05:41:41Z,Gradey Dick defensive rebound,-21
+401910194,652,4,6:45,2475.0,85,106,False,0,2026-12-27T05:41:47Z,Cam Christie misses 13-foot pullup jump shot,-21
+401910194,653,4,6:41,2479.0,85,106,False,0,2026-12-27T05:41:51Z,Jerami Grant defensive rebound,-21
+401910194,654,4,6:37,2483.0,85,106,False,0,2026-12-27T05:41:55Z,Gradey Dick personal foul,-21
+401910194,657,4,6:37,2483.0,85,106,False,0,2026-12-27T05:42:13Z,Zeke Nnaji enters the game for Baba Miller,-21
+401910194,659,4,6:37,2483.0,85,106,False,0,2026-12-27T05:42:13Z,Cameron Boozer enters the game for Jerami Grant,-21
+401910194,660,4,6:31,2489.0,85,108,True,2,2026-12-27T05:42:39Z,Taylor Hendricks makes 3-foot two point shot (Cedric Coward assists),-23
+401910194,661,4,6:10,2510.0,85,108,False,0,2026-12-27T05:43:00Z,Cam Christie misses 24-foot three point jumper,-23
+401910194,662,4,6:08,2512.0,85,108,False,0,2026-12-27T05:43:03Z,Cameron Boozer defensive rebound,-23
+401910194,663,4,6:05,2515.0,85,108,False,0,2026-12-27T05:43:05Z,"Cameron Boozer bad pass
+turnover (Cam Christie steals)",-23
+401910194,665,4,5:59,2521.0,85,108,False,0,2026-12-27T05:43:11Z,Gradey Dick misses 27-foot three point jumper,-23
+401910194,666,4,5:57,2523.0,85,108,False,0,2026-12-27T05:43:14Z,Gradey Dick offensive rebound,-23
+401910194,667,4,5:53,2527.0,87,108,True,2,2026-12-27T05:43:18Z,Cam Christie makes 3-foot floating jump shot (Gradey Dick assists),-21
+401910194,669,4,5:36,2544.0,87,110,True,2,2026-12-27T05:43:34Z,Taylor Hendricks makes 3-foot layup (Javon Small assists),-23
+401910194,671,4,5:24,2556.0,87,110,False,0,2026-12-27T05:43:46Z,Jalen Pickett misses 24-foot three point pullup jump shot,-23
+401910194,672,4,5:21,2559.0,87,110,False,0,2026-12-27T05:43:50Z,Cedric Coward defensive rebound,-23
+401910194,673,4,5:10,2570.0,87,112,True,2,2026-12-27T05:44:01Z,Taylor Hendricks makes 4-foot two point shot (Cedric Coward assists),-25
+401910194,675,4,4:51,2589.0,87,112,False,0,2026-12-27T05:44:20Z,Cam Christie misses 25-foot three point pullup jump shot,-25
+401910194,676,4,4:49,2591.0,87,112,False,0,2026-12-27T05:44:22Z,Zeke Nnaji offensive rebound,-25
+401910194,677,4,4:49,2591.0,89,112,True,2,2026-12-27T05:44:22Z,Zeke Nnaji makes two point shot,-23
+401910194,678,4,4:29,2611.0,89,112,False,0,2026-12-27T05:44:42Z,Cedric Coward misses 24-foot three point jumper,-23
+401910194,679,4,4:27,2613.0,89,112,False,0,2026-12-27T05:44:44Z,Gradey Dick defensive rebound,-23
+401910194,680,4,4:22,2618.0,91,112,True,2,2026-12-27T05:44:48Z,Nick Martinelli makes running layup (Gradey Dick assists),-21
+401910194,701,4,4:09,2631.0,91,112,False,0,2026-12-27T05:45:02Z,Nick Martinelli blocks Taylor Hendricks 's 8-foot layup,-21
+401910194,703,4,4:09,2631.0,91,112,False,0,2026-12-27T05:45:02Z,Gradey Dick defensive rebound,-21
+401910194,684,4,4:05,2635.0,91,112,False,0,2026-12-27T05:45:06Z,Zeke Nnaji misses two point shot,-21
+401910194,685,4,4:03,2637.0,91,112,False,0,2026-12-27T05:45:08Z,Cameron Boozer defensive rebound,-21
+401910194,686,4,3:55,2645.0,91,112,False,0,2026-12-27T05:45:15Z,Nick Martinelli shooting foul,-21
+401910194,688,4,3:55,2645.0,91,113,True,1,2026-12-27T05:45:43Z,Taylor Hendricks makes free throw 1 of 2,-22
+401910194,690,4,3:55,2645.0,91,113,False,0,2026-12-27T05:45:43Z,Olivier-Maxence Prosper enters the game for Cedric Coward,-22
+401910194,692,4,3:55,2645.0,91,113,False,0,2026-12-27T05:46:07Z,Taylor Hendricks misses free throw 2 of 2,-22
+401910194,693,4,3:55,2645.0,91,113,False,0,2026-12-27T05:46:10Z,Zeke Nnaji defensive rebound,-22
+401910194,694,4,3:37,2663.0,93,113,True,2,2026-12-27T05:46:26Z,Gradey Dick makes 4-foot two point shot (Jalen Pickett assists),-20
+401910194,696,4,3:37,2663.0,93,113,False,0,2026-12-27T05:46:26Z,Cameron Boozer shooting foul,-20
+401910194,698,4,3:37,2663.0,94,113,True,1,2026-12-27T05:46:53Z,Gradey Dick makes free throw 1 of 1,-19
+401910194,699,4,3:22,2678.0,94,113,False,0,2026-12-27T05:47:10Z,Zeke Nnaji shooting foul,-19
+401910194,704,4,3:22,2678.0,94,114,True,1,2026-12-27T05:47:36Z,Olivier-Maxence Prosper makes free throw 1 of 2,-20
+401910194,705,4,3:22,2678.0,94,115,True,1,2026-12-27T05:47:49Z,Olivier-Maxence Prosper makes free throw 2 of 2,-21
+401910194,706,4,3:12,2688.0,94,115,False,0,2026-12-27T05:48:03Z,Nick Martinelli misses 26-foot three point jumper,-21
+401910194,707,4,3:09,2691.0,94,115,False,0,2026-12-27T05:48:05Z,Jaylen Wells defensive rebound,-21
+401910194,708,4,3:05,2695.0,94,115,False,0,2026-12-27T05:48:09Z,Zeke Nnaji blocks Jaylen Wells 's 2-foot running layup,-21
+401910194,709,4,3:03,2697.0,94,115,False,0,2026-12-27T05:48:11Z,Taylor Hendricks offensive rebound,-21
+401910194,711,4,3:03,2697.0,94,115,False,0,2026-12-27T05:48:11Z,Taylor Hendricks misses tip shot,-21
+401910194,712,4,3:01,2699.0,94,115,False,0,2026-12-27T05:48:14Z,Jaylen Wells offensive rebound,-21
+401910194,713,4,3:00,2700.0,94,117,True,2,2026-12-27T05:48:14Z,Jaylen Wells makes two point shot,-23
+401910194,714,4,2:40,2720.0,94,117,False,0,2026-12-27T05:48:34Z,Gradey Dick misses 24-foot three point pullup jump shot,-23
+401910194,715,4,2:38,2722.0,94,117,False,0,2026-12-27T05:48:36Z,Jaylen Wells defensive rebound,-23
+401910194,716,4,2:26,2734.0,94,117,False,0,2026-12-27T05:48:48Z,Gradey Dick shooting foul,-23
+401910194,718,4,2:26,2734.0,94,118,True,1,2026-12-27T05:49:15Z,Cameron Boozer makes free throw 1 of 2,-24
+401910194,720,4,2:26,2734.0,94,118,False,0,2026-12-27T05:49:16Z,Scotty Pippen Jr. enters the game for Jaylen Wells,-24
+401910194,721,4,2:26,2734.0,94,119,True,1,2026-12-27T05:49:37Z,Cameron Boozer makes free throw 2 of 2,-25
+401910194,723,4,2:07,2753.0,96,119,True,2,2026-12-27T05:50:00Z,Nick Martinelli makes driving layup,-23
+401910194,724,4,2:07,2753.0,96,119,False,0,2026-12-27T05:50:00Z,Taylor Hendricks shooting foul,-23
+401910194,727,4,2:07,2753.0,96,119,False,0,2026-12-27T05:50:14Z,Cam Spencer enters the game for Cameron Boozer,-23
+401910194,728,4,2:07,2753.0,96,119,False,0,2026-12-27T05:50:26Z,Nick Martinelli misses free throw 1 of 1,-23
+401910194,729,4,2:07,2753.0,96,119,False,0,2026-12-27T05:50:28Z,Taylor Hendricks defensive rebound,-23
+401910194,730,4,1:48,2772.0,96,119,False,0,2026-12-27T05:50:45Z,Olivier-Maxence Prosper misses 25-foot three point jumper,-23
+401910194,731,4,1:46,2774.0,96,119,False,0,2026-12-27T05:50:46Z,Nick Martinelli defensive rebound,-23
+401910194,732,4,1:34,2786.0,96,119,False,0,2026-12-27T05:50:58Z,Zeke Nnaji misses 26-foot three point jumper,-23
+401910194,733,4,1:32,2788.0,96,119,False,0,2026-12-27T05:51:00Z,Cam Christie offensive rebound,-23
+401910194,735,4,1:30,2790.0,96,119,False,0,2026-12-27T05:51:02Z,Nick Martinelli misses 7-foot floating jump shot,-23
+401910194,736,4,1:28,2792.0,96,119,False,0,2026-12-27T05:51:05Z,Nick Martinelli offensive rebound,-23
+401910194,737,4,1:28,2792.0,98,119,True,2,2026-12-27T05:51:07Z,Nick Martinelli makes two point shot,-21
+401910194,738,4,1:13,2807.0,98,122,True,3,2026-12-27T05:51:22Z,Scotty Pippen Jr. makes 25-foot three point step back jumpshot,-24
+401910194,739,4,57.3,2822.7,100,122,True,2,2026-12-27T05:51:47Z,Gradey Dick makes two point shot (Jalen Pickett assists),-22
+401910194,741,4,36.6,2843.4,100,122,False,0,2026-12-27T05:52:08Z,Jalen Pickett blocks Taylor Hendricks 's 2-foot layup,-22
+401910194,742,4,35.4,2844.6,100,122,False,0,2026-12-27T05:52:09Z,Zeke Nnaji defensive rebound,-22
+401910194,744,4,27.7,2852.3,100,122,False,0,2026-12-27T05:52:17Z,8 second turnover,-22
+401910194,745,4,3.7,2876.3,100,122,False,0,2026-12-27T05:53:02Z,shot clock turnover ,-22
+401910194,746,4,0.0,2880.0,100,122,False,0,2026-12-27T05:53:14Z,End of the 4th Quarter,-22
+401910194,747,4,0.0,2880.0,100,122,False,0,2026-12-27T05:53:14Z,End of Game,-22

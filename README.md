@@ -15,6 +15,16 @@ The original baseline still uses the dry 2025 Hungarian Grand Prix. The research
 - Baseline findings: [`f1-pit-strategy/GROK_BOT_FINDINGS.md`](f1-pit-strategy/GROK_BOT_FINDINGS.md)
 - Research report: [`f1-pit-strategy/GROK_BOT_REPORT.md`](f1-pit-strategy/GROK_BOT_REPORT.md)
 
+### Course baselines: MATH 448, 453, and 464
+
+Folders: [`math448-numerical-analysis/`](math448-numerical-analysis/), [`math453-graph-theory/`](math453-graph-theory/), [`math464-linear-optimization/`](math464-linear-optimization/)
+
+These are the Spring 2027 math-course baselines on verified 2026-27 NBA and Liga Portugal results. Start with [`FUTURE_GAMES_PROTOCOL.md`](FUTURE_GAMES_PROTOCOL.md) before appending later games.
+
+```bash
+python3 scripts/run_math_baselines.py
+```
+
 ### 2. Liga Portugal passing contribution
 
 Folder: [`liga-portugal-passing/`](liga-portugal-passing/)

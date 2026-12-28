@@ -1,0 +1,479 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401937111,4,1,12:00,0.0,0,0,False,0,2026-12-11T00:42:07Z,Jarrett Allen vs. Bam Adebayo (Giannis Antetokounmpo gains possession),0
+401937111,7,1,11:41,19.0,2,0,True,2,2026-12-11T00:42:26Z,Bam Adebayo makes 2-foot jump bank shot (Klay Thompson assists),2
+401937111,9,1,11:26,34.0,2,0,False,0,2026-12-11T00:42:41Z,Evan Mobley misses 4-foot two point shot,2
+401937111,10,1,11:26,34.0,2,0,False,0,2026-12-11T00:42:43Z,Bam Adebayo defensive rebound,2
+401937111,11,1,11:12,48.0,5,0,True,3,2026-12-11T00:42:54Z,Bam Adebayo makes 24-foot three point jumper (Giannis Antetokounmpo assists),5
+401937111,13,1,10:48,72.0,5,0,False,0,2026-12-11T00:43:18Z,"James Harden bad pass
+turnover (Giannis Antetokounmpo steals)",5
+401937111,15,1,10:44,76.0,8,0,True,3,2026-12-11T00:43:22Z,Klay Thompson makes 24-foot running jump shot (Giannis Antetokounmpo assists),8
+401937111,17,1,10:32,88.0,8,2,True,2,2026-12-11T00:43:35Z,Donovan Mitchell makes 12-foot two point shot,6
+401937111,18,1,10:25,95.0,8,2,False,0,2026-12-11T00:43:42Z,Klay Thompson misses 24-foot three point jumper,6
+401937111,19,1,10:25,95.0,8,2,False,0,2026-12-11T00:43:43Z,Cavaliers defensive team rebound,6
+401937111,21,1,10:07,113.0,8,2,False,0,2026-12-11T00:44:06Z,Evan Mobley misses alley oop dunk,6
+401937111,22,1,10:07,113.0,8,2,False,0,2026-12-11T00:44:08Z,Davion Mitchell defensive rebound,6
+401937111,23,1,9:58,122.0,8,2,False,0,2026-12-11T00:44:15Z,Davion Mitchell misses 25-foot three point jumper,6
+401937111,24,1,9:58,122.0,8,2,False,0,2026-12-11T00:44:18Z,James Harden defensive rebound,6
+401937111,25,1,9:46,134.0,8,4,True,2,2026-12-11T00:44:27Z,James Harden makes 7-foot driving floating jump shot,4
+401937111,26,1,9:29,151.0,8,4,False,0,2026-12-11T00:44:44Z,Pelle Larsson misses 23-foot three point jumper,4
+401937111,27,1,9:29,151.0,8,4,False,0,2026-12-11T00:44:46Z,Cavaliers defensive team rebound,4
+401937111,29,1,9:26,154.0,8,4,False,0,2026-12-11T00:44:47Z,Giannis Antetokounmpo loose ball foul,4
+401937111,31,1,9:14,166.0,8,4,False,0,2026-12-11T00:45:19Z,Bam Adebayo blocks Evan Mobley 's 5-foot hook shot,4
+401937111,32,1,9:14,166.0,8,4,False,0,2026-12-11T00:45:22Z,Klay Thompson defensive rebound,4
+401937111,34,1,9:03,177.0,11,4,True,3,2026-12-11T00:45:30Z,Davion Mitchell makes 24-foot three point jumper (Klay Thompson assists),7
+401937111,36,1,8:52,188.0,11,7,True,3,2026-12-11T00:45:41Z,James Harden makes 24-foot three point jumper (Donovan Mitchell assists),4
+401937111,38,1,8:38,202.0,11,7,False,0,2026-12-11T00:45:55Z,Klay Thompson misses 26-foot three point jumper,4
+401937111,39,1,8:38,202.0,11,7,False,0,2026-12-11T00:45:57Z,Pelle Larsson offensive rebound,4
+401937111,41,1,8:32,208.0,11,7,False,0,2026-12-11T00:46:01Z,Davion Mitchell misses 24-foot three point jumper,4
+401937111,42,1,8:32,208.0,11,7,False,0,2026-12-11T00:46:03Z,Evan Mobley defensive rebound,4
+401937111,43,1,8:10,230.0,11,7,False,0,2026-12-11T00:46:24Z,James Harden misses driving floating jump shot,4
+401937111,44,1,8:10,230.0,11,7,False,0,2026-12-11T00:46:25Z,James Harden offensive rebound,4
+401937111,45,1,8:06,234.0,11,7,False,0,2026-12-11T00:46:28Z,Giannis Antetokounmpo blocks James Harden 's 1-foot two point shot,4
+401937111,46,1,8:06,234.0,11,7,False,0,2026-12-11T00:46:29Z,Bam Adebayo defensive rebound,4
+401937111,48,1,8:03,237.0,11,7,False,0,2026-12-11T00:46:30Z,Klay Thompson misses running layup,4
+401937111,49,1,8:03,237.0,11,7,False,0,2026-12-11T00:46:30Z,Heat offensive team rebound,4
+401937111,51,1,8:03,237.0,11,7,False,0,2026-12-11T00:46:30Z,Donovan Mitchell loose ball foul,4
+401937111,54,1,8:03,237.0,11,7,False,0,2026-12-11T00:46:55Z,Sam Merrill enters the game for Evan Mobley,4
+401937111,55,1,7:54,246.0,13,7,True,2,2026-12-11T00:47:06Z,Pelle Larsson makes 2-foot reverse layup (Davion Mitchell assists),6
+401937111,57,1,7:45,255.0,13,7,False,0,2026-12-11T00:47:15Z,Sam Merrill misses 25-foot three point jumper,6
+401937111,58,1,7:45,255.0,13,7,False,0,2026-12-11T00:47:18Z,Heat defensive team rebound,6
+401937111,60,1,7:20,280.0,15,7,True,2,2026-12-11T00:47:46Z,Giannis Antetokounmpo makes 1-foot driving dunk (Klay Thompson assists),8
+401937111,62,1,7:00,300.0,15,7,False,0,2026-12-11T00:48:06Z,Peyton Watson misses 11-foot two point shot,8
+401937111,63,1,7:00,300.0,15,7,False,0,2026-12-11T00:48:08Z,Bam Adebayo defensive rebound,8
+401937111,64,1,6:52,308.0,17,7,True,2,2026-12-11T00:48:13Z,Pelle Larsson makes two point shot (Bam Adebayo assists),10
+401937111,66,1,6:52,308.0,17,7,False,0,2026-12-11T00:48:13Z,Cavaliers Full timeout,10
+401937111,68,1,6:52,308.0,17,7,False,0,2026-12-11T00:50:08Z,Jaylon Tyson enters the game for Donovan Mitchell,10
+401937111,69,1,6:33,327.0,17,9,True,2,2026-12-11T00:51:30Z,James Harden makes 14-foot step back jumpshot,8
+401937111,70,1,6:17,343.0,20,9,True,3,2026-12-11T00:51:47Z,Klay Thompson makes 25-foot three pointer (Bam Adebayo assists),11
+401937111,72,1,5:57,363.0,20,9,False,0,2026-12-11T00:52:07Z,Peyton Watson misses two point shot,11
+401937111,73,1,5:57,363.0,20,9,False,0,2026-12-11T00:52:11Z,Bam Adebayo defensive rebound,11
+401937111,74,1,5:52,368.0,20,9,False,0,2026-12-11T00:52:12Z,Davion Mitchell out of bounds bad pass turnover,11
+401937111,76,1,5:52,368.0,20,9,False,0,2026-12-11T00:52:31Z,Bobby Portis enters the game for Bam Adebayo,11
+401937111,77,1,5:40,380.0,20,11,True,2,2026-12-11T00:52:43Z,Sam Merrill makes 14-foot pullup jump shot,9
+401937111,78,1,5:17,403.0,22,11,True,2,2026-12-11T00:53:06Z,Giannis Antetokounmpo makes 2-foot layup (Davion Mitchell assists),11
+401937111,82,1,5:02,418.0,22,11,False,0,2026-12-11T00:53:21Z,Pelle Larsson loose ball foul,11
+401937111,121,1,5:02,418.0,22,11,False,0,2026-12-11T00:53:40Z,Tyrese Proctor enters the game for Peyton Watson,11
+401937111,85,1,4:56,424.0,22,11,False,0,2026-12-11T00:53:56Z,Sam Merrill misses 15-foot jumper,11
+401937111,86,1,4:56,424.0,22,11,False,0,2026-12-11T00:53:58Z,Bobby Portis defensive rebound,11
+401937111,87,1,4:43,437.0,22,11,False,0,2026-12-11T00:54:09Z,Pelle Larsson misses 24-foot three point jumper,11
+401937111,88,1,4:43,437.0,22,11,False,0,2026-12-11T00:54:12Z,Cavaliers defensive team rebound,11
+401937111,90,1,4:24,456.0,22,11,False,0,2026-12-11T00:54:42Z,Jarrett Allen misses dunk,11
+401937111,91,1,4:24,456.0,22,11,False,0,2026-12-11T00:54:43Z,Bobby Portis defensive rebound,11
+401937111,92,1,4:15,465.0,25,11,True,3,2026-12-11T00:54:51Z,Bobby Portis makes 25-foot three point jumper (Giannis Antetokounmpo assists),14
+401937111,94,1,3:52,488.0,25,13,True,2,2026-12-11T00:55:14Z,Jarrett Allen makes 1-foot dunk (James Harden assists),12
+401937111,96,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:26Z,Sam Merrill personal foul,12
+401937111,101,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:43Z,Ryan Conwell enters the game for Klay Thompson,12
+401937111,102,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:43Z,Dru Smith enters the game for Pelle Larsson,12
+401937111,103,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:43Z,Andrew Wiggins enters the game for Davion Mitchell,12
+401937111,107,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:43Z,Donovan Mitchell enters the game for James Harden,12
+401937111,108,1,3:40,500.0,25,13,False,0,2026-12-11T00:55:43Z,Evan Mobley enters the game for Jarrett Allen,12
+401937111,110,1,3:34,506.0,28,13,True,3,2026-12-11T00:56:10Z,Bobby Portis makes 24-foot three point jumper (Giannis Antetokounmpo assists),15
+401937111,112,1,3:13,527.0,28,15,True,2,2026-12-11T00:56:31Z,Tyrese Proctor makes driving dunk (Donovan Mitchell assists),13
+401937111,115,1,3:00,540.0,28,15,False,0,2026-12-11T00:56:44Z,Ryan Conwell traveling turnover,13
+401937111,116,1,2:44,556.0,28,15,False,0,2026-12-11T00:57:11Z,Donovan Mitchell misses two point shot,13
+401937111,117,1,2:44,556.0,28,15,False,0,2026-12-11T00:57:12Z,Bobby Portis defensive rebound,13
+401937111,118,1,2:40,560.0,28,15,False,0,2026-12-11T00:57:15Z,Giannis Antetokounmpo out of bounds lost ball turnover,13
+401937111,119,1,2:40,560.0,28,15,False,0,2026-12-11T00:57:15Z,Heat Full timeout,13
+401937111,123,1,2:40,560.0,28,15,False,0,2026-12-11T01:00:02Z,Bam Adebayo enters the game for Giannis Antetokounmpo,13
+401937111,124,1,2:32,568.0,28,15,False,0,2026-12-11T01:00:26Z,Andrew Wiggins personal foul,13
+401937111,126,1,2:23,577.0,28,15,False,0,2026-12-11T01:00:54Z,Jaylon Tyson misses 23-foot three point jumper,13
+401937111,127,1,2:23,577.0,28,15,False,0,2026-12-11T01:00:56Z,Andrew Wiggins defensive rebound,13
+401937111,128,1,1:58,602.0,28,15,False,0,2026-12-11T01:01:19Z,Bam Adebayo misses 17-foot pullup jump shot,13
+401937111,129,1,1:58,602.0,28,15,False,0,2026-12-11T01:01:20Z,Heat offensive team rebound,13
+401937111,130,1,1:56,604.0,28,15,False,0,2026-12-11T01:01:20Z,Sam Merrill loose ball foul,13
+401937111,132,1,1:49,611.0,30,15,True,2,2026-12-11T01:01:47Z,Bam Adebayo makes 13-foot jumper (Dru Smith assists),15
+401937111,134,1,1:28,632.0,30,15,False,0,2026-12-11T01:02:09Z,"Sam Merrill bad pass
+turnover (Bam Adebayo steals)",15
+401937111,136,1,1:16,644.0,33,15,True,3,2026-12-11T01:02:20Z,Andrew Wiggins makes 22-foot three point jumper (Ryan Conwell assists),18
+401937111,138,1,1:06,654.0,33,15,False,0,2026-12-11T01:02:30Z,Jaylon Tyson misses 26-foot three point jumper,18
+401937111,139,1,1:06,654.0,33,15,False,0,2026-12-11T01:02:34Z,Andrew Wiggins defensive rebound,18
+401937111,140,1,56.4,663.6,33,15,False,0,2026-12-11T01:02:41Z,Evan Mobley shooting foul,18
+401937111,142,1,56.4,663.6,34,15,True,1,2026-12-11T01:03:14Z,Bam Adebayo makes free throw 1 of 2,19
+401937111,143,1,56.4,663.6,35,15,True,1,2026-12-11T01:03:29Z,Bam Adebayo makes free throw 2 of 2,20
+401937111,144,1,44.7,675.3,35,15,False,0,2026-12-11T01:03:41Z,Jaylon Tyson traveling turnover,20
+401937111,145,1,32.6,687.4,35,15,False,0,2026-12-11T01:04:01Z,Evan Mobley shooting foul,20
+401937111,147,1,32.6,687.4,36,15,True,1,2026-12-11T01:04:29Z,Dru Smith makes free throw 1 of 2,21
+401937111,148,1,32.6,687.4,37,15,True,1,2026-12-11T01:04:43Z,Dru Smith makes free throw 2 of 2,22
+401937111,149,1,22.0,698.0,37,15,False,0,2026-12-11T01:04:58Z,"Tyrese Proctor bad pass
+turnover (Dru Smith steals)",22
+401937111,151,1,2.1,717.9,39,15,True,2,2026-12-11T01:05:18Z,Andrew Wiggins makes 12-foot two point shot,24
+401937111,153,1,0.2,719.8,39,15,False,0,2026-12-11T01:05:24Z,Evan Mobley misses heave jump shot,24
+401937111,154,1,0.2,719.8,39,15,False,0,2026-12-11T01:05:24Z,Cavaliers offensive team rebound,24
+401937111,152,1,0.0,720.0,39,15,False,0,2026-12-11T01:05:24Z,End of the 1st Quarter,24
+401937111,157,2,12:00,720.0,39,15,False,0,2026-12-11T01:08:16Z,Peyton Watson enters the game for Jaylon Tyson,24
+401937111,158,2,12:00,720.0,39,15,False,0,2026-12-11T01:08:16Z,Norchad Omier enters the game for Sam Merrill,24
+401937111,160,2,11:57,723.0,39,15,False,0,2026-12-11T01:08:19Z,"Peyton Watson bad pass
+turnover (Dru Smith steals)",24
+401937111,162,2,11:55,725.0,41,15,True,2,2026-12-11T01:08:20Z,Dru Smith makes two point shot,26
+401937111,163,2,11:32,748.0,41,15,False,0,2026-12-11T01:08:44Z,Evan Mobley misses two point shot,26
+401937111,164,2,11:32,748.0,41,15,False,0,2026-12-11T01:08:45Z,Norchad Omier offensive rebound,26
+401937111,340,2,11:32,748.0,41,15,False,0,2026-12-11T01:08:45Z,Dru Smith blocks Norchad Omier's layup,26
+401937111,342,2,11:32,748.0,41,15,False,0,2026-12-11T01:08:45Z,Peyton Watson offensive rebound,26
+401937111,165,2,11:18,762.0,41,15,False,0,2026-12-11T01:08:58Z,Donovan Mitchell misses 25-foot three point step back jumpshot,26
+401937111,166,2,11:18,762.0,41,15,False,0,2026-12-11T01:08:59Z,Peyton Watson offensive rebound,26
+401937111,167,2,11:13,767.0,41,15,False,0,2026-12-11T01:09:02Z,Peyton Watson misses two point shot,26
+401937111,168,2,11:13,767.0,41,15,False,0,2026-12-11T01:09:03Z,Bam Adebayo defensive rebound,26
+401937111,169,2,11:06,774.0,41,15,False,0,2026-12-11T01:09:09Z,Bobby Portis misses 23-foot three point jumper,26
+401937111,170,2,11:06,774.0,41,15,False,0,2026-12-11T01:09:12Z,Evan Mobley defensive rebound,26
+401937111,171,2,10:56,784.0,41,15,False,0,2026-12-11T01:09:19Z,Norchad Omier lost ball turnover (Dru Smith steals),26
+401937111,173,2,10:39,801.0,44,15,True,3,2026-12-11T01:09:37Z,Ryan Conwell makes 24-foot three point jumper (Andrew Wiggins assists),29
+401937111,175,2,10:23,817.0,44,15,False,0,2026-12-11T01:09:53Z,Dru Smith personal foul,29
+401937111,177,2,10:21,819.0,44,15,False,0,2026-12-11T01:10:16Z,Bam Adebayo personal foul,29
+401937111,180,2,10:07,833.0,44,15,False,0,2026-12-11T01:11:15Z,Tyrese Proctor misses 13-foot pullup jump shot,29
+401937111,181,2,10:07,833.0,44,15,False,0,2026-12-11T01:11:17Z,Evan Mobley offensive rebound,29
+401937111,228,2,10:04,836.0,44,15,False,0,2026-12-11T01:11:18Z,Evan Mobley misses 1-foot tip shot,29
+401937111,229,2,10:04,836.0,44,15,False,0,2026-12-11T01:11:18Z,Peyton Watson offensive rebound,29
+401937111,182,2,10:03,837.0,44,17,True,2,2026-12-11T01:11:18Z,Peyton Watson makes tip shot,27
+401937111,184,2,10:03,837.0,44,17,False,0,2026-12-11T01:11:18Z,Bobby Portis loose ball foul,27
+401937111,190,2,10:03,837.0,44,18,True,1,2026-12-11T01:11:50Z,Norchad Omier makes free throw 1 of 1,26
+401937111,343,2,10:03,837.0,44,18,False,0,2026-12-11T01:11:18Z,Bobby Portis offensive foul turnover,26
+401937111,186,2,9:45,855.0,46,18,True,2,2026-12-11T01:12:11Z,Bobby Portis makes 12-foot two point shot,28
+401937111,187,2,9:30,870.0,46,18,False,0,2026-12-11T01:12:26Z,Evan Mobley misses 25-foot three point jumper,28
+401937111,188,2,9:30,870.0,46,18,False,0,2026-12-11T01:12:28Z,Norchad Omier offensive rebound,28
+401937111,189,2,9:26,874.0,46,18,False,0,2026-12-11T01:12:30Z,"Tyrese Proctor bad pass
+turnover",28
+401937111,191,2,9:19,881.0,46,18,False,0,2026-12-11T01:12:56Z,Peyton Watson personal foul,28
+401937111,201,2,9:19,881.0,46,18,False,0,2026-12-11T01:13:30Z,James Harden enters the game for Evan Mobley,28
+401937111,195,2,9:01,899.0,49,18,True,3,2026-12-11T01:13:48Z,Ryan Conwell makes 27-foot three point jumper (Bam Adebayo assists),31
+401937111,197,2,8:49,911.0,49,18,False,0,2026-12-11T01:14:00Z,Donovan Mitchell misses 25-foot three point jumper,31
+401937111,198,2,8:49,911.0,49,18,False,0,2026-12-11T01:14:01Z,Heat defensive team rebound,31
+401937111,202,2,8:32,928.0,49,18,False,0,2026-12-11T01:14:25Z,Bobby Portis misses 5-foot two point shot,31
+401937111,203,2,8:32,928.0,49,18,False,0,2026-12-11T01:14:26Z,Norchad Omier defensive rebound,31
+401937111,204,2,8:19,941.0,49,21,True,3,2026-12-11T01:14:38Z,Norchad Omier makes 25-foot three point jumper (Donovan Mitchell assists),28
+401937111,206,2,8:07,953.0,51,21,True,2,2026-12-11T01:14:50Z,Bam Adebayo makes two point shot,30
+401937111,207,2,7:51,969.0,51,21,False,0,2026-12-11T01:15:06Z,James Harden lost ball turnover (Dru Smith steals),30
+401937111,209,2,7:44,976.0,51,21,False,0,2026-12-11T01:15:13Z,"Ryan Conwell bad pass
+turnover (Peyton Watson steals)",30
+401937111,211,2,7:33,987.0,51,21,False,0,2026-12-11T01:15:24Z,Bam Adebayo personal foul,30
+401937111,214,2,7:33,987.0,51,21,False,0,2026-12-11T01:15:34Z,Myron Gardner enters the game for Bobby Portis,30
+401937111,217,2,7:33,987.0,51,21,False,0,2026-12-11T01:15:38Z,Sam Merrill enters the game for Donovan Mitchell,30
+401937111,218,2,7:33,987.0,51,21,False,0,2026-12-11T01:15:38Z,Jaylon Tyson enters the game for Tyrese Proctor,30
+401937111,219,2,7:19,1001.0,51,23,True,2,2026-12-11T01:16:08Z,James Harden makes 2-foot two point shot,28
+401937111,220,2,7:10,1010.0,51,23,False,0,2026-12-11T01:16:17Z,Ryan Conwell misses 25-foot three point jumper,28
+401937111,221,2,7:10,1010.0,51,23,False,0,2026-12-11T01:16:19Z,Dru Smith offensive rebound,28
+401937111,222,2,7:05,1015.0,51,23,False,0,2026-12-11T01:16:22Z,Jaylon Tyson shooting foul,28
+401937111,224,2,7:05,1015.0,52,23,True,1,2026-12-11T01:16:55Z,Bam Adebayo makes free throw 1 of 2,29
+401937111,225,2,7:05,1015.0,53,23,True,1,2026-12-11T01:17:17Z,Bam Adebayo makes free throw 2 of 2,30
+401937111,227,2,7:05,1015.0,53,23,False,0,2026-12-11T01:16:59Z,Jarrett Allen enters the game for Norchad Omier,30
+401937111,232,2,7:00,1020.0,53,23,False,0,2026-12-11T01:17:24Z,Davion Mitchell enters the game for Dru Smith,30
+401937111,233,2,6:46,1034.0,53,26,True,3,2026-12-11T01:19:34Z,Jaylon Tyson makes 25-foot three point jumper (Sam Merrill assists),27
+401937111,235,2,6:44,1036.0,53,26,False,0,2026-12-11T01:19:36Z,Heat Full timeout,27
+401937111,266,2,6:44,1036.0,53,26,False,0,2026-12-11T01:19:38Z,Giannis Antetokounmpo enters the game for Bam Adebayo,27
+401937111,237,2,6:29,1051.0,53,26,False,0,2026-12-11T01:22:45Z,Ryan Conwell misses 25-foot three point jumper,27
+401937111,238,2,6:29,1051.0,53,26,False,0,2026-12-11T01:22:48Z,Giannis Antetokounmpo offensive rebound,27
+401937111,239,2,6:19,1061.0,53,26,False,0,2026-12-11T01:22:56Z,Andrew Wiggins misses 27-foot three point jumper,27
+401937111,240,2,6:19,1061.0,53,26,False,0,2026-12-11T01:22:59Z,Jarrett Allen defensive rebound,27
+401937111,242,2,6:07,1073.0,53,28,True,2,2026-12-11T01:23:08Z,James Harden makes 10-foot driving floating jump shot,25
+401937111,243,2,6:07,1073.0,53,28,False,0,2026-12-11T01:23:08Z,Myron Gardner shooting foul,25
+401937111,248,2,6:07,1073.0,53,28,False,0,2026-12-11T01:23:42Z,Pelle Larsson enters the game for Ryan Conwell,25
+401937111,249,2,6:07,1073.0,53,28,False,0,2026-12-11T01:23:42Z,Klay Thompson enters the game for Andrew Wiggins,25
+401937111,251,2,6:07,1073.0,53,29,True,1,2026-12-11T01:23:45Z,James Harden makes free throw 1 of 1,24
+401937111,252,2,5:59,1081.0,55,29,True,2,2026-12-11T01:23:54Z,Giannis Antetokounmpo makes two point shot,26
+401937111,253,2,5:38,1102.0,55,29,False,0,2026-12-11T01:24:15Z,Jaylon Tyson misses 25-foot three point jumper,26
+401937111,254,2,5:38,1102.0,55,29,False,0,2026-12-11T01:24:18Z,Sam Merrill offensive rebound,26
+401937111,255,2,5:26,1114.0,55,29,False,0,2026-12-11T01:24:27Z,Peyton Watson misses 25-foot three point pullup jump shot,26
+401937111,256,2,5:26,1114.0,55,29,False,0,2026-12-11T01:24:29Z,Heat defensive team rebound,26
+401937111,258,2,5:00,1140.0,55,29,False,0,2026-12-11T01:25:05Z,Klay Thompson misses 11-foot fade away jump shot,26
+401937111,259,2,5:00,1140.0,55,29,False,0,2026-12-11T01:25:09Z,Jaylon Tyson defensive rebound,26
+401937111,260,2,4:47,1153.0,55,32,True,3,2026-12-11T01:25:18Z,James Harden makes 25-foot three point jumper (Jaylon Tyson assists),23
+401937111,262,2,4:46,1154.0,55,32,False,0,2026-12-11T01:25:18Z,Myron Gardner flagrant foul type 1,23
+401937111,264,2,4:46,1154.0,55,33,True,1,2026-12-11T01:27:04Z,James Harden makes free throw flagrant 1 of 1,22
+401937111,269,2,4:46,1154.0,55,33,False,0,2026-12-11T01:25:24Z,(04:46) [Cavaliers] REF-INITIATED REVIEW (CALL OVERTURNED),22
+401937111,300,2,4:46,1154.0,55,33,False,0,2026-12-11T01:25:24Z,Andrew Wiggins enters the game for Myron Gardner,22
+401937111,270,2,4:42,1158.0,55,33,False,0,2026-12-11T01:27:29Z,Andrew Wiggins blocks Peyton Watson 's 22-foot three point jumper,22
+401937111,271,2,4:42,1158.0,55,33,False,0,2026-12-11T01:27:31Z,Giannis Antetokounmpo defensive rebound,22
+401937111,273,2,4:34,1166.0,55,33,False,0,2026-12-11T01:27:37Z,Davion Mitchell misses 25-foot running jump shot,22
+401937111,274,2,4:34,1166.0,55,33,False,0,2026-12-11T01:27:41Z,James Harden defensive rebound,22
+401937111,275,2,4:20,1180.0,55,35,True,2,2026-12-11T01:27:52Z,James Harden makes 8-foot step back jumpshot,20
+401937111,276,2,4:02,1198.0,55,35,False,0,2026-12-11T01:28:10Z,James Harden shooting foul,20
+401937111,278,2,4:02,1198.0,55,35,False,0,2026-12-11T01:28:53Z,Giannis Antetokounmpo misses free throw 1 of 2,20
+401937111,279,2,4:02,1198.0,55,35,False,0,2026-12-11T01:28:53Z,Heat offensive team rebound,20
+401937111,280,2,4:02,1198.0,56,35,True,1,2026-12-11T01:29:19Z,Giannis Antetokounmpo makes free throw 2 of 2,21
+401937111,283,2,4:02,1198.0,56,35,False,0,2026-12-11T01:28:54Z,Evan Mobley enters the game for Peyton Watson,21
+401937111,284,2,4:02,1198.0,56,35,False,0,2026-12-11T01:28:54Z,Donovan Mitchell enters the game for Jaylon Tyson,21
+401937111,285,2,3:46,1214.0,56,35,False,0,2026-12-11T01:29:37Z,James Harden lost ball turnover (Pelle Larsson steals),21
+401937111,287,2,3:42,1218.0,58,35,True,2,2026-12-11T01:29:41Z,Giannis Antetokounmpo makes driving layup (Pelle Larsson assists),23
+401937111,289,2,3:31,1229.0,58,35,False,0,2026-12-11T01:29:51Z,Evan Mobley offensive foul,23
+401937111,291,2,3:31,1229.0,58,35,False,0,2026-12-11T01:29:51Z,Evan Mobley offensive foul turnover,23
+401937111,292,2,3:12,1248.0,58,35,False,0,2026-12-11T01:30:30Z,"Giannis Antetokounmpo bad pass
+turnover (James Harden steals)",23
+401937111,294,2,3:07,1253.0,58,35,False,0,2026-12-11T01:30:35Z,Sam Merrill misses 25-foot running jump shot,23
+401937111,295,2,3:07,1253.0,58,35,False,0,2026-12-11T01:30:36Z,Klay Thompson defensive rebound,23
+401937111,296,2,2:55,1265.0,58,35,False,0,2026-12-11T01:30:47Z,Sam Merrill shooting foul,23
+401937111,298,2,2:55,1265.0,58,35,False,0,2026-12-11T01:30:47Z,Cavaliers Full timeout,23
+401937111,301,2,2:55,1265.0,59,35,True,1,2026-12-11T01:34:20Z,Andrew Wiggins makes free throw 1 of 2,24
+401937111,302,2,2:55,1265.0,60,35,True,1,2026-12-11T01:34:35Z,Andrew Wiggins makes free throw 2 of 2,25
+401937111,303,2,2:31,1289.0,60,35,False,0,2026-12-11T01:35:00Z,James Harden out of bounds lost ball turnover,25
+401937111,305,2,2:31,1289.0,60,35,False,0,2026-12-11T01:35:11Z,Bam Adebayo enters the game for Andrew Wiggins,25
+401937111,306,2,2:15,1305.0,60,35,False,0,2026-12-11T01:35:32Z,Donovan Mitchell personal foul,25
+401937111,308,2,2:15,1305.0,60,35,False,0,2026-12-11T01:36:02Z,Bam Adebayo misses free throw 1 of 2,25
+401937111,309,2,2:15,1305.0,60,35,False,0,2026-12-11T01:36:02Z,Heat offensive team rebound,25
+401937111,310,2,2:15,1305.0,61,35,True,1,2026-12-11T01:36:18Z,Bam Adebayo makes free throw 2 of 2,26
+401937111,311,2,2:05,1315.0,61,35,False,0,2026-12-11T01:36:31Z,Donovan Mitchell misses 18-foot pullup jump shot,26
+401937111,312,2,2:05,1315.0,61,35,False,0,2026-12-11T01:36:33Z,Bam Adebayo defensive rebound,26
+401937111,313,2,1:55,1325.0,63,35,True,2,2026-12-11T01:36:40Z,Pelle Larsson makes 4-foot two point shot (Bam Adebayo assists),28
+401937111,315,2,1:55,1325.0,63,35,False,0,2026-12-11T01:36:40Z,Jarrett Allen shooting foul,28
+401937111,317,2,1:55,1325.0,64,35,True,1,2026-12-11T01:37:06Z,Pelle Larsson makes free throw 1 of 1,29
+401937111,318,2,1:47,1333.0,64,35,False,0,2026-12-11T01:37:20Z,Bam Adebayo kicked ball violation,29
+401937111,319,2,1:34,1346.0,64,35,False,0,2026-12-11T01:37:58Z,Evan Mobley misses two point shot,29
+401937111,320,2,1:34,1346.0,64,35,False,0,2026-12-11T01:37:59Z,Jarrett Allen offensive rebound,29
+401937111,321,2,1:31,1349.0,64,38,True,3,2026-12-11T01:38:01Z,Donovan Mitchell makes 25-foot three point jumper (Jarrett Allen assists),26
+401937111,323,2,1:10,1370.0,66,38,True,2,2026-12-11T01:38:23Z,Davion Mitchell makes 7-foot two point shot,28
+401937111,325,2,1:00,1380.0,66,40,True,2,2026-12-11T01:38:33Z,Jarrett Allen makes alley oop layup (James Harden assists),26
+401937111,327,2,50.5,1389.5,69,40,True,3,2026-12-11T01:38:44Z,Klay Thompson makes 24-foot three point jumper (Giannis Antetokounmpo assists),29
+401937111,329,2,30.2,1409.8,69,42,True,2,2026-12-11T01:39:11Z,Donovan Mitchell makes 6-foot driving floating jump shot,27
+401937111,330,2,26.1,1413.9,69,42,False,0,2026-12-11T01:39:15Z,Davion Mitchell lost ball turnover (James Harden steals),27
+401937111,332,2,23.3,1416.7,69,42,False,0,2026-12-11T01:39:18Z,Donovan Mitchell misses 25-foot three point jumper,27
+401937111,333,2,23.3,1416.7,69,42,False,0,2026-12-11T01:39:19Z,Bam Adebayo defensive rebound,27
+401937111,334,2,3.2,1436.8,69,42,False,0,2026-12-11T01:39:38Z,Jarrett Allen blocks Giannis Antetokounmpo 's 2-foot layup,27
+401937111,335,2,3.2,1436.8,69,42,False,0,2026-12-11T01:39:39Z,Donovan Mitchell defensive rebound,27
+401937111,337,2,0.7,1439.3,69,42,False,0,2026-12-11T01:39:41Z,Donovan Mitchell misses heave jump shot,27
+401937111,338,2,0.7,1439.3,69,42,False,0,2026-12-11T01:39:41Z,Cavaliers offensive team rebound,27
+401937111,339,2,0.0,1440.0,69,42,False,0,2026-12-11T01:39:41Z,End of the 2nd Quarter,27
+401937111,346,3,12:00,1440.0,69,42,False,0,2026-12-11T01:55:00Z,Peyton Watson enters the game for Sam Merrill,27
+401937111,347,3,11:37,1463.0,69,42,False,0,2026-12-11T01:55:23Z,Giannis Antetokounmpo blocks James Harden 's 23-foot three point step back jumpshot,27
+401937111,348,3,11:37,1463.0,69,42,False,0,2026-12-11T01:55:23Z,Peyton Watson offensive rebound,27
+401937111,359,3,11:37,1463.0,69,42,False,0,2026-12-11T01:55:23Z,shot clock turnover ,27
+401937111,351,3,11:16,1484.0,71,42,True,2,2026-12-11T01:55:59Z,Giannis Antetokounmpo makes 9-foot two point shot,29
+401937111,352,3,11:02,1498.0,71,44,True,2,2026-12-11T01:56:13Z,Donovan Mitchell makes 5-foot driving floating jump shot,27
+401937111,353,3,10:55,1505.0,71,44,False,0,2026-12-11T01:56:20Z,Klay Thompson misses 24-foot three point jumper,27
+401937111,354,3,10:55,1505.0,71,44,False,0,2026-12-11T01:56:22Z,Evan Mobley defensive rebound,27
+401937111,355,3,10:40,1520.0,71,44,False,0,2026-12-11T01:56:36Z,Pelle Larsson shooting foul,27
+401937111,357,3,10:40,1520.0,71,45,True,1,2026-12-11T01:57:03Z,Jarrett Allen makes free throw 1 of 2,26
+401937111,358,3,10:40,1520.0,71,45,False,0,2026-12-11T01:57:16Z,Jarrett Allen misses free throw 2 of 2,26
+401937111,360,3,10:40,1520.0,71,45,False,0,2026-12-11T01:57:19Z,Bam Adebayo defensive rebound,26
+401937111,362,3,10:21,1539.0,74,45,True,3,2026-12-11T01:57:46Z,Bam Adebayo makes 23-foot three point jumper (Davion Mitchell assists),29
+401937111,364,3,10:04,1556.0,74,47,True,2,2026-12-11T01:58:04Z,Donovan Mitchell makes 1-foot driving floating jump shot (Evan Mobley assists),27
+401937111,365,3,9:49,1571.0,76,47,True,2,2026-12-11T01:58:18Z,Giannis Antetokounmpo makes 9-foot fade away jump shot (Bam Adebayo assists),29
+401937111,368,3,9:25,1595.0,76,47,False,0,2026-12-11T01:58:42Z,Peyton Watson misses 26-foot three point jumper,29
+401937111,369,3,9:25,1595.0,76,47,False,0,2026-12-11T01:58:44Z,Bam Adebayo defensive rebound,29
+401937111,370,3,9:18,1602.0,76,47,False,0,2026-12-11T01:58:49Z,Davion Mitchell misses running pullup jump shot,29
+401937111,371,3,9:18,1602.0,76,47,False,0,2026-12-11T01:58:51Z,Evan Mobley defensive rebound,29
+401937111,372,3,9:07,1613.0,76,49,True,2,2026-12-11T01:59:00Z,James Harden makes driving layup,27
+401937111,373,3,8:58,1622.0,76,49,False,0,2026-12-11T01:59:09Z,Evan Mobley personal foul,27
+401937111,375,3,8:47,1633.0,76,49,False,0,2026-12-11T01:59:37Z,Giannis Antetokounmpo misses 26-foot three point jumper,27
+401937111,376,3,8:47,1633.0,76,49,False,0,2026-12-11T01:59:38Z,Davion Mitchell offensive rebound,27
+401937111,377,3,8:43,1637.0,76,49,False,0,2026-12-11T01:59:40Z,Bam Adebayo misses two point shot,27
+401937111,378,3,8:43,1637.0,76,49,False,0,2026-12-11T01:59:41Z,Donovan Mitchell defensive rebound,27
+401937111,379,3,8:39,1641.0,76,49,False,0,2026-12-11T01:59:44Z,Pelle Larsson personal foul,27
+401937111,381,3,8:28,1652.0,76,51,True,2,2026-12-11T02:00:17Z,Donovan Mitchell makes 6-foot floating jump shot (Peyton Watson assists),25
+401937111,383,3,8:10,1670.0,78,51,True,2,2026-12-11T02:00:35Z,Pelle Larsson makes 1-foot driving floating jump shot (Davion Mitchell assists),27
+401937111,385,3,8:10,1670.0,78,51,False,0,2026-12-11T02:00:35Z,James Harden shooting foul,27
+401937111,387,3,8:10,1670.0,79,51,True,1,2026-12-11T02:01:07Z,Pelle Larsson makes free throw 1 of 1,28
+401937111,389,3,8:10,1670.0,79,51,False,0,2026-12-11T02:01:07Z,Sam Merrill enters the game for Evan Mobley,28
+401937111,390,3,7:50,1690.0,79,51,False,0,2026-12-11T02:01:31Z,James Harden misses driving floating jump shot,28
+401937111,391,3,7:50,1690.0,79,51,False,0,2026-12-11T02:01:32Z,James Harden offensive rebound,28
+401937111,392,3,7:47,1693.0,79,51,False,0,2026-12-11T02:01:34Z,James Harden misses tip shot,28
+401937111,393,3,7:47,1693.0,79,51,False,0,2026-12-11T02:01:35Z,James Harden offensive rebound,28
+401937111,394,3,7:45,1695.0,79,51,False,0,2026-12-11T02:01:36Z,James Harden misses tip shot,28
+401937111,395,3,7:45,1695.0,79,51,False,0,2026-12-11T02:01:37Z,Bam Adebayo defensive rebound,28
+401937111,396,3,7:38,1702.0,82,51,True,3,2026-12-11T02:01:43Z,Klay Thompson makes 25-foot three point jumper (Giannis Antetokounmpo assists),31
+401937111,398,3,7:27,1713.0,82,51,False,0,2026-12-11T02:01:54Z,Donovan Mitchell misses 24-foot three point step back jumpshot,31
+401937111,399,3,7:27,1713.0,82,51,False,0,2026-12-11T02:01:57Z,Klay Thompson defensive rebound,31
+401937111,400,3,7:14,1726.0,84,51,True,2,2026-12-11T02:02:07Z,Giannis Antetokounmpo makes layup (Bam Adebayo assists),33
+401937111,402,3,7:14,1726.0,84,51,False,0,2026-12-11T02:02:07Z,Cavaliers Full timeout,33
+401937111,403,3,7:04,1736.0,84,51,False,0,2026-12-11T02:05:22Z,Peyton Watson misses 24-foot three point jumper,33
+401937111,404,3,7:04,1736.0,84,51,False,0,2026-12-11T02:05:24Z,Davion Mitchell defensive rebound,33
+401937111,407,3,6:50,1750.0,84,51,False,0,2026-12-11T02:05:41Z,Jaylon Tyson enters the game for Donovan Mitchell,33
+401937111,408,3,6:50,1750.0,84,51,False,0,2026-12-11T02:05:58Z,Sam Merrill personal foul,33
+401937111,410,3,6:38,1762.0,84,51,False,0,2026-12-11T02:06:33Z,Davion Mitchell misses 25-foot three point jumper,33
+401937111,411,3,6:38,1762.0,84,51,False,0,2026-12-11T02:06:36Z,Klay Thompson offensive rebound,33
+401937111,412,3,6:33,1767.0,84,51,False,0,2026-12-11T02:06:38Z,Klay Thompson misses 18-foot jumper,33
+401937111,413,3,6:33,1767.0,84,51,False,0,2026-12-11T02:06:40Z,Jarrett Allen defensive rebound,33
+401937111,414,3,6:23,1777.0,84,51,False,0,2026-12-11T02:06:48Z,Peyton Watson misses two point shot,33
+401937111,415,3,6:23,1777.0,84,51,False,0,2026-12-11T02:06:49Z,Bam Adebayo defensive rebound,33
+401937111,416,3,6:13,1787.0,84,51,False,0,2026-12-11T02:06:57Z,Jaylon Tyson shooting foul,33
+401937111,418,3,6:13,1787.0,84,51,False,0,2026-12-11T02:07:33Z,Giannis Antetokounmpo misses free throw 1 of 2,33
+401937111,419,3,6:13,1787.0,84,51,False,0,2026-12-11T02:07:33Z,Heat offensive team rebound,33
+401937111,420,3,6:13,1787.0,85,51,True,1,2026-12-11T02:07:54Z,Giannis Antetokounmpo makes free throw 2 of 2,34
+401937111,421,3,6:01,1799.0,85,53,True,2,2026-12-11T02:08:09Z,Sam Merrill makes 17-foot turnaround jump shot (James Harden assists),32
+401937111,423,3,5:46,1814.0,88,53,True,3,2026-12-11T02:08:24Z,Bam Adebayo makes 25-foot three point jumper (Davion Mitchell assists),35
+401937111,425,3,5:30,1830.0,88,53,False,0,2026-12-11T02:08:40Z,"Jarrett Allen bad pass
+turnover (Klay Thompson steals)",35
+401937111,427,3,5:26,1834.0,90,53,True,2,2026-12-11T02:08:45Z,Davion Mitchell makes two point shot (Klay Thompson assists),37
+401937111,428,3,5:25,1835.0,90,53,False,0,2026-12-11T02:08:45Z,Cavaliers Full timeout,37
+401937111,430,3,5:25,1835.0,90,53,False,0,2026-12-11T02:11:15Z,Bobby Portis enters the game for Bam Adebayo,37
+401937111,433,3,5:25,1835.0,90,53,False,0,2026-12-11T02:11:15Z,Tyrese Proctor enters the game for Peyton Watson,37
+401937111,434,3,5:25,1835.0,90,53,False,0,2026-12-11T02:11:15Z,Mario Hezonja enters the game for Sam Merrill,37
+401937111,435,3,5:12,1848.0,90,55,True,2,2026-12-11T02:11:55Z,Jarrett Allen makes dunk (James Harden assists),35
+401937111,437,3,5:00,1860.0,92,55,True,2,2026-12-11T02:12:08Z,Giannis Antetokounmpo makes driving dunk (Klay Thompson assists),37
+401937111,439,3,4:44,1876.0,92,55,False,0,2026-12-11T02:12:24Z,Mario Hezonja misses two point shot,37
+401937111,440,3,4:44,1876.0,92,55,False,0,2026-12-11T02:12:25Z,Bobby Portis defensive rebound,37
+401937111,441,3,4:28,1892.0,92,55,False,0,2026-12-11T02:12:40Z,Bobby Portis lost ball turnover (Jaylon Tyson steals),37
+401937111,447,3,4:26,1894.0,92,55,False,0,2026-12-11T02:13:16Z,Jaylon Tyson lost ball turnover (Giannis Antetokounmpo steals),37
+401937111,449,3,4:20,1900.0,92,55,False,0,2026-12-11T02:13:22Z,Jaylon Tyson personal foul,37
+401937111,451,3,4:20,1900.0,93,55,True,1,2026-12-11T02:13:58Z,Giannis Antetokounmpo makes free throw 1 of 2,38
+401937111,452,3,4:20,1900.0,94,55,True,1,2026-12-11T02:14:16Z,Giannis Antetokounmpo makes free throw 2 of 2,39
+401937111,453,3,4:03,1917.0,94,55,False,0,2026-12-11T02:14:36Z,Pelle Larsson blocks Jarrett Allen 's 1-foot layup,39
+401937111,454,3,4:03,1917.0,94,55,False,0,2026-12-11T02:14:37Z,Giannis Antetokounmpo defensive rebound,39
+401937111,456,3,3:57,1923.0,94,55,False,0,2026-12-11T02:14:42Z,Klay Thompson misses 22-foot running jump shot,39
+401937111,457,3,3:57,1923.0,94,55,False,0,2026-12-11T02:14:44Z,Jarrett Allen defensive rebound,39
+401937111,458,3,3:47,1933.0,94,55,False,0,2026-12-11T02:14:52Z,"James Harden bad pass
+turnover",39
+401937111,462,3,3:47,1933.0,94,55,False,0,2026-12-11T02:15:00Z,Andrew Wiggins enters the game for Davion Mitchell,39
+401937111,463,3,3:47,1933.0,94,55,False,0,2026-12-11T02:15:00Z,Dru Smith enters the game for Klay Thompson,39
+401937111,464,3,3:47,1933.0,94,55,False,0,2026-12-11T02:15:00Z,Ryan Conwell enters the game for Pelle Larsson,39
+401937111,467,3,3:47,1933.0,94,55,False,0,2026-12-11T02:15:00Z,Evan Mobley enters the game for James Harden,39
+401937111,468,3,3:47,1933.0,94,55,False,0,2026-12-11T02:15:00Z,Donovan Mitchell enters the game for Jarrett Allen,39
+401937111,469,3,3:30,1950.0,94,55,False,0,2026-12-11T02:15:31Z,Giannis Antetokounmpo misses driving layup,39
+401937111,470,3,3:30,1950.0,94,55,False,0,2026-12-11T02:15:32Z,Mario Hezonja defensive rebound,39
+401937111,471,3,3:21,1959.0,94,57,True,2,2026-12-11T02:15:40Z,Mario Hezonja makes driving layup,37
+401937111,472,3,3:06,1974.0,94,57,False,0,2026-12-11T02:15:55Z,Bobby Portis misses 13-foot two point shot,37
+401937111,473,3,3:06,1974.0,94,57,False,0,2026-12-11T02:15:57Z,Tyrese Proctor defensive rebound,37
+401937111,474,3,2:47,1993.0,94,57,False,0,2026-12-11T02:16:14Z,Mario Hezonja misses 25-foot three point jumper,37
+401937111,475,3,2:47,1993.0,94,57,False,0,2026-12-11T02:16:16Z,Andrew Wiggins defensive rebound,37
+401937111,476,3,2:29,2011.0,94,57,False,0,2026-12-11T02:16:32Z,Tyrese Proctor shooting foul,37
+401937111,478,3,2:29,2011.0,94,57,False,0,2026-12-11T02:17:09Z,Giannis Antetokounmpo misses free throw 1 of 2,37
+401937111,479,3,2:29,2011.0,94,57,False,0,2026-12-11T02:17:09Z,Heat offensive team rebound,37
+401937111,480,3,2:29,2011.0,95,57,True,1,2026-12-11T02:17:29Z,Giannis Antetokounmpo makes free throw 2 of 2,38
+401937111,481,3,2:17,2023.0,95,59,True,2,2026-12-11T02:17:44Z,Donovan Mitchell makes 9-foot driving floating jump shot (Jaylon Tyson assists),36
+401937111,483,3,2:01,2039.0,98,59,True,3,2026-12-11T02:17:59Z,Ryan Conwell makes 25-foot three pointer (Giannis Antetokounmpo assists),39
+401937111,485,3,1:44,2056.0,98,61,True,2,2026-12-11T02:18:17Z,Mario Hezonja makes two point shot,37
+401937111,487,3,1:34,2066.0,98,61,False,0,2026-12-11T02:18:26Z,Evan Mobley blocks Giannis Antetokounmpo's driving layup,37
+401937111,488,3,1:34,2066.0,98,61,False,0,2026-12-11T02:18:26Z,Heat offensive team rebound,37
+401937111,491,3,1:27,2073.0,98,61,False,0,2026-12-11T02:18:50Z,Jaylon Tyson shooting foul,37
+401937111,493,3,1:27,2073.0,99,61,True,1,2026-12-11T02:19:17Z,Andrew Wiggins makes free throw 1 of 2,38
+401937111,494,3,1:27,2073.0,100,61,True,1,2026-12-11T02:19:37Z,Andrew Wiggins makes free throw 2 of 2,39
+401937111,495,3,1:24,2076.0,100,61,False,0,2026-12-11T02:19:40Z,"Mario Hezonja bad pass
+turnover (Dru Smith steals)",39
+401937111,497,3,1:19,2081.0,100,61,False,0,2026-12-11T02:19:45Z,Giannis Antetokounmpo misses 25-foot three point jumper,39
+401937111,498,3,1:19,2081.0,100,61,False,0,2026-12-11T02:19:47Z,Donovan Mitchell defensive rebound,39
+401937111,499,3,1:13,2087.0,100,61,False,0,2026-12-11T02:19:52Z,Mario Hezonja misses 27-foot running jump shot,39
+401937111,500,3,1:13,2087.0,100,61,False,0,2026-12-11T02:19:55Z,Giannis Antetokounmpo defensive rebound,39
+401937111,501,3,1:06,2094.0,100,61,False,0,2026-12-11T02:19:58Z,Donovan Mitchell kicked ball violation,39
+401937111,502,3,55.2,2104.8,100,61,False,0,2026-12-11T02:20:24Z,Jaylon Tyson blocks Dru Smith 's 12-foot driving floating jump shot,39
+401937111,503,3,55.2,2104.8,100,61,False,0,2026-12-11T02:20:25Z,Tyrese Proctor defensive rebound,39
+401937111,505,3,50.3,2109.7,100,63,True,2,2026-12-11T02:20:29Z,Tyrese Proctor makes running layup,37
+401937111,506,3,41.2,2118.8,100,63,False,0,2026-12-11T02:20:42Z,Mario Hezonja shooting foul,37
+401937111,508,3,41.2,2118.8,101,63,True,1,2026-12-11T02:21:10Z,Dru Smith makes free throw 1 of 2,38
+401937111,509,3,41.2,2118.8,102,63,True,1,2026-12-11T02:21:24Z,Dru Smith makes free throw 2 of 2,39
+401937111,511,3,41.2,2118.8,102,63,False,0,2026-12-11T02:21:10Z,Nikola Jovic enters the game for Giannis Antetokounmpo,39
+401937111,512,3,33.2,2126.8,102,66,True,3,2026-12-11T02:21:39Z,Donovan Mitchell makes 24-foot three pointer,36
+401937111,513,3,12.2,2147.8,105,66,True,3,2026-12-11T02:22:04Z,Ryan Conwell makes 25-foot three point jumper (Andrew Wiggins assists),39
+401937111,515,3,2.5,2157.5,105,66,False,0,2026-12-11T02:22:21Z,Tyrese Proctor misses 22-foot three point jumper,39
+401937111,516,3,2.5,2157.5,105,66,False,0,2026-12-11T02:22:23Z,Evan Mobley offensive rebound,39
+401937111,517,3,1.0,2159.0,105,68,True,2,2026-12-11T02:22:23Z,Evan Mobley makes tip shot,37
+401937111,518,3,0.3,2159.7,105,68,False,0,2026-12-11T02:22:26Z,Dru Smith misses heave jump shot,37
+401937111,519,3,0.3,2159.7,105,68,False,0,2026-12-11T02:22:26Z,Heat offensive team rebound,37
+401937111,520,3,0.0,2160.0,105,68,False,0,2026-12-11T02:22:26Z,End of the 3rd Quarter,37
+401937111,522,4,12:00,2160.0,105,68,False,0,2026-12-11T02:25:44Z,Norchad Omier enters the game for Mario Hezonja,37
+401937111,525,4,11:52,2168.0,105,68,False,0,2026-12-11T02:25:51Z,Jaylon Tyson personal foul,37
+401937111,527,4,11:46,2174.0,105,68,False,0,2026-12-11T02:26:11Z,"Dru Smith bad pass
+turnover (Donovan Mitchell steals)",37
+401937111,529,4,11:41,2179.0,105,68,False,0,2026-12-11T02:26:15Z,Donovan Mitchell misses running layup,37
+401937111,530,4,11:41,2179.0,105,68,False,0,2026-12-11T02:26:16Z,Norchad Omier offensive rebound,37
+401937111,531,4,11:38,2182.0,105,70,True,2,2026-12-11T02:26:18Z,Norchad Omier makes tip in dunk,35
+401937111,532,4,11:20,2200.0,105,70,False,0,2026-12-11T02:26:37Z,Andrew Wiggins misses driving floating jump shot,35
+401937111,533,4,11:20,2200.0,105,70,False,0,2026-12-11T02:26:38Z,Bobby Portis offensive rebound,35
+401937111,534,4,11:18,2202.0,107,70,True,2,2026-12-11T02:26:38Z,Bobby Portis makes tip shot,37
+401937111,535,4,11:10,2210.0,107,70,False,0,2026-12-11T02:26:46Z,Tyrese Proctor misses 15-foot pullup jump shot,37
+401937111,536,4,11:10,2210.0,107,70,False,0,2026-12-11T02:26:48Z,Nikola Jovic defensive rebound,37
+401937111,537,4,10:50,2230.0,110,70,True,3,2026-12-11T02:27:07Z,Andrew Wiggins makes 24-foot three point jumper (Nikola Jovic assists),40
+401937111,539,4,10:35,2245.0,110,70,False,0,2026-12-11T02:27:22Z,"Donovan Mitchell bad pass
+turnover (Andrew Wiggins steals)",40
+401937111,541,4,10:28,2252.0,110,70,False,0,2026-12-11T02:27:29Z,Bobby Portis misses running layup,40
+401937111,542,4,10:28,2252.0,110,70,False,0,2026-12-11T02:27:30Z,Donovan Mitchell defensive rebound,40
+401937111,543,4,10:22,2258.0,110,72,True,2,2026-12-11T02:27:35Z,Donovan Mitchell makes 1-foot running dunk (Tyrese Proctor assists),38
+401937111,545,4,10:01,2279.0,110,72,False,0,2026-12-11T02:27:56Z,Ryan Conwell misses 24-foot three point jumper,38
+401937111,546,4,10:01,2279.0,110,72,False,0,2026-12-11T02:27:58Z,Donovan Mitchell defensive rebound,38
+401937111,547,4,9:51,2289.0,110,72,False,0,2026-12-11T02:28:06Z,Jaylon Tyson out of bounds lost ball turnover,38
+401937111,548,4,9:36,2304.0,112,72,True,2,2026-12-11T02:28:32Z,Ryan Conwell makes 5-foot driving floating jump shot (Andrew Wiggins assists),40
+401937111,550,4,9:22,2318.0,112,72,False,0,2026-12-11T02:28:46Z,Evan Mobley out of bounds bad pass turnover,40
+401937111,551,4,9:16,2324.0,112,72,False,0,2026-12-11T02:28:58Z,Tyrese Proctor personal foul,40
+401937111,555,4,9:16,2324.0,112,72,False,0,2026-12-11T02:29:11Z,Mario Hezonja enters the game for Evan Mobley,40
+401937111,556,4,9:16,2324.0,112,72,False,0,2026-12-11T02:29:11Z,Zack Austin enters the game for Donovan Mitchell,40
+401937111,557,4,9:06,2334.0,115,72,True,3,2026-12-11T02:29:35Z,Ryan Conwell makes 22-foot three point jumper (Dru Smith assists),43
+401937111,559,4,8:52,2348.0,115,75,True,3,2026-12-11T02:29:49Z,Zack Austin makes 24-foot three point jumper (Norchad Omier assists),40
+401937111,561,4,8:52,2348.0,115,75,False,0,2026-12-11T02:29:49Z,Andrew Wiggins shooting foul,40
+401937111,563,4,8:52,2348.0,115,76,True,1,2026-12-11T02:30:18Z,Zack Austin makes free throw 1 of 1,39
+401937111,564,4,8:38,2362.0,115,76,False,0,2026-12-11T02:30:35Z,Ryan Conwell misses two point shot,39
+401937111,565,4,8:38,2362.0,115,76,False,0,2026-12-11T02:30:36Z,Norchad Omier defensive rebound,39
+401937111,566,4,8:29,2371.0,115,76,False,0,2026-12-11T02:30:44Z,Tyrese Proctor misses 25-foot three point jumper,39
+401937111,567,4,8:29,2371.0,115,76,False,0,2026-12-11T02:30:45Z,Dru Smith defensive rebound,39
+401937111,568,4,8:21,2379.0,117,76,True,2,2026-12-11T02:30:52Z,Ryan Conwell makes running layup (Dru Smith assists),41
+401937111,570,4,7:58,2402.0,117,76,False,0,2026-12-11T02:31:15Z,Zack Austin misses driving floating jump shot,41
+401937111,571,4,7:58,2402.0,117,76,False,0,2026-12-11T02:31:17Z,Tyrese Proctor offensive rebound,41
+401937111,572,4,7:54,2406.0,117,76,False,0,2026-12-11T02:31:18Z,Jaylon Tyson misses 25-foot three point jumper,41
+401937111,573,4,7:54,2406.0,117,76,False,0,2026-12-11T02:31:20Z,Nikola Jovic defensive rebound,41
+401937111,574,4,7:46,2414.0,119,76,True,2,2026-12-11T02:31:27Z,Nikola Jovic makes running layup,43
+401937111,575,4,7:45,2415.0,119,76,False,0,2026-12-11T02:31:27Z,Cavaliers Full timeout,43
+401937111,577,4,7:45,2415.0,119,76,False,0,2026-12-11T02:33:41Z,Simone Fontecchio enters the game for Dru Smith,43
+401937111,578,4,7:27,2433.0,119,76,False,0,2026-12-11T02:34:40Z,Mario Hezonja misses 24-foot three point pullup jump shot,43
+401937111,579,4,7:27,2433.0,119,76,False,0,2026-12-11T02:34:43Z,Jaylon Tyson offensive rebound,43
+401937111,580,4,7:22,2438.0,119,78,True,2,2026-12-11T02:34:45Z,Jaylon Tyson makes two point shot,41
+401937111,581,4,7:11,2449.0,119,78,False,0,2026-12-11T02:34:57Z,Bobby Portis out of bounds bad pass turnover,41
+401937111,582,4,6:48,2472.0,119,78,False,0,2026-12-11T02:35:32Z,Simone Fontecchio blocks Jaylon Tyson 's 11-foot two point shot,41
+401937111,583,4,6:48,2472.0,119,78,False,0,2026-12-11T02:35:32Z,Cavaliers offensive team rebound,41
+401937111,585,4,6:47,2473.0,119,78,False,0,2026-12-11T02:35:43Z,shot clock turnover ,41
+401937111,587,4,6:47,2473.0,119,78,False,0,2026-12-11T02:35:47Z,Nick Richards enters the game for Bobby Portis,41
+401937111,588,4,6:34,2486.0,119,78,False,0,2026-12-11T02:36:03Z,Ryan Conwell misses 26-foot three point jumper,41
+401937111,589,4,6:34,2486.0,119,78,False,0,2026-12-11T02:36:05Z,Jaylon Tyson defensive rebound,41
+401937111,590,4,6:24,2496.0,119,78,False,0,2026-12-11T02:36:12Z,Mario Hezonja misses 23-foot three point jumper,41
+401937111,591,4,6:24,2496.0,119,78,False,0,2026-12-11T02:36:12Z,Mario Hezonja offensive rebound,41
+401937111,678,4,6:24,2496.0,119,78,False,0,2026-12-11T02:36:12Z,Mario Hezonja misses two point shot,41
+401937111,679,4,6:24,2496.0,119,78,False,0,2026-12-11T02:36:12Z,Mario Hezonja offensive rebound,41
+401937111,592,4,6:16,2504.0,119,78,False,0,2026-12-11T02:36:20Z,Mario Hezonja misses driving layup,41
+401937111,593,4,6:16,2504.0,119,78,False,0,2026-12-11T02:36:21Z,Nick Richards defensive rebound,41
+401937111,594,4,6:06,2514.0,121,78,True,2,2026-12-11T02:36:30Z,Nick Richards makes 1-foot reverse dunk (Nikola Jovic assists),43
+401937111,596,4,5:56,2524.0,121,78,False,0,2026-12-11T02:36:40Z,Tyrese Proctor traveling turnover,43
+401937111,599,4,5:56,2524.0,121,78,False,0,2026-12-11T02:36:49Z,Keshad Johnson enters the game for Andrew Wiggins,43
+401937111,600,4,5:56,2524.0,121,78,False,0,2026-12-11T02:36:49Z,Dru Smith enters the game for Ryan Conwell,43
+401937111,601,4,5:44,2536.0,124,78,True,3,2026-12-11T02:37:13Z,Simone Fontecchio makes 25-foot three point jumper (Nick Richards assists),46
+401937111,603,4,5:33,2547.0,124,78,False,0,2026-12-11T02:37:23Z,Dru Smith shooting foul,46
+401937111,605,4,5:33,2547.0,124,79,True,1,2026-12-11T02:37:58Z,Zack Austin makes free throw 1 of 2,45
+401937111,606,4,5:33,2547.0,124,80,True,1,2026-12-11T02:38:12Z,Zack Austin makes free throw 2 of 2,44
+401937111,607,4,5:15,2565.0,124,80,False,0,2026-12-11T02:38:37Z,Nick Richards misses 4-foot two point shot,44
+401937111,608,4,5:15,2565.0,124,80,False,0,2026-12-11T02:38:38Z,Norchad Omier defensive rebound,44
+401937111,609,4,5:05,2575.0,124,80,False,0,2026-12-11T02:38:46Z,Jaylon Tyson misses driving layup,44
+401937111,610,4,5:05,2575.0,124,80,False,0,2026-12-11T02:38:47Z,Norchad Omier offensive rebound,44
+401937111,611,4,5:02,2578.0,124,80,False,0,2026-12-11T02:38:49Z,Norchad Omier misses tip shot,44
+401937111,612,4,5:02,2578.0,124,80,False,0,2026-12-11T02:38:50Z,Norchad Omier offensive rebound,44
+401937111,613,4,5:01,2579.0,124,80,False,0,2026-12-11T02:38:50Z,Nick Richards shooting foul,44
+401937111,615,4,5:01,2579.0,124,81,True,1,2026-12-11T02:39:13Z,Norchad Omier makes free throw 1 of 2,43
+401937111,616,4,5:01,2579.0,124,82,True,1,2026-12-11T02:39:25Z,Norchad Omier makes free throw 2 of 2,42
+401937111,617,4,4:55,2585.0,124,82,False,0,2026-12-11T02:39:32Z,Keshad Johnson misses 26-foot three point jumper,42
+401937111,618,4,4:55,2585.0,124,82,False,0,2026-12-11T02:39:35Z,Norchad Omier defensive rebound,42
+401937111,619,4,4:36,2604.0,124,82,False,0,2026-12-11T02:39:51Z,Dru Smith shooting foul,42
+401937111,621,4,4:36,2604.0,124,83,True,1,2026-12-11T02:40:17Z,Jaylon Tyson makes free throw 1 of 2,41
+401937111,622,4,4:36,2604.0,124,84,True,1,2026-12-11T02:40:29Z,Jaylon Tyson makes free throw 2 of 2,40
+401937111,623,4,4:29,2611.0,124,84,False,0,2026-12-11T02:40:38Z,Dru Smith misses driving layup,40
+401937111,624,4,4:29,2611.0,124,84,False,0,2026-12-11T02:40:40Z,Dru Smith offensive rebound,40
+401937111,625,4,4:24,2616.0,127,84,True,3,2026-12-11T02:40:43Z,Simone Fontecchio makes 25-foot three point jumper (Dru Smith assists),43
+401937111,627,4,4:06,2634.0,127,84,False,0,2026-12-11T02:41:01Z,Jaylon Tyson out of bounds lost ball turnover,43
+401937111,628,4,4:02,2638.0,127,84,False,0,2026-12-11T02:41:12Z,Nikola Jovic misses 25-foot three point jumper,43
+401937111,629,4,4:02,2638.0,127,84,False,0,2026-12-11T02:41:15Z,Mario Hezonja defensive rebound,43
+401937111,630,4,3:50,2650.0,127,84,False,0,2026-12-11T02:41:25Z,Tyrese Proctor misses 12-foot pullup jump shot,43
+401937111,631,4,3:50,2650.0,127,84,False,0,2026-12-11T02:41:26Z,Tyrese Proctor offensive rebound,43
+401937111,634,4,3:41,2659.0,127,84,False,0,2026-12-11T02:41:33Z,Mario Hezonja offensive goaltending turnover,43
+401937111,635,4,3:25,2675.0,127,84,False,0,2026-12-11T02:42:10Z,Nick Richards out of bounds lost ball turnover,43
+401937111,636,4,3:11,2689.0,127,84,False,0,2026-12-11T02:42:33Z,Jaylon Tyson misses two point shot,43
+401937111,637,4,3:11,2689.0,127,84,False,0,2026-12-11T02:42:35Z,Nick Richards defensive rebound,43
+401937111,638,4,3:02,2698.0,127,84,False,0,2026-12-11T02:42:42Z,Norchad Omier personal foul,43
+401937111,641,4,2:57,2703.0,127,84,False,0,2026-12-11T02:43:08Z,Norchad Omier shooting foul,43
+401937111,643,4,2:57,2703.0,127,84,False,0,2026-12-11T02:43:08Z,Heat Full timeout,43
+401937111,644,4,2:57,2703.0,128,84,True,1,2026-12-11T02:46:19Z,Nick Richards makes free throw 1 of 2,44
+401937111,646,4,2:57,2703.0,129,84,True,1,2026-12-11T02:46:35Z,Nick Richards makes free throw 2 of 2,45
+401937111,647,4,2:38,2722.0,129,87,True,3,2026-12-11T02:46:55Z,Jaylon Tyson makes 24-foot three pointer (Mario Hezonja assists),42
+401937111,649,4,2:14,2746.0,132,87,True,3,2026-12-11T02:47:19Z,Nikola Jovic makes 24-foot three point jumper (Simone Fontecchio assists),45
+401937111,651,4,1:45,2775.0,132,87,False,0,2026-12-11T02:47:53Z,shot clock turnover ,45
+401937111,652,4,1:34,2786.0,132,87,False,0,2026-12-11T02:48:14Z,Simone Fontecchio misses 25-foot three point jumper,45
+401937111,653,4,1:34,2786.0,132,87,False,0,2026-12-11T02:48:16Z,Keshad Johnson offensive rebound,45
+401937111,654,4,1:23,2797.0,135,87,True,3,2026-12-11T02:48:26Z,Nikola Jovic makes 26-foot three point step back jumpshot (Dru Smith assists),48
+401937111,656,4,1:13,2807.0,135,89,True,2,2026-12-11T02:48:40Z,Tyrese Proctor makes 4-foot two point shot,46
+401937111,657,4,1:06,2814.0,135,89,False,0,2026-12-11T02:48:46Z,"Nick Richards bad pass
+turnover (Jaylon Tyson steals)",46
+401937111,659,4,1:02,2818.0,135,89,False,0,2026-12-11T02:48:50Z,Norchad Omier offensive charge,46
+401937111,661,4,1:02,2818.0,135,89,False,0,2026-12-11T02:48:50Z,Norchad Omier offensive foul turnover,46
+401937111,662,4,52.9,2827.1,137,89,True,2,2026-12-11T02:49:18Z,Nick Richards makes dunk (Nikola Jovic assists),48
+401937111,664,4,37.3,2842.7,137,89,False,0,2026-12-11T02:49:38Z,Jaylon Tyson misses 22-foot step back jumpshot,48
+401937111,665,4,37.3,2842.7,137,89,False,0,2026-12-11T02:49:41Z,Mario Hezonja offensive rebound,48
+401937111,675,4,34.3,2845.7,137,89,False,0,2026-12-11T02:49:41Z,Mario Hezonja misses 1-foot tip shot,48
+401937111,676,4,34.3,2845.7,137,89,False,0,2026-12-11T02:49:41Z,Dru Smith defensive rebound,48
+401937111,666,4,30.9,2849.1,139,89,True,2,2026-12-11T02:49:44Z,Nick Richards makes running dunk (Dru Smith assists),50
+401937111,668,4,13.4,2866.6,139,89,False,0,2026-12-11T02:50:07Z,Tyrese Proctor misses 13-foot pullup jump shot,50
+401937111,669,4,13.4,2866.6,139,89,False,0,2026-12-11T02:50:10Z,Keshad Johnson defensive rebound,50
+401937111,670,4,6.1,2873.9,139,89,False,0,2026-12-11T02:50:14Z,Keshad Johnson out of bounds lost ball turnover,50
+401937111,671,4,3.4,2876.6,139,89,False,0,2026-12-11T02:50:29Z,Jaylon Tyson misses 25-foot three point pullup jump shot,50
+401937111,672,4,3.4,2876.6,139,89,False,0,2026-12-11T02:50:31Z,Nick Richards defensive rebound,50
+401937111,673,4,0.0,2880.0,139,89,False,0,2026-12-11T02:50:32Z,End of the 4th Quarter,50
+401937111,674,4,0.0,2880.0,139,89,False,0,2026-12-11T02:50:32Z,End of Game,50

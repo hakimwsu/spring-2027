@@ -1,0 +1,2 @@
+espn_id,date_utc,status,home,away,home_score,away_score,source_url
+401885351,2026-12-27T15:30Z,STATUS_FULL_TIME,Santa Clara,Estrela,4,0,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227

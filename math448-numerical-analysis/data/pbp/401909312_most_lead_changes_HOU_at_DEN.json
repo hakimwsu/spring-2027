@@ -1,0 +1,26 @@
+{
+  "game_id": "401909312",
+  "home": "DEN",
+  "away": "HOU",
+  "home_score": 133,
+  "away_score": 124,
+  "home_linescores": [
+    31,
+    31,
+    37,
+    34
+  ],
+  "away_linescores": [
+    33,
+    27,
+    42,
+    22
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909312",
+  "n_plays": 472,
+  "slug": "most_lead_changes_HOU_at_DEN",
+  "file": "math448-numerical-analysis/data/pbp/401909312_most_lead_changes_HOU_at_DEN.csv",
+  "retrieved_utc": "2026-12-28T19:16:19+00:00",
+  "date": "2026-11-20",
+  "is_cup_final": false
+}

@@ -13,3 +13,5 @@ fastf1_http_cache.sqlite*
 .DS_Store
 f1-pit-strategy/outputs/pipeline/
 .pytest_cache/
+data/liga_portugal_2026_27/*.parquet
+data/nba_2026_27/team_box_2027.csv

@@ -1,0 +1,130 @@
+{
+  "nba_cutoff": "2026-12-27",
+  "liga_cutoff": "2026-12-27Z",
+  "n_nba_games": 477,
+  "n_liga_matches": 135,
+  "simplex_verification": {
+    "highs_objective": 13.800000000000006,
+    "revised_status": "optimal",
+    "tableau_status": "optimal",
+    "revised_objective": 13.799999999999999,
+    "tableau_objective": 13.800000000000004,
+    "revised_obj_abs_diff": 7.105427357601002e-15,
+    "tableau_obj_abs_diff": 1.7763568394002505e-15,
+    "revised_rating_max_abs_diff": 8.881784197001252e-16,
+    "tableau_rating_max_abs_diff": 2.220446049250313e-15,
+    "revised_fit_max_abs_diff": 2.6645352591003757e-15,
+    "tableau_fit_max_abs_diff": 3.9968028886505635e-15,
+    "revised_home_abs_diff": 6.661338147750939e-16,
+    "tableau_home_abs_diff": 2.220446049250313e-16,
+    "revised_nit": 35,
+    "tableau_nit": 36,
+    "n_games": 12,
+    "n_teams": 6
+  },
+  "simplex_verification_nba": {
+    "highs_objective": 111.5,
+    "revised_status": "optimal",
+    "tableau_status": "optimal",
+    "revised_objective": 111.5,
+    "tableau_objective": 111.49999999999994,
+    "revised_obj_abs_diff": 0.0,
+    "tableau_obj_abs_diff": 5.684341886080802e-14,
+    "revised_rating_max_abs_diff": 3.552713678800501e-15,
+    "tableau_rating_max_abs_diff": 7.105427357601002e-15,
+    "revised_fit_max_abs_diff": 4.440892098500626e-15,
+    "tableau_fit_max_abs_diff": 1.4210854715202004e-14,
+    "revised_home_abs_diff": 8.881784197001252e-16,
+    "tableau_home_abs_diff": 7.549516567451064e-15,
+    "revised_nit": 37,
+    "tableau_nit": 37,
+    "n_games": 12,
+    "n_teams": 6
+  },
+  "nba": {
+    "l1_home": 0.7499999999999971,
+    "l1_obj": 4972.5,
+    "linf_obj": 32.74999999999999,
+    "l1_top": "HOU",
+    "rank_violations": 214,
+    "n_binding": 28
+  },
+  "liga": {
+    "l1_home": -0.0,
+    "l1_obj": 142.0000000000005,
+    "linf_obj": 2.6666666666666665,
+    "l1_top": "Benfica",
+    "rank_violations": 23,
+    "n_binding": 22
+  },
+  "nba_oos": {
+    "cutoff": "2026-12-04",
+    "n_train": 327,
+    "n_test": 150,
+    "L1": {
+      "n_test": 150,
+      "n_decisive": 150,
+      "mae": 12.776,
+      "rmse": 16.461494464355294,
+      "winner_accuracy": 0.5733333333333334,
+      "home_win_rate": 0.47333333333333333,
+      "mean_predicted_margin": 0.5319999999999966,
+      "mean_actual_margin": 0.78
+    },
+    "Linf": {
+      "n_test": 150,
+      "n_decisive": 150,
+      "mae": 14.89024154589372,
+      "rmse": 18.515384892050264,
+      "winner_accuracy": 0.5533333333333333,
+      "home_win_rate": 0.47333333333333333,
+      "mean_predicted_margin": 4.923574879227053,
+      "mean_actual_margin": 0.78
+    },
+    "L2": {
+      "n_test": 150,
+      "n_decisive": 150,
+      "mae": 12.690864794971224,
+      "rmse": 16.32811167855018,
+      "winner_accuracy": 0.5866666666666667,
+      "home_win_rate": 0.47333333333333333,
+      "mean_predicted_margin": 0.8996367434281928,
+      "mean_actual_margin": 0.78
+    }
+  },
+  "liga_oos": {
+    "cutoff": "2026-11-07Z",
+    "n_train": 93,
+    "n_test": 42,
+    "L1": {
+      "n_test": 42,
+      "n_decisive": 30,
+      "mae": 1.3690476190476208,
+      "rmse": 1.6797108594721235,
+      "winner_accuracy": 0.5666666666666667,
+      "home_win_rate": 0.38095238095238093,
+      "mean_predicted_margin": -0.3452380952381025,
+      "mean_actual_margin": 0.14285714285714285
+    },
+    "Linf": {
+      "n_test": 42,
+      "n_decisive": 30,
+      "mae": 1.4430014430014433,
+      "rmse": 1.726535373361881,
+      "winner_accuracy": 0.7333333333333333,
+      "home_win_rate": 0.38095238095238093,
+      "mean_predicted_margin": -0.08427128427128461,
+      "mean_actual_margin": 0.14285714285714285
+    },
+    "L2": {
+      "n_test": 42,
+      "n_decisive": 30,
+      "mae": 1.2750989470007486,
+      "rmse": 1.5373642286223388,
+      "winner_accuracy": 0.6333333333333333,
+      "home_win_rate": 0.38095238095238093,
+      "mean_predicted_margin": -0.22545988150117693,
+      "mean_actual_margin": 0.14285714285714285
+    }
+  }
+}

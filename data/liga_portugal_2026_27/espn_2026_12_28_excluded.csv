@@ -1,0 +1,4 @@
+espn_id,datetime_utc,status,detail,home,away,home_score,away_score,source_url,note
+401885354,2026-12-28T18:00Z,STATUS_SECOND_HALF,60',Maritimo,Braga,0,2,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,In-progress or scheduled at snapshot time; excluded from baseline fits.
+401885355,2026-12-28T18:45Z,STATUS_IN_PROGRESS,30',Gil Vicente,Arouca,1,1,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,In-progress or scheduled at snapshot time; excluded from baseline fits.
+401885352,2026-12-28T20:45Z,STATUS_SCHEDULED,"Mon, December 28th at 3:45 PM EST",FC Porto,C.D. Nacional,0,0,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,In-progress or scheduled at snapshot time; excluded from baseline fits.

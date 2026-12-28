@@ -1,0 +1,462 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401910024,4,1,12:00,0.0,0,0,False,0,2026-11-22T00:41:49Z,Donovan Clingan vs. Andre Drummond (Josh Hart gains possession),0
+401910024,7,1,11:47,13.0,3,0,True,3,2026-11-22T00:42:02Z,Jalen Brunson makes 26-foot three point step back jumpshot (Mikal Bridges assists),3
+401910024,9,1,11:29,31.0,3,2,True,2,2026-11-22T00:42:19Z,Deni Avdija makes two point shot (Donovan Clingan assists),1
+401910024,11,1,11:10,50.0,3,2,False,0,2026-11-22T00:42:39Z,"Mikal Bridges bad pass
+turnover (Sidy Cissoko steals)",1
+401910024,13,1,11:08,52.0,3,2,False,0,2026-11-22T00:42:40Z,Sidy Cissoko misses running layup,1
+401910024,14,1,11:08,52.0,3,2,False,0,2026-11-22T00:42:41Z,Jalen Brunson defensive rebound,1
+401910024,15,1,10:55,65.0,3,2,False,0,2026-11-22T00:42:54Z,Toumani Camara shooting foul,1
+401910024,17,1,10:55,65.0,4,2,True,1,2026-11-22T00:43:31Z,Jalen Brunson makes free throw 1 of 3,2
+401910024,18,1,10:55,65.0,5,2,True,1,2026-11-22T00:43:53Z,Jalen Brunson makes free throw 2 of 3,3
+401910024,19,1,10:55,65.0,5,2,False,0,2026-11-22T00:43:53Z,Jalen Brunson misses free throw 3 of 3,3
+401910024,20,1,10:55,65.0,5,2,False,0,2026-11-22T00:44:13Z,Jalen Brunson offensive rebound,3
+401910024,21,1,10:46,74.0,5,2,False,0,2026-11-22T00:44:19Z,Jalen Brunson misses 10-foot two point shot,3
+401910024,22,1,10:46,74.0,5,2,False,0,2026-11-22T00:44:22Z,Andre Drummond offensive rebound,3
+401910024,23,1,10:43,77.0,7,2,True,2,2026-11-22T00:44:23Z,Andre Drummond makes 1-foot dunk,5
+401910024,24,1,10:27,93.0,7,2,False,0,2026-11-22T00:44:39Z,Andre Drummond blocks Donovan Clingan 's 2-foot reverse layup,5
+401910024,25,1,10:27,93.0,7,2,False,0,2026-11-22T00:44:40Z,Andre Drummond defensive rebound,5
+401910024,27,1,10:24,96.0,7,2,False,0,2026-11-22T00:44:42Z,Andre Drummond steps out of bounds turnover,5
+401910024,28,1,10:08,112.0,7,2,False,0,2026-11-22T00:45:19Z,Sidy Cissoko misses 5-foot two point shot,5
+401910024,29,1,10:08,112.0,7,2,False,0,2026-11-22T00:45:20Z,Jalen Brunson defensive rebound,5
+401910024,30,1,9:56,124.0,10,2,True,3,2026-11-22T00:45:31Z,Landry Shamet makes 24-foot three point jumper (Josh Hart assists),8
+401910024,32,1,9:41,139.0,10,2,False,0,2026-11-22T00:45:46Z,Damian Lillard misses 26-foot three point jumper,8
+401910024,33,1,9:41,139.0,10,2,False,0,2026-11-22T00:45:48Z,Deni Avdija offensive rebound,8
+401910024,34,1,9:36,144.0,10,2,False,0,2026-11-22T00:45:51Z,Toumani Camara misses 25-foot three point jumper,8
+401910024,35,1,9:36,144.0,10,2,False,0,2026-11-22T00:45:53Z,Donovan Clingan offensive rebound,8
+401910024,36,1,9:30,150.0,10,2,False,0,2026-11-22T00:45:58Z,"Donovan Clingan bad pass
+turnover (Andre Drummond steals)",8
+401910024,38,1,9:13,167.0,13,2,True,3,2026-11-22T00:46:14Z,Andre Drummond makes 25-foot three point jumper (Landry Shamet assists),11
+401910024,40,1,9:09,171.0,13,2,False,0,2026-11-22T00:46:19Z,Trail Blazers Full timeout,11
+401910024,42,1,9:09,171.0,13,2,False,0,2026-11-22T00:46:19Z,Jrue Holiday enters the game for Sidy Cissoko,11
+401910024,43,1,9:02,178.0,13,2,False,0,2026-11-22T00:49:28Z,Jrue Holiday traveling turnover,11
+401910024,44,1,8:53,187.0,13,2,False,0,2026-11-22T00:49:53Z,Andre Drummond offensive foul,11
+401910024,46,1,8:53,187.0,13,2,False,0,2026-11-22T00:49:53Z,Andre Drummond offensive foul turnover,11
+401910024,47,1,8:39,201.0,13,5,True,3,2026-11-22T00:50:18Z,Donovan Clingan makes 25-foot three point jumper (Deni Avdija assists),8
+401910024,49,1,8:22,218.0,15,5,True,2,2026-11-22T00:50:35Z,Jalen Brunson makes 12-foot pullup jump shot,10
+401910024,50,1,8:08,232.0,15,8,True,3,2026-11-22T00:50:49Z,Deni Avdija makes 26-foot three point jumper (Donovan Clingan assists),7
+401910024,52,1,7:50,250.0,15,8,False,0,2026-11-22T00:51:07Z,Deni Avdija blocks Andre Drummond 's 6-foot turnaround jump shot,7
+401910024,53,1,7:50,250.0,15,8,False,0,2026-11-22T00:51:08Z,Donovan Clingan defensive rebound,7
+401910024,55,1,7:41,259.0,15,11,True,3,2026-11-22T00:51:16Z,Deni Avdija makes 22-foot three point jumper (Jrue Holiday assists),4
+401910024,57,1,7:15,285.0,18,11,True,3,2026-11-22T00:51:42Z,Jalen Brunson makes 24-foot three point jumper (Landry Shamet assists),7
+401910024,59,1,7:03,297.0,18,11,False,0,2026-11-22T00:51:54Z,Jrue Holiday misses 24-foot three point jumper,7
+401910024,60,1,7:03,297.0,18,11,False,0,2026-11-22T00:51:55Z,Andre Drummond defensive rebound,7
+401910024,61,1,7:00,300.0,18,11,False,0,2026-11-22T00:51:57Z,Donovan Clingan personal foul,7
+401910024,65,1,7:00,300.0,18,11,False,0,2026-11-22T00:51:57Z,James Wiseman enters the game for Josh Hart,7
+401910024,66,1,7:00,300.0,18,11,False,0,2026-11-22T00:51:57Z,Miles McBride enters the game for Andre Drummond,7
+401910024,68,1,7:00,300.0,18,11,False,0,2026-11-22T00:51:57Z,Robert Williams III enters the game for Donovan Clingan,7
+401910024,69,1,6:51,309.0,18,11,False,0,2026-11-22T00:52:35Z,Landry Shamet misses two point shot,7
+401910024,70,1,6:51,309.0,18,11,False,0,2026-11-22T00:52:36Z,Deni Avdija defensive rebound,7
+401910024,71,1,6:47,313.0,18,11,False,0,2026-11-22T00:52:39Z,Damian Lillard misses 25-foot running jump shot,7
+401910024,72,1,6:47,313.0,18,11,False,0,2026-11-22T00:52:41Z,Robert Williams III offensive rebound,7
+401910024,73,1,6:39,321.0,18,11,False,0,2026-11-22T00:52:47Z,Toumani Camara misses 24-foot three point jumper,7
+401910024,74,1,6:39,321.0,18,11,False,0,2026-11-22T00:52:52Z,Jalen Brunson defensive rebound,7
+401910024,75,1,6:28,332.0,21,11,True,3,2026-11-22T00:52:57Z,Mikal Bridges makes 25-foot three point jumper (Landry Shamet assists),10
+401910024,77,1,6:06,354.0,21,13,True,2,2026-11-22T00:53:20Z,Damian Lillard makes driving layup,8
+401910024,78,1,5:47,373.0,24,13,True,3,2026-11-22T00:53:38Z,Jalen Brunson makes 24-foot three pointer (James Wiseman assists),11
+401910024,80,1,5:23,397.0,24,13,False,0,2026-11-22T00:54:03Z,Jrue Holiday misses 24-foot three point jumper,11
+401910024,81,1,5:23,397.0,24,13,False,0,2026-11-22T00:54:04Z,James Wiseman defensive rebound,11
+401910024,82,1,5:12,408.0,24,13,False,0,2026-11-22T00:54:14Z,Robert Williams III shooting foul,11
+401910024,84,1,5:12,408.0,24,13,False,0,2026-11-22T00:54:14Z,James Wiseman misses free throw 1 of 2,11
+401910024,85,1,5:12,408.0,24,13,False,0,2026-11-22T00:54:14Z,Knicks offensive team rebound,11
+401910024,86,1,5:12,408.0,25,13,True,1,2026-11-22T00:55:13Z,James Wiseman makes free throw 2 of 2,12
+401910024,89,1,5:12,408.0,25,13,False,0,2026-11-22T00:54:14Z,Josh Hart enters the game for Mikal Bridges,12
+401910024,90,1,5:12,408.0,25,13,False,0,2026-11-22T00:54:14Z,Pacome Dadiet enters the game for Landry Shamet,12
+401910024,93,1,5:12,408.0,25,13,False,0,2026-11-22T00:55:13Z,Scoot Henderson enters the game for Deni Avdija,12
+401910024,91,1,4:53,427.0,25,13,False,0,2026-11-22T00:55:33Z,Scoot Henderson out of bounds bad pass turnover,12
+401910024,94,1,4:31,449.0,25,13,False,0,2026-11-22T00:56:01Z,"Jalen Brunson bad pass
+turnover (Jrue Holiday steals)",12
+401910024,97,1,4:22,458.0,25,13,False,0,2026-11-22T00:56:26Z,Damian Lillard misses 25-foot fade away jump shot,12
+401910024,98,1,4:22,458.0,25,13,False,0,2026-11-22T00:56:27Z,Josh Hart defensive rebound,12
+401910024,99,1,4:07,473.0,28,13,True,3,2026-11-22T00:56:41Z,Miles McBride makes 26-foot three point jumper (Pacome Dadiet assists),15
+401910024,101,1,3:54,486.0,28,15,True,2,2026-11-22T00:56:54Z,Robert Williams III makes alley oop dunk (Jrue Holiday assists),13
+401910024,103,1,3:42,498.0,31,15,True,3,2026-11-22T00:57:06Z,Jalen Brunson makes 24-foot three pointer (James Wiseman assists),16
+401910024,105,1,3:28,512.0,31,15,False,0,2026-11-22T00:57:21Z,Scoot Henderson misses 24-foot three point jumper,16
+401910024,106,1,3:28,512.0,31,15,False,0,2026-11-22T00:57:24Z,James Wiseman defensive rebound,16
+401910024,107,1,3:14,526.0,31,15,False,0,2026-11-22T00:57:35Z,Miles McBride misses 25-foot three point jumper,16
+401910024,108,1,3:14,526.0,31,15,False,0,2026-11-22T00:57:37Z,Jrue Holiday defensive rebound,16
+401910024,109,1,3:01,539.0,31,15,False,0,2026-11-22T00:57:47Z,Scoot Henderson misses 24-foot three point jumper,16
+401910024,110,1,3:01,539.0,31,15,False,0,2026-11-22T00:57:49Z,Jrue Holiday offensive rebound,16
+401910024,111,1,2:56,544.0,31,17,True,2,2026-11-22T00:57:52Z,Jrue Holiday makes two point shot,14
+401910024,112,1,2:39,561.0,33,17,True,2,2026-11-22T00:58:09Z,James Wiseman makes 1-foot alley oop dunk (Miles McBride assists),16
+401910024,114,1,2:18,582.0,33,19,True,2,2026-11-22T00:58:30Z,Jrue Holiday makes 9-foot turnaround jump shot,14
+401910024,115,1,2:03,597.0,33,19,False,0,2026-11-22T00:58:45Z,Josh Hart misses 23-foot three point jumper,14
+401910024,116,1,2:03,597.0,33,19,False,0,2026-11-22T00:58:48Z,Robert Williams III defensive rebound,14
+401910024,117,1,1:52,608.0,33,21,True,2,2026-11-22T00:58:56Z,Damian Lillard makes 8-foot two point shot,12
+401910024,118,1,1:36,624.0,35,21,True,2,2026-11-22T00:59:12Z,James Wiseman makes 1-foot layup (Jalen Brunson assists),14
+401910024,120,1,1:17,643.0,35,21,False,0,2026-11-22T00:59:31Z,Toumani Camara misses driving floating jump shot,14
+401910024,121,1,1:17,643.0,35,21,False,0,2026-11-22T00:59:33Z,Josh Hart defensive rebound,14
+401910024,122,1,1:10,650.0,37,21,True,2,2026-11-22T00:59:38Z,Pacome Dadiet makes 1-foot running dunk (Jalen Brunson assists),16
+401910024,124,1,48.6,671.4,37,21,False,0,2026-11-22T01:00:00Z,Miles McBride shooting foul,16
+401910024,126,1,48.6,671.4,37,22,True,1,2026-11-22T01:03:28Z,Damian Lillard makes free throw 1 of 2,15
+401910024,127,1,48.6,671.4,37,22,False,0,2026-11-22T01:00:00Z,Knicks Full timeout,15
+401910024,129,1,48.6,671.4,37,22,False,0,2026-11-22T01:00:00Z,Donovan Clingan enters the game for Robert Williams III,15
+401910024,130,1,48.6,671.4,37,23,True,1,2026-11-22T01:03:53Z,Damian Lillard makes free throw 2 of 2,14
+401910024,132,1,48.6,671.4,37,23,False,0,2026-11-22T01:03:28Z,Deni Avdija enters the game for Toumani Camara,14
+401910024,133,1,38.8,681.2,40,23,True,3,2026-11-22T01:04:08Z,Jalen Brunson makes 26-foot three point jumper (Josh Hart assists),17
+401910024,135,1,20.8,699.2,40,23,False,0,2026-11-22T01:04:27Z,Deni Avdija misses driving layup,17
+401910024,136,1,20.8,699.2,40,23,False,0,2026-11-22T01:04:28Z,Josh Hart defensive rebound,17
+401910024,137,1,0.8,719.2,40,23,False,0,2026-11-22T01:04:47Z,Miles McBride misses 27-foot three point jumper,17
+401910024,138,1,0.8,719.2,40,23,False,0,2026-11-22T01:04:47Z,Knicks offensive team rebound,17
+401910024,139,1,0.0,720.0,40,23,False,0,2026-11-22T01:04:47Z,End of the 1st Quarter,17
+401910024,145,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Tyler Kolek enters the game for Josh Hart,17
+401910024,146,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Andre Drummond enters the game for Pacome Dadiet,17
+401910024,147,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Dalton Knecht enters the game for James Wiseman,17
+401910024,148,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Landry Shamet enters the game for Miles McBride,17
+401910024,149,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Mikal Bridges enters the game for Jalen Brunson,17
+401910024,152,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Sidy Cissoko enters the game for Damian Lillard,17
+401910024,153,2,12:00,720.0,40,23,False,0,2026-11-22T01:07:35Z,Branden Carlson enters the game for Jrue Holiday,17
+401910024,155,2,11:44,736.0,40,23,False,0,2026-11-22T01:07:51Z,Sidy Cissoko misses 23-foot three point jumper,17
+401910024,156,2,11:44,736.0,40,23,False,0,2026-11-22T01:07:52Z,Knicks defensive team rebound,17
+401910024,158,2,11:20,760.0,42,23,True,2,2026-11-22T01:08:22Z,Mikal Bridges makes 8-foot fade away jump shot,19
+401910024,159,2,11:08,772.0,42,23,False,0,2026-11-22T01:08:34Z,Landry Shamet shooting foul,19
+401910024,161,2,11:08,772.0,42,24,True,1,2026-11-22T01:09:02Z,Sidy Cissoko makes free throw 1 of 2,18
+401910024,162,2,11:08,772.0,42,25,True,1,2026-11-22T01:09:16Z,Sidy Cissoko makes free throw 2 of 2,17
+401910024,163,2,10:53,787.0,42,25,False,0,2026-11-22T01:09:32Z,Tyler Kolek out of bounds bad pass turnover,17
+401910024,164,2,10:40,800.0,42,25,False,0,2026-11-22T01:09:57Z,Scoot Henderson misses 22-foot three point jumper,17
+401910024,165,2,10:40,800.0,42,25,False,0,2026-11-22T01:09:59Z,Mikal Bridges defensive rebound,17
+401910024,166,2,10:26,814.0,42,25,False,0,2026-11-22T01:10:11Z,Landry Shamet misses 24-foot three point pullup jump shot,17
+401910024,167,2,10:26,814.0,42,25,False,0,2026-11-22T01:10:12Z,Donovan Clingan defensive rebound,17
+401910024,168,2,10:19,821.0,42,27,True,2,2026-11-22T01:10:17Z,Deni Avdija makes two point shot,15
+401910024,169,2,10:19,821.0,42,27,False,0,2026-11-22T01:10:17Z,Tyler Kolek shooting foul,15
+401910024,171,2,10:19,821.0,42,28,True,1,2026-11-22T01:10:23Z,Deni Avdija makes free throw 1 of 1,14
+401910024,172,2,10:19,821.0,42,28,False,0,2026-11-22T01:10:17Z,Knicks Full timeout,14
+401910024,173,2,10:04,836.0,42,28,False,0,2026-11-22T01:13:54Z,Dalton Knecht misses 25-foot three point jumper,14
+401910024,174,2,10:04,836.0,42,28,False,0,2026-11-22T01:13:55Z,Sidy Cissoko defensive rebound,14
+401910024,175,2,9:54,846.0,42,30,True,2,2026-11-22T01:14:05Z,Branden Carlson makes dunk (Donovan Clingan assists),12
+401910024,177,2,9:33,867.0,44,30,True,2,2026-11-22T01:14:25Z,Andre Drummond makes 1-foot dunk (Mikal Bridges assists),14
+401910024,179,2,9:22,878.0,44,30,False,0,2026-11-22T01:14:36Z,"Scoot Henderson bad pass
+turnover (Mikal Bridges steals)",14
+401910024,181,2,9:17,883.0,44,30,False,0,2026-11-22T01:14:42Z,Tyler Kolek misses 26-foot running jump shot,14
+401910024,182,2,9:17,883.0,44,30,False,0,2026-11-22T01:14:43Z,Deni Avdija defensive rebound,14
+401910024,183,2,9:03,897.0,44,30,False,0,2026-11-22T01:14:55Z,Scoot Henderson offensive foul,14
+401910024,185,2,9:03,897.0,44,30,False,0,2026-11-22T01:14:55Z,Scoot Henderson offensive foul turnover,14
+401910024,188,2,9:03,897.0,44,30,False,0,2026-11-22T01:14:55Z,Josh Hart enters the game for Andre Drummond,14
+401910024,189,2,9:03,897.0,44,30,False,0,2026-11-22T01:14:55Z,James Wiseman enters the game for Dalton Knecht,14
+401910024,191,2,9:03,897.0,44,30,False,0,2026-11-22T01:14:55Z,Robert Williams III enters the game for Donovan Clingan,14
+401910024,192,2,8:52,908.0,46,30,True,2,2026-11-22T01:15:40Z,Tyler Kolek makes driving layup,16
+401910024,193,2,8:43,917.0,46,30,False,0,2026-11-22T01:15:48Z,Josh Hart personal foul,16
+401910024,195,2,8:35,925.0,46,32,True,2,2026-11-22T01:16:15Z,Robert Williams III makes 1-foot driving dunk (Deni Avdija assists),14
+401910024,197,2,8:24,936.0,46,32,False,0,2026-11-22T01:16:26Z,Landry Shamet misses 11-foot fade away jump shot,14
+401910024,198,2,8:24,936.0,46,32,False,0,2026-11-22T01:16:27Z,Knicks offensive team rebound,14
+401910024,200,2,8:16,944.0,48,32,True,2,2026-11-22T01:16:55Z,Landry Shamet makes layup (Josh Hart assists),16
+401910024,202,2,7:55,965.0,48,32,False,0,2026-11-22T01:17:16Z,Sidy Cissoko lost ball turnover (Tyler Kolek steals),16
+401910024,204,2,7:42,978.0,48,32,False,0,2026-11-22T01:17:29Z,"Mikal Bridges bad pass
+turnover (Scoot Henderson steals)",16
+401910024,206,2,7:33,987.0,48,34,True,2,2026-11-22T01:17:38Z,Scoot Henderson makes 8-foot driving floating jump shot,14
+401910024,207,2,7:19,1001.0,51,34,True,3,2026-11-22T01:17:52Z,Landry Shamet makes 26-foot three point jumper (Josh Hart assists),17
+401910024,209,2,7:17,1003.0,51,34,False,0,2026-11-22T01:17:54Z,Trail Blazers Full timeout,17
+401910024,210,2,7:02,1018.0,51,34,False,0,2026-11-22T01:21:12Z,James Wiseman blocks Deni Avdija 's 5-foot two point shot,17
+401910024,211,2,7:02,1018.0,51,34,False,0,2026-11-22T01:21:13Z,Tyler Kolek defensive rebound,17
+401910024,213,2,6:54,1026.0,53,34,True,2,2026-11-22T01:21:21Z,Mikal Bridges makes 18-foot running pullup jump shot,19
+401910024,214,2,6:43,1037.0,53,34,False,0,2026-11-22T01:21:31Z,Deni Avdija out of bounds bad pass turnover,19
+401910024,215,2,6:35,1045.0,53,34,False,0,2026-11-22T01:21:47Z,Robert Williams III blocks Tyler Kolek 's 26-foot three point pullup jump shot,19
+401910024,216,2,6:35,1045.0,53,34,False,0,2026-11-22T01:21:48Z,Deni Avdija defensive rebound,19
+401910024,217,2,6:19,1061.0,53,37,True,3,2026-11-22T01:22:03Z,Sidy Cissoko makes 23-foot three point jumper (Scoot Henderson assists),16
+401910024,219,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,James Wiseman offensive foul,16
+401910024,221,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,James Wiseman offensive foul turnover,16
+401910024,225,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,Miles McBride enters the game for Tyler Kolek,16
+401910024,226,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,Jalen Brunson enters the game for Landry Shamet,16
+401910024,227,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,Jose Alvarado enters the game for Mikal Bridges,16
+401910024,230,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,Toumani Camara enters the game for Sidy Cissoko,16
+401910024,231,2,6:09,1071.0,53,37,False,0,2026-11-22T01:22:13Z,Jrue Holiday enters the game for Branden Carlson,16
+401910024,232,2,5:57,1083.0,53,37,False,0,2026-11-22T01:23:01Z,Toumani Camara misses 25-foot three point jumper,16
+401910024,233,2,5:57,1083.0,53,37,False,0,2026-11-22T01:23:02Z,Trail Blazers offensive team rebound,16
+401910024,236,2,5:48,1092.0,53,37,False,0,2026-11-22T01:23:28Z,Miles McBride personal foul,16
+401910024,238,2,5:43,1097.0,53,37,False,0,2026-11-22T01:24:01Z,Scoot Henderson misses 23-foot three point pullup jump shot,16
+401910024,239,2,5:43,1097.0,53,37,False,0,2026-11-22T01:24:03Z,Toumani Camara offensive rebound,16
+401910024,240,2,5:40,1100.0,53,37,False,0,2026-11-22T01:24:04Z,Jose Alvarado personal foul,16
+401910024,242,2,5:40,1100.0,53,37,False,0,2026-11-22T01:24:04Z,Scoot Henderson misses free throw 1 of 2,16
+401910024,243,2,5:40,1100.0,53,37,False,0,2026-11-22T01:24:04Z,Trail Blazers offensive team rebound,16
+401910024,244,2,5:40,1100.0,53,38,True,1,2026-11-22T01:24:42Z,Scoot Henderson makes free throw 2 of 2,15
+401910024,245,2,5:26,1114.0,53,38,False,0,2026-11-22T01:24:59Z,Jalen Brunson misses 14-foot pullup jump shot,15
+401910024,246,2,5:26,1114.0,53,38,False,0,2026-11-22T01:25:01Z,Jalen Brunson offensive rebound,15
+401910024,247,2,5:22,1118.0,53,38,False,0,2026-11-22T01:25:03Z,Toumani Camara blocks Jalen Brunson 's 3-foot tip shot,15
+401910024,248,2,5:22,1118.0,53,38,False,0,2026-11-22T01:25:05Z,Scoot Henderson defensive rebound,15
+401910024,250,2,5:16,1124.0,53,38,False,0,2026-11-22T01:25:08Z,Toumani Camara out of bounds bad pass turnover,15
+401910024,252,2,5:16,1124.0,53,38,False,0,2026-11-22T01:25:08Z,Andre Drummond enters the game for James Wiseman,15
+401910024,256,2,5:16,1124.0,53,38,False,0,2026-11-22T01:25:08Z,Damian Lillard enters the game for Scoot Henderson,15
+401910024,257,2,5:16,1124.0,53,38,False,0,2026-11-22T01:25:08Z,Donovan Clingan enters the game for Deni Avdija,15
+401910024,258,2,5:16,1124.0,53,38,False,0,2026-11-22T01:25:08Z,Jayson Kent enters the game for Robert Williams III,15
+401910024,259,2,4:53,1147.0,55,38,True,2,2026-11-22T01:25:57Z,Jalen Brunson makes 2-foot two point shot,17
+401910024,260,2,4:41,1159.0,55,38,False,0,2026-11-22T01:26:09Z,Damian Lillard misses 25-foot three point jumper,17
+401910024,261,2,4:41,1159.0,55,38,False,0,2026-11-22T01:26:11Z,Jose Alvarado defensive rebound,17
+401910024,262,2,4:33,1167.0,55,38,False,0,2026-11-22T01:26:17Z,Miles McBride misses 26-foot running jump shot,17
+401910024,263,2,4:33,1167.0,55,38,False,0,2026-11-22T01:26:19Z,Knicks offensive team rebound,17
+401910024,264,2,4:30,1170.0,55,38,False,0,2026-11-22T01:26:20Z,Donovan Clingan loose ball foul,17
+401910024,266,2,4:18,1182.0,55,38,False,0,2026-11-22T01:27:26Z,Josh Hart misses 26-foot three point pullup jump shot,17
+401910024,267,2,4:18,1182.0,55,38,False,0,2026-11-22T01:27:28Z,Donovan Clingan defensive rebound,17
+401910024,268,2,4:04,1196.0,55,38,False,0,2026-11-22T01:27:40Z,Andre Drummond blocks Damian Lillard's three point jumper,17
+401910024,269,2,4:04,1196.0,55,38,False,0,2026-11-22T01:27:41Z,Josh Hart defensive rebound,17
+401910024,271,2,3:56,1204.0,55,38,False,0,2026-11-22T01:27:48Z,Andre Drummond misses 25-foot running jump shot,17
+401910024,272,2,3:56,1204.0,55,38,False,0,2026-11-22T01:27:50Z,Toumani Camara defensive rebound,17
+401910024,273,2,3:43,1217.0,55,38,False,0,2026-11-22T01:28:01Z,Toumani Camara misses 24-foot three point jumper,17
+401910024,274,2,3:43,1217.0,55,38,False,0,2026-11-22T01:28:02Z,Jrue Holiday offensive rebound,17
+401910024,275,2,3:38,1222.0,55,38,False,0,2026-11-22T01:28:05Z,Toumani Camara misses 25-foot three point jumper,17
+401910024,276,2,3:38,1222.0,55,38,False,0,2026-11-22T01:28:08Z,Jayson Kent offensive rebound,17
+401910024,277,2,3:34,1226.0,55,38,False,0,2026-11-22T01:28:10Z,Jayson Kent misses two point shot,17
+401910024,278,2,3:34,1226.0,55,38,False,0,2026-11-22T01:28:11Z,Andre Drummond defensive rebound,17
+401910024,280,2,3:18,1242.0,55,38,False,0,2026-11-22T01:28:26Z,Jalen Brunson misses 24-foot three point pullup jump shot,17
+401910024,281,2,3:18,1242.0,55,38,False,0,2026-11-22T01:28:26Z,Damian Lillard defensive rebound,17
+401910024,282,2,3:10,1250.0,55,38,False,0,2026-11-22T01:28:33Z,Andre Drummond personal foul,17
+401910024,284,2,3:10,1250.0,55,39,True,1,2026-11-22T01:29:03Z,Damian Lillard makes free throw 1 of 2,16
+401910024,285,2,3:10,1250.0,55,40,True,1,2026-11-22T01:29:32Z,Damian Lillard makes free throw 2 of 2,15
+401910024,287,2,3:10,1250.0,55,40,False,0,2026-11-22T01:29:03Z,Landry Shamet enters the game for Miles McBride,15
+401910024,288,2,2:55,1265.0,58,40,True,3,2026-11-22T01:29:50Z,Jose Alvarado makes 25-foot three point jumper (Jalen Brunson assists),18
+401910024,290,2,2:34,1286.0,58,40,False,0,2026-11-22T01:30:11Z,Jrue Holiday misses driving layup,18
+401910024,291,2,2:34,1286.0,58,40,False,0,2026-11-22T01:30:12Z,Andre Drummond defensive rebound,18
+401910024,292,2,2:17,1303.0,61,40,True,3,2026-11-22T01:30:30Z,Landry Shamet makes 24-foot three pointer (Jose Alvarado assists),21
+401910024,294,2,2:15,1305.0,61,40,False,0,2026-11-22T01:30:30Z,Trail Blazers Full timeout,21
+401910024,296,2,2:15,1305.0,61,40,False,0,2026-11-22T01:30:30Z,Deni Avdija enters the game for Jayson Kent,21
+401910024,297,2,2:02,1318.0,61,40,False,0,2026-11-22T01:32:22Z,"Jrue Holiday bad pass
+turnover (Josh Hart steals)",21
+401910024,299,2,1:45,1335.0,61,40,False,0,2026-11-22T01:32:39Z,Josh Hart misses 22-foot three point jumper,21
+401910024,300,2,1:45,1335.0,61,40,False,0,2026-11-22T01:32:41Z,Andre Drummond offensive rebound,21
+401910024,301,2,1:39,1341.0,61,40,False,0,2026-11-22T01:32:44Z,Andre Drummond misses two point shot,21
+401910024,302,2,1:39,1341.0,61,40,False,0,2026-11-22T01:32:45Z,Andre Drummond offensive rebound,21
+401910024,305,2,1:33,1347.0,61,40,False,0,2026-11-22T01:32:51Z,Jose Alvarado misses 24-foot three point step back jumpshot,21
+401910024,306,2,1:33,1347.0,61,40,False,0,2026-11-22T01:32:53Z,Josh Hart offensive rebound,21
+401910024,307,2,1:27,1353.0,61,40,False,0,2026-11-22T01:32:57Z,Jose Alvarado misses 24-foot three point jumper,21
+401910024,308,2,1:27,1353.0,61,40,False,0,2026-11-22T01:32:58Z,Damian Lillard defensive rebound,21
+401910024,309,2,1:17,1363.0,61,40,False,0,2026-11-22T01:33:07Z,"Deni Avdija bad pass
+turnover (Josh Hart steals)",21
+401910024,311,2,1:12,1368.0,63,40,True,2,2026-11-22T01:33:11Z,Jalen Brunson makes running layup,23
+401910024,312,2,59.3,1380.7,63,40,False,0,2026-11-22T01:33:24Z,Andre Drummond blocks Jrue Holiday 's 5-foot driving floating jump shot,23
+401910024,313,2,59.3,1380.7,63,40,False,0,2026-11-22T01:33:24Z,Jrue Holiday offensive rebound,23
+401910024,315,2,55.0,1385.0,63,40,False,0,2026-11-22T01:33:29Z,Toumani Camara misses 23-foot three point jumper,23
+401910024,316,2,55.0,1385.0,63,40,False,0,2026-11-22T01:33:31Z,Landry Shamet defensive rebound,23
+401910024,317,2,45.5,1394.5,63,40,False,0,2026-11-22T01:33:38Z,Jose Alvarado offensive foul,23
+401910024,319,2,45.5,1394.5,63,40,False,0,2026-11-22T01:33:38Z,Jose Alvarado offensive foul turnover,23
+401910024,320,2,33.5,1406.5,63,40,False,0,2026-11-22T01:34:10Z,Damian Lillard misses two point shot,23
+401910024,321,2,33.5,1406.5,63,40,False,0,2026-11-22T01:34:11Z,Josh Hart defensive rebound,23
+401910024,322,2,11.2,1428.8,66,40,True,3,2026-11-22T01:34:34Z,Landry Shamet makes 25-foot three point jumper (Josh Hart assists),26
+401910024,324,2,0.0,1440.0,66,43,True,3,2026-11-22T01:34:46Z,Jrue Holiday makes 25-foot three point step back jumpshot,23
+401910024,326,2,0.0,1440.0,66,43,False,0,2026-11-22T01:34:46Z,(00:00) [Trail Blazers] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL),23
+401910024,327,2,0.0,1440.0,66,43,False,0,2026-11-22T01:34:46Z,End of the 2nd Quarter,23
+401910024,329,3,12:00,1440.0,66,43,False,0,2026-11-22T01:51:52Z,Mikal Bridges enters the game for Jose Alvarado,23
+401910024,332,3,12:00,1440.0,66,43,False,0,2026-11-22T01:51:52Z,Sidy Cissoko enters the game for Jrue Holiday,23
+401910024,333,3,11:40,1460.0,66,43,False,0,2026-11-22T01:52:12Z,Deni Avdija misses 25-foot three point jumper,23
+401910024,334,3,11:40,1460.0,66,43,False,0,2026-11-22T01:52:13Z,Donovan Clingan offensive rebound,23
+401910024,335,3,11:36,1464.0,66,45,True,2,2026-11-22T01:52:16Z,Donovan Clingan makes two point shot,21
+401910024,336,3,11:15,1485.0,66,45,False,0,2026-11-22T01:52:37Z,Jalen Brunson misses driving layup,21
+401910024,337,3,11:15,1485.0,66,45,False,0,2026-11-22T01:52:39Z,Donovan Clingan defensive rebound,21
+401910024,340,3,11:02,1498.0,66,45,False,0,2026-11-22T01:52:50Z,Jalen Brunson personal foul,21
+401910024,342,3,10:54,1506.0,66,47,True,2,2026-11-22T01:53:21Z,Deni Avdija makes driving layup,19
+401910024,343,3,10:31,1529.0,66,47,False,0,2026-11-22T01:53:44Z,Jalen Brunson misses driving floating jump shot,19
+401910024,344,3,10:31,1529.0,66,47,False,0,2026-11-22T01:53:46Z,Deni Avdija defensive rebound,19
+401910024,345,3,10:18,1542.0,66,47,False,0,2026-11-22T01:53:56Z,Toumani Camara offensive foul,19
+401910024,347,3,10:18,1542.0,66,47,False,0,2026-11-22T01:53:56Z,Toumani Camara offensive foul turnover,19
+401910024,348,3,10:18,1542.0,66,47,False,0,2026-11-22T01:53:56Z,Jalen Brunson offensive foul,19
+401910024,350,3,10:18,1542.0,66,47,False,0,2026-11-22T01:53:56Z,Jalen Brunson offensive foul turnover,19
+401910024,351,3,10:10,1550.0,66,49,True,2,2026-11-22T01:54:44Z,Deni Avdija makes 1-foot two point shot (Damian Lillard assists),17
+401910024,353,3,9:51,1569.0,66,49,False,0,2026-11-22T01:55:03Z,Andre Drummond misses 9-foot floating jump shot,17
+401910024,354,3,9:51,1569.0,66,49,False,0,2026-11-22T01:55:04Z,Andre Drummond offensive rebound,17
+401910024,355,3,9:48,1572.0,66,49,False,0,2026-11-22T01:55:06Z,Andre Drummond misses tip shot,17
+401910024,356,3,9:48,1572.0,66,49,False,0,2026-11-22T01:55:06Z,Andre Drummond offensive rebound,17
+401910024,357,3,9:39,1581.0,66,49,False,0,2026-11-22T01:55:16Z,Josh Hart misses 25-foot three point jumper,17
+401910024,358,3,9:39,1581.0,66,49,False,0,2026-11-22T01:55:17Z,Deni Avdija defensive rebound,17
+401910024,359,3,9:29,1591.0,66,49,False,0,2026-11-22T01:55:25Z,Deni Avdija misses driving layup,17
+401910024,360,3,9:29,1591.0,66,49,False,0,2026-11-22T01:55:26Z,Donovan Clingan offensive rebound,17
+401910024,361,3,9:28,1592.0,66,51,True,2,2026-11-22T01:55:28Z,Donovan Clingan makes tip shot,15
+401910024,362,3,9:28,1592.0,66,51,False,0,2026-11-22T01:55:28Z,Knicks Full timeout,15
+401910024,363,3,9:08,1612.0,66,51,False,0,2026-11-22T01:58:56Z,Donovan Clingan blocks Andre Drummond 's 3-foot driving layup,15
+401910024,364,3,9:08,1612.0,66,51,False,0,2026-11-22T01:58:57Z,Trail Blazers defensive team rebound,15
+401910024,367,3,8:43,1637.0,66,51,False,0,2026-11-22T01:59:27Z,Damian Lillard misses driving floating jump shot,15
+401910024,368,3,8:43,1637.0,66,51,False,0,2026-11-22T01:59:28Z,Andre Drummond defensive rebound,15
+401910024,369,3,8:29,1651.0,68,51,True,2,2026-11-22T01:59:42Z,Mikal Bridges makes layup (Jalen Brunson assists),17
+401910024,371,3,8:14,1666.0,68,54,True,3,2026-11-22T01:59:56Z,Donovan Clingan makes 24-foot three point jumper (Deni Avdija assists),14
+401910024,373,3,7:47,1693.0,68,54,False,0,2026-11-22T02:00:23Z,Josh Hart misses 13-foot fade away jump shot,14
+401910024,374,3,7:47,1693.0,68,54,False,0,2026-11-22T02:00:26Z,Donovan Clingan defensive rebound,14
+401910024,375,3,7:33,1707.0,68,54,False,0,2026-11-22T02:00:38Z,Donovan Clingan misses 24-foot three point jumper,14
+401910024,376,3,7:33,1707.0,68,54,False,0,2026-11-22T02:00:39Z,Damian Lillard offensive rebound,14
+401910024,377,3,7:26,1714.0,68,56,True,2,2026-11-22T02:00:44Z,Donovan Clingan makes dunk (Sidy Cissoko assists),12
+401910024,379,3,7:24,1716.0,68,56,False,0,2026-11-22T02:00:46Z,Knicks Full timeout,12
+401910024,382,3,7:24,1716.0,68,56,False,0,2026-11-22T02:00:46Z,James Wiseman enters the game for Andre Drummond,12
+401910024,383,3,7:24,1716.0,68,56,False,0,2026-11-22T02:00:46Z,Miles McBride enters the game for Josh Hart,12
+401910024,384,3,7:05,1735.0,70,56,True,2,2026-11-22T02:04:16Z,Jalen Brunson makes 14-foot two point shot,14
+401910024,385,3,6:43,1757.0,70,59,True,3,2026-11-22T02:04:38Z,Donovan Clingan makes 25-foot three point jumper (Deni Avdija assists),11
+401910024,387,3,6:23,1777.0,72,59,True,2,2026-11-22T02:04:58Z,Jalen Brunson makes 19-foot step back jumpshot,13
+401910024,388,3,6:13,1787.0,72,59,False,0,2026-11-22T02:05:08Z,Miles McBride blocks Damian Lillard 's 4-foot driving layup,13
+401910024,389,3,6:13,1787.0,72,59,False,0,2026-11-22T02:05:08Z,Trail Blazers offensive team rebound,13
+401910024,401,3,6:13,1787.0,72,59,False,0,2026-11-22T02:05:08Z,Jrue Holiday enters the game for Deni Avdija,13
+401910024,402,3,6:13,1787.0,72,59,False,0,2026-11-22T02:05:08Z,Robert Williams III enters the game for Donovan Clingan,13
+401910024,395,3,6:01,1799.0,72,59,False,0,2026-11-22T02:05:59Z,James Wiseman blocks Toumani Camara 's 2-foot driving layup,13
+401910024,396,3,6:01,1799.0,72,59,False,0,2026-11-22T02:06:01Z,James Wiseman defensive rebound,13
+401910024,403,3,5:42,1818.0,72,59,False,0,2026-11-22T02:06:34Z,Jalen Brunson misses 13-foot step back jumpshot,13
+401910024,404,3,5:42,1818.0,72,59,False,0,2026-11-22T02:06:35Z,Jrue Holiday defensive rebound,13
+401910024,405,3,5:30,1830.0,72,59,False,0,2026-11-22T02:06:46Z,Jrue Holiday misses 10-foot pullup jump shot,13
+401910024,406,3,5:30,1830.0,72,59,False,0,2026-11-22T02:06:47Z,Mikal Bridges defensive rebound,13
+401910024,407,3,5:21,1839.0,72,59,False,0,2026-11-22T02:06:55Z,"Jalen Brunson bad pass
+turnover (Robert Williams III steals)",13
+401910024,409,3,5:12,1848.0,72,59,False,0,2026-11-22T02:07:04Z,Damian Lillard misses 28-foot three point jumper,13
+401910024,410,3,5:12,1848.0,72,59,False,0,2026-11-22T02:07:06Z,Jrue Holiday offensive rebound,13
+401910024,411,3,5:01,1859.0,72,61,True,2,2026-11-22T02:07:15Z,Jrue Holiday makes 11-foot two point shot,11
+401910024,412,3,4:46,1874.0,72,61,False,0,2026-11-22T02:07:30Z,"Mikal Bridges bad pass
+turnover (Jrue Holiday steals)",11
+401910024,414,3,4:43,1877.0,72,63,True,2,2026-11-22T02:07:33Z,Toumani Camara makes 2-foot running pullup jump shot (Jrue Holiday assists),9
+401910024,416,3,4:43,1877.0,72,63,False,0,2026-11-22T02:07:33Z,Jalen Brunson shooting foul,9
+401910024,418,3,4:43,1877.0,72,64,True,1,2026-11-22T02:08:07Z,Toumani Camara makes free throw 1 of 1,8
+401910024,421,3,4:43,1877.0,72,64,False,0,2026-11-22T02:07:33Z,Jose Alvarado enters the game for Landry Shamet,8
+401910024,422,3,4:43,1877.0,72,64,False,0,2026-11-22T02:07:33Z,Josh Hart enters the game for Mikal Bridges,8
+401910024,424,3,4:43,1877.0,72,64,False,0,2026-11-22T02:07:33Z,Scoot Henderson enters the game for Damian Lillard,8
+401910024,425,3,4:21,1899.0,75,64,True,3,2026-11-22T02:08:52Z,Jalen Brunson makes 26-foot three pointer,11
+401910024,426,3,4:11,1909.0,75,64,False,0,2026-11-22T02:09:02Z,Jose Alvarado personal foul,11
+401910024,428,3,3:58,1922.0,75,64,False,0,2026-11-22T02:09:39Z,Jose Alvarado blocks Scoot Henderson 's 9-foot driving layup,11
+401910024,429,3,3:58,1922.0,75,64,False,0,2026-11-22T02:09:42Z,James Wiseman defensive rebound,11
+401910024,432,3,3:47,1933.0,75,64,False,0,2026-11-22T02:10:15Z,Jose Alvarado misses driving floating jump shot,11
+401910024,433,3,3:47,1933.0,75,64,False,0,2026-11-22T02:10:19Z,Toumani Camara defensive rebound,11
+401910024,434,3,3:23,1957.0,75,64,False,0,2026-11-22T02:10:39Z,Scoot Henderson misses driving layup,11
+401910024,435,3,3:23,1957.0,75,64,False,0,2026-11-22T02:10:40Z,Trail Blazers offensive team rebound,11
+401910024,438,3,3:21,1959.0,75,64,False,0,2026-11-22T02:10:40Z,Landry Shamet enters the game for Miles McBride,11
+401910024,440,3,3:21,1959.0,75,64,False,0,2026-11-22T02:10:40Z,Deni Avdija enters the game for Toumani Camara,11
+401910024,441,3,3:19,1961.0,75,64,False,0,2026-11-22T02:11:13Z,shot clock turnover ,11
+401910024,442,3,3:04,1976.0,75,64,False,0,2026-11-22T02:11:37Z,Sidy Cissoko personal foul,11
+401910024,444,3,2:58,1982.0,75,64,False,0,2026-11-22T02:12:06Z,James Wiseman misses dunk,11
+401910024,445,3,2:58,1982.0,75,64,False,0,2026-11-22T02:12:07Z,Jrue Holiday defensive rebound,11
+401910024,446,3,2:51,1989.0,75,67,True,3,2026-11-22T02:12:13Z,Sidy Cissoko makes 24-foot running jump shot (Jrue Holiday assists),8
+401910024,448,3,2:24,2016.0,75,67,False,0,2026-11-22T02:12:40Z,Josh Hart misses 18-foot pullup jump shot,8
+401910024,449,3,2:24,2016.0,75,67,False,0,2026-11-22T02:12:42Z,Jrue Holiday defensive rebound,8
+401910024,450,3,2:04,2036.0,75,67,False,0,2026-11-22T02:13:00Z,Deni Avdija misses 22-foot step back jumpshot,8
+401910024,451,3,2:04,2036.0,75,67,False,0,2026-11-22T02:13:02Z,Robert Williams III offensive rebound,8
+401910024,452,3,1:52,2048.0,75,69,True,2,2026-11-22T02:13:13Z,Jrue Holiday makes 4-foot driving floating jump shot,6
+401910024,453,3,1:31,2069.0,75,69,False,0,2026-11-22T02:13:33Z,Landry Shamet misses 25-foot three point jumper,6
+401910024,454,3,1:31,2069.0,75,69,False,0,2026-11-22T02:13:34Z,Jose Alvarado offensive rebound,6
+401910024,455,3,1:26,2074.0,78,69,True,3,2026-11-22T02:13:39Z,Jose Alvarado makes 24-foot three point jumper,9
+401910024,458,3,1:04,2096.0,78,69,False,0,2026-11-22T02:14:00Z,Jose Alvarado personal foul,9
+401910024,461,3,1:04,2096.0,78,69,False,0,2026-11-22T02:14:00Z,Donovan Clingan enters the game for Robert Williams III,9
+401910024,462,3,57.8,2102.2,78,72,True,3,2026-11-22T02:14:44Z,Sidy Cissoko makes 25-foot three point jumper (Deni Avdija assists),6
+401910024,464,3,37.0,2123.0,81,72,True,3,2026-11-22T02:15:12Z,Landry Shamet makes 25-foot three point step back jumpshot (Jose Alvarado assists),9
+401910024,466,3,17.0,2143.0,81,72,False,0,2026-11-22T02:15:34Z,Jrue Holiday misses 11-foot turnaround jump shot,9
+401910024,467,3,17.0,2143.0,81,72,False,0,2026-11-22T02:15:35Z,Josh Hart defensive rebound,9
+401910024,468,3,0.3,2159.7,81,72,False,0,2026-11-22T02:15:51Z,"Josh Hart bad pass
+turnover (Donovan Clingan steals)",9
+401910024,470,3,0.0,2160.0,81,72,False,0,2026-11-22T02:15:51Z,Deni Avdija misses heave jump shot,9
+401910024,471,3,0.0,2160.0,81,72,False,0,2026-11-22T02:15:51Z,Trail Blazers offensive team rebound,9
+401910024,472,3,0.0,2160.0,81,72,False,0,2026-11-22T02:15:51Z,End of the 3rd Quarter,9
+401910024,474,4,12:00,2160.0,81,72,False,0,2026-11-22T02:18:44Z,Branden Carlson enters the game for Sidy Cissoko,9
+401910024,479,4,12:00,2160.0,81,72,False,0,2026-11-22T02:18:44Z,Pacome Dadiet enters the game for Jalen Brunson,9
+401910024,480,4,12:00,2160.0,81,72,False,0,2026-11-22T02:18:44Z,Mikal Bridges enters the game for Jose Alvarado,9
+401910024,481,4,12:00,2160.0,81,72,False,0,2026-11-22T02:18:44Z,Andre Drummond enters the game for Josh Hart,9
+401910024,482,4,12:00,2160.0,81,72,False,0,2026-11-22T02:18:44Z,Tyler Kolek enters the game for James Wiseman,9
+401910024,484,4,11:43,2177.0,81,72,False,0,2026-11-22T02:19:01Z,Tyler Kolek misses 10-foot turnaround jump shot,9
+401910024,485,4,11:43,2177.0,81,72,False,0,2026-11-22T02:19:02Z,Deni Avdija defensive rebound,9
+401910024,486,4,11:35,2185.0,81,72,False,0,2026-11-22T02:19:09Z,Branden Carlson misses layup,9
+401910024,487,4,11:35,2185.0,81,72,False,0,2026-11-22T02:19:11Z,Andre Drummond defensive rebound,9
+401910024,488,4,11:16,2204.0,84,72,True,3,2026-11-22T02:19:28Z,Landry Shamet makes 23-foot three point jumper (Pacome Dadiet assists),12
+401910024,490,4,10:58,2222.0,84,74,True,2,2026-11-22T02:19:46Z,Jrue Holiday makes two point shot (Donovan Clingan assists),10
+401910024,491,4,10:33,2247.0,86,74,True,2,2026-11-22T02:20:11Z,Tyler Kolek makes 3-foot two point shot,12
+401910024,492,4,10:25,2255.0,86,74,False,0,2026-11-22T02:20:19Z,Jrue Holiday misses 25-foot three point jumper,12
+401910024,493,4,10:25,2255.0,86,74,False,0,2026-11-22T02:20:21Z,Andre Drummond defensive rebound,12
+401910024,494,4,10:09,2271.0,86,74,False,0,2026-11-22T02:20:35Z,Branden Carlson blocks Andre Drummond's dunk,12
+401910024,495,4,10:09,2271.0,86,74,False,0,2026-11-22T02:20:35Z,Donovan Clingan defensive rebound,12
+401910024,497,4,10:04,2276.0,86,76,True,2,2026-11-22T02:20:45Z,Donovan Clingan makes running layup (Jrue Holiday assists),10
+401910024,499,4,10:04,2276.0,86,76,False,0,2026-11-22T02:20:45Z,Landry Shamet shooting foul,10
+401910024,501,4,10:04,2276.0,86,77,True,1,2026-11-22T02:20:45Z,Donovan Clingan makes free throw 1 of 1,9
+401910024,503,4,9:52,2288.0,86,77,False,0,2026-11-22T02:21:38Z,Mikal Bridges misses 11-foot fade away jump shot,9
+401910024,504,4,9:52,2288.0,86,77,False,0,2026-11-22T02:21:39Z,Branden Carlson defensive rebound,9
+401910024,505,4,9:40,2300.0,86,77,False,0,2026-11-22T02:21:50Z,Trail Blazers Full timeout,9
+401910024,506,4,9:36,2304.0,86,79,True,2,2026-11-22T02:25:05Z,Deni Avdija makes 1-foot two point shot (Jrue Holiday assists),7
+401910024,508,4,9:14,2326.0,89,79,True,3,2026-11-22T02:25:27Z,Pacome Dadiet makes 25-foot three point jumper (Mikal Bridges assists),10
+401910024,511,4,8:55,2345.0,89,79,False,0,2026-11-22T02:25:46Z,Scoot Henderson misses 24-foot three point jumper,10
+401910024,512,4,8:55,2345.0,89,79,False,0,2026-11-22T02:25:48Z,Tyler Kolek defensive rebound,10
+401910024,513,4,8:31,2369.0,91,79,True,2,2026-11-22T02:26:10Z,Tyler Kolek makes driving layup (Andre Drummond assists),12
+401910024,515,4,8:31,2369.0,91,79,False,0,2026-11-22T02:26:10Z,Branden Carlson shooting foul,12
+401910024,517,4,8:31,2369.0,92,79,True,1,2026-11-22T02:26:17Z,Tyler Kolek makes free throw 1 of 1,13
+401910024,520,4,8:31,2369.0,92,79,False,0,2026-11-22T02:26:10Z,Josh Hart enters the game for Landry Shamet,13
+401910024,521,4,8:31,2369.0,92,79,False,0,2026-11-22T02:26:10Z,James Wiseman enters the game for Andre Drummond,13
+401910024,524,4,8:31,2369.0,92,79,False,0,2026-11-22T02:26:10Z,Toumani Camara enters the game for Jrue Holiday,13
+401910024,525,4,8:31,2369.0,92,79,False,0,2026-11-22T02:26:10Z,Sidy Cissoko enters the game for Branden Carlson,13
+401910024,526,4,8:07,2393.0,92,79,False,0,2026-11-22T02:27:16Z,Sidy Cissoko misses 10-foot two point shot,13
+401910024,527,4,8:07,2393.0,92,79,False,0,2026-11-22T02:27:18Z,James Wiseman defensive rebound,13
+401910024,528,4,8:03,2397.0,92,79,False,0,2026-11-22T02:27:20Z,Toumani Camara personal foul,13
+401910024,531,4,8:03,2397.0,92,79,False,0,2026-11-22T02:27:20Z,Damian Lillard enters the game for Deni Avdija,13
+401910024,532,4,7:51,2409.0,92,79,False,0,2026-11-22T02:28:01Z,Tyler Kolek misses 12-foot pullup jump shot,13
+401910024,533,4,7:51,2409.0,92,79,False,0,2026-11-22T02:28:03Z,Donovan Clingan defensive rebound,13
+401910024,534,4,7:31,2429.0,92,82,True,3,2026-11-22T02:28:20Z,Toumani Camara makes 24-foot three point jumper (Damian Lillard assists),10
+401910024,536,4,7:09,2451.0,92,82,False,0,2026-11-22T02:28:42Z,Mikal Bridges misses two point shot,10
+401910024,537,4,7:09,2451.0,92,82,False,0,2026-11-22T02:28:43Z,Sidy Cissoko defensive rebound,10
+401910024,538,4,6:54,2466.0,92,82,False,0,2026-11-22T02:28:58Z,Toumani Camara lost ball turnover (Pacome Dadiet steals),10
+401910024,540,4,6:49,2471.0,92,82,False,0,2026-11-22T02:29:03Z,Mikal Bridges misses 23-foot running jump shot,10
+401910024,541,4,6:49,2471.0,92,82,False,0,2026-11-22T02:29:04Z,Trail Blazers defensive team rebound,10
+401910024,543,4,6:30,2490.0,92,82,False,0,2026-11-22T02:29:33Z,Sidy Cissoko misses 25-foot three point jumper,10
+401910024,544,4,6:30,2490.0,92,82,False,0,2026-11-22T02:29:35Z,Josh Hart defensive rebound,10
+401910024,545,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Damian Lillard blocks Pacome Dadiet 's 5-foot driving floating jump shot,10
+401910024,546,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Trail Blazers defensive team rebound,10
+401910024,549,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Trail Blazers Full timeout,10
+401910024,553,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Jalen Brunson enters the game for Pacome Dadiet,10
+401910024,554,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Jose Alvarado enters the game for Tyler Kolek,10
+401910024,555,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Landry Shamet enters the game for Mikal Bridges,10
+401910024,559,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Jrue Holiday enters the game for Donovan Clingan,10
+401910024,560,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Deni Avdija enters the game for Scoot Henderson,10
+401910024,561,4,6:07,2513.0,92,82,False,0,2026-11-22T02:29:56Z,Robert Williams III enters the game for Sidy Cissoko,10
+401910024,562,4,5:52,2528.0,92,84,True,2,2026-11-22T02:33:24Z,Damian Lillard makes 10-foot fade away jump shot,8
+401910024,563,4,5:34,2546.0,92,84,False,0,2026-11-22T02:33:41Z,Toumani Camara personal foul,8
+401910024,565,4,5:25,2555.0,94,84,True,2,2026-11-22T02:34:14Z,Jose Alvarado makes 9-foot driving floating jump shot (Jalen Brunson assists),10
+401910024,567,4,5:14,2566.0,94,84,False,0,2026-11-22T02:34:26Z,James Wiseman shooting foul,10
+401910024,569,4,5:14,2566.0,94,84,False,0,2026-11-22T02:34:26Z,Deni Avdija misses free throw 1 of 2,10
+401910024,570,4,5:14,2566.0,94,84,False,0,2026-11-22T02:34:26Z,Trail Blazers offensive team rebound,10
+401910024,571,4,5:14,2566.0,94,84,False,0,2026-11-22T02:34:26Z,Deni Avdija misses free throw 2 of 2,10
+401910024,572,4,5:14,2566.0,94,84,False,0,2026-11-22T02:35:12Z,James Wiseman defensive rebound,10
+401910024,573,4,4:56,2584.0,94,84,False,0,2026-11-22T02:35:26Z,Deni Avdija blocks Jalen Brunson 's 14-foot pullup jump shot,10
+401910024,574,4,4:56,2584.0,94,84,False,0,2026-11-22T02:35:27Z,Toumani Camara defensive rebound,10
+401910024,576,4,4:48,2592.0,94,86,True,2,2026-11-22T02:35:34Z,Damian Lillard makes 6-foot two point shot,8
+401910024,577,4,4:21,2619.0,94,86,False,0,2026-11-22T02:36:02Z,Landry Shamet misses 26-foot three point pullup jump shot,8
+401910024,578,4,4:21,2619.0,94,86,False,0,2026-11-22T02:36:04Z,Jrue Holiday defensive rebound,8
+401910024,579,4,4:10,2630.0,94,86,False,0,2026-11-22T02:36:13Z,Landry Shamet personal foul,8
+401910024,582,4,4:10,2630.0,94,86,False,0,2026-11-22T02:36:13Z,Donovan Clingan enters the game for Robert Williams III,8
+401910024,583,4,4:05,2635.0,94,86,False,0,2026-11-22T02:36:42Z,James Wiseman blocks Deni Avdija's driving layup,8
+401910024,584,4,4:05,2635.0,94,86,False,0,2026-11-22T02:36:42Z,Trail Blazers offensive team rebound,8
+401910024,587,4,4:03,2637.0,94,86,False,0,2026-11-22T02:37:00Z,Damian Lillard steps out of bounds turnover,8
+401910024,588,4,3:50,2650.0,94,86,False,0,2026-11-22T02:37:29Z,Toumani Camara personal foul,8
+401910024,590,4,3:45,2655.0,94,86,False,0,2026-11-22T02:38:00Z,Landry Shamet misses 25-foot three point pullup jump shot,8
+401910024,591,4,3:45,2655.0,94,86,False,0,2026-11-22T02:38:02Z,Toumani Camara defensive rebound,8
+401910024,592,4,3:35,2665.0,94,86,False,0,2026-11-22T02:38:10Z,Jrue Holiday misses 22-foot three point jumper,8
+401910024,593,4,3:35,2665.0,94,86,False,0,2026-11-22T02:38:11Z,Jalen Brunson defensive rebound,8
+401910024,594,4,3:09,2691.0,94,86,False,0,2026-11-22T02:38:35Z,Jose Alvarado misses 23-foot three point jumper,8
+401910024,595,4,3:09,2691.0,94,86,False,0,2026-11-22T02:38:37Z,Jalen Brunson offensive rebound,8
+401910024,596,4,3:00,2700.0,94,86,False,0,2026-11-22T02:38:44Z,Jalen Brunson misses 25-foot three point pullup jump shot,8
+401910024,597,4,3:00,2700.0,94,86,False,0,2026-11-22T02:38:46Z,Deni Avdija defensive rebound,8
+401910024,598,4,2:48,2712.0,94,88,True,2,2026-11-22T02:38:57Z,Donovan Clingan makes 1-foot driving dunk (Damian Lillard assists),6
+401910024,600,4,2:18,2742.0,94,88,False,0,2026-11-22T02:39:27Z,Josh Hart misses 23-foot fade away jump shot,6
+401910024,601,4,2:18,2742.0,94,88,False,0,2026-11-22T02:39:28Z,Donovan Clingan defensive rebound,6
+401910024,602,4,2:08,2752.0,94,88,False,0,2026-11-22T02:39:37Z,Damian Lillard misses 26-foot three point pullup jump shot,6
+401910024,603,4,2:08,2752.0,94,88,False,0,2026-11-22T02:39:38Z,Donovan Clingan offensive rebound,6
+401910024,604,4,2:04,2756.0,94,90,True,2,2026-11-22T02:39:41Z,Donovan Clingan makes two point shot,4
+401910024,605,4,1:51,2769.0,94,90,False,0,2026-11-22T02:39:53Z,8 second turnover,4
+401910024,608,4,1:51,2769.0,94,90,False,0,2026-11-22T02:39:53Z,Andre Drummond enters the game for Jose Alvarado,4
+401910024,609,4,1:51,2769.0,94,90,False,0,2026-11-22T02:39:53Z,Mikal Bridges enters the game for James Wiseman,4
+401910024,610,4,1:41,2779.0,94,90,False,0,2026-11-22T02:40:28Z,Josh Hart shooting foul,4
+401910024,612,4,1:41,2779.0,94,90,False,0,2026-11-22T02:40:28Z,Deni Avdija misses free throw 1 of 2,4
+401910024,613,4,1:41,2779.0,94,90,False,0,2026-11-22T02:40:28Z,Trail Blazers offensive team rebound,4
+401910024,614,4,1:41,2779.0,94,91,True,1,2026-11-22T02:41:30Z,Deni Avdija makes free throw 2 of 2,3
+401910024,616,4,1:41,2779.0,94,91,False,0,2026-11-22T02:40:28Z,Miles McBride enters the game for Josh Hart,3
+401910024,620,4,1:39,2781.0,94,91,False,0,2026-11-22T02:41:38Z,Trail Blazers Coach's Challenge,3
+401910024,621,4,1:39,2781.0,94,91,False,0,2026-11-22T02:41:38Z,(01:39) [Trail Blazers] COACH'S CHALLENGE (CALL OVERTURNED) [Trail Blazers] retain their timeout,3
+401910024,623,4,1:39,2781.0,94,91,False,0,2026-11-22T02:41:38Z,Tyler Kolek enters the game for Miles McBride,3
+401910024,624,4,1:39,2781.0,94,91,False,0,2026-11-22T02:41:38Z,Knicks Full timeout,3
+401910024,625,4,1:19,2801.0,94,91,False,0,2026-11-22T02:46:43Z,Landry Shamet misses 22-foot pullup jump shot,3
+401910024,626,4,1:19,2801.0,94,91,False,0,2026-11-22T02:46:45Z,Trail Blazers defensive team rebound,3
+401910024,629,4,1:04,2816.0,94,94,True,3,2026-11-22T02:47:58Z,Damian Lillard makes 25-foot three point jumper (Jrue Holiday assists),0
+401910024,631,4,50.4,2829.6,94,94,False,0,2026-11-22T02:48:18Z,Jalen Brunson misses 25-foot three point pullup jump shot,0
+401910024,632,4,50.4,2829.6,94,94,False,0,2026-11-22T02:48:19Z,Tyler Kolek offensive rebound,0
+401910024,633,4,42.9,2837.1,94,94,False,0,2026-11-22T02:48:26Z,Jalen Brunson misses 25-foot three point pullup jump shot,0
+401910024,634,4,42.9,2837.1,94,94,False,0,2026-11-22T02:48:27Z,Donovan Clingan defensive rebound,0
+401910024,635,4,29.3,2850.7,94,94,False,0,2026-11-22T02:48:39Z,Damian Lillard misses 26-foot three point step back jumpshot,0
+401910024,636,4,29.3,2850.7,94,94,False,0,2026-11-22T02:48:41Z,Andre Drummond defensive rebound,0
+401910024,637,4,6.8,2873.2,94,94,False,0,2026-11-22T02:49:02Z,Jalen Brunson misses 15-foot fade away jump shot,0
+401910024,638,4,6.8,2873.2,94,94,False,0,2026-11-22T02:49:03Z,Deni Avdija defensive rebound,0
+401910024,639,4,4.8,2875.2,94,94,False,0,2026-11-22T02:49:04Z,Trail Blazers Full timeout,0
+401910024,642,4,4.8,2875.2,94,94,False,0,2026-11-22T02:49:04Z,Miles McBride enters the game for Jalen Brunson,0
+401910024,643,4,4.8,2875.2,94,94,False,0,2026-11-22T02:49:04Z,Josh Hart enters the game for Tyler Kolek,0
+401910024,644,4,3.2,2876.8,94,94,False,0,2026-11-22T02:50:49Z,Andre Drummond personal foul,0
+401910024,646,4,3.2,2876.8,94,95,True,1,2026-11-22T02:50:49Z,Deni Avdija makes free throw 1 of 2,-1
+401910024,647,4,3.2,2876.8,94,96,True,1,2026-11-22T02:50:49Z,Deni Avdija makes free throw 2 of 2,-2
+401910024,649,4,3.2,2876.8,94,96,False,0,2026-11-22T02:50:49Z,James Wiseman enters the game for Miles McBride,-2
+401910024,650,4,3.2,2876.8,94,96,False,0,2026-11-22T02:50:49Z,Knicks Full timeout,-2
+401910024,652,4,3.2,2876.8,94,96,False,0,2026-11-22T02:50:49Z,Jalen Brunson enters the game for James Wiseman,-2
+401910024,654,4,3.2,2876.8,94,96,False,0,2026-11-22T02:50:49Z,Sidy Cissoko enters the game for Damian Lillard,-2
+401910024,656,4,3.2,2876.8,94,96,False,0,2026-11-22T02:50:49Z,Robert Williams III enters the game for Donovan Clingan,-2
+401910024,657,4,0.0,2880.0,97,96,True,3,2026-11-22T02:53:28Z,Mikal Bridges makes 25-foot three point step back jumpshot (Josh Hart assists),1
+401910024,659,4,0.0,2880.0,97,96,False,0,2026-11-22T02:53:28Z,(00:00) [Trail Blazers] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL),1
+401910024,660,4,0.0,2880.0,97,96,False,0,2026-11-22T02:53:28Z,End of the 4th Quarter,1
+401910024,661,4,0.0,2880.0,97,96,False,0,2026-11-22T02:53:28Z,End of Game,1

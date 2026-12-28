@@ -1,0 +1,26 @@
+{
+  "game_id": "401909088",
+  "home": "DET",
+  "away": "BOS",
+  "home_score": 121,
+  "away_score": 113,
+  "home_linescores": [
+    27,
+    18,
+    37,
+    39
+  ],
+  "away_linescores": [
+    28,
+    30,
+    30,
+    25
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909088",
+  "n_plays": 499,
+  "slug": "opening_night_BOS_at_DET",
+  "file": "math448-numerical-analysis/data/pbp/401909088_opening_night_BOS_at_DET.csv",
+  "retrieved_utc": "2026-12-28T19:16:18+00:00",
+  "date": "2026-10-20",
+  "is_cup_final": false
+}

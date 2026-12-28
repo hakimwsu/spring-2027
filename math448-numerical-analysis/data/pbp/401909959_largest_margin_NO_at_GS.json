@@ -1,0 +1,26 @@
+{
+  "game_id": "401909959",
+  "home": "GS",
+  "away": "NO",
+  "home_score": 138,
+  "away_score": 87,
+  "home_linescores": [
+    35,
+    37,
+    40,
+    26
+  ],
+  "away_linescores": [
+    20,
+    23,
+    22,
+    22
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909959",
+  "n_plays": 451,
+  "slug": "largest_margin_NO_at_GS",
+  "file": "math448-numerical-analysis/data/pbp/401909959_largest_margin_NO_at_GS.csv",
+  "retrieved_utc": "2026-12-28T19:16:18+00:00",
+  "date": "2026-11-09",
+  "is_cup_final": false
+}

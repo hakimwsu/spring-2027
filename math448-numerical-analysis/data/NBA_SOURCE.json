@@ -1,0 +1,230 @@
+{
+  "retrieved_utc": "2026-12-28T19:16:16+00:00",
+  "nba_cutoff_date": "2026-12-27",
+  "n_completed_games_including_cup_final": 478,
+  "n_regular_season_games_excluding_cup_final": 477,
+  "cup_final_id": "401909456",
+  "cup_final_note": "ESPN lists 401909456 as season type 2 with headline 'NBA Cup Championship'. Gemini's 26 December snapshot excluded this final from Elo updates. Ranking and rating baselines exclude it; MATH 448 keeps a play-by-play snapshot.",
+  "team_box_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2027.csv",
+  "team_box_sha256": "410ae7fd9c805558ea9d77601f267d4da2c1190192915e6490e33f2bceb5fe8f",
+  "espn_standings_url": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
+  "espn_scoreboard_check_dates": [
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "espn_scoreboard_checks_matched": 20,
+  "pbp_games": [
+    {
+      "game_id": "401909088",
+      "home": "DET",
+      "away": "BOS",
+      "home_score": 121,
+      "away_score": 113,
+      "home_linescores": [
+        27,
+        18,
+        37,
+        39
+      ],
+      "away_linescores": [
+        28,
+        30,
+        30,
+        25
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909088",
+      "n_plays": 499,
+      "slug": "opening_night_BOS_at_DET",
+      "file": "math448-numerical-analysis/data/pbp/401909088_opening_night_BOS_at_DET.csv",
+      "retrieved_utc": "2026-12-28T19:16:18+00:00",
+      "date": "2026-10-20",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401909959",
+      "home": "GS",
+      "away": "NO",
+      "home_score": 138,
+      "away_score": 87,
+      "home_linescores": [
+        35,
+        37,
+        40,
+        26
+      ],
+      "away_linescores": [
+        20,
+        23,
+        22,
+        22
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909959",
+      "n_plays": 451,
+      "slug": "largest_margin_NO_at_GS",
+      "file": "math448-numerical-analysis/data/pbp/401909959_largest_margin_NO_at_GS.csv",
+      "retrieved_utc": "2026-12-28T19:16:18+00:00",
+      "date": "2026-11-09",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401910024",
+      "home": "NY",
+      "away": "POR",
+      "home_score": 97,
+      "away_score": 96,
+      "home_linescores": [
+        40,
+        26,
+        15,
+        16
+      ],
+      "away_linescores": [
+        23,
+        20,
+        29,
+        24
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910024",
+      "n_plays": 451,
+      "slug": "one_point_POR_at_NY",
+      "file": "math448-numerical-analysis/data/pbp/401910024_one_point_POR_at_NY.csv",
+      "retrieved_utc": "2026-12-28T19:16:19+00:00",
+      "date": "2026-11-21",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401909312",
+      "home": "DEN",
+      "away": "HOU",
+      "home_score": 133,
+      "away_score": 124,
+      "home_linescores": [
+        31,
+        31,
+        37,
+        34
+      ],
+      "away_linescores": [
+        33,
+        27,
+        42,
+        22
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909312",
+      "n_plays": 472,
+      "slug": "most_lead_changes_HOU_at_DEN",
+      "file": "math448-numerical-analysis/data/pbp/401909312_most_lead_changes_HOU_at_DEN.csv",
+      "retrieved_utc": "2026-12-28T19:16:19+00:00",
+      "date": "2026-11-20",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401910194",
+      "home": "LAC",
+      "away": "MEM",
+      "home_score": 100,
+      "away_score": 122,
+      "home_linescores": [
+        19,
+        28,
+        31,
+        22
+      ],
+      "away_linescores": [
+        32,
+        36,
+        31,
+        23
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910194",
+      "n_plays": 514,
+      "slug": "MEM_at_LAC_2026_12_26",
+      "file": "math448-numerical-analysis/data/pbp/401910194_MEM_at_LAC_2026_12_26.csv",
+      "retrieved_utc": "2026-12-28T19:16:19+00:00",
+      "date": "2026-12-26",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401910204",
+      "home": "GS",
+      "away": "MIN",
+      "home_score": 105,
+      "away_score": 104,
+      "home_linescores": [
+        33,
+        22,
+        20,
+        30
+      ],
+      "away_linescores": [
+        16,
+        32,
+        31,
+        25
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910204",
+      "n_plays": 512,
+      "slug": "one_point_MIN_at_GS_2026_12_27",
+      "file": "math448-numerical-analysis/data/pbp/401910204_one_point_MIN_at_GS_2026_12_27.csv",
+      "retrieved_utc": "2026-12-28T19:16:19+00:00",
+      "date": "2026-12-27",
+      "is_cup_final": false
+    },
+    {
+      "game_id": "401909456",
+      "home": "BOS",
+      "away": "SA",
+      "home_score": 94,
+      "away_score": 84,
+      "home_linescores": [
+        28,
+        25,
+        18,
+        23
+      ],
+      "away_linescores": [
+        21,
+        19,
+        19,
+        25
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909456",
+      "n_plays": 481,
+      "slug": "nba_cup_final_SA_at_BOS",
+      "file": "math448-numerical-analysis/data/pbp/401909456_nba_cup_final_SA_at_BOS.csv",
+      "retrieved_utc": "2026-12-28T19:16:19+00:00",
+      "date": "2026-12-11",
+      "is_cup_final": true
+    },
+    {
+      "game_id": "401937111",
+      "home": "MIA",
+      "away": "CLE",
+      "home_score": 139,
+      "away_score": 89,
+      "home_linescores": [
+        39,
+        30,
+        36,
+        34
+      ],
+      "away_linescores": [
+        15,
+        27,
+        26,
+        21
+      ],
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937111",
+      "n_plays": 465,
+      "slug": "fifty_point_CLE_at_MIA",
+      "file": "math448-numerical-analysis/data/pbp/401937111_fifty_point_CLE_at_MIA.csv",
+      "retrieved_utc": "2026-12-28T19:16:20+00:00",
+      "date": "2026-12-10",
+      "is_cup_final": false
+    }
+  ],
+  "gemini_branch_read": "origin/gemini/nba-analysis ai_workspaces/gemini/nba/data/games.csv",
+  "gemini_cutoff": "2026-12-26",
+  "gemini_n_games": 465,
+  "note": "Gemini 465 games are a verified subset of this snapshot; 12 games on 2026-12-27 plus the Cup final account for the difference."
+}

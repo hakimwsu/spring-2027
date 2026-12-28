@@ -1,0 +1,26 @@
+{
+  "game_id": "401910024",
+  "home": "NY",
+  "away": "POR",
+  "home_score": 97,
+  "away_score": 96,
+  "home_linescores": [
+    40,
+    26,
+    15,
+    16
+  ],
+  "away_linescores": [
+    23,
+    20,
+    29,
+    24
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910024",
+  "n_plays": 451,
+  "slug": "one_point_POR_at_NY",
+  "file": "math448-numerical-analysis/data/pbp/401910024_one_point_POR_at_NY.csv",
+  "retrieved_utc": "2026-12-28T19:16:19+00:00",
+  "date": "2026-11-21",
+  "is_cup_final": false
+}
