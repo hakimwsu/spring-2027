@@ -8,7 +8,7 @@ All counts come from the pannadata Opta release `opta-latest`. No passing totals
 
 ## Abstract
 
-This paper asks whether a Primeira Liga team’s results depend on how concentrated its passing is, and whether the leading passer’s presence changes match outcomes after possession and squad strength are taken into account. The complete 2025–26 season (306 matches, 18 clubs) is the benchmark. The live 2026–27 season is analysed separately: 134 matches from 7 August 2026 to 22 December 2026.
+This paper asks whether a Primeira Liga team’s results depend on how concentrated its passing is, and whether the leading passer’s presence changes match outcomes after possession and squad strength are taken into account. The complete 2025–26 season (306 matches, 18 clubs) is the benchmark. The live 2026–27 season is analysed separately: 134 matches from 7 August 2026 to 22 December 2026. That live-season work is purely observational: real-time Opta match data are recorded as games are played, without interrupting actual play, and each finished matchweek is added to the historical 2022–26 extracts and the in-progress 2026–27 baseline.
 
 In 2025–26 the mean top-1 pass share is 11.93%, the mean top-3 share is 29.44%, mean HHI is 0.061, and mean Gini is 0.513. After controlling for prior-season points, top-1 share, volume, and accuracy, prior points remain the only season-level predictor with \(p < 0.05\). At match level, a team scores 0.43 more points when its season leading passer appears, after possession-proxy and home controls (\(p = 0.006\)). The same played-versus-missed contrast is positive but not significant in the incomplete 2026–27 sample. A 27 December 2026 Opta refresh still showed 134 played matches through 22 December 2026. Historical 2022–23, 2023–24, and 2024–25 extracts support a longitudinal panel. Player per-90 volume is stable year to year (\(r = 0.887\) from 2024–25 to 2025–26). The live leading-passer effect would need 923 team-matches for 80% power at \(\alpha = 0.05\), more than the 172 remaining fixtures can supply if the effect size stays at 0.435.
 
@@ -56,6 +56,14 @@ Official Opta possession is not in this extract. The match possession proxy is t
 ```bash
 python3 liga-portugal-passing/scripts/refresh_season.py --force
 ```
+
+### Live-season methodology
+
+The Liga Portugal 2026–27 analysis incorporates real-time, purely observational match data as games are played. The study reads published Opta player-match and fixture extracts after matches finish. Collection and modelling never interrupt or interfere with actual play: clubs, players, and fixtures proceed unchanged.
+
+Each completed matchweek is added incrementally to the existing historical baseline (2022–23, 2023–24, 2024–25, and the complete 2025–26 season) and to the in-progress 2026–27 tables in `data/2026_2027/`. Historical extracts stay in `data/historical/` and the 2025–26 baseline files stay unchanged unless `--rebuild-2025` is requested. Live 2026–27 tables are rebuilt from the latest Opta extract after a matchweek finishes.
+
+Pre-match and frozen forecasts stay cleanly separated from post-match refreshes. A model, prior, or prediction issued before a matchweek is a frozen forecast for that round. After the round is played, the post-match refresh updates the observed 2026–27 tables and re-estimates the live-season models. The frozen pre-match forecast is retained as issued and is not overwritten by the later refresh.
 
 Passing fields used: `totalPass`, `accuratePass`, `totalAttAssist` (key passes), and `successfulFinalThirdPasses`. This extract has no FBref-style progressive-pass count.
 
@@ -179,10 +187,13 @@ Season regressions have \(n = 18\). They can show association, not a causal effe
 
 Spring 2027 plan:
 
-1. Re-run `refresh_season.py --force` after each matchweek.
-2. Re-estimate the match models once every club has a more balanced played/missed split.
-3. Add official possession if a later Opta extract includes it.
-4. Keep 2025–26 and 2026–27 outputs in separate folders.
+The live-season workflow remains purely observational and incremental. After each matchweek finishes, newly published Opta match data are ingested without interrupting or interfering with actual play, then added to the historical 2022–26 baseline and the in-progress 2026–27 extract.
+
+1. Re-run `refresh_season.py --force` after each matchweek, using only matches that have already been played.
+2. Keep pre-match and frozen forecasts separate from post-match refreshes: retain the forecast issued before a round, and write the post-round tables and model updates as a distinct refresh.
+3. Re-estimate the match models once every club has a more balanced played/missed split.
+4. Add official possession if a later Opta extract includes it.
+5. Keep 2025–26 and 2026–27 outputs in separate folders, and keep historical 2022–26 extracts distinct from live 2026–27 refreshes.
 
 Figures:
 
