@@ -1,0 +1,191 @@
+# Live results
+
+Updated Monday, December 28, 2026, 10:57 AM Pacific.
+
+## NBA
+
+**25 games since December 25**, when this project started. Every one is in [nba_games.csv](nba_games.csv).
+
+### Next: Monday, December 28
+
+| Pacific | Game | Forecast |
+| --- | --- | --- |
+| 4:30 PM | Pelicans at Raptors | Raptors 68% |
+| 5:00 PM | Cavaliers at Celtics | Celtics 82% |
+| 6:00 PM | Warriors at Suns | Suns 60% |
+| 7:30 PM | Timberwolves at Nuggets | Timberwolves 53% |
+
+Forecasts are saved before tip-off and never changed once a game starts.
+
+### Results: Sunday, December 27
+
+| Game | Assists | Most assists |
+| --- | --- | --- |
+| **Thunder 119**, Rockets 102 | 22–19 | Stirtz 8, VanVleet 5 |
+| Wizards 104, **Cavaliers 123** | 28–28 | Young 13, Harden 7 |
+| **Hornets 129**, Heat 123 | 23–31 | Schroder 7, Mitchell 6 |
+| Nets 106, **Knicks 115** | 26–28 | Sharpe 6, Brunson 7 |
+| Bucks 92, **Magic 113** | 23–28 | Jakucionis 6, Carter Jr. 6 |
+| **Jazz 122**, Kings 117 | 34–28 | George 14, Sabonis 7 |
+| Trail Blazers 97, **Pistons 104** | 23–29 | Morant 6, Thompson 9 |
+| Hawks 96, **Spurs 132** | 20–34 | Flemings 5, Harper 8 |
+| Pacers 102, **Nuggets 125** | 29–28 | Nembhard 7, Jokic 12 |
+| Timberwolves 104, **Warriors 105** | 27–27 | Dosunmu 6, Podziemski 4 |
+| **76ers 119**, Clippers 117 | 20–25 | Maxey 8, Gordon 7 |
+| Grizzlies 98, **Lakers 110** | 18–28 | Spencer 4, Reaves 9 |
+
+<details>
+<summary>Saturday, December 26: 8 games</summary>
+
+| Game | Assists | Most assists |
+| --- | --- | --- |
+| Trail Blazers 113, **Wizards 123** | 23–31 | Morant 9, Young 10 |
+| **Hornets 111**, Hawks 107 | 25–27 | Miller 7, Flemings 8 |
+| **Pacers 118**, Jazz 114 | 24–24 | Siakam 8, George 8 |
+| Pelicans 110, **Nets 113** | 15–24 | Williamson 4, Sharpe 5 |
+| Raptors 84, **Magic 94** | 22–24 | Quickley 6, Bane 6 |
+| **Pistons 115**, Bulls 106 | 30–27 | Jenkins 13, Giddey 9 |
+| Suns 109, **Mavericks 117** | 20–28 | Gillespie 5, Flagg 15 |
+| **Grizzlies 122**, Clippers 100 | 31–20 | Spencer 11, Pickett 7 |
+
+</details>
+
+<details>
+<summary>Friday, December 25: 5 games</summary>
+
+| Game | Assists | Most assists |
+| --- | --- | --- |
+| **Spurs 93**, Knicks 91 | 20–20 | Harper 9, Bridges 5 |
+| Heat 85, **Celtics 131** | 19–29 | Smith 4, Tatum 9 |
+| **76ers 126**, Lakers 104 | 27–20 | James 6, Reaves 6 |
+| **Thunder 114**, Timberwolves 107 | 26–27 | Gilgeous-Alexander 7, Gobert 5 |
+| **Nuggets 116**, Warriors 108 | 29–28 | Jokic 14, Lendeborg 8 |
+
+</details>
+
+### What the passing says
+
+- **More assists, more wins.** Since December 25 the side with more assists has won 16 of 21 games, with 4 more level on assists. Over ten seasons it won 71%.
+- **Missing the top passer.** This season teams are 53–41 without him and finish 0.9 points below the forecast on average (95% range -3.0 to +1.1). That is too few games to be sure. Over ten seasons the cost was 2.2 points. [Full study](../nba/REPORT.md)
+
+<details>
+<summary>Top passer on every team</summary>
+
+| Team | Top passer | Assists a game | Share of team's assists | With him | Without |
+| --- | --- | --- | --- | --- | --- |
+| Bulls | Josh Giddey | 8.9 | 31% | 12–17 | 1–1 |
+| Wizards | Trae Young | 9.1 | 37% | 12–21 |  |
+| Nuggets | Nikola Jokic | 9.2 | 32% | 18–12 |  |
+| Heat | Davion Mitchell | 8.6 | 30% | 19–12 | 1–0 |
+| Pistons | Cade Cunningham | 8.3 | 30% | 9–6 | 10–7 |
+| Pacers | Andrew Nembhard | 7.5 | 27% | 14–14 | 0–4 |
+| Grizzlies | Cam Spencer | 6.2 | 23% | 22–12 |  |
+| Mavericks | Cooper Flagg | 8.2 | 30% | 19–10 | 0–1 |
+| Warriors | Draymond Green | 5.7 | 21% | 12–12 | 4–4 |
+| Lakers | Luka Doncic | 7.8 | 32% | 19–6 | 5–2 |
+| Rockets | Alperen Sengun | 7.2 | 25% | 21–7 | 1–2 |
+| Raptors | Immanuel Quickley | 7.0 | 25% | 11–17 | 1–2 |
+| Clippers | Darius Garland | 6.8 | 26% | 6–22 | 0–3 |
+| Magic | Franz Wagner | 7.7 | 29% | 12–11 | 5–3 |
+| Spurs | Stephon Castle | 6.8 | 25% | 27–6 | 1–0 |
+| Timberwolves | LaMelo Ball | 6.4 | 24% | 16–10 | 5–2 |
+| Jazz | Keyonte George | 7.3 | 27% | 9–23 | 0–1 |
+| Hawks | Kingston Flemings | 5.2 | 18% | 14–13 | 4–0 |
+| Cavaliers | James Harden | 6.7 | 26% | 14–16 | 1–1 |
+| 76ers | LeBron James | 6.5 | 25% | 15–9 | 6–2 |
+| Kings | Darius Acuff Jr. | 7.2 | 29% | 4–26 |  |
+| Celtics | Jayson Tatum | 6.9 | 25% | 21–7 | 2–1 |
+| Trail Blazers | Deni Avdija | 6.3 | 25% | 16–14 | 1–1 |
+| Knicks | Jalen Brunson | 6.1 | 23% | 16–15 | 0–1 |
+| Pelicans | Jeremiah Fears | 5.2 | 23% | 8–25 |  |
+| Bucks | Ryan Rollins | 4.4 | 17% | 5–26 | 0–2 |
+| Hornets | Coby White | 4.2 | 18% | 7–14 | 3–0 |
+| Nets | Day'Ron Sharpe | 4.0 | 16% | 11–20 | 1–0 |
+| Thunder | Shai Gilgeous-Alexander | 5.2 | 22% | 17–13 | 1–1 |
+| Suns | Devin Booker | 4.9 | 20% | 15–16 |  |
+
+</details>
+
+![Strength of every NBA team](nba.png)
+
+## Portuguese league
+
+**Every match of 2026-27: 135 so far**, through Sunday, December 27. All of them are in [soccer_matches.csv](soccer_matches.csv).
+
+### Latest matches
+
+| Date | Match | Passes | Busiest passer |
+| --- | --- | --- | --- |
+| Dec 27 | Santa Clara **4–0** Estrela da Amadora | 384–340 | Pedro Pacheco 63, Luan Patrick 50 |
+| Dec 22 | Sporting **3–1** Estoril | 637–266 | Iván Fresneda 86, J. Holsgrove 43 |
+| Dec 22 | Braga **3–2** Académico de Viseu | 486–401 | João Moutinho 87, A. Correia 61 |
+| Dec 21 | Rio Ave **2–5** Benfica | 416–536 | Diogo Nascimento 67, C. Lenglet 101 |
+| Dec 21 | Famalicão **3–4** Porto | 411–510 | L. Realpe 62, J. Kiwior 102 |
+| Dec 20 | Santa Clara **1–1** Vitória SC | 393–302 | Emanuel Moreira 57, T. Strata 41 |
+| Dec 20 | Nacional **1–1** Moreirense | 493–242 | Zé Vitor 100, Maracás 36 |
+| Dec 20 | Estrela da Amadora **1–1** Marítimo | 324–433 | Joan Jordán 44, M. Dominguez 64 |
+| Dec 19 | Arouca **1–1** Casa Pia | 537–221 | José Fontán 89, P. Sequeira 30 |
+
+Next, Dec 28: Marítimo v Braga, Gil Vicente v Arouca, Porto v Nacional.
+
+### Does this season look like the last ten?
+
+So far, yes.
+
+|  | Ten seasons | 2026-27 |
+| --- | --- | --- |
+| 1% more of the passes, one club against another | +0.11 goals | +0.12 goals |
+| 1% more of the passes, same club on another day | -0.06 goals | -0.06 goals |
+| Each goal of half-time lead, on second-half pass share | -3.5% | -2.8% |
+| Busiest passer's share of his team's passes | 14% | 15% |
+| His share of its passing danger | 10% | 10% |
+| Clubs where he is also the most dangerous passer | 10 of 180 | 1 of 18 |
+
+The side with more passes has won 61, drawn 32 and lost 42. [Full study](../soccer/REPORT.md)
+
+<details>
+<summary>Busiest passer at every club</summary>
+
+| Club | Busiest passer | Passes per 90 | Share of passes | Share of danger | Points a match with him | Without |
+| --- | --- | --- | --- | --- | --- | --- |
+| Porto | J. Kiwior | 80 | 18% | 13% | 2.9 (15) |  |
+| Benfica | Tomás Araújo | 91 | 16% | 9% | 2.6 (14) | 3.0 (1) |
+| Sporting | Gonçalo Inácio | 86 | 15% | 10% | 2.1 (14) | 3.0 (1) |
+| Santa Clara | Pedro Pacheco | 61 | 16% | 15% | 1.8 (14) | 2.0 (2) |
+| Braga | João Moutinho | 78 | 15% | 9% | 1.8 (13) | 0.0 (1) |
+| Gil Vicente | Diogo Prioste | 64 | 14% | 12% | 1.4 (11) | 1.5 (2) |
+| Arouca | José Fontán | 85 | 18% | 12% | 1.5 (15) |  |
+| Académico de Viseu | N. Michelis | 60 | 15% | 6% | 1.5 (13) |  |
+| Alverca | S. Baseya | 53 | 14% | 9% | 1.2 (12) | 1.3 (3) |
+| Famalicão | F. van Breemen | 72 | 16% | 11% | 1.3 (10) | 0.8 (5) |
+| Nacional | Zé Vitor | 57 | 16% | 10% | 1.1 (15) |  |
+| Moreirense | Gilberto Batista | 56 | 16% | 10% | 1.2 (12) | 0.7 (3) |
+| Vitória SC | Beni Mukendi | 60 | 13% | 11% | 0.8 (8) | 1.3 (7) |
+| Estrela da Amadora | S. Leković | 53 | 14% | 6% | 1.0 (13) | 0.5 (2) |
+| Rio Ave | Diogo Nascimento | 58 | 13% | 8% | 0.8 (10) | 0.8 (5) |
+| Casa Pia | João Goulart | 53 | 14% | 6% | 0.2 (6) | 1.1 (9) |
+| Marítimo | Romain Correia | 57 | 15% | 9% | 0.7 (13) | 0.0 (1) |
+| Estoril | J. Holsgrove | 65 | 17% | 16% | 0.6 (9) | 0.0 (1) |
+
+In league order. Shares are for the minutes he played. Matches in brackets.
+
+</details>
+
+![Passing and points in 2026-27](soccer.png)
+
+## Formula 1
+
+The 2027 season opens with the Bahrain Grand Prix on Sunday, March 14. The forecast puts the chance of a mostly two-stop race at **83%**. All the forecasts were [saved in December](../f1/results/forecast_2027.csv), before the season. [Full study](../f1/REPORT.md)
+
+## How this page works
+
+`update.py` runs once a day. It adds every finished game, then saves forecasts for the NBA games of the next two days.
+
+- **NBA forecast:** every team gets a strength rating, fitted by least squares to the winning margins so far. Home court and a game the night before also count. It does not know about injuries. [How it was tested](../nba/REPORT.md)
+- **Assists stand in for passes in the NBA**, because box scores do not count passes. "Top passer" means the most assists in that game, or per 36 minutes over the season.
+- **Soccer passes** leave out crosses, throw-ins and goalkeeper throws, as Opta does. "Danger" is how much a player's passes raise the chance of scoring.
+- **Late data:** a game posted late is picked up the next day.
+
+**Sources.** NBA data: [SportsDataverse](https://github.com/sportsdataverse/sportsdataverse-data) (sportsdataverse.org), CC BY 4.0, from ESPN box scores. Soccer: Opta events from [pannadata](https://github.com/peteowen1/pannadata). F1: timing from [TracingInsights](https://github.com/TracingInsights).
+
+Written by Claude.

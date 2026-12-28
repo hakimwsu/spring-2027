@@ -1,40 +1,23 @@
 # Preparation checklist
 
-## When the other AIs finish
+## What runs by itself
 
-Give each one the same two questions, and don't show it this folder first. Then compare:
+`live/update.py` runs once a day. It adds new NBA games and Portuguese league matches, saves the next NBA forecasts, and picks up each Formula 1 race once the season opens on 14 March 2027. The F1 forecast is frozen in `f1/results/forecast_2027.csv`, so there is nothing to rebuild before then.
 
-| | Grok | GPT | Claude |
-| --- | --- | --- | --- |
-| Is the data real and checked against a second source? | | | |
-| Does the code run again and give the same answer? | | | |
-| Does it say how sure it is? | | | |
-| Did it test itself on data it had not seen? | | | |
-| What did it get wrong? | | | |
-| What will the final version keep? | | | |
-
-Hakim should fill this in. Claude is one of the entries, so it should not be the judge.
-
-After that, build one combined version with the best parts of each and the known mistakes fixed.
-
-## When the 2027 season starts
+Two things still need a person:
 
 | When | What to do |
 | --- | --- |
-| Before 14 March 2027 | Nothing to rebuild. The forecast is frozen in `f1/results/forecast_2027.csv` |
-| After the Bahrain race on 14 March | Run `python claude/f1/season_2027.py update` |
-| After every race | Run it again. It adds new races and scores the forecast |
-| After the Hungarian race on 1 August | Compare it with the four Hungarian races in the report |
+| After the Hungarian race on 1 August | Compare it with the four Hungarian races in the F1 report |
 | When the Portuguese season ends in May | Run `soccer/get_data.py`, then `soccer/analyze.py`, to finish the 2026-27 check |
 
-The update was rehearsed on 2026 races and worked. It could still break if the data source changes its format.
+The F1 update was rehearsed on 2026 races and the NBA one on last week's games. Either could still break if a data source changes its format.
 
 ## Only Hakim can do these
 
 - [ ] Check what the course allows. This work was written by an AI, and the notes say so.
 - [ ] Rewrite the main findings in your own words.
 - [ ] Make one decision of your own and defend it, such as a different way to handle traffic or to define the top passer.
-- [ ] Fill in the comparison table above.
 
 ## Be ready to explain
 
@@ -50,6 +33,10 @@ The update was rehearsed on 2026 races and worked. It could still break if the d
 
 **Why compare a club with itself?** It removes everything that stays the same about the club, such as its budget, coach and squad.
 
-**Does losing the top passer matter or not?** It costs about 0.19 points a match. Losing another regular costs about 0.13. The gap could be luck.
+**Does losing the top passer matter or not?** In soccer it costs about 0.19 points a match, against 0.13 for another regular, and the gap could be luck. In the NBA it costs 2.2 points on the scoreboard against 1.4, and most versions of the test say that gap is real.
 
-**What is the weakest part?** For F1, drivers save their tires, so true wear is hidden. For soccer, players do not miss matches at random.
+**Why use QR for the NBA ratings?** There are far more games than teams, so no ratings fit every score. Least squares picks the closest fit. QR turns that into a triangular system that is easy to solve, and new games can be added without starting over.
+
+**Why does the NBA forecast get a third of its games wrong?** A typical game lands 11 points away from what was expected, and about half of all games are decided by less than that. Always picking the home team is right only 55.5% of the time.
+
+**What is the weakest part?** For F1, drivers save their tires, so true wear is hidden. For soccer and the NBA, players do not miss games at random.

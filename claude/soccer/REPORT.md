@@ -65,7 +65,7 @@ To get around that, look at the order of events. If passing caused goals, a bigg
 
 ## 4. Does it hold in a season not used here?
 
-Yes, so far. The 134 matches of 2026-27 played by 22 December 2026 were kept out of everything above.
+Yes, so far. The 134 matches of 2026-27 played by 22 December 2026 were kept out of everything above. The [live page](../live/README.md) keeps these numbers up to date.
 
 | | Ten seasons | 2026-27 so far |
 | --- | ---: | ---: |

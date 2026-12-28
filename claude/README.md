@@ -1,6 +1,10 @@
 # Claude's version
 
-Two questions about sport, answered with real data. Everything in this folder was written by Claude. It builds on Grok's work in the main folders, which is unchanged.
+Three questions about sport, answered with real data, and a page that updates itself every day. Everything in this folder was written by Claude. It builds on Grok's work in the main folders, which is unchanged.
+
+## [Live results](live/README.md)
+
+Every NBA game since the project started on December 25, every Portuguese league match of 2026-27, and Formula 1 once the season opens in March. NBA forecasts are saved before tip-off, then scored.
 
 ## [When should an F1 driver pit?](f1/REPORT.md)
 
@@ -22,17 +26,29 @@ Ten seasons of the Portuguese league, 2.45 million passes.
 
 ![Passing and winning](soccer/figures/3_passing_and_winning.png)
 
+## [Does an NBA team miss its top passer?](nba/REPORT.md)
+
+The same question in another sport, over ten seasons and 11,977 games.
+
+- Without him a team finishes 2.2 points worse. Losing any other regular costs 1.4.
+- Teammates make up 90% of his assists.
+- Losing the top scorer costs more than losing the top passer.
+
+![Points lost by role](nba/figures/1_missing.png)
+
 ## What is here
 
 | Path | What it is |
 | --- | --- |
-| `f1/` and `soccer/` | Report, code, data, results and charts for each question |
+| `live/` | The page that updates every day, the script behind it and its tables |
+| `f1/`, `soccer/`, `nba/` | Report, code, data, results and charts for each question |
 | `CLAUDE_NOTES.md` | What was asked, what was done, and what went wrong along the way |
-| `PREP.md` | Checklist for comparing the AIs, for race day, and for explaining the work |
+| `PREP.md` | What is left for Hakim, and questions to be ready to answer |
 | `games/` | Three small browser games. Their numbers are invented |
-| `run_all.py` | Rebuilds every result and chart in about a minute |
+| `run_all.py` | Rebuilds every study result and chart in about a minute |
 
 ```bash
 python -m pip install -r requirements.txt     # from the repo's main folder
-python claude/run_all.py
+python claude/run_all.py                      # rebuild the three studies
+python claude/live/update.py                  # download new games and refresh the live page
 ```

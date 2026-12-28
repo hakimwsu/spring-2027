@@ -12,12 +12,16 @@ Seasons 2016-17 to 2025-26 are the study. 2026-27 is only used in part 4.
 """
 
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+sys.path.append(str(HERE.parent))
+from stats import Regression, compare, effect
+
 DATA, OUT = HERE / "data", HERE / "results"
 GROK = HERE.parents[1] / "liga-portugal-passing"
 SEED, SHUFFLES = 2027, 2000
@@ -29,8 +33,8 @@ def save(table, name):
     table.to_csv(OUT / f"{name}.csv", index=False, float_format="%.4f", lineterminator="\n")
 
 
-def load():
-    t = pd.read_csv(DATA / "team_matches.csv", parse_dates=["date"])
+def load(folder=DATA):
+    t = pd.read_csv(folder / "team_matches.csv", parse_dates=["date"])
     t["club"] = t.season + "|" + t.team  # one club in one season
     t["rival"] = t.season + "|" + t.opponent
     other = t.set_index(["match", "team"])[["passes", "passes_half", "chance_value"]]
@@ -45,7 +49,7 @@ def load():
     t["chance_difference"] = t.chance_value - other.chance_value.to_numpy()
     t["points"] = np.select([t.goal_difference > 0, t.goal_difference == 0], [3, 1], 0)
 
-    p = pd.read_csv(DATA / "player_matches.csv").merge(pd.read_csv(DATA / "players.csv")[["player", "name"]], on="player")
+    p = pd.read_csv(folder / "player_matches.csv").merge(pd.read_csv(folder / "players.csv")[["player", "name"]], on="player")
     p["club"] = p.season + "|" + p.team
     return t, p
 
@@ -122,35 +126,6 @@ def shares(s):
 # ---------------------------------------------------------------- 2
 
 
-class Regression:
-    """Least squares with a separate level for every club-season and every opponent-season.
-
-    Standard errors are clustered two ways: by club-season, because a club's matches are
-    related, and by match, because the two teams' rows are mirror images of each other.
-    """
-
-    def __init__(self, d, controls, team_level="club"):
-        fixed = [pd.get_dummies(d[team_level]).to_numpy(float), pd.get_dummies(d.rival).to_numpy(float)[:, 1:]]
-        self.d, self.names = d, controls
-        self.Z = np.hstack([d[controls].to_numpy(float)] + fixed)
-        self.inverse = np.linalg.pinv(self.Z.T @ self.Z)
-        self.clubs, self.matches = pd.factorize(d.club)[0], pd.factorize(d.match)[0]
-
-    def fit(self, outcome):
-        y = self.d[outcome].to_numpy(float)
-        b = self.inverse @ (self.Z.T @ y)
-        k = len(self.names)
-        rows = (self.Z * (y - self.Z @ b)[:, None]) @ self.inverse[:, :k]  # each row's pull on the answer
-
-        def spread(groups):
-            total = np.zeros((groups.max() + 1, k))
-            np.add.at(total, groups, rows)
-            return total.T @ total
-
-        v = spread(self.clubs) + spread(self.matches) - rows.T @ rows
-        return pd.Series(b[:k], self.names), pd.DataFrame(v, self.names, self.names)
-
-
 def absence_table(p, r):
     """For each regular and match: did he not start, and was that between his first and last start?"""
     starts = p[p.started.eq(1)]
@@ -181,14 +156,6 @@ def absence_effect(t, x, chosen, team_level="club", others=None):
         d["rest_missing"] = d.rest_missing.fillna(0)
         controls.append("rest_missing")
     return Regression(d.reset_index(), controls, team_level), d
-
-
-def compare(reg, outcome):
-    b, v = reg.fit(outcome)
-    gap = b.top_missing - b.other_missing
-    se = np.sqrt(v.loc["top_missing", "top_missing"] + v.loc["other_missing", "other_missing"] - 2 * v.loc["top_missing", "other_missing"])
-    return {"top": b.top_missing, "top_se": np.sqrt(v.loc["top_missing", "top_missing"]), "other": b.other_missing,
-            "other_se": np.sqrt(v.loc["other_missing", "other_missing"]), "gap": gap, "gap_low": gap - 1.96 * se, "gap_high": gap + 1.96 * se}
 
 
 def absence(t, p, s):
@@ -263,12 +230,6 @@ def shuffle_test(t, x, observed):
 
 
 # ---------------------------------------------------------------- 3
-
-
-def effect(t, outcome, cause, extra=()):
-    b, v = Regression(t, [cause, *extra, "home"]).fit(outcome)
-    se = np.sqrt(v.loc[cause, cause])
-    return {"effect": b[cause], "low": b[cause] - 1.96 * se, "high": b[cause] + 1.96 * se}
 
 
 def between_clubs(t):

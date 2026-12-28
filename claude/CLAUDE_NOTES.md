@@ -2,6 +2,27 @@
 
 Work in this folder was written by Claude. Nothing outside `claude/` was changed.
 
+## 2026-12-28: live page and NBA
+
+**What was asked:** cover every Portuguese league match and every NBA game since the project started, run the analysis after games without being asked, and bring everything up to date.
+
+**What was made:** `live/` (a page that updates itself), `nba/` (a ten-season study and the forecast behind the page) and `stats.py` (the regression that the soccer and NBA studies now share).
+
+**What was decided:**
+
+- The project's first commit was on December 25, 2026, so the NBA games start there. Earlier games are only used to rate the teams.
+- Gemini already has an Elo forecast for the NBA. This one uses least squares instead, and does about as well. The passing question is new.
+- The soccer study stays as it was, with matches through December 22. New matches go on the live page.
+- The daily run writes only to the `claude/live` branch, never to `main`.
+
+**Mistakes Claude made and fixed along the way:**
+
+- An early version of the NBA test counted a player twice when he was both the top passer and the top scorer. That hid most of the gap. The report now compares teams where they are two different players, and shows the other versions too.
+
+**Checked:** the NBA scores from December 26 and 27 match a second source, 20 out of 20. A replay of December 22 to 28 saved a forecast for every game before tip-off, even with one day skipped, and changed none after the game started. Moving the shared code left every soccer result unchanged.
+
+**What was used / what was wrong:** (for Hakim to fill in)
+
 ## 2026-12-26: both projects, rebuilt
 
 **What was asked:** use Grok's work where it helps, build new files on top of it, and make the project as strong as possible. Then prepare for the 2027 season.

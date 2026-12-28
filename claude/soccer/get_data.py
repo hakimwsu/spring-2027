@@ -9,6 +9,7 @@ Writes to data/
     player_matches.csv  one row per player per match he appeared in
     players.csv         player numbers and names
     threat_grid.csv     how dangerous each part of the pitch is (see fit_threat)
+    scoring_grid.csv    how often a shot from each part of the pitch goes in
 
 You only need this script to rebuild those tables. They are already in the repo.
 """
@@ -34,10 +35,10 @@ SHOT_FLAGS = {"penalty": 9, "own_goal": 28, "from_free_kick": 26}
 NX, NY = 16, 12
 
 
-def fetch(name):
+def fetch(name, fresh=False):
     CACHE.mkdir(exist_ok=True)
     path = CACHE / name
-    if not path.exists():
+    if fresh or not path.exists():
         print("Downloading", name)
         urllib.request.urlretrieve(RELEASE + name, path)
     return path
@@ -77,12 +78,12 @@ def fit_threat(passes, shots):
     return threat, goals / np.maximum(np.bincount(shot, minlength=n), 1)
 
 
-def read_events():
+def read_events(seasons, fresh=False):
     columns = ["season", "match_id", "team_id", "player_id", "player_name", "type_id", "minute", "period_id",
                "x", "y", "end_x", "end_y", "outcome", "qualifier_json"]
-    path = fetch("events_Primeira_Liga.parquet")
+    path = fetch("events_Primeira_Liga.parquet", fresh)
     passes, shots, other = [], [], []
-    for season in SEASONS:
+    for season in seasons:
         e = pd.read_parquet(path, columns=columns, filters=[("season", "=", season)])
         e = e[e.period_id.isin([1, 2]) | e.type_id.eq(LINEUP)]
         for kind, flags, store in ((e.type_id.eq(PASS), PASS_FLAGS, passes), (e.type_id.isin(SHOTS), SHOT_FLAGS, shots)):
@@ -120,16 +121,28 @@ def read_lineups(other):
     return t[t.started | t.came_on], set(broken)
 
 
-def main():
-    DATA.mkdir(exist_ok=True)
-    passes, shots, other = read_events()
+def save_grid(values, name):
+    grid = pd.DataFrame(values.reshape(NX, NY), columns=[f"y{i}" for i in range(NY)])
+    grid.rename_axis("x").to_csv(DATA / f"{name}.csv", float_format="%.5f", lineterminator="\n")
+
+
+def saved_grids():
+    return tuple(pd.read_csv(DATA / f"{name}.csv", index_col="x").to_numpy().ravel() for name in ("threat_grid", "scoring_grid"))
+
+
+def build(seasons, folder, grids=None, fresh=False):
+    """Write the tables for these seasons into folder. Without saved grids, fit and save new ones."""
+    folder.mkdir(exist_ok=True)
+    passes, shots, other = read_events(seasons, fresh)
     lineups, broken = read_lineups(other)
     passes = passes[~passes.match_id.isin(broken)]
     shots = shots[~shots.match_id.isin(broken) & ~shots.own_goal]
 
-    threat, scoring = fit_threat(passes[passes.season.isin(GRID_SEASONS)], shots[shots.season.isin(GRID_SEASONS)])
-    grid = pd.DataFrame(threat.reshape(NX, NY), columns=[f"y{i}" for i in range(NY)])
-    grid.rename_axis("x").to_csv(DATA / "threat_grid.csv", float_format="%.5f", lineterminator="\n")
+    if grids is None:
+        grids = fit_threat(passes[passes.season.isin(GRID_SEASONS)], shots[shots.season.isin(GRID_SEASONS)])
+        save_grid(grids[0], "threat_grid")
+        save_grid(grids[1], "scoring_grid")
+    threat, scoring = grids
 
     # Opta's "total pass" leaves out crosses, throw-ins and goalkeeper throws.
     passes["counted"] = ~(passes.cross | passes.throw_in | passes.keeper_throw)
@@ -140,9 +153,9 @@ def main():
     shots["chance"] = np.where(shots.penalty, 0.78, scoring[zone(shots.x, shots.y)])
 
     # Matches, numbered in date order.
-    f = pd.read_parquet(fetch("opta_fixtures.parquet"),
-                        filters=[("competition", "=", "Primeira_Liga"), ("season", "in", SEASONS), ("match_status", "=", "Played")])
-    f = f[~f.match_id.isin(broken)].sort_values(["match_date", "match_id"]).reset_index(drop=True)
+    f = pd.read_parquet(fetch("opta_fixtures.parquet", fresh),
+                        filters=[("competition", "=", "Primeira_Liga"), ("season", "in", seasons), ("match_status", "=", "Played")])
+    f = f[~f.match_id.isin(broken) & f.match_id.isin(passes.match_id)].sort_values(["match_date", "match_id"]).reset_index(drop=True)
     f["match"], f["date"] = f.index + 1, f.match_date.str[:10]
     sides = []
     for us, them, home in (("home", "away", 1), ("away", "home", 0)):
@@ -170,20 +183,20 @@ def main():
     label = passes.groupby("player_id").player_name.agg(lambda s: s.value_counts().index[0])
     number = {p: i + 1 for i, p in enumerate(sorted(players.player_id.unique()))}
     pd.DataFrame({"player": number.values(), "name": [label.get(p, "") for p in number], "opta_id": number.keys()}).to_csv(
-        DATA / "players.csv", index=False, lineterminator="\n")
+        folder / "players.csv", index=False, lineterminator="\n")
 
     players = players.assign(player=players.player_id.map(number), team=players.team_id.map(names), started=players.started.astype(int))
     for c in ("minutes", "passes", "completed", "key_passes"):
         players[c] = players[c].astype(int)
     players[["season", "match", "team", "player", "line", "started", "minutes", "passes", "completed", "key_passes", "threat"]].sort_values(
         ["match", "team", "started", "player"], ascending=[True, True, False, True]).to_csv(
-        DATA / "player_matches.csv", index=False, float_format="%.4f", lineterminator="\n")
+        folder / "player_matches.csv", index=False, float_format="%.4f", lineterminator="\n")
     rename = dict(zip(teams.team, teams.team_id.map(names)))
     teams = teams.assign(team=teams.team.map(rename), opponent=teams.opponent.map(rename))
     teams[["season", "match", "date", "team", "opponent", "home"] + whole + ["threat", "chance_value"]].sort_values(
-        ["match", "home"], ascending=[True, False]).to_csv(DATA / "team_matches.csv", index=False, float_format="%.4f", lineterminator="\n")
+        ["match", "home"], ascending=[True, False]).to_csv(folder / "team_matches.csv", index=False, float_format="%.4f", lineterminator="\n")
     print(len(f), "matches,", len(players), "player-matches,", len(number), "players; skipped", len(broken))
 
 
 if __name__ == "__main__":
-    main()
+    build(SEASONS, DATA)

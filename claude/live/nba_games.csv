@@ -1,0 +1,26 @@
+game,date,away,home,away_points,home_points,away_assists,away_top_passer,away_top_passer_assists,home_assists,home_top_passer,home_top_passer_assists,expected_home_margin,home_chance,forecast,right
+401909097,2026-12-25,Spurs,Knicks,93,91,20,Dylan Harper,9,20,Mikal Bridges,5,-4.395,0.379,worked out afterwards,1
+401909098,2026-12-25,Heat,Celtics,85,131,19,Dru Smith,4,29,Jayson Tatum,9,7.709,0.705,worked out afterwards,1
+401909099,2026-12-25,76ers,Lakers,126,104,27,LeBron James,6,20,Austin Reaves,6,5.854,0.659,worked out afterwards,0
+401909100,2026-12-25,Thunder,Timberwolves,114,107,26,Shai Gilgeous-Alexander,7,27,Rudy Gobert,5,2.824,0.578,worked out afterwards,0
+401909101,2026-12-25,Nuggets,Warriors,116,108,29,Nikola Jokic,14,28,Yaxel Lendeborg,8,-0.744,0.479,worked out afterwards,1
+401910187,2026-12-26,Trail Blazers,Wizards,113,123,23,Ja Morant,9,31,Trae Young,10,-6.761,0.318,worked out afterwards,0
+401910188,2026-12-26,Hornets,Hawks,111,107,25,Brandon Miller,7,27,Kingston Flemings,8,6.388,0.673,worked out afterwards,0
+401910189,2026-12-26,Pacers,Jazz,118,114,24,Pascal Siakam,8,24,Keyonte George,8,-2.950,0.418,worked out afterwards,1
+401910190,2026-12-26,Pelicans,Nets,110,113,15,Zion Williamson,4,24,Day'Ron Sharpe,5,2.253,0.563,worked out afterwards,1
+401910191,2026-12-26,Raptors,Magic,84,94,22,Immanuel Quickley,6,24,Desmond Bane,6,1.003,0.528,worked out afterwards,1
+401910192,2026-12-26,Pistons,Bulls,115,106,30,Daniss Jenkins,13,27,Josh Giddey,9,-5.044,0.362,worked out afterwards,1
+401910193,2026-12-26,Suns,Mavericks,109,117,20,Collin Gillespie,5,28,Cooper Flagg,15,2.738,0.576,worked out afterwards,1
+401910194,2026-12-26,Grizzlies,Clippers,122,100,31,Cam Spencer,11,20,Jalen Pickett,7,-6.385,0.327,worked out afterwards,1
+401910195,2026-12-27,Thunder,Rockets,119,102,22,Bennett Stirtz,8,19,Fred VanVleet,5,5.241,0.643,worked out afterwards,0
+401910196,2026-12-27,Wizards,Cavaliers,104,123,28,Trae Young,13,28,James Harden,7,8.952,0.735,worked out afterwards,1
+401910197,2026-12-27,Hornets,Heat,129,123,23,Dennis Schroder,7,31,Davion Mitchell,6,6.269,0.670,worked out afterwards,0
+401910198,2026-12-27,Nets,Knicks,106,115,26,Day'Ron Sharpe,6,28,Jalen Brunson,7,10.180,0.762,worked out afterwards,1
+401910199,2026-12-27,Bucks,Magic,92,113,23,Kasparas Jakucionis,6,28,Wendell Carter Jr.,6,6.050,0.664,worked out afterwards,1
+401910200,2026-12-27,Jazz,Kings,122,117,34,Keyonte George,14,28,Domantas Sabonis,7,-0.837,0.477,worked out afterwards,1
+401910201,2026-12-27,Trail Blazers,Pistons,97,104,23,Ja Morant,6,29,Ausar Thompson,9,3.422,0.595,worked out afterwards,1
+401910202,2026-12-27,Hawks,Spurs,96,132,20,Kingston Flemings,5,34,Dylan Harper,8,8.745,0.730,worked out afterwards,1
+401910203,2026-12-27,Pacers,Nuggets,102,125,29,Andrew Nembhard,7,28,Nikola Jokic,12,6.127,0.666,worked out afterwards,1
+401910204,2026-12-27,Timberwolves,Warriors,104,105,27,Ayo Dosunmu,6,27,Brandin Podziemski,4,-3.927,0.392,worked out afterwards,0
+401910205,2026-12-27,76ers,Clippers,119,117,20,Tyrese Maxey,8,25,Aaron Gordon,7,-5.494,0.350,worked out afterwards,1
+401910206,2026-12-27,Grizzlies,Lakers,98,110,18,Cam Spencer,4,28,Austin Reaves,9,2.862,0.579,worked out afterwards,1
