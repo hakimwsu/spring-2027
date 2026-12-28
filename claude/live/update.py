@@ -602,6 +602,7 @@ ABOUT = """## How this page works
 - **Assists stand in for passes in the NBA**, because box scores do not count passes. "Top passer" means the most assists in that game, or per 36 minutes over the season.
 - **Soccer passes** leave out crosses, throw-ins and goalkeeper throws, as Opta does. "Danger" is how much a player's passes raise the chance of scoring.
 - **Late data:** a game posted late is picked up the next day.
+- **Proof:** each forecast is stored with the time it was saved, in [nba_forecasts.csv](nba_forecasts.csv) and [soccer_forecasts.csv](soccer_forecasts.csv). The History button on GitHub shows that it was there before the game.
 
 **Sources.** NBA data: [SportsDataverse](https://github.com/sportsdataverse/sportsdataverse-data) (sportsdataverse.org), CC BY 4.0, from ESPN box scores. Soccer: Opta events from [pannadata](https://github.com/peteowen1/pannadata). F1: timing from [TracingInsights](https://github.com/TracingInsights).
 
