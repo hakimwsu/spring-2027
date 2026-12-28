@@ -1,6 +1,6 @@
 # Live results
 
-Updated Monday, December 28, 2026, 10:57 AM Pacific.
+Updated Monday, December 28, 2026, 11:09 AM Pacific.
 
 ## NBA
 
@@ -10,10 +10,10 @@ Updated Monday, December 28, 2026, 10:57 AM Pacific.
 
 | Pacific | Game | Forecast |
 | --- | --- | --- |
-| 4:30 PM | Pelicans at Raptors | Raptors 68% |
-| 5:00 PM | Cavaliers at Celtics | Celtics 82% |
-| 6:00 PM | Warriors at Suns | Suns 60% |
-| 7:30 PM | Timberwolves at Nuggets | Timberwolves 53% |
+| 4:30&nbsp;PM | Pelicans at Raptors | Raptors 68% |
+| 5:00&nbsp;PM | Cavaliers at Celtics | Celtics 82% |
+| 6:00&nbsp;PM | Warriors at Suns | Suns 60% |
+| 7:30&nbsp;PM | Timberwolves at Nuggets | Timberwolves 53% |
 
 Forecasts are saved before tip-off and never changed once a game starts.
 
@@ -21,32 +21,32 @@ Forecasts are saved before tip-off and never changed once a game starts.
 
 | Game | Assists | Most assists |
 | --- | --- | --- |
-| **Thunder 119**, Rockets 102 | 22–19 | Stirtz 8, VanVleet 5 |
-| Wizards 104, **Cavaliers 123** | 28–28 | Young 13, Harden 7 |
-| **Hornets 129**, Heat 123 | 23–31 | Schroder 7, Mitchell 6 |
-| Nets 106, **Knicks 115** | 26–28 | Sharpe 6, Brunson 7 |
-| Bucks 92, **Magic 113** | 23–28 | Jakucionis 6, Carter Jr. 6 |
-| **Jazz 122**, Kings 117 | 34–28 | George 14, Sabonis 7 |
-| Trail Blazers 97, **Pistons 104** | 23–29 | Morant 6, Thompson 9 |
-| Hawks 96, **Spurs 132** | 20–34 | Flemings 5, Harper 8 |
-| Pacers 102, **Nuggets 125** | 29–28 | Nembhard 7, Jokic 12 |
-| Timberwolves 104, **Warriors 105** | 27–27 | Dosunmu 6, Podziemski 4 |
-| **76ers 119**, Clippers 117 | 20–25 | Maxey 8, Gordon 7 |
-| Grizzlies 98, **Lakers 110** | 18–28 | Spencer 4, Reaves 9 |
+| **Thunder 119**<br>Rockets 102 | 22<br>19 | Stirtz 8<br>VanVleet 5 |
+| Wizards 104<br>**Cavaliers 123** | 28<br>28 | Young 13<br>Harden 7 |
+| **Hornets 129**<br>Heat 123 | 23<br>31 | Schroder 7<br>Mitchell 6 |
+| Nets 106<br>**Knicks 115** | 26<br>28 | Sharpe 6<br>Brunson 7 |
+| Bucks 92<br>**Magic 113** | 23<br>28 | Jakucionis 6<br>Carter Jr. 6 |
+| **Jazz 122**<br>Kings 117 | 34<br>28 | George 14<br>Sabonis 7 |
+| Trail Blazers 97<br>**Pistons 104** | 23<br>29 | Morant 6<br>Thompson 9 |
+| Hawks 96<br>**Spurs 132** | 20<br>34 | Flemings 5<br>Harper 8 |
+| Pacers 102<br>**Nuggets 125** | 29<br>28 | Nembhard 7<br>Jokic 12 |
+| Timberwolves 104<br>**Warriors 105** | 27<br>27 | Dosunmu 6<br>Podziemski 4 |
+| **76ers 119**<br>Clippers 117 | 20<br>25 | Maxey 8<br>Gordon 7 |
+| Grizzlies 98<br>**Lakers 110** | 18<br>28 | Spencer 4<br>Reaves 9 |
 
 <details>
 <summary>Saturday, December 26: 8 games</summary>
 
 | Game | Assists | Most assists |
 | --- | --- | --- |
-| Trail Blazers 113, **Wizards 123** | 23–31 | Morant 9, Young 10 |
-| **Hornets 111**, Hawks 107 | 25–27 | Miller 7, Flemings 8 |
-| **Pacers 118**, Jazz 114 | 24–24 | Siakam 8, George 8 |
-| Pelicans 110, **Nets 113** | 15–24 | Williamson 4, Sharpe 5 |
-| Raptors 84, **Magic 94** | 22–24 | Quickley 6, Bane 6 |
-| **Pistons 115**, Bulls 106 | 30–27 | Jenkins 13, Giddey 9 |
-| Suns 109, **Mavericks 117** | 20–28 | Gillespie 5, Flagg 15 |
-| **Grizzlies 122**, Clippers 100 | 31–20 | Spencer 11, Pickett 7 |
+| Trail Blazers 113<br>**Wizards 123** | 23<br>31 | Morant 9<br>Young 10 |
+| **Hornets 111**<br>Hawks 107 | 25<br>27 | Miller 7<br>Flemings 8 |
+| **Pacers 118**<br>Jazz 114 | 24<br>24 | Siakam 8<br>George 8 |
+| Pelicans 110<br>**Nets 113** | 15<br>24 | Williamson 4<br>Sharpe 5 |
+| Raptors 84<br>**Magic 94** | 22<br>24 | Quickley 6<br>Bane 6 |
+| **Pistons 115**<br>Bulls 106 | 30<br>27 | Jenkins 13<br>Giddey 9 |
+| Suns 109<br>**Mavericks 117** | 20<br>28 | Gillespie 5<br>Flagg 15 |
+| **Grizzlies 122**<br>Clippers 100 | 31<br>20 | Spencer 11<br>Pickett 7 |
 
 </details>
 
@@ -55,11 +55,11 @@ Forecasts are saved before tip-off and never changed once a game starts.
 
 | Game | Assists | Most assists |
 | --- | --- | --- |
-| **Spurs 93**, Knicks 91 | 20–20 | Harper 9, Bridges 5 |
-| Heat 85, **Celtics 131** | 19–29 | Smith 4, Tatum 9 |
-| **76ers 126**, Lakers 104 | 27–20 | James 6, Reaves 6 |
-| **Thunder 114**, Timberwolves 107 | 26–27 | Gilgeous-Alexander 7, Gobert 5 |
-| **Nuggets 116**, Warriors 108 | 29–28 | Jokic 14, Lendeborg 8 |
+| **Spurs 93**<br>Knicks 91 | 20<br>20 | Harper 9<br>Bridges 5 |
+| Heat 85<br>**Celtics 131** | 19<br>29 | Smith 4<br>Tatum 9 |
+| **76ers 126**<br>Lakers 104 | 27<br>20 | James 6<br>Reaves 6 |
+| **Thunder 114**<br>Timberwolves 107 | 26<br>27 | Gilgeous-Alexander 7<br>Gobert 5 |
+| **Nuggets 116**<br>Warriors 108 | 29<br>28 | Jokic 14<br>Lendeborg 8 |
 
 </details>
 
@@ -114,17 +114,17 @@ Forecasts are saved before tip-off and never changed once a game starts.
 
 ### Latest matches
 
-| Date | Match | Passes | Busiest passer |
+| Date | Home, then away | Passes | Busiest passer |
 | --- | --- | --- | --- |
-| Dec 27 | Santa Clara **4–0** Estrela da Amadora | 384–340 | Pedro Pacheco 63, Luan Patrick 50 |
-| Dec 22 | Sporting **3–1** Estoril | 637–266 | Iván Fresneda 86, J. Holsgrove 43 |
-| Dec 22 | Braga **3–2** Académico de Viseu | 486–401 | João Moutinho 87, A. Correia 61 |
-| Dec 21 | Rio Ave **2–5** Benfica | 416–536 | Diogo Nascimento 67, C. Lenglet 101 |
-| Dec 21 | Famalicão **3–4** Porto | 411–510 | L. Realpe 62, J. Kiwior 102 |
-| Dec 20 | Santa Clara **1–1** Vitória SC | 393–302 | Emanuel Moreira 57, T. Strata 41 |
-| Dec 20 | Nacional **1–1** Moreirense | 493–242 | Zé Vitor 100, Maracás 36 |
-| Dec 20 | Estrela da Amadora **1–1** Marítimo | 324–433 | Joan Jordán 44, M. Dominguez 64 |
-| Dec 19 | Arouca **1–1** Casa Pia | 537–221 | José Fontán 89, P. Sequeira 30 |
+| Dec&nbsp;27 | Santa Clara **4**<br>Estrela da Amadora **0** | 384<br>340 | Pedro Pacheco 63<br>Luan Patrick 50 |
+| Dec&nbsp;22 | Sporting **3**<br>Estoril **1** | 637<br>266 | Iván Fresneda 86<br>J. Holsgrove 43 |
+| Dec&nbsp;22 | Braga **3**<br>Académico de Viseu **2** | 486<br>401 | João Moutinho 87<br>A. Correia 61 |
+| Dec&nbsp;21 | Rio Ave **2**<br>Benfica **5** | 416<br>536 | Diogo Nascimento 67<br>C. Lenglet 101 |
+| Dec&nbsp;21 | Famalicão **3**<br>Porto **4** | 411<br>510 | L. Realpe 62<br>J. Kiwior 102 |
+| Dec&nbsp;20 | Santa Clara **1**<br>Vitória SC **1** | 393<br>302 | Emanuel Moreira 57<br>T. Strata 41 |
+| Dec&nbsp;20 | Nacional **1**<br>Moreirense **1** | 493<br>242 | Zé Vitor 100<br>Maracás 36 |
+| Dec&nbsp;20 | Estrela da Amadora **1**<br>Marítimo **1** | 324<br>433 | Joan Jordán 44<br>M. Dominguez 64 |
+| Dec&nbsp;19 | Arouca **1**<br>Casa Pia **1** | 537<br>221 | José Fontán 89<br>P. Sequeira 30 |
 
 Next, Dec 28: Marítimo v Braga, Gil Vicente v Arouca, Porto v Nacional.
 

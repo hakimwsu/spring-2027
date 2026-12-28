@@ -73,6 +73,11 @@ def short_day(d):
     return f"{d:%b} {d.day}"
 
 
+def stack(first, second):
+    """Two lines in one table cell, one per team, so nothing breaks in an odd place on a phone."""
+    return f"{first}<br>{second}"
+
+
 def table(header, rows):
     return ["| " + " | ".join(header) + " |", "|" + " --- |" * len(header)] + ["| " + " | ".join(map(str, r)) + " |" for r in rows]
 
@@ -208,11 +213,11 @@ def nba_rows(games):
     rows = []
     for g in games.itertuples():
         sides = [(g.away, g.away_points), (g.home, g.home_points)]
-        score = ", ".join(f"**{n} {s}**" if s == max(g.away_points, g.home_points) else f"{n} {s}" for n, s in sides)
+        score = stack(*(f"**{n} {s}**" if s == max(g.away_points, g.home_points) else f"{n} {s}" for n, s in sides))
         who, how = pick(g)
         said = f"{who} {how:.0%} {'✓' if g.right else '✗'}" if g.forecast.startswith("saved") else ""
-        lead = f"{last_name(g.away_top_passer)} {g.away_top_passer_assists}, {last_name(g.home_top_passer)} {g.home_top_passer_assists}"
-        rows.append((score, f"{g.away_assists}–{g.home_assists}", lead) + ((said,) if games.forecast.str.startswith("saved").any() else ()))
+        lead = stack(f"{last_name(g.away_top_passer)} {g.away_top_passer_assists}", f"{last_name(g.home_top_passer)} {g.home_top_passer_assists}")
+        rows.append((score, stack(g.away_assists, g.home_assists), lead) + ((said,) if games.forecast.str.startswith("saved").any() else ()))
     header = ["Game", "Assists", "Most assists"] + (["Forecast"] if games.forecast.str.startswith("saved").any() else [])
     return table(header, rows)
 
@@ -232,7 +237,7 @@ def nba_page(season, games, done, forecasts, stars, clubs, t, late, now):
         for (r, at) in zip(coming.itertuples(), local):
             if at.date() == day:
                 who, how = pick(r)
-                rows.append((f"{at:%-I:%M %p}", f"{r.away} at {r.home}", f"{who} {how:.0%}"))
+                rows.append((f"{at:%-I:%M}&nbsp;{at:%p}", f"{r.away} at {r.home}", f"{who} {how:.0%}"))
         lines += [f"### Next: {long_day(day)}", "", *table(["Pacific", "Game", "Forecast"], rows), "",
                   "Forecasts are saved before tip-off and never changed once a game starts.", ""]
     scored = games[games.forecast.str.startswith("saved")]
@@ -363,9 +368,9 @@ def soccer_page(study, t, matches, top, danger, clubs, late, coming):
              "### Latest matches", ""]
     rows = []
     for m in matches.iloc[::-1].head(9).itertuples():
-        rows.append((short_day(m.date), f"{m.home} **{m.home_goals}–{m.away_goals}** {m.away}", f"{m.home_passes}–{m.away_passes}",
-                     f"{m.home_busiest} {m.home_busiest_passes}, {m.away_busiest} {m.away_busiest_passes}"))
-    lines += [*table(["Date", "Match", "Passes", "Busiest passer"], rows), ""]
+        rows.append((short_day(m.date).replace(" ", "&nbsp;"), stack(f"{m.home} **{m.home_goals}**", f"{m.away} **{m.away_goals}**"),
+                     stack(m.home_passes, m.away_passes), stack(f"{m.home_busiest} {m.home_busiest_passes}", f"{m.away_busiest} {m.away_busiest_passes}")))
+    lines += [*table(["Date", "Home, then away", "Passes", "Busiest passer"], rows), ""]
     if len(late):
         lines += ["Still waiting for: " + ", ".join(f"{short(f.home_team)} v {short(f.away_team)} ({short_day(f.date)})" for f in late.itertuples()) + ".", ""]
     if len(coming):
