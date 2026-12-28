@@ -87,6 +87,14 @@ Exact aggregate metrics (no invented directed pass edges); `2025-26` and `2026-2
 
 ---
 
+## Project 3 · NBA game forecasts
+
+Start with the [findings and figure](nba/FINDINGS.md) or [reproduce the analysis](nba/README.md). The [snapshot](nba/data/games.csv) contains 5,385 regular-season games. The first season supplies training data. Three complete seasons and a separate partial season test the forecasts.
+
+Across the 3,690 completed test games, adding rest to Elo gave 2,461 correct picks versus 2,438. The [paired 95% interval](nba/results/comparisons.csv) for the change in log loss includes zero. The advantage reversed in 2025–26. The 465 games through December 26, 2026 have their own [partial-season results](nba/results/summary.csv).
+
+---
+
 ## Working Rules
 - Do not overwrite `GROK_BOT.md`, `GROK_BOT_FINDINGS.md`, `GROK_BOT_REPORT.md`, or `claude/`.
 - Verify every number directly against committed CSV/JSON files before presenting.
