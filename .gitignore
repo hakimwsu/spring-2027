@@ -7,6 +7,9 @@ venv/
 *.parquet
 data/raw/
 **/cache/
+data/f1/cache/
+fastf1_http_cache.sqlite*
+.fastf1/
 .DS_Store
 f1-pit-strategy/outputs/pipeline/
 .pytest_cache/
