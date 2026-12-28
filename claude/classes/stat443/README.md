@@ -65,10 +65,13 @@ The fit passes a chi-square test easily (5.9 on 6 degrees of freedom, p = 0.43).
 **There is a twist.** The home side's goals alone do *not* fit, and neither do the away side's (p < 0.001 for both). Strong and weak teams have different averages, which spreads the counts out. But when one side scores a lot, the other usually scores less. That **negative covariance** cancels the extra spread:
 
 ```math
-\text{Var}(H + A) = 1.61 + 1.29 + 2(-0.17) = 2.57
+\begin{aligned}
+\text{Var}(H + A) &= 1.613 + 1.292 - 2(0.168) \\
+&= 2.569
+\end{aligned}
 ```
 
-A Poisson count has a variance equal to its mean, and the mean here is 2.59.
+A Poisson count has a variance equal to its mean, and the mean here is 2.593.
 
 ## 4. Nothing is "due"
 
@@ -144,19 +147,19 @@ Through December 27, about 27% in the NBA and 28% in Portugal of the spread betw
 
 | NBA | Record | Wins now | Best guess of true strength |
 | --- | --- | --- | --- |
-| Spurs | 28–6 | 82% | **74%** |
-| Lakers | 24–8 | 75% | **68%** |
-| Celtics | 23–8 | 74% | **67%** |
-| Bucks | 5–28 | 15% | **24%** |
-| Kings | 4–26 | 13% | **24%** |
+| Spurs | 28–⁠6 | 82% | **74%** |
+| Lakers | 24–⁠8 | 75% | **68%** |
+| Celtics | 23–⁠8 | 74% | **67%** |
+| Bucks | 5–⁠28 | 15% | **24%** |
+| Kings | 4–⁠26 | 13% | **24%** |
 
-| Portugal | Won–drew–lost | Points per match now | Best guess of true strength |
+| Portugal | Won, drew, lost | Points per match now | Best guess of true strength |
 | --- | --- | --- | --- |
-| Porto | 14–1–0 | 2.87 | **2.45** |
-| Benfica | 13–1–1 | 2.67 | **2.30** |
-| Sporting | 10–3–2 | 2.20 | **1.97** |
-| Marítimo | 2–3–9 | 0.64 | **0.86** |
-| Estoril | 1–3–10 | 0.43 | **0.71** |
+| Porto | 14–⁠1–⁠0 | 2.87 | **2.45** |
+| Benfica | 13–⁠1–⁠1 | 2.67 | **2.30** |
+| Sporting | 10–⁠3–⁠2 | 2.20 | **1.97** |
+| Marítimo | 2–⁠3–⁠9 | 0.64 | **0.86** |
+| Estoril | 1–⁠3–⁠10 | 0.43 | **0.71** |
 <!-- end daily -->
 
 ## Run it

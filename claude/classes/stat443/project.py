@@ -16,7 +16,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 CLAUDE = HERE.parents[1]
 sys.path[:0] = [str(HERE.parent), str(CLAUDE)]
-from games import LEAGUES, load, put_daily, table
+from games import LEAGUES, load, put_daily, record, table
 
 DATA, OUT, FIG = HERE / "data", HERE / "results", HERE / "figures"
 
@@ -204,11 +204,11 @@ def daily():
         said.append(f"{luck:.0%} in {'the NBA' if league == 'NBA' else 'Portugal'}")
         pick = pd.concat([t.head(3), t.tail(2)])
         if league == "NBA":
-            rows = [(n, f"{r.won}–{r.games - r.won}", f"{r.now:.0%}", f"**{r.guess:.0%}**") for n, r in zip(pick.index, pick.itertuples())]
+            rows = [(n, record(r.won, r.games - r.won), f"{r.now:.0%}", f"**{r.guess:.0%}**") for n, r in zip(pick.index, pick.itertuples())]
             header = ["NBA", "Record", "Wins now", "Best guess of true strength"]
         else:
-            rows = [(n, f"{r.won}–{r.drew}–{r.games - r.won - r.drew}", f"{r.now:.2f}", f"**{r.guess:.2f}**") for n, r in zip(pick.index, pick.itertuples())]
-            header = ["Portugal", "Won–drew–lost", "Points per match now", "Best guess of true strength"]
+            rows = [(n, record(r.won, r.drew, r.games - r.won - r.drew), f"{r.now:.2f}", f"**{r.guess:.2f}**") for n, r in zip(pick.index, pick.itertuples())]
+            header = ["Portugal", "Won, drew, lost", "Points per match now", "Best guess of true strength"]
         lines += [*table(header, rows), ""]
     text = f"about {said[0]} and {said[1]} of the spread between teams is still luck"
     put_daily(HERE / "README.md", [f"Through {last:%B} {last.day}, {text}. The best guess pulls each record toward average by that much. Top three and bottom two:", "", *lines[:-1]])

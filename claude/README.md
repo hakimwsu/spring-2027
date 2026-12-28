@@ -13,8 +13,11 @@ Every NBA game since the project started on December 25, every Portuguese league
 | **[MATH 448](classes/math448/README.md)**<br>Numerical Analysis | Score progression, interpolation and numerical integration | 🏀 NBA |
 | **[MATH 453](classes/math453/README.md)**<br>Graph Theory | Circular wins, team rankings and network analysis | 🏀 NBA<br>⚽ Liga Portugal |
 | **[MATH 464](classes/math464/README.md)**<br>Linear Optimization | Optimal team ratings with linear programming and the simplex method | 🏀 NBA<br>⚽ Liga Portugal |
+| **[STAT 443](classes/stat443/README.md)**<br>Probability | How much of a league table is luck? | 🏀 NBA<br>⚽ Liga Portugal |
+| **[STAT 512](classes/stat512/README.md)**<br>Design and ANOVA | Tired legs, thin air and empty arenas | 🏀 NBA |
+| **[STAT 530](classes/stat530/README.md)**<br>Regression | Why F1 tires look like they never wear out | 🏎️ F1 |
 
-Each page has practice problems with answers and numbers that update daily.
+Each page has five practice problems with answers, and numbers that update by themselves.
 
 ![Circle of 30 NBA teams](classes/math453/figures/1_nba_circle.png)
 

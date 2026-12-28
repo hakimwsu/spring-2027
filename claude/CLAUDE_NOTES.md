@@ -6,13 +6,14 @@ Work in this folder was written by Claude. Nothing outside `claude/` was changed
 
 **What was asked:** organize the project by class, with score progression for MATH 448, circular wins for MATH 453 and ratings with linear programming for MATH 464. Then do as much as possible while Hakim was away.
 
-**What was made:** `classes/`, with a page, code, charts and practice problems for each class. The daily update refreshes the last part of every page.
+**What was made:** `classes/`, with a page, code, charts and practice problems for each class. The daily update refreshes the last part of every page. STAT 443, 512 and 530 were added in the same format, because Hakim wants a head start on the MS in statistics.
 
 **What was decided:**
 
 - The methods are written out by hand, because that is what the classes teach. Each one was then checked against a standard library.
 - Every study uses games through December 27, 2026, so the numbers in the text stay true. Newer games only change the daily part.
-- Results that did not work out are kept in. The average lead does not predict better than the final score, and the linear program does not beat least squares.
+- Results that did not work out are kept in. The average lead does not predict better than the final score, the linear program does not beat least squares, and no single arena can be shown to be special.
+- The altitude question in STAT 512 was written after the list of arenas had been seen. It counts as planned only because thin air was suspected long before, and the page says so.
 
 **Checked:** interpolation and integration against SciPy, graph tools against NetworkX, the simplex method against HiGHS. All agree to rounding error. Every practice answer was worked out in code.
 

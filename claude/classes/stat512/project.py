@@ -189,7 +189,7 @@ def daily():
     rows = []
     for c in old.itertuples():
         now = g[g.home_tired.eq(bool(c.home_tired)) & g.away_tired.eq(bool(c.away_tired))]
-        what = f"{'Tired' if c.home_tired else 'Rested'} home team, {'tired' if c.away_tired else 'rested'} visitors"
+        what = {(0, 0): "Both rested", (0, 1): "Only visitors tired", (1, 0): "Only home team tired", (1, 1): "Both tired"}[(c.home_tired, c.away_tired)]
         rows.append((what, f"{c.mean:+.1f}", f"{now.margin.mean():+.1f}" if len(now) else "", len(now)))
     last = g.date.max()
     average = g.margin.mean()

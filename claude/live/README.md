@@ -1,6 +1,6 @@
 # Live results
 
-Updated Monday, December 28, 2026, 11:25 AM Pacific.
+Updated Monday, December 28, 2026, 11:37 AM Pacific.
 
 ## NBA
 
@@ -184,6 +184,9 @@ The 2027 season opens with the Bahrain Grand Prix on Sunday, March 14. The forec
 | [MATH 448](../classes/math448/README.md)<br>Numerical Analysis | The winner was behind on average in 90 of 477 NBA games (19%) |
 | [MATH 453](../classes/math453/README.md)<br>Graph Theory | No ranking of the NBA can avoid 115 upsets, or 11 in Portugal |
 | [MATH 464](../classes/math464/README.md)<br>Linear Optimization | The linear program rates the Rockets and Benfica highest |
+| [STAT 443](../classes/stat443/README.md)<br>Applied Probability | About 27% in the NBA and 28% in Portugal of the spread between teams is still luck |
+| [STAT 512](../classes/stat512/README.md)<br>Design and ANOVA | Home teams are +1.1 points better than their visitors this season |
+| [STAT 530](../classes/stat530/README.md)<br>Regression | The logistic model puts the chance of a two-stop race in Bahrain at 83% |
 
 ## How this page works
 

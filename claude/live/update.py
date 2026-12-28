@@ -472,6 +472,9 @@ def class_projects(now):
         ("math448", "MATH 448", "Numerical Analysis", tool("classes/math448", "project").daily(tool("nba", "get_data"))),
         ("math453", "MATH 453", "Graph Theory", tool("classes/math453", "project").daily()),
         ("math464", "MATH 464", "Linear Optimization", tool("classes/math464", "project").daily()),
+        ("stat443", "STAT 443", "Applied Probability", tool("classes/stat443", "project").daily()),
+        ("stat512", "STAT 512", "Design and ANOVA", tool("classes/stat512", "project").daily()),
+        ("stat530", "STAT 530", "Regression", tool("classes/stat530", "project").daily()),
     ]
     rows = [(f"[{code}](../classes/{folder}/README.md)<br>{title}", line[0].upper() + line[1:]) for folder, code, title, line in today]
     return table(["Class", "Today"], rows), "Class projects: refreshed"

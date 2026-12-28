@@ -35,6 +35,11 @@ def table(header, rows):
     return ["| " + " | ".join(header) + " |", "|" + " --- |" * len(header)] + ["| " + " | ".join(map(str, r)) + " |" for r in rows]
 
 
+def record(*parts):
+    """A record such as 28–6, with invisible joiners so a phone never splits it over two lines."""
+    return "–\u2060".join(map(str, parts))
+
+
 def put_daily(page, lines):
     """Replace the part of a page between the two daily markers."""
     text = page.read_text()

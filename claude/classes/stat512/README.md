@@ -132,10 +132,10 @@ Through December 27, home teams have won by +1.1 points on average this season, 
 
 | Average home margin | Ten seasons | This season | Games |
 | --- | --- | --- | --- |
-| Rested home team, rested visitors | +2.0 | +0.1 | 344 |
-| Rested home team, tired visitors | +4.2 | +7.1 | 60 |
-| Tired home team, rested visitors | -0.5 | +2.0 | 48 |
-| Tired home team, tired visitors | +2.6 | +0.0 | 24 |
+| Both rested | +2.0 | +0.1 | 344 |
+| Only visitors tired | +4.2 | +7.1 | 60 |
+| Only home team tired | -0.5 | +2.0 | 48 |
+| Both tired | +2.6 | +0.0 | 24 |
 
 Small groups swing a lot: with 50 games, an average can be off by 4 points through luck alone.
 <!-- end daily -->

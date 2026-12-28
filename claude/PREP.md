@@ -21,7 +21,7 @@ The F1 update was rehearsed on 2026 races and the NBA one on last week's games. 
 
 ## Study with the class pages
 
-Start with the practice problems on the [448](classes/math448/README.md#practice), [453](classes/math453/README.md#practice) and [464](classes/math464/README.md#practice) pages. Do them on paper, then open the answers.
+Start with the practice problems for the classes you are taking: [MATH 448](classes/math448/README.md#practice), [453](classes/math453/README.md#practice) and [464](classes/math464/README.md#practice). For the MS in statistics, begin with [STAT 443](classes/stat443/README.md#practice), then [512](classes/stat512/README.md#practice) and [530](classes/stat530/README.md#practice). Do them on paper, then open the answers.
 
 ## Be ready to explain
 
@@ -48,5 +48,11 @@ Start with the practice problems on the [448](classes/math448/README.md#practice
 **Every team could reach every other on November 2. Why was there still no full circle?** Two teams had each beaten only one opponent, and it was the same one. In a circle each team needs its own team to beat.
 
 **How do you know the linear program found the best ratings?** Its dual gives the same total. Any dual answer is a floor under every possible total miss, so nothing can be lower.
+
+**A team starts 9-3. Why not say it is a 75% team?** After 12 NBA games the table is half luck. The best guess counts 12 extra games at 50%, which gives 62.5%.
+
+**The Nuggets have the best home edge. Why is that not proof?** With 30 arenas, one of them looks that special by luck 61% of the time.
+
+**Why do F1 tires look like they never wear out?** Cars get lighter as tires get older, and the two effects cancel. The wear only shows once fuel is in the model.
 
 **What is the weakest part?** For F1, drivers save their tires, so true wear is hidden. For soccer and the NBA, players do not miss games at random.

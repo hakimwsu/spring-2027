@@ -141,7 +141,7 @@ def draw(steps, pairs, history, curve, out):
     s27 = pd.read_csv(CLAUDE / "f1/results/forecast_2027.csv").set_index("race").loc["Bahrain"]
     dots(ax, [s27.index_2027], [100 * s27.chance_two_stop], ORANGE, 110)
     ax.annotate(f"Bahrain 2027: {s27.chance_two_stop:.0%}", (s27.index_2027, 100 * s27.chance_two_stop), (10, -18), textcoords="offset points", fontsize=11, color=INK)
-    ax.text(12.5, 91, "two stops", ha="right", color=SOFT, fontsize=10)
+    ax.text(0.1, 91, "two stops", ha="left", color=SOFT, fontsize=10)
     ax.text(12.5, 5, "one stop", ha="right", color=SOFT, fontsize=10)
     ax.set(xlabel="Stop index, from earlier races at the same track", ylabel="Chance of a mostly two-stop race (%)", xlim=(-0.6, 12.6), ylim=(-6, 106))
     finish(fig, FIG / "3_logistic.png")
@@ -157,7 +157,7 @@ def daily():
     if not path.exists():
         first = plan.iloc[0]
         put_daily(HERE / "README.md", [f"The 2027 season opens in {first.race} on {first.date:%B} {first.date.day}. After each race this part will show the measured wear and how the logistic forecast did."])
-        return f"the logistic model gives {first.race} a {first.chance_two_stop:.0%} chance of being a two-stop race"
+        return f"the logistic model puts the chance of a two-stop race in {first.race} at {first.chance_two_stop:.0%}"
     s = pd.read_csv(path)
     scored = s[s.two_stop.notna()] if "two_stop" in s else s[:0]
     rows = [(r.race, f"{r.wear_s_per_lap:.3f}", "" if pd.isna(r.chance_two_stop) else f"{r.chance_two_stop:.0%}", f"{r.mean_stops:.1f}") for r in scored.itertuples()]
