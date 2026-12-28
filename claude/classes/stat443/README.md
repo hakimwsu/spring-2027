@@ -100,7 +100,7 @@ In a league of 30 average teams, about one would reach 50 wins by luck alone.
 <summary>Answer</summary>
 
 - P(0) = e^(-2.59) = **0.075**. In 3,060 real matches it was 0.072.
-- P(3 or more) = 1 - e^(-2.59)(1 + 2.59 + 2.59²/2) = **0.480**. In real matches it was 0.487.
+- P(3 or more) = 1 - e^(-2.59)(1 + 2.59 + 2.59²/2) = **0.479**. In real matches it was 0.487.
 
 </details>
 
