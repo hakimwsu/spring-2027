@@ -1,136 +1,136 @@
-date,home,away,home_goals,away_goals,home_passes,away_passes,home_pass_share,home_chance_value,away_chance_value,home_busiest,home_busiest_passes,home_busiest_share,home_most_dangerous,away_busiest,away_busiest_passes,away_busiest_share,away_most_dangerous
-2026-08-07,Estoril,Famalicão,1,1,429,433,49.768,1.486,0.978,Ismael Sierra,92,21.445,Pedro Carvalho,F. van Breemen,72,16.628,T. van de Looi
-2026-08-08,Estrela da Amadora,Sporting,2,2,349,446,43.899,1.004,2.086,Luan Patrick,40,11.461,B. Souza,Eduardo Quaresma,72,16.143,R. Zalazar
-2026-08-08,Marítimo,Casa Pia,1,0,305,470,39.355,1.309,0.834,Romain Correia,48,15.738,Martín Tejón,David Sousa,79,16.809,L. Ofori
-2026-08-08,Vitória SC,Arouca,0,1,495,380,56.571,2.737,0.301,Óscar Rivas,82,16.566,Maga,José Fontán,69,18.158,N. Djouahra
-2026-08-09,Gil Vicente,Rio Ave,1,0,487,285,63.083,1.665,0.247,Jonathan Buatu,75,15.400,F. Cáseres,E. van der Gouw,44,15.439,Diogo Bezerra
-2026-08-09,Moreirense,Braga,2,2,340,616,35.565,0.295,0.999,Gilberto Batista,65,19.118,Leandro Santos,Vítor Carvalho,88,14.286,Vítor Carvalho
-2026-08-09,Porto,Alverca,2,0,397,339,53.940,2.285,1.663,J. Kiwior,60,15.113,Gabri Veiga,S. Baseya,50,14.749,B. Meupiyou
-2026-08-09,Benfica,Académico de Viseu,2,2,515,314,62.123,3.324,1.104,Tomás Araújo,77,14.951,G. Prestianni,Igor Milioransa,43,13.694,Robinho
-2026-08-10,Santa Clara,Nacional,2,2,389,373,51.050,1.585,1.449,Sidney Lima,60,15.424,Sorriso,Zé Vitor,59,15.818,Wesley Andrade
-2026-08-14,Sporting,Vitória SC,3,2,512,398,56.264,0.496,1.312,Gonçalo Inácio,78,15.234,Geny Catamo,Thiago Balieiro,61,15.327,T. Strata
-2026-08-15,Académico de Viseu,Santa Clara,0,1,477,318,60.000,0.741,1.245,A. Correia,68,14.256,L. Gohi,Pedro Pacheco,44,13.836,Guilherme Romão
-2026-08-15,Alverca,Estrela da Amadora,2,2,330,397,45.392,1.515,1.058,S. Baseya,48,14.545,I. James,Luan Patrick,69,17.380,A. Marcus
-2026-08-15,Rio Ave,Porto,0,2,407,441,47.995,0.928,1.851,Gustavo Mancha,55,13.514,G. Liavas,J. Kiwior,79,17.914,V. Froholdt
-2026-08-16,Arouca,Moreirense,4,0,492,483,50.462,1.799,0.460,José Fontán,93,18.902,N. Djouahra,Maracás,87,18.012,Kiko
-2026-08-16,Famalicão,Marítimo,1,2,623,306,67.061,0.888,1.529,F. van Breemen,107,17.175,Rodrigo Pinheiro,V. Danilović,39,12.745,Adrián Butzke
-2026-08-16,Nacional,Estoril,2,0,451,316,58.801,1.965,0.575,Zé Vitor,76,16.851,Zé Vitor,Ismael Sierra,47,14.873,Ferro
-2026-08-17,Casa Pia,Benfica,0,7,343,620,35.618,0.228,1.994,David Sousa,52,15.160,L. Ofori,C. Lenglet,73,11.774,G. Prestianni
-2026-08-22,Estoril,Rio Ave,0,2,431,355,54.835,1.180,0.621,Ismael Sierra,69,16.009,André Lacximicant,E. van der Gouw,57,16.056,Diogo Bezerra
-2026-08-22,Marítimo,Académico de Viseu,2,2,369,332,52.639,1.861,1.671,Romain Correia,61,16.531,Paulo Henrique,N. Michelis,53,15.964,A. Correia
-2026-08-22,Sporting,Alverca,3,1,610,414,59.570,1.277,0.670,Sergi Altimira,86,14.098,R. Zalazar,Y. Bojang,64,15.459,Vasco Moreira
-2026-08-23,Porto,Arouca,2,0,463,415,52.733,2.252,0.562,J. Kiwior,106,22.894,Gabri Veiga,José Fontán,78,18.795,B. Mansilla
-2026-08-23,Santa Clara,Famalicão,1,0,267,571,31.862,1.224,0.984,Emanuel Moreira,40,14.981,Vinícius Lopes,F. van Breemen,90,15.762,Sorriso
-2026-08-23,Vitória SC,Nacional,1,0,382,423,47.453,2.763,0.516,Thiago Balieiro,49,12.827,T. Strata,Léo Santos,76,17.967,Léo Santos
-2026-08-24,Gil Vicente,Casa Pia,2,0,516,391,56.891,1.516,0.789,F. Cáseres,75,14.535,Weverson,João Goulart,54,13.811,Rochinha
-2026-08-28,Rio Ave,Sporting,0,4,388,618,38.569,0.461,1.088,Gustavo Mancha,55,14.175,G. Liavas,Gonçalo Inácio,106,17.152,Luís Guilherme
-2026-08-29,Académico de Viseu,Porto,0,3,511,386,56.968,1.095,0.759,N. Michelis,80,15.656,S. Messeguem,J. Kiwior,72,18.653,Hwang In-Beom
-2026-08-29,Alverca,Santa Clara,1,1,359,355,50.280,0.533,1.461,Y. Bojang,56,15.599,S. Baseya,Pedro Pacheco,63,17.746,Welinton Torrão
-2026-08-29,Arouca,Marítimo,2,1,493,457,51.895,1.529,1.134,José Fontán,90,18.256,Tiago Esgaio,Romain Correia,85,18.600,Adrián Butzke
-2026-08-30,Casa Pia,Moreirense,0,1,439,269,62.006,1.590,0.564,David Sousa,74,16.856,Pedro Rosas,Gilberto Batista,39,14.498,Manuel Mendonça
-2026-08-30,Famalicão,Gil Vicente,0,0,495,389,55.995,0.482,0.415,L. Realpe,73,14.747,Sorriso,Diogo Prioste,66,16.967,Diogo Prioste
-2026-08-30,Nacional,Estrela da Amadora,2,3,412,388,51.500,0.655,2.426,Matheus Dias,70,16.990,Léo Santos,S. Leković,62,15.979,A. Marcus
-2026-08-31,Braga,Vitória SC,1,0,488,405,54.647,0.672,0.591,Vítor Carvalho,67,13.730,Víctor Gómez,Óscar Rivas,68,16.790,Thiago Balieiro
-2026-08-31,Benfica,Estoril,2,1,617,327,65.360,2.330,0.302,Tomás Araújo,113,18.314,A. Bah,Ferro,45,13.761,Ismael Sierra
-2026-09-04,Porto,Moreirense,2,1,567,252,69.231,2.627,0.894,J. Kiwior,103,18.166,Alberto Costa,André Ferreira,39,15.476,Manuel Mendonça
-2026-09-05,Alverca,Braga,1,2,307,687,30.885,1.380,1.764,Y. Bojang,54,17.590,D. Gui,João Moutinho,120,17.467,E. Tıknaz
-2026-09-05,Estrela da Amadora,Famalicão,2,2,299,453,39.761,1.409,1.670,S. Leković,50,16.722,L. Antonetti,F. van Breemen,75,16.556,Rodrigo Pinheiro
-2026-09-05,Marítimo,Benfica,0,3,330,510,39.286,0.756,1.679,Rafael Fernandes,48,14.545,Igor Julião,C. Lenglet,86,16.863,G. Prestianni
-2026-09-05,Sporting,Nacional,2,0,661,317,67.587,2.280,0.065,Z. Debast,109,16.490,Luís Guilherme,Zé Vitor,39,12.303,Léo Santos
-2026-09-06,Gil Vicente,Académico de Viseu,0,1,573,388,59.625,2.810,0.264,Diogo Prioste,93,16.230,Diogo Prioste,A. Correia,65,16.753,João Guilherme
-2026-09-06,Santa Clara,Rio Ave,4,0,504,357,58.537,1.850,0.320,Pedro Pacheco,77,15.278,Vinícius Lopes,F. Petrasso,54,15.126,Jalen Blesa
-2026-09-06,Vitória SC,Casa Pia,0,0,551,192,74.159,3.039,0.466,Beni Mukendi,74,13.430,Beni Mukendi,I. Mandić,27,14.062,João Rego
-2026-09-07,Estoril,Arouca,0,0,448,500,47.257,1.192,0.685,Ferro,69,15.402,João Carvalho,José Fontán,85,17.000,O. Lebedenko
-2026-09-09,Moreirense,Benfica,0,4,244,702,25.793,0.447,3.570,Gilberto Batista,35,14.344,Manuel Mendonça,C. Lenglet,118,16.809,A. Schjelderup
-2026-09-10,Estrela da Amadora,Braga,2,1,353,597,37.158,0.795,0.882,Luan Patrick,55,15.581,Rafa Soares,João Moutinho,97,16.248,Vítor Carvalho
-2026-09-12,Académico de Viseu,Vitória SC,2,1,352,404,46.561,1.034,2.284,N. Michelis,56,15.909,L. Gohi,João Mendes,47,11.634,O. Camara
-2026-09-12,Casa Pia,Porto,1,4,237,411,36.574,1.791,3.196,I. Mandić,37,15.612,Selvi Clua,J. Kiwior,91,22.141,Hwang In-Beom
-2026-09-12,Nacional,Alverca,1,3,477,358,57.126,1.734,0.961,Zé Vitor,82,17.191,W. Kokolo,Y. Bojang,49,13.687,Diogo Spencer
-2026-09-13,Arouca,Santa Clara,1,2,533,305,63.604,0.689,1.102,Javi Sánchez,102,19.137,Tiago Esgaio,Pedro Pacheco,46,15.082,Gonçalo Paciência
-2026-09-13,Famalicão,Sporting,1,1,300,633,32.154,0.542,2.492,Marcos Peña,41,13.667,Gil Dias,Gonçalo Inácio,119,18.799,Z. Debast
-2026-09-13,Benfica,Gil Vicente,3,1,559,324,63.307,2.451,0.717,Tomás Araújo,96,17.174,G. Prestianni,Zé Carlos,44,13.580,T. Touré
-2026-09-14,Braga,Estoril,1,0,626,460,57.643,2.190,0.708,João Moutinho,96,15.335,J. Gorby,Ferro,58,12.609,Ricard Sánchez
-2026-09-14,Moreirense,Marítimo,3,1,338,536,38.673,1.905,1.249,Kiko,44,13.018,Dinis Pinto,Rafael Fernandes,92,17.164,Paulo Henrique
-2026-09-14,Rio Ave,Estrela da Amadora,3,3,302,481,38.570,1.445,2.568,S. García,53,17.550,Jalen Blesa,Luan Patrick,70,14.553,Rafa Soares
-2026-09-19,Alverca,Rio Ave,1,0,352,406,46.438,2.171,0.397,S. Baseya,50,14.205,Diogo Spencer,S. García,68,16.749,M. Sellouki
-2026-09-19,Gil Vicente,Marítimo,1,1,507,331,60.501,1.261,1.165,David Moreira,72,14.201,Ricardo Esgaio,Romain Correia,51,15.408,Martín Tejón
-2026-09-19,Nacional,Famalicão,0,4,491,406,54.738,1.406,0.860,Francisco Gonçalves,79,16.090,Matchoi Djaló,F. van Breemen,52,12.808,Marcos Peña
-2026-09-19,Sporting,Arouca,2,2,479,391,55.057,1.188,2.247,Gonçalo Inácio,84,17.537,M. Araújo,José Fontán,67,17.136,A. Trezza
-2026-09-20,Estrela da Amadora,Académico de Viseu,0,2,450,321,58.366,1.304,1.288,S. Leković,61,13.556,Rafa Soares,N. Michelis,51,15.888,S. Messeguem
-2026-09-20,Estoril,Casa Pia,1,2,394,344,53.388,1.154,1.885,J. Holsgrove,80,20.305,J. Holsgrove,João Rego,41,11.919,André Geraldes
-2026-09-20,Porto,Benfica,3,1,345,424,44.863,1.607,1.072,J. Bednarek,75,21.739,P. Rosario,Tomás Araújo,62,14.623,G. Prestianni
-2026-09-20,Santa Clara,Braga,0,0,437,478,47.760,0.685,0.707,Emanuel Moreira,71,16.247,Guilherme Romão,J. Gorby,57,11.925,Víctor Gómez
-2026-09-20,Vitória SC,Moreirense,1,1,653,332,66.294,1.801,0.463,T. Borevković,105,16.080,João Mendes,Gilberto Batista,55,16.566,Kiko
-2026-10-09,Braga,Sporting,1,3,442,459,49.057,1.624,0.808,Vítor Carvalho,60,13.575,Gabri Martínez,Eduardo Quaresma,70,15.251,Geny Catamo
-2026-10-09,Moreirense,Gil Vicente,0,1,335,550,37.853,1.550,1.614,Gilberto Batista,68,20.299,Tiago Andrade,M. Elimbi,85,15.455,Joelson Fernandes
-2026-10-10,Académico de Viseu,Estoril,2,1,431,417,50.825,0.942,1.138,A. Correia,74,17.169,A. Correia,J. Holsgrove,82,19.664,João Carvalho
-2026-10-10,Casa Pia,Santa Clara,0,1,316,498,38.821,0.312,0.864,I. Mandić,46,14.557,Selvi Clua,Pedro Pacheco,80,16.064,Pedro Pacheco
-2026-10-10,Marítimo,Porto,1,2,310,419,42.524,0.259,2.595,Romain Correia,47,15.161,Raphael Guzzo,J. Kiwior,80,19.093,William Gomes
-2026-10-11,Arouca,Estrela da Amadora,1,0,338,578,36.900,0.955,1.602,José Fontán,54,15.976,N. Djouahra,Luan Patrick,94,16.263,Rafa Soares
-2026-10-11,Rio Ave,Nacional,3,2,423,313,57.473,1.595,1.487,A. Ntoi,66,15.603,Gustavo Mancha,Zé Vitor,53,16.933,W. Kokolo
-2026-10-11,Benfica,Vitória SC,2,0,549,332,62.316,2.199,1.049,Tomás Araújo,92,16.758,G. Prestianni,Samu,35,10.542,João Mendes
-2026-10-12,Famalicão,Alverca,1,4,539,302,64.090,0.561,2.355,Víctor Rofino,77,14.286,Rodrigo Pinheiro,Sergi Gómez,51,16.887,Matheus França
-2026-10-19,Braga,Gil Vicente,1,2,672,444,60.215,1.755,1.192,G. Lagerbielke,92,13.690,G. Lagerbielke,M. Elimbi,61,13.739,Murilo de Souza
-2026-10-23,Vitória SC,Marítimo,5,0,440,334,56.848,1.960,0.983,T. Borevković,64,14.545,T. Strata,Romain Correia,53,15.868,Rodrigo Andrade
-2026-10-24,Alverca,Arouca,0,1,280,710,28.283,0.856,1.274,I. James,60,21.429,Diogo Spencer,Javi Sánchez,113,15.915,Javi Sánchez
-2026-10-24,Estrela da Amadora,Casa Pia,0,2,503,305,62.252,2.076,0.933,Luan Patrick,82,16.302,A. Marcus,Khaly,41,13.443,André Geraldes
-2026-10-24,Gil Vicente,Porto,0,1,354,501,41.404,0.644,1.036,Lucão,42,11.864,Murilo de Souza,J. Kiwior,110,21.956,Gabri Veiga
-2026-10-25,Estoril,Moreirense,1,3,478,369,56.434,2.550,1.204,Ferro,86,17.992,R. Guitane,Gilberto Batista,50,13.550,Tiago Andrade
-2026-10-25,Nacional,Braga,1,0,228,540,29.688,0.626,2.127,R. Marin,36,15.789,R. Marin,Sergio Barcia,80,14.815,Pau Víctor
-2026-10-25,Rio Ave,Famalicão,0,4,533,400,57.128,0.457,1.416,A. Ntoi,96,18.011,G. Liavas,Víctor Rofino,57,14.250,Sorriso
-2026-10-25,Sporting,Académico de Viseu,1,2,594,251,70.296,3.224,0.614,Sergi Altimira,84,14.141,M. Araújo,Ewerton,46,18.327,Robinho
-2026-10-26,Santa Clara,Benfica,1,2,301,479,38.590,1.641,1.459,Pedro Pacheco,42,13.953,Vinícius Lopes,C. Lenglet,86,17.954,G. Prestianni
-2026-10-30,Casa Pia,Sporting,0,2,385,483,44.355,0.765,1.715,S. Pérez,63,16.364,B. Pauwels,Sergi Altimira,69,14.286,M. Araújo
-2026-10-31,Moreirense,Estrela da Amadora,2,1,428,385,52.645,0.662,0.830,Gilberto Batista,69,16.121,Guilherme Liberato,Luan Patrick,73,18.961,S. Leković
-2026-10-31,Porto,Estoril,4,0,576,315,64.646,3.144,0.662,J. Kiwior,77,13.368,J. Kiwior,Ferro,32,10.159,Tiago Parente
-2026-11-01,Académico de Viseu,Rio Ave,2,1,425,530,44.503,0.689,1.093,N. Michelis,63,14.824,Miguel Ángel Brau,Diogo Nascimento,86,16.226,João Tomé
-2026-11-01,Arouca,Nacional,1,0,553,338,62.065,0.931,0.350,José Fontán,122,22.061,José Fontán,Zé Vitor,63,18.639,W. Kokolo
-2026-11-01,Braga,Famalicão,3,0,516,374,57.978,1.693,0.150,A. Barišić,87,16.860,Víctor Gómez,Víctor Rofino,77,20.588,Víctor Rofino
-2026-11-01,Marítimo,Santa Clara,0,2,388,359,51.941,2.221,0.732,Romain Correia,58,14.948,Igor Julião,Pedro Pacheco,49,13.649,Guilherme Romão
-2026-11-02,Gil Vicente,Vitória SC,0,0,407,434,48.395,0.952,0.741,Jonathan Buatu,63,15.479,José Silva,T. Borevković,65,14.977,João Mendes
-2026-11-02,Benfica,Alverca,1,0,581,303,65.724,1.800,0.544,C. Lenglet,96,16.523,Tomás Araújo,Sergi Gómez,44,14.521,Diogo Spencer
-2026-11-06,Famalicão,Arouca,1,0,521,481,51.996,1.008,0.344,F. van Breemen,102,19.578,Sorriso,José Fontán,95,19.751,E. van Ee
-2026-11-07,Alverca,Casa Pia,1,1,417,350,54.368,1.534,1.220,Y. Bojang,80,19.185,D. Gui,S. Pérez,46,13.143,Henrique Araújo
-2026-11-07,Sporting,Moreirense,1,0,653,259,71.601,2.860,1.175,Gonçalo Inácio,110,16.845,Luís Guilherme,Gilberto Batista,40,15.444,Manuel Mendonça
-2026-11-08,Estrela da Amadora,Benfica,2,3,337,561,37.528,1.360,1.062,Bernardo Schappo,51,15.134,M. Scholze,C. Lenglet,99,17.647,C. Lenglet
-2026-11-08,Nacional,Académico de Viseu,1,0,341,327,51.048,1.456,1.245,Matheus Dias,44,12.903,M. Jensen,N. Michelis,57,17.431,Robinho
-2026-11-08,Rio Ave,Braga,0,1,452,384,54.067,0.138,2.338,E. van der Gouw,60,13.274,Jalen Blesa,G. Lagerbielke,51,13.281,J. Gorby
-2026-11-08,Santa Clara,Gil Vicente,1,2,454,376,54.699,0.479,1.304,Emanuel Moreira,71,15.639,João Vasconcelos,Jonathan Buatu,44,11.702,Antonio Espigares
-2026-11-08,Vitória SC,Porto,1,2,353,412,46.144,1.466,1.232,A. Sidibé,50,14.164,T. Strata,J. Kiwior,76,18.447,Alberto Costa
-2026-11-27,Marítimo,Nacional,1,2,412,302,57.703,0.914,1.678,Romain Correia,71,17.233,Igor Julião,Zé Vitor,44,14.570,Pablo Ruan
-2026-11-28,Académico de Viseu,Alverca,1,2,454,371,55.030,1.721,1.339,Luís Silva,58,12.775,Nils Mortimer,Y. Bojang,55,14.825,Chiquinho
-2026-11-28,Arouca,Rio Ave,0,0,406,503,44.664,1.439,0.573,José Fontán,81,19.951,N. Djouahra,A. Ntoi,76,15.109,F. Petrasso
-2026-11-28,Moreirense,Santa Clara,0,2,556,269,67.394,1.625,0.650,Kevyn Monteiro,99,17.806,Dinis Pinto,Djé Tavares,37,13.755,Fernando
-2026-11-28,Vitória SC,Estrela da Amadora,1,1,468,232,66.857,1.436,1.177,Beni Mukendi,58,12.393,T. Strata,Léo Linck,33,14.224,K. Höög Jansson
-2026-11-29,Gil Vicente,Estoril,4,1,439,431,50.460,1.926,0.808,Jonathan Buatu,53,12.073,David Moreira,S. Andreou,57,13.225,André Lacximicant
-2026-11-29,Porto,Sporting,2,0,253,673,27.322,1.639,0.447,Diogo Costa,35,13.834,Alberto Costa,Sergi Altimira,98,14.562,N. Irankunda
-2026-11-30,Casa Pia,Braga,1,1,320,490,39.506,1.002,3.343,P. Sequeira,50,15.625,J. Livolant,G. Lagerbielke,57,11.633,E. Tıknaz
-2026-11-30,Benfica,Famalicão,4,0,599,391,60.505,3.542,0.869,C. Lenglet,109,18.197,A. Schjelderup,Víctor Rofino,57,14.578,T. Szűcs
-2026-12-04,Sporting,Marítimo,3,2,494,238,67.486,2.061,1.424,Sergi Altimira,92,18.623,M. Araújo,Fran Vieites,34,14.286,M. Boakye
-2026-12-05,Braga,Arouca,3,2,420,401,51.157,1.864,1.756,João Moutinho,75,17.857,Pau Víctor,José Fontán,66,16.459,José Fontán
-2026-12-05,Nacional,Benfica,0,4,302,539,35.910,0.601,1.315,Zé Vitor,40,13.245,Miguel Baeza,Tomás Araújo,92,17.069,A. Schjelderup
-2026-12-05,Santa Clara,Porto,2,2,318,381,45.494,1.285,1.660,Pedro Pacheco,62,19.497,Guilherme Romão,J. Bednarek,68,17.848,Pepê
-2026-12-06,Estrela da Amadora,Gil Vicente,1,0,281,539,34.268,0.677,1.368,Bernardo Schappo,49,17.438,L. Mincarelli,Jonathan Buatu,72,13.358,Ricardo Esgaio
-2026-12-06,Estoril,Vitória SC,0,0,327,485,40.271,1.367,1.294,J. Holsgrove,59,18.043,A. Camblan,T. Borevković,68,14.021,Alan
-2026-12-06,Famalicão,Académico de Viseu,3,1,428,437,49.480,2.065,0.931,Víctor Rofino,68,15.888,T. Szűcs,N. Michelis,87,19.908,João Guilherme
-2026-12-06,Rio Ave,Casa Pia,2,2,453,355,56.064,0.742,1.481,A. Ntoi,60,13.245,Diogo Bezerra,André Geraldes,41,11.549,J. Livolant
-2026-12-07,Alverca,Moreirense,4,2,469,393,54.408,1.194,0.917,Sergi Gómez,68,14.499,I. James,Kevyn Monteiro,63,16.031,Dinis Pinto
-2026-12-11,Académico de Viseu,Arouca,1,1,443,411,51.874,2.342,1.540,A. Correia,76,17.156,João Guilherme,José Fontán,88,21.411,L. Shahar
-2026-12-12,Estoril,Santa Clara,2,0,292,466,38.522,1.587,2.332,J. Holsgrove,41,14.041,Ricard Sánchez,Pedro Pacheco,88,18.884,Emanuel Moreira
-2026-12-12,Gil Vicente,Sporting,0,4,291,582,33.333,1.323,1.336,Diogo Prioste,33,11.340,Ricardo Esgaio,Gonçalo Inácio,105,18.041,Eduardo Felicíssimo
-2026-12-12,Marítimo,Rio Ave,1,2,355,366,49.237,1.769,0.898,Romain Correia,53,14.930,Tomás Tavares,Diogo Nascimento,61,16.667,F. Petrasso
-2026-12-13,Casa Pia,Nacional,0,1,443,312,58.675,1.166,0.455,João Goulart,74,16.704,André Geraldes,Deivison,46,14.744,Song Min-Kyu
-2026-12-13,Moreirense,Famalicão,2,2,334,406,45.135,0.597,1.391,Maracás,60,17.964,Kevyn Monteiro,L. Realpe,63,15.517,Pedro Bondo
-2026-12-13,Porto,Estrela da Amadora,3,2,542,292,64.988,1.978,1.345,J. Bednarek,103,19.004,A. Varela,Léo Linck,42,14.384,L. Mincarelli
-2026-12-13,Vitória SC,Alverca,2,1,371,472,44.009,1.003,1.168,L. Doucet,54,14.555,T. Strata,S. Baseya,84,17.797,Diogo Spencer
-2026-12-14,Benfica,Braga,3,2,522,324,61.702,3.172,0.799,C. Lenglet,76,14.559,H. Sudakov,João Moutinho,39,12.037,J. Gorby
-2026-12-19,Alverca,Gil Vicente,0,1,373,491,43.171,1.119,1.035,S. Baseya,51,13.673,Matheus França,Jonathan Buatu,74,15.071,Zé Carlos
-2026-12-19,Arouca,Casa Pia,1,1,537,221,70.844,2.491,2.027,José Fontán,89,16.574,A. Trezza,P. Sequeira,30,13.575,M. Salah
-2026-12-20,Estrela da Amadora,Marítimo,1,1,324,433,42.801,0.996,1.422,Joan Jordán,44,13.580,S. Leković,M. Dominguez,64,14.781,M. Dominguez
-2026-12-20,Nacional,Moreirense,1,1,493,242,67.075,1.810,0.969,Zé Vitor,100,20.284,Song Min-Kyu,Maracás,36,14.876,Álvaro Martínez
-2026-12-20,Santa Clara,Vitória SC,1,1,393,302,56.547,2.650,1.790,Emanuel Moreira,57,14.504,Pedro Ferreira,T. Strata,41,13.576,Samu
-2026-12-21,Famalicão,Porto,3,4,411,510,44.625,0.591,2.336,L. Realpe,62,15.085,Rodrigo Pinheiro,J. Kiwior,102,20.000,Gabri Veiga
-2026-12-21,Rio Ave,Benfica,2,5,416,536,43.697,0.351,3.998,Diogo Nascimento,67,16.106,B. Aguilera,C. Lenglet,101,18.843,A. Schjelderup
-2026-12-22,Braga,Académico de Viseu,3,2,486,401,54.791,3.954,0.596,João Moutinho,87,17.901,Gabri Martínez,A. Correia,61,15.212,Á. Zamora
-2026-12-22,Sporting,Estoril,3,1,637,266,70.543,1.827,1.057,Iván Fresneda,86,13.501,Luís Guilherme,J. Holsgrove,43,16.165,J. Holsgrove
-2026-12-27,Santa Clara,Estrela da Amadora,4,0,384,340,53.039,1.310,0.127,Pedro Pacheco,63,16.406,Fernando,Luan Patrick,50,14.706,I. Stoica
+date,home,away,home_goals,away_goals,home_passes,away_passes,home_pass_share,home_chance_value,away_chance_value,home_busiest,home_busiest_passes,home_busiest_share,home_most_dangerous,away_busiest,away_busiest_passes,away_busiest_share,away_most_dangerous,home_win,draw,away_win,forecast,right
+2026-08-07,Estoril,Famalicão,1,1,429,433,49.768,1.486,0.978,Ismael Sierra,92,21.445,Pedro Carvalho,F. van Breemen,72,16.628,T. van de Looi,0.321,0.267,0.412,worked out afterwards,0
+2026-08-08,Estrela da Amadora,Sporting,2,2,349,446,43.899,1.004,2.086,Luan Patrick,40,11.461,B. Souza,Eduardo Quaresma,72,16.143,R. Zalazar,0.095,0.163,0.742,worked out afterwards,0
+2026-08-08,Marítimo,Casa Pia,1,0,305,470,39.355,1.309,0.834,Romain Correia,48,15.738,Martín Tejón,David Sousa,79,16.809,L. Ofori,0.399,0.276,0.325,worked out afterwards,1
+2026-08-08,Vitória SC,Arouca,0,1,495,380,56.571,2.737,0.301,Óscar Rivas,82,16.566,Maga,José Fontán,69,18.158,N. Djouahra,0.535,0.235,0.230,worked out afterwards,0
+2026-08-09,Gil Vicente,Rio Ave,1,0,487,285,63.083,1.665,0.247,Jonathan Buatu,75,15.400,F. Cáseres,E. van der Gouw,44,15.439,Diogo Bezerra,0.603,0.226,0.171,worked out afterwards,1
+2026-08-09,Moreirense,Braga,2,2,340,616,35.565,0.295,0.999,Gilberto Batista,65,19.118,Leandro Santos,Vítor Carvalho,88,14.286,Vítor Carvalho,0.198,0.240,0.562,worked out afterwards,0
+2026-08-09,Porto,Alverca,2,0,397,339,53.940,2.285,1.663,J. Kiwior,60,15.113,Gabri Veiga,S. Baseya,50,14.749,B. Meupiyou,0.744,0.175,0.081,worked out afterwards,1
+2026-08-09,Benfica,Académico de Viseu,2,2,515,314,62.123,3.324,1.104,Tomás Araújo,77,14.951,G. Prestianni,Igor Milioransa,43,13.694,Robinho,0.859,0.099,0.042,worked out afterwards,0
+2026-08-10,Santa Clara,Nacional,2,2,389,373,51.050,1.585,1.449,Sidney Lima,60,15.424,Sorriso,Zé Vitor,59,15.818,Wesley Andrade,0.456,0.286,0.259,worked out afterwards,0
+2026-08-14,Sporting,Vitória SC,3,2,512,398,56.264,0.496,1.312,Gonçalo Inácio,78,15.234,Geny Catamo,Thiago Balieiro,61,15.327,T. Strata,0.733,0.168,0.099,worked out afterwards,1
+2026-08-15,Académico de Viseu,Santa Clara,0,1,477,318,60.000,0.741,1.245,A. Correia,68,14.256,L. Gohi,Pedro Pacheco,44,13.836,Guilherme Romão,0.315,0.284,0.400,worked out afterwards,1
+2026-08-15,Alverca,Estrela da Amadora,2,2,330,397,45.392,1.515,1.058,S. Baseya,48,14.545,I. James,Luan Patrick,69,17.380,A. Marcus,0.441,0.264,0.294,worked out afterwards,0
+2026-08-15,Rio Ave,Porto,0,2,407,441,47.995,0.928,1.851,Gustavo Mancha,55,13.514,G. Liavas,J. Kiwior,79,17.914,V. Froholdt,0.121,0.213,0.666,worked out afterwards,1
+2026-08-16,Arouca,Moreirense,4,0,492,483,50.462,1.799,0.460,José Fontán,93,18.902,N. Djouahra,Maracás,87,18.012,Kiko,0.438,0.264,0.298,worked out afterwards,1
+2026-08-16,Famalicão,Marítimo,1,2,623,306,67.061,0.888,1.529,F. van Breemen,107,17.175,Rodrigo Pinheiro,V. Danilović,39,12.745,Adrián Butzke,0.619,0.235,0.145,worked out afterwards,0
+2026-08-16,Nacional,Estoril,2,0,451,316,58.801,1.965,0.575,Zé Vitor,76,16.851,Zé Vitor,Ismael Sierra,47,14.873,Ferro,0.423,0.241,0.337,worked out afterwards,1
+2026-08-17,Casa Pia,Benfica,0,7,343,620,35.618,0.228,1.994,David Sousa,52,15.160,L. Ofori,C. Lenglet,73,11.774,G. Prestianni,0.110,0.184,0.706,worked out afterwards,1
+2026-08-22,Estoril,Rio Ave,0,2,431,355,54.835,1.180,0.621,Ismael Sierra,69,16.009,André Lacximicant,E. van der Gouw,57,16.056,Diogo Bezerra,0.517,0.244,0.239,worked out afterwards,0
+2026-08-22,Marítimo,Académico de Viseu,2,2,369,332,52.639,1.861,1.671,Romain Correia,61,16.531,Paulo Henrique,N. Michelis,53,15.964,A. Correia,0.447,0.268,0.284,worked out afterwards,0
+2026-08-22,Sporting,Alverca,3,1,610,414,59.570,1.277,0.670,Sergi Altimira,86,14.098,R. Zalazar,Y. Bojang,64,15.459,Vasco Moreira,0.786,0.138,0.075,worked out afterwards,1
+2026-08-23,Porto,Arouca,2,0,463,415,52.733,2.252,0.562,J. Kiwior,106,22.894,Gabri Veiga,José Fontán,78,18.795,B. Mansilla,0.732,0.172,0.095,worked out afterwards,1
+2026-08-23,Santa Clara,Famalicão,1,0,267,571,31.862,1.224,0.984,Emanuel Moreira,40,14.981,Vinícius Lopes,F. van Breemen,90,15.762,Sorriso,0.375,0.315,0.311,worked out afterwards,1
+2026-08-23,Vitória SC,Nacional,1,0,382,423,47.453,2.763,0.516,Thiago Balieiro,49,12.827,T. Strata,Léo Santos,76,17.967,Léo Santos,0.492,0.251,0.257,worked out afterwards,1
+2026-08-24,Gil Vicente,Casa Pia,2,0,516,391,56.891,1.516,0.789,F. Cáseres,75,14.535,Weverson,João Goulart,54,13.811,Rochinha,0.671,0.208,0.121,worked out afterwards,1
+2026-08-28,Rio Ave,Sporting,0,4,388,618,38.569,0.461,1.088,Gustavo Mancha,55,14.175,G. Liavas,Gonçalo Inácio,106,17.152,Luís Guilherme,0.129,0.195,0.676,worked out afterwards,1
+2026-08-29,Académico de Viseu,Porto,0,3,511,386,56.968,1.095,0.759,N. Michelis,80,15.656,S. Messeguem,J. Kiwior,72,18.653,Hwang In-Beom,0.113,0.198,0.689,worked out afterwards,1
+2026-08-29,Alverca,Santa Clara,1,1,359,355,50.280,0.533,1.461,Y. Bojang,56,15.599,S. Baseya,Pedro Pacheco,63,17.746,Welinton Torrão,0.344,0.299,0.357,worked out afterwards,0
+2026-08-29,Arouca,Marítimo,2,1,493,457,51.895,1.529,1.134,José Fontán,90,18.256,Tiago Esgaio,Romain Correia,85,18.600,Adrián Butzke,0.524,0.238,0.238,worked out afterwards,1
+2026-08-30,Casa Pia,Moreirense,0,1,439,269,62.006,1.590,0.564,David Sousa,74,16.856,Pedro Rosas,Gilberto Batista,39,14.498,Manuel Mendonça,0.357,0.284,0.358,worked out afterwards,1
+2026-08-30,Famalicão,Gil Vicente,0,0,495,389,55.995,0.482,0.415,L. Realpe,73,14.747,Sorriso,Diogo Prioste,66,16.967,Diogo Prioste,0.363,0.304,0.333,worked out afterwards,0
+2026-08-30,Nacional,Estrela da Amadora,2,3,412,388,51.500,0.655,2.426,Matheus Dias,70,16.990,Léo Santos,S. Leković,62,15.979,A. Marcus,0.485,0.246,0.269,worked out afterwards,0
+2026-08-31,Braga,Vitória SC,1,0,488,405,54.647,0.672,0.591,Vítor Carvalho,67,13.730,Víctor Gómez,Óscar Rivas,68,16.790,Thiago Balieiro,0.519,0.250,0.231,worked out afterwards,1
+2026-08-31,Benfica,Estoril,2,1,617,327,65.360,2.330,0.302,Tomás Araújo,113,18.314,A. Bah,Ferro,45,13.761,Ismael Sierra,0.849,0.100,0.050,worked out afterwards,1
+2026-09-04,Porto,Moreirense,2,1,567,252,69.231,2.627,0.894,J. Kiwior,103,18.166,Alberto Costa,André Ferreira,39,15.476,Manuel Mendonça,0.785,0.154,0.061,worked out afterwards,1
+2026-09-05,Alverca,Braga,1,2,307,687,30.885,1.380,1.764,Y. Bojang,54,17.590,D. Gui,João Moutinho,120,17.467,E. Tıknaz,0.230,0.254,0.516,worked out afterwards,1
+2026-09-05,Estrela da Amadora,Famalicão,2,2,299,453,39.761,1.409,1.670,S. Leković,50,16.722,L. Antonetti,F. van Breemen,75,16.556,Rodrigo Pinheiro,0.359,0.283,0.358,worked out afterwards,0
+2026-09-05,Marítimo,Benfica,0,3,330,510,39.286,0.756,1.679,Rafael Fernandes,48,14.545,Igor Julião,C. Lenglet,86,16.863,G. Prestianni,0.094,0.155,0.751,worked out afterwards,1
+2026-09-05,Sporting,Nacional,2,0,661,317,67.587,2.280,0.065,Z. Debast,109,16.490,Luís Guilherme,Zé Vitor,39,12.303,Léo Santos,0.803,0.127,0.070,worked out afterwards,1
+2026-09-06,Gil Vicente,Académico de Viseu,0,1,573,388,59.625,2.810,0.264,Diogo Prioste,93,16.230,Diogo Prioste,A. Correia,65,16.753,João Guilherme,0.605,0.236,0.159,worked out afterwards,0
+2026-09-06,Santa Clara,Rio Ave,4,0,504,357,58.537,1.850,0.320,Pedro Pacheco,77,15.278,Vinícius Lopes,F. Petrasso,54,15.126,Jalen Blesa,0.530,0.277,0.193,worked out afterwards,1
+2026-09-06,Vitória SC,Casa Pia,0,0,551,192,74.159,3.039,0.466,Beni Mukendi,74,13.430,Beni Mukendi,I. Mandić,27,14.062,João Rego,0.666,0.213,0.121,worked out afterwards,0
+2026-09-07,Estoril,Arouca,0,0,448,500,47.257,1.192,0.685,Ferro,69,15.402,João Carvalho,José Fontán,85,17.000,O. Lebedenko,0.400,0.253,0.347,worked out afterwards,0
+2026-09-09,Moreirense,Benfica,0,4,244,702,25.793,0.447,3.570,Gilberto Batista,35,14.344,Manuel Mendonça,C. Lenglet,118,16.809,A. Schjelderup,0.088,0.158,0.753,worked out afterwards,1
+2026-09-10,Estrela da Amadora,Braga,2,1,353,597,37.158,0.795,0.882,Luan Patrick,55,15.581,Rafa Soares,João Moutinho,97,16.248,Vítor Carvalho,0.250,0.235,0.516,worked out afterwards,0
+2026-09-12,Académico de Viseu,Vitória SC,2,1,352,404,46.561,1.034,2.284,N. Michelis,56,15.909,L. Gohi,João Mendes,47,11.634,O. Camara,0.256,0.270,0.474,worked out afterwards,0
+2026-09-12,Casa Pia,Porto,1,4,237,411,36.574,1.791,3.196,I. Mandić,37,15.612,Selvi Clua,J. Kiwior,91,22.141,Hwang In-Beom,0.086,0.190,0.724,worked out afterwards,1
+2026-09-12,Nacional,Alverca,1,3,477,358,57.126,1.734,0.961,Zé Vitor,82,17.191,W. Kokolo,Y. Bojang,49,13.687,Diogo Spencer,0.431,0.260,0.309,worked out afterwards,0
+2026-09-13,Arouca,Santa Clara,1,2,533,305,63.604,0.689,1.102,Javi Sánchez,102,19.137,Tiago Esgaio,Pedro Pacheco,46,15.082,Gonçalo Paciência,0.325,0.292,0.383,worked out afterwards,1
+2026-09-13,Famalicão,Sporting,1,1,300,633,32.154,0.542,2.492,Marcos Peña,41,13.667,Gil Dias,Gonçalo Inácio,119,18.799,Z. Debast,0.196,0.256,0.548,worked out afterwards,0
+2026-09-13,Benfica,Gil Vicente,3,1,559,324,63.307,2.451,0.717,Tomás Araújo,96,17.174,G. Prestianni,Zé Carlos,44,13.580,T. Touré,0.689,0.197,0.113,worked out afterwards,1
+2026-09-14,Braga,Estoril,1,0,626,460,57.643,2.190,0.708,João Moutinho,96,15.335,J. Gorby,Ferro,58,12.609,Ricard Sánchez,0.627,0.220,0.153,worked out afterwards,1
+2026-09-14,Moreirense,Marítimo,3,1,338,536,38.673,1.905,1.249,Kiko,44,13.018,Dinis Pinto,Rafael Fernandes,92,17.164,Paulo Henrique,0.385,0.273,0.341,worked out afterwards,1
+2026-09-14,Rio Ave,Estrela da Amadora,3,3,302,481,38.570,1.445,2.568,S. García,53,17.550,Jalen Blesa,Luan Patrick,70,14.553,Rafa Soares,0.306,0.254,0.439,worked out afterwards,0
+2026-09-19,Alverca,Rio Ave,1,0,352,406,46.438,2.171,0.397,S. Baseya,50,14.205,Diogo Spencer,S. García,68,16.749,M. Sellouki,0.545,0.238,0.217,worked out afterwards,1
+2026-09-19,Gil Vicente,Marítimo,1,1,507,331,60.501,1.261,1.165,David Moreira,72,14.201,Ricardo Esgaio,Romain Correia,51,15.408,Martín Tejón,0.602,0.236,0.162,worked out afterwards,0
+2026-09-19,Nacional,Famalicão,0,4,491,406,54.738,1.406,0.860,Francisco Gonçalves,79,16.090,Matchoi Djaló,F. van Breemen,52,12.808,Marcos Peña,0.328,0.281,0.391,worked out afterwards,1
+2026-09-19,Sporting,Arouca,2,2,479,391,55.057,1.188,2.247,Gonçalo Inácio,84,17.537,M. Araújo,José Fontán,67,17.136,A. Trezza,0.771,0.149,0.080,worked out afterwards,0
+2026-09-20,Estrela da Amadora,Académico de Viseu,0,2,450,321,58.366,1.304,1.288,S. Leković,61,13.556,Rafa Soares,N. Michelis,51,15.888,S. Messeguem,0.546,0.220,0.234,worked out afterwards,0
+2026-09-20,Estoril,Casa Pia,1,2,394,344,53.388,1.154,1.885,J. Holsgrove,80,20.305,J. Holsgrove,João Rego,41,11.919,André Geraldes,0.554,0.250,0.196,worked out afterwards,0
+2026-09-20,Porto,Benfica,3,1,345,424,44.863,1.607,1.072,J. Bednarek,75,21.739,P. Rosario,Tomás Araújo,62,14.623,G. Prestianni,0.360,0.265,0.375,worked out afterwards,0
+2026-09-20,Santa Clara,Braga,0,0,437,478,47.760,0.685,0.707,Emanuel Moreira,71,16.247,Guilherme Romão,J. Gorby,57,11.925,Víctor Gómez,0.341,0.302,0.358,worked out afterwards,0
+2026-09-20,Vitória SC,Moreirense,1,1,653,332,66.294,1.801,0.463,T. Borevković,105,16.080,João Mendes,Gilberto Batista,55,16.566,Kiko,0.604,0.232,0.164,worked out afterwards,0
+2026-10-09,Braga,Sporting,1,3,442,459,49.057,1.624,0.808,Vítor Carvalho,60,13.575,Gabri Martínez,Eduardo Quaresma,70,15.251,Geny Catamo,0.313,0.272,0.415,worked out afterwards,1
+2026-10-09,Moreirense,Gil Vicente,0,1,335,550,37.853,1.550,1.614,Gilberto Batista,68,20.299,Tiago Andrade,M. Elimbi,85,15.455,Joelson Fernandes,0.263,0.284,0.454,worked out afterwards,1
+2026-10-10,Académico de Viseu,Estoril,2,1,431,417,50.825,0.942,1.138,A. Correia,74,17.169,A. Correia,J. Holsgrove,82,19.664,João Carvalho,0.435,0.268,0.298,worked out afterwards,1
+2026-10-10,Casa Pia,Santa Clara,0,1,316,498,38.821,0.312,0.864,I. Mandić,46,14.557,Selvi Clua,Pedro Pacheco,80,16.064,Pedro Pacheco,0.202,0.276,0.522,worked out afterwards,1
+2026-10-10,Marítimo,Porto,1,2,310,419,42.524,0.259,2.595,Romain Correia,47,15.161,Raphael Guzzo,J. Kiwior,80,19.093,William Gomes,0.106,0.183,0.711,worked out afterwards,1
+2026-10-11,Arouca,Estrela da Amadora,1,0,338,578,36.900,0.955,1.602,José Fontán,54,15.976,N. Djouahra,Luan Patrick,94,16.263,Rafa Soares,0.487,0.233,0.280,worked out afterwards,1
+2026-10-11,Rio Ave,Nacional,3,2,423,313,57.473,1.595,1.487,A. Ntoi,66,15.603,Gustavo Mancha,Zé Vitor,53,16.933,W. Kokolo,0.365,0.259,0.376,worked out afterwards,0
+2026-10-11,Benfica,Vitória SC,2,0,549,332,62.316,2.199,1.049,Tomás Araújo,92,16.758,G. Prestianni,Samu,35,10.542,João Mendes,0.713,0.177,0.110,worked out afterwards,1
+2026-10-12,Famalicão,Alverca,1,4,539,302,64.090,0.561,2.355,Víctor Rofino,77,14.286,Rodrigo Pinheiro,Sergi Gómez,51,16.887,Matheus França,0.493,0.271,0.236,worked out afterwards,0
+2026-10-19,Braga,Gil Vicente,1,2,672,444,60.215,1.755,1.192,G. Lagerbielke,92,13.690,G. Lagerbielke,M. Elimbi,61,13.739,Murilo de Souza,0.486,0.284,0.230,worked out afterwards,0
+2026-10-23,Vitória SC,Marítimo,5,0,440,334,56.848,1.960,0.983,T. Borevković,64,14.545,T. Strata,Romain Correia,53,15.868,Rodrigo Andrade,0.588,0.237,0.175,worked out afterwards,1
+2026-10-24,Alverca,Arouca,0,1,280,710,28.283,0.856,1.274,I. James,60,21.429,Diogo Spencer,Javi Sánchez,113,15.915,Javi Sánchez,0.447,0.257,0.296,worked out afterwards,0
+2026-10-24,Estrela da Amadora,Casa Pia,0,2,503,305,62.252,2.076,0.933,Luan Patrick,82,16.302,A. Marcus,Khaly,41,13.443,André Geraldes,0.585,0.223,0.192,worked out afterwards,0
+2026-10-24,Gil Vicente,Porto,0,1,354,501,41.404,0.644,1.036,Lucão,42,11.864,Murilo de Souza,J. Kiwior,110,21.956,Gabri Veiga,0.205,0.271,0.524,worked out afterwards,1
+2026-10-25,Estoril,Moreirense,1,3,478,369,56.434,2.550,1.204,Ferro,86,17.992,R. Guitane,Gilberto Batista,50,13.550,Tiago Andrade,0.448,0.270,0.282,worked out afterwards,0
+2026-10-25,Nacional,Braga,1,0,228,540,29.688,0.626,2.127,R. Marin,36,15.789,R. Marin,Sergio Barcia,80,14.815,Pau Víctor,0.216,0.233,0.551,worked out afterwards,0
+2026-10-25,Rio Ave,Famalicão,0,4,533,400,57.128,0.457,1.416,A. Ntoi,96,18.011,G. Liavas,Víctor Rofino,57,14.250,Sorriso,0.279,0.268,0.453,worked out afterwards,1
+2026-10-25,Sporting,Académico de Viseu,1,2,594,251,70.296,3.224,0.614,Sergi Altimira,84,14.141,M. Araújo,Ewerton,46,18.327,Robinho,0.777,0.144,0.079,worked out afterwards,0
+2026-10-26,Santa Clara,Benfica,1,2,301,479,38.590,1.641,1.459,Pedro Pacheco,42,13.953,Vinícius Lopes,C. Lenglet,86,17.954,G. Prestianni,0.196,0.256,0.548,worked out afterwards,1
+2026-10-30,Casa Pia,Sporting,0,2,385,483,44.355,0.765,1.715,S. Pérez,63,16.364,B. Pauwels,Sergi Altimira,69,14.286,M. Araújo,0.104,0.175,0.721,worked out afterwards,1
+2026-10-31,Moreirense,Estrela da Amadora,2,1,428,385,52.645,0.662,0.830,Gilberto Batista,69,16.121,Guilherme Liberato,Luan Patrick,73,18.961,S. Leković,0.381,0.249,0.370,worked out afterwards,1
+2026-10-31,Porto,Estoril,4,0,576,315,64.646,3.144,0.662,J. Kiwior,77,13.368,J. Kiwior,Ferro,32,10.159,Tiago Parente,0.801,0.138,0.061,worked out afterwards,1
+2026-11-01,Académico de Viseu,Rio Ave,2,1,425,530,44.503,0.689,1.093,N. Michelis,63,14.824,Miguel Ángel Brau,Diogo Nascimento,86,16.226,João Tomé,0.550,0.235,0.215,worked out afterwards,1
+2026-11-01,Arouca,Nacional,1,0,553,338,62.065,0.931,0.350,José Fontán,122,22.061,José Fontán,Zé Vitor,63,18.639,W. Kokolo,0.539,0.237,0.223,worked out afterwards,1
+2026-11-01,Braga,Famalicão,3,0,516,374,57.978,1.693,0.150,A. Barišić,87,16.860,Víctor Gómez,Víctor Rofino,77,20.588,Víctor Rofino,0.502,0.268,0.230,worked out afterwards,1
+2026-11-01,Marítimo,Santa Clara,0,2,388,359,51.941,2.221,0.732,Romain Correia,58,14.948,Igor Julião,Pedro Pacheco,49,13.649,Guilherme Romão,0.227,0.276,0.497,worked out afterwards,1
+2026-11-02,Gil Vicente,Vitória SC,0,0,407,434,48.395,0.952,0.741,Jonathan Buatu,63,15.479,José Silva,T. Borevković,65,14.977,João Mendes,0.379,0.302,0.319,worked out afterwards,0
+2026-11-02,Benfica,Alverca,1,0,581,303,65.724,1.800,0.544,C. Lenglet,96,16.523,Tomás Araújo,Sergi Gómez,44,14.521,Diogo Spencer,0.793,0.132,0.075,worked out afterwards,1
+2026-11-06,Famalicão,Arouca,1,0,521,481,51.996,1.008,0.344,F. van Breemen,102,19.578,Sorriso,José Fontán,95,19.751,E. van Ee,0.417,0.283,0.300,worked out afterwards,1
+2026-11-07,Alverca,Casa Pia,1,1,417,350,54.368,1.534,1.220,Y. Bojang,80,19.185,D. Gui,S. Pérez,46,13.143,Henrique Araújo,0.579,0.242,0.179,worked out afterwards,0
+2026-11-07,Sporting,Moreirense,1,0,653,259,71.601,2.860,1.175,Gonçalo Inácio,110,16.845,Luís Guilherme,Gilberto Batista,40,15.444,Manuel Mendonça,0.791,0.136,0.073,worked out afterwards,1
+2026-11-08,Estrela da Amadora,Benfica,2,3,337,561,37.528,1.360,1.062,Bernardo Schappo,51,15.134,M. Scholze,C. Lenglet,99,17.647,C. Lenglet,0.105,0.153,0.742,worked out afterwards,1
+2026-11-08,Nacional,Académico de Viseu,1,0,341,327,51.048,1.456,1.245,Matheus Dias,44,12.903,M. Jensen,N. Michelis,57,17.431,Robinho,0.399,0.259,0.342,worked out afterwards,1
+2026-11-08,Rio Ave,Braga,0,1,452,384,54.067,0.138,2.338,E. van der Gouw,60,13.274,Jalen Blesa,G. Lagerbielke,51,13.281,J. Gorby,0.156,0.219,0.625,worked out afterwards,1
+2026-11-08,Santa Clara,Gil Vicente,1,2,454,376,54.699,0.479,1.304,Emanuel Moreira,71,15.639,João Vasconcelos,Jonathan Buatu,44,11.702,Antonio Espigares,0.395,0.330,0.275,worked out afterwards,0
+2026-11-08,Vitória SC,Porto,1,2,353,412,46.144,1.466,1.232,A. Sidibé,50,14.164,T. Strata,J. Kiwior,76,18.447,Alberto Costa,0.211,0.265,0.524,worked out afterwards,1
+2026-11-27,Marítimo,Nacional,1,2,412,302,57.703,0.914,1.678,Romain Correia,71,17.233,Igor Julião,Zé Vitor,44,14.570,Pablo Ruan,0.402,0.254,0.344,worked out afterwards,0
+2026-11-28,Académico de Viseu,Alverca,1,2,454,371,55.030,1.721,1.339,Luís Silva,58,12.775,Nils Mortimer,Y. Bojang,55,14.825,Chiquinho,0.353,0.273,0.374,worked out afterwards,1
+2026-11-28,Arouca,Rio Ave,0,0,406,503,44.664,1.439,0.573,José Fontán,81,19.951,N. Djouahra,A. Ntoi,76,15.109,F. Petrasso,0.594,0.235,0.171,worked out afterwards,0
+2026-11-28,Moreirense,Santa Clara,0,2,556,269,67.394,1.625,0.650,Kevyn Monteiro,99,17.806,Dinis Pinto,Djé Tavares,37,13.755,Fernando,0.265,0.290,0.445,worked out afterwards,1
+2026-11-28,Vitória SC,Estrela da Amadora,1,1,468,232,66.857,1.436,1.177,Beni Mukendi,58,12.393,T. Strata,Léo Linck,33,14.224,K. Höög Jansson,0.573,0.229,0.198,worked out afterwards,0
+2026-11-29,Gil Vicente,Estoril,4,1,439,431,50.460,1.926,0.808,Jonathan Buatu,53,12.073,David Moreira,S. Andreou,57,13.225,André Lacximicant,0.591,0.243,0.165,worked out afterwards,1
+2026-11-29,Porto,Sporting,2,0,253,673,27.322,1.639,0.447,Diogo Costa,35,13.834,Alberto Costa,Sergi Altimira,98,14.562,N. Irankunda,0.497,0.253,0.250,worked out afterwards,1
+2026-11-30,Casa Pia,Braga,1,1,320,490,39.506,1.002,3.343,P. Sequeira,50,15.625,J. Livolant,G. Lagerbielke,57,11.633,E. Tıknaz,0.164,0.244,0.592,worked out afterwards,0
+2026-11-30,Benfica,Famalicão,4,0,599,391,60.505,3.542,0.869,C. Lenglet,109,18.197,A. Schjelderup,Víctor Rofino,57,14.578,T. Szűcs,0.727,0.172,0.101,worked out afterwards,1
+2026-12-04,Sporting,Marítimo,3,2,494,238,67.486,2.061,1.424,Sergi Altimira,92,18.623,M. Araújo,Fran Vieites,34,14.286,M. Boakye,0.814,0.122,0.063,worked out afterwards,1
+2026-12-05,Braga,Arouca,3,2,420,401,51.157,1.864,1.756,João Moutinho,75,17.857,Pau Víctor,José Fontán,66,16.459,José Fontán,0.563,0.257,0.180,worked out afterwards,1
+2026-12-05,Nacional,Benfica,0,4,302,539,35.910,0.601,1.315,Zé Vitor,40,13.245,Miguel Baeza,Tomás Araújo,92,17.069,A. Schjelderup,0.094,0.150,0.756,worked out afterwards,1
+2026-12-05,Santa Clara,Porto,2,2,318,381,45.494,1.285,1.660,Pedro Pacheco,62,19.497,Guilherme Romão,J. Bednarek,68,17.848,Pepê,0.191,0.276,0.533,worked out afterwards,0
+2026-12-06,Estrela da Amadora,Gil Vicente,1,0,281,539,34.268,0.677,1.368,Bernardo Schappo,49,17.438,L. Mincarelli,Jonathan Buatu,72,13.358,Ricardo Esgaio,0.300,0.269,0.430,worked out afterwards,0
+2026-12-06,Estoril,Vitória SC,0,0,327,485,40.271,1.367,1.294,J. Holsgrove,59,18.043,A. Camblan,T. Borevković,68,14.021,Alan,0.234,0.256,0.509,worked out afterwards,0
+2026-12-06,Famalicão,Académico de Viseu,3,1,428,437,49.480,2.065,0.931,Víctor Rofino,68,15.888,T. Szűcs,N. Michelis,87,19.908,João Guilherme,0.494,0.263,0.243,worked out afterwards,1
+2026-12-06,Rio Ave,Casa Pia,2,2,453,355,56.064,0.742,1.481,A. Ntoi,60,13.245,Diogo Bezerra,André Geraldes,41,11.549,J. Livolant,0.392,0.282,0.327,worked out afterwards,0
+2026-12-07,Alverca,Moreirense,4,2,469,393,54.408,1.194,0.917,Sergi Gómez,68,14.499,I. James,Kevyn Monteiro,63,16.031,Dinis Pinto,0.520,0.251,0.229,worked out afterwards,1
+2026-12-11,Académico de Viseu,Arouca,1,1,443,411,51.874,2.342,1.540,A. Correia,76,17.156,João Guilherme,José Fontán,88,21.411,L. Shahar,0.342,0.276,0.382,worked out afterwards,0
+2026-12-12,Estoril,Santa Clara,2,0,292,466,38.522,1.587,2.332,J. Holsgrove,41,14.041,Ricard Sánchez,Pedro Pacheco,88,18.884,Emanuel Moreira,0.246,0.278,0.476,worked out afterwards,0
+2026-12-12,Gil Vicente,Sporting,0,4,291,582,33.333,1.323,1.336,Diogo Prioste,33,11.340,Ricardo Esgaio,Gonçalo Inácio,105,18.041,Eduardo Felicíssimo,0.291,0.280,0.428,worked out afterwards,1
+2026-12-12,Marítimo,Rio Ave,1,2,355,366,49.237,1.769,0.898,Romain Correia,53,14.930,Tomás Tavares,Diogo Nascimento,61,16.667,F. Petrasso,0.493,0.248,0.259,worked out afterwards,0
+2026-12-13,Casa Pia,Nacional,0,1,443,312,58.675,1.166,0.455,João Goulart,74,16.704,André Geraldes,Deivison,46,14.744,Song Min-Kyu,0.370,0.272,0.358,worked out afterwards,0
+2026-12-13,Moreirense,Famalicão,2,2,334,406,45.135,0.597,1.391,Maracás,60,17.964,Kevyn Monteiro,L. Realpe,63,15.517,Pedro Bondo,0.317,0.271,0.413,worked out afterwards,0
+2026-12-13,Porto,Estrela da Amadora,3,2,542,292,64.988,1.978,1.345,J. Bednarek,103,19.004,A. Varela,Léo Linck,42,14.384,L. Mincarelli,0.788,0.139,0.073,worked out afterwards,1
+2026-12-13,Vitória SC,Alverca,2,1,371,472,44.009,1.003,1.168,L. Doucet,54,14.555,T. Strata,S. Baseya,84,17.797,Diogo Spencer,0.490,0.268,0.242,worked out afterwards,1
+2026-12-14,Benfica,Braga,3,2,522,324,61.702,3.172,0.799,C. Lenglet,76,14.559,H. Sudakov,João Moutinho,39,12.037,J. Gorby,0.632,0.207,0.161,worked out afterwards,1
+2026-12-19,Alverca,Gil Vicente,0,1,373,491,43.171,1.119,1.035,S. Baseya,51,13.673,Matheus França,Jonathan Buatu,74,15.071,Zé Carlos,0.353,0.289,0.358,worked out afterwards,1
+2026-12-19,Arouca,Casa Pia,1,1,537,221,70.844,2.491,2.027,José Fontán,89,16.574,A. Trezza,P. Sequeira,30,13.575,M. Salah,0.548,0.257,0.195,worked out afterwards,0
+2026-12-20,Estrela da Amadora,Marítimo,1,1,324,433,42.801,0.996,1.422,Joan Jordán,44,13.580,S. Leković,M. Dominguez,64,14.781,M. Dominguez,0.564,0.219,0.217,worked out afterwards,0
+2026-12-20,Nacional,Moreirense,1,1,493,242,67.075,1.810,0.969,Zé Vitor,100,20.284,Song Min-Kyu,Maracás,36,14.876,Álvaro Martínez,0.439,0.261,0.301,worked out afterwards,0
+2026-12-20,Santa Clara,Vitória SC,1,1,393,302,56.547,2.650,1.790,Emanuel Moreira,57,14.504,Pedro Ferreira,T. Strata,41,13.576,Samu,0.380,0.309,0.311,worked out afterwards,0
+2026-12-21,Famalicão,Porto,3,4,411,510,44.625,0.591,2.336,L. Realpe,62,15.085,Rodrigo Pinheiro,J. Kiwior,102,20.000,Gabri Veiga,0.171,0.231,0.598,worked out afterwards,1
+2026-12-21,Rio Ave,Benfica,2,5,416,536,43.697,0.351,3.998,Diogo Nascimento,67,16.106,B. Aguilera,C. Lenglet,101,18.843,A. Schjelderup,0.058,0.115,0.826,worked out afterwards,1
+2026-12-22,Braga,Académico de Viseu,3,2,486,401,54.791,3.954,0.596,João Moutinho,87,17.901,Gabri Martínez,A. Correia,61,15.212,Á. Zamora,0.658,0.201,0.141,worked out afterwards,1
+2026-12-22,Sporting,Estoril,3,1,637,266,70.543,1.827,1.057,Iván Fresneda,86,13.501,Luís Guilherme,J. Holsgrove,43,16.165,J. Holsgrove,0.782,0.140,0.078,worked out afterwards,1
+2026-12-27,Santa Clara,Estrela da Amadora,4,0,384,340,53.039,1.310,0.127,Pedro Pacheco,63,16.406,Fernando,Luan Patrick,50,14.706,I. Stoica,0.514,0.256,0.229,worked out afterwards,1

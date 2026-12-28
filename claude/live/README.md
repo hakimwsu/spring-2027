@@ -1,6 +1,6 @@
 # Live results
 
-Updated Monday, December 28, 2026, 11:37 AM Pacific.
+Updated Monday, December 28, 2026, 11:49 AM Pacific.
 
 ## NBA
 
@@ -112,6 +112,17 @@ Forecasts are saved before tip-off and never changed once a game starts.
 
 **Every match of 2026-27: 135 so far**, through Sunday, December 27. All of them are in [soccer_matches.csv](soccer_matches.csv).
 
+### Next matches
+
+| Pacific | Home win, draw or away win | Forecast |
+| --- | --- | --- |
+| Dec&nbsp;28<br>12:45&nbsp;PM | **Porto**<br>Draw<br>Nacional | **81%**<br>13%<br>6% |
+| Dec&nbsp;29<br>10:45&nbsp;AM | Casa Pia<br>Draw<br>**Famalicão** | 28%<br>27%<br>**45%** |
+| Dec&nbsp;29<br>12:45&nbsp;PM | **Benfica**<br>Draw<br>Sporting | **57%**<br>21%<br>22% |
+| Dec&nbsp;30<br>12:15&nbsp;PM | Estoril<br>Draw<br>**Alverca** | 33%<br>26%<br>**40%** |
+
+Forecasts are saved before kickoff and never changed once a match starts.
+
 ### Latest matches
 
 | Date | Home, then away | Passes | Busiest passer |
@@ -126,7 +137,7 @@ Forecasts are saved before tip-off and never changed once a game starts.
 | Dec&nbsp;20 | Estrela da Amadora **1**<br>Marítimo **1** | 324<br>433 | Joan Jordán 44<br>M. Dominguez 64 |
 | Dec&nbsp;19 | Arouca **1**<br>Casa Pia **1** | 537<br>221 | José Fontán 89<br>P. Sequeira 30 |
 
-Next, Dec 28: Marítimo v Braga, Gil Vicente v Arouca, Porto v Nacional.
+Still waiting for: Marítimo v Braga (Dec 28), Gil Vicente v Arouca (Dec 28).
 
 ### Does this season look like the last ten?
 
@@ -190,9 +201,10 @@ The 2027 season opens with the Bahrain Grand Prix on Sunday, March 14. The forec
 
 ## How this page works
 
-`update.py` runs once a day. It adds every finished game, then saves forecasts for the NBA games of the next two days.
+`update.py` runs once a day. It adds every finished game, then saves forecasts for the NBA games of the next two days and the Portuguese matches of the next four.
 
 - **NBA forecast:** every team gets a strength rating, fitted by least squares to the winning margins so far. Home court and a game the night before also count. It does not know about injuries. [How it was tested](../nba/REPORT.md)
+- **Soccer forecast:** every club gets an attack and a defence rating from its goals and chances so far. They give each side's expected goals, and from those the chance of each result. It does not know about injuries either. [How it was tested](../soccer/REPORT.md)
 - **Assists stand in for passes in the NBA**, because box scores do not count passes. "Top passer" means the most assists in that game, or per 36 minutes over the season.
 - **Soccer passes** leave out crosses, throw-ins and goalkeeper throws, as Opta does. "Danger" is how much a player's passes raise the chance of scoring.
 - **Late data:** a game posted late is picked up the next day.

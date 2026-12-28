@@ -2,8 +2,8 @@
 
     python claude/live/update.py
 
-It downloads the newest data, analyses every new game, saves NBA forecasts before tip-off and
-rewrites README.md in this folder. It is safe to run at any time: with nothing new, nothing
+It downloads the newest data, analyses every new game, saves forecasts before each NBA and Portuguese
+game starts and rewrites README.md in this folder. It is safe to run at any time: with nothing new, nothing
 changes. If one sport fails, the others still update and the command ends with an error.
 
 What it writes here:
@@ -13,6 +13,7 @@ What it writes here:
     nba_forecasts.csv    forecasts saved before tip-off. A row is never changed once its game has started
     nba_teams.csv        each team's strength, top passer, and record with and without him
     soccer_matches.csv   every Portuguese league match of 2026-27
+    soccer_forecasts.csv forecasts saved before kickoff, under the same rule
     soccer_clubs.csv     each club's passing, points and busiest passer
     soccer/              the tables behind those two, in the same format as claude/soccer/data
     nba.png, soccer.png
@@ -44,7 +45,8 @@ from style import BLUE, INK, ORANGE, SOFT, chart, dots, finish
 PACIFIC = ZoneInfo("America/Los_Angeles")
 START = pd.Timestamp("2026-12-25")  # the project's first commit
 NBA_SEASON, SOCCER_SEASON = 2027, "2026-2027"
-AHEAD = pd.Timedelta(hours=48)  # save forecasts this far ahead, in case a daily run is late or missed
+AHEAD = {"nba": pd.Timedelta(days=2), "soccer": pd.Timedelta(days=4)}  # save forecasts early, in case a daily run is late or missed
+OUTCOMES = ["home_win", "draw", "away_win"]
 REGULAR = 0.35  # a regular starts at least 35% of his club's games
 SHORT = {"Club Foot Estrela": "Estrela da Amadora", "CS Marítimo Funchal": "Marítimo", "GD Estoril Praia": "Estoril",
          "Sporting Braga": "Braga", "Sporting Clube de Portugal": "Sporting", "Vitória SC Guimarães": "Vitória SC"}
@@ -66,6 +68,21 @@ def known(name, columns):
     """Keys of the rows already saved, to tell which games are new."""
     path = LIVE / f"{name}.csv"
     return set(map(tuple, pd.read_csv(path, dtype=str)[columns].to_numpy())) if path.exists() else set()
+
+
+def store_forecasts(name, new, key, start):
+    """Add these forecasts to the saved ones. Only pass games that have not started: no other row is ever changed."""
+    path = LIVE / f"{name}_forecasts.csv"
+    old = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame(columns=new.columns)
+
+    def label(d):
+        return pd.MultiIndex.from_frame(d[key])
+
+    same = new.merge(old, on=list(new.columns[:-1]))  # unchanged forecasts keep the time they were first saved
+    new = new[~label(new).isin(label(same))]
+    out = pd.concat([old[~label(old).isin(label(new))], new]).sort_values([start, *key])
+    out.to_csv(path, index=False, lineterminator="\n")
+    return out
 
 
 def long_day(d):
@@ -135,20 +152,13 @@ def nba(now):
 
 def save_forecasts(season, clubs, ratings, typical, now):
     """Forecast every game that starts in the next two days. Games that have started keep the forecast they had."""
-    path = LIVE / "nba_forecasts.csv"
-    columns = ["game", "tip_off", "away", "home", "expected_home_margin", "home_chance", "saved"]
-    old = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame(columns=columns)
-    soon = season[~season.played & (season.tip_off > now) & (season.tip_off <= now + AHEAD)].sort_values(["tip_off", "game"])
+    soon = season[~season.played & (season.tip_off > now) & (season.tip_off <= now + AHEAD["nba"])].sort_values(["tip_off", "game"])
     expected = matrix(soon.reset_index(drop=True), clubs) @ ratings
-    new = pd.DataFrame({
+    out = store_forecasts("nba", pd.DataFrame({
         "game": soon.game.astype(str), "tip_off": soon.tip_off.dt.strftime("%Y-%m-%dT%H:%MZ"), "away": soon.away, "home": soon.home,
         "expected_home_margin": [f"{e:.1f}" for e in expected], "home_chance": [f"{c:.3f}" for c in chance(expected, typical)],
         "saved": now.strftime("%Y-%m-%dT%H:%MZ"),
-    }, columns=columns)
-    same = new.merge(old, on=columns[:-1])  # unchanged forecasts keep the time they were first saved
-    new = new[~new.game.isin(same.game)]
-    out = pd.concat([old[~old.game.isin(new.game)], new]).sort_values(["tip_off", "game"])
-    out.to_csv(path, index=False, lineterminator="\n")
+    }, columns=["game", "tip_off", "away", "home", "expected_home_margin", "home_chance", "saved"]), ["game"], "tip_off")
     return out.assign(game=out.game.astype(int), tip_off=pd.to_datetime(out.tip_off), home_chance=out.home_chance.astype(float),
                       expected_home_margin=out.expected_home_margin.astype(float))
 
@@ -300,7 +310,17 @@ def soccer(now):
     data.build([SOCCER_SEASON], LIVE / "soccer", data.saved_grids(), fresh=True)
     t, p = study.load(LIVE / "soccer")
     before = known("soccer_matches", ["date", "home", "away"])
-    matches = soccer_matches(t, p)
+    f = pd.read_parquet(data.fetch("opta_fixtures.parquet"), filters=[("competition", "=", "Primeira_Liga"), ("season", "=", SOCCER_SEASON)])
+    f["date"] = pd.to_datetime(f.match_date.str[:10])
+    seen = {(d, h) for d, h in zip(t.date, t.team)}
+    todo = f[[(d, h) not in seen for d, h in zip(f.date, f.home_team)]].sort_values("date")
+
+    model = tool("soccer", "goals")
+    played = model.pairs(t)
+    begin = json.loads((CLAUDE / "soccer/results/ratings_2025-26.json").read_text())
+    rate, names, ratings = model.walk(played, begin)
+    forecasts = soccer_forecasts(todo, names, ratings, model, now)
+    matches = soccer_matches(t, p, model.chances(*rate), model.result(played), forecasts)
     save(matches, "soccer_matches")
     s = study.season_totals(t, p)
     s = s[s.started.ge(REGULAR * s.club.map(t.groupby("club").size())) & s.line.ne("GK")]
@@ -309,22 +329,48 @@ def soccer(now):
     save(clubs, "soccer_clubs")
     draw_soccer(clubs, t.date.max())
 
-    f = pd.read_parquet(data.fetch("opta_fixtures.parquet"), filters=[("competition", "=", "Primeira_Liga"), ("season", "=", SOCCER_SEASON)])
-    f["date"] = pd.to_datetime(f.match_date.str[:10])
-    seen = {(d, h) for d, h in zip(t.date, t.team)}
-    todo = f[[(d, h) not in seen for d, h in zip(f.date, f.home_team)]].sort_values("date")
     today = pd.Timestamp(now.astimezone(ZoneInfo("Europe/Lisbon")).date())
-    late, coming = todo[todo.date < today], todo[todo.date >= today]
+    late = todo[todo.date < today]
     new = matches[[tuple(k) not in before for k in matches[["date", "home", "away"]].astype(str).to_numpy()]]
     news = f"Portuguese league: {count(len(new), 'new match', 'new matches')}"
     if 0 < len(new) <= 12:
         news += " (" + "; ".join(f"{m.home} {m.home_goals}–{m.away_goals} {m.away}, {m.date:%Y-%m-%d}" for m in new.itertuples()) + ")"
-    news += f"; {len(matches)} this season" + (f"; waiting for {count(len(late), 'match', 'matches')}" if len(late) else "")
-    return soccer_page(study, t, matches, top, danger, clubs, late, coming), news
+    news += f"; {len(matches)} this season; {count(int((forecasts.kickoff > now).sum()), 'forecast')} saved for matches to come"
+    scored = matches[matches.forecast.eq("saved before kickoff")]
+    if len(scored):
+        news += f"; forecast right on {int(scored.right.sum())} of {len(scored)}"
+    if len(late):
+        news += f"; waiting for {count(len(late), 'match', 'matches')}"
+    return soccer_page(study, t, matches, top, danger, clubs, todo, forecasts, model, now), news
 
 
-def soccer_matches(t, p):
-    """One row per match: score, passes, and who had the most of the ball and the danger."""
+def kickoffs(f):
+    """Kickoff times in UTC. Opta gives local time, and Santa Clara play in the Azores, an hour behind Lisbon.
+
+    Without a time, count the match as started when its day begins, so a forecast can never be late.
+    """
+    local = pd.to_datetime(f.local_date.fillna(f.match_date.str[:10]) + " " + f.local_time.fillna("00:00:00"))
+    zones = np.where(f.home_team.eq("CD Santa Clara"), "Atlantic/Azores", "Europe/Lisbon")
+    return pd.Series([d.tz_localize(z).tz_convert("UTC") for d, z in zip(local, zones)], f.index, dtype="datetime64[ns, UTC]")
+
+
+def soccer_forecasts(todo, names, ratings, model, now):
+    """Forecast every match of the next four days. Matches that have started keep the forecast they had."""
+    soon = todo.assign(kickoff=kickoffs(todo))
+    soon = soon[(soon.kickoff > now) & (soon.kickoff <= now + AHEAD["soccer"])].rename(columns={"home_team": "home", "away_team": "away"})
+    home, away = model.expected_goals(soon, names, ratings)
+    p = model.chances(home, away)
+    out = store_forecasts("soccer", pd.DataFrame({
+        "kickoff": soon.kickoff.dt.strftime("%Y-%m-%dT%H:%MZ"), "home": soon.home.map(short), "away": soon.away.map(short),
+        "expected_home_goals": [f"{g:.2f}" for g in home], "expected_away_goals": [f"{g:.2f}" for g in away],
+        "home_win": [f"{c:.3f}" for c in p[:, 0]], "draw": [f"{c:.3f}" for c in p[:, 1]], "away_win": [f"{c:.3f}" for c in p[:, 2]],
+        "saved": now.strftime("%Y-%m-%dT%H:%MZ"),
+    }, columns=["kickoff", "home", "away", "expected_home_goals", "expected_away_goals", *OUTCOMES, "saved"]), ["home", "away"], "kickoff")
+    return out.assign(kickoff=pd.to_datetime(out.kickoff), **{c: out[c].astype(float) for c in OUTCOMES})
+
+
+def soccer_matches(t, p, afterwards, happened, forecasts):
+    """One row per match: score, passes, who had the most of the ball and the danger, and the forecast."""
     out = t[t.home.eq(1)].set_index("match")
     away = t[t.home.eq(0)].set_index("match")
     busy = p.sort_values(["passes", "minutes"], ascending=False).drop_duplicates(["match", "team"]).set_index(["match", "team"])
@@ -338,7 +384,14 @@ def soccer_matches(t, p):
         m[f"{side}_busiest_passes"] = busy.passes.loc[key].to_numpy()
         m[f"{side}_busiest_share"] = 100 * m[f"{side}_busiest_passes"] / m[f"{side}_passes"]
         m[f"{side}_most_dangerous"] = risky.name.loc[key].to_numpy()
-    return m.reset_index(drop=True)
+    m = m.reset_index(drop=True)
+    # A forecast saved in time counts. For older matches, show what the model says using only the matches before.
+    early = m[["home", "away"]].merge(forecasts[["home", "away", *OUTCOMES]], on=["home", "away"], how="left")[OUTCOMES].to_numpy()
+    in_time = ~np.isnan(early[:, 0])
+    m[OUTCOMES] = np.where(in_time[:, None], early, afterwards)
+    m["forecast"] = np.where(in_time, "saved before kickoff", "worked out afterwards")
+    m["right"] = (m[OUTCOMES].to_numpy().argmax(axis=1) == happened).astype(int)
+    return m
 
 
 def soccer_clubs(t, p, top, danger):
@@ -359,7 +412,7 @@ def soccer_clubs(t, p, top, danger):
     return c.rename_axis("club").reset_index().sort_values(["points", "goal_difference"], ascending=False)
 
 
-def soccer_page(study, t, matches, top, danger, clubs, late, coming):
+def soccer_page(study, t, matches, top, danger, clubs, todo, forecasts, model, now):
     past = json.loads((CLAUDE / "soccer/results/summary.json").read_text())
     old, ten = past["passing_winning"], past["shares"]["ten_seasons"]
     between = study.between_clubs(t)[1]
@@ -369,18 +422,41 @@ def soccer_page(study, t, matches, top, danger, clubs, late, coming):
     more = t[t.pass_share > 50]
     won, drew = int(more.points.eq(3).sum()), int(more.points.eq(1).sum())
 
-    lines = [f"**Every match of 2026-27: {len(matches)} so far**, through {long_day(t.date.max())}. All of them are in [soccer_matches.csv](soccer_matches.csv).", "",
-             "### Latest matches", ""]
-    rows = []
-    for m in matches.iloc[::-1].head(9).itertuples():
-        rows.append((short_day(m.date).replace(" ", "&nbsp;"), stack(f"{m.home} **{m.home_goals}**", f"{m.away} **{m.away_goals}**"),
-                     stack(m.home_passes, m.away_passes), stack(f"{m.home_busiest} {m.home_busiest_passes}", f"{m.away_busiest} {m.away_busiest_passes}")))
-    lines += [*table(["Date", "Home, then away", "Passes", "Busiest passer"], rows), ""]
-    if len(late):
-        lines += ["Still waiting for: " + ", ".join(f"{short(f.home_team)} v {short(f.away_team)} ({short_day(f.date)})" for f in late.itertuples()) + ".", ""]
-    if len(coming):
+    lines = [f"**Every match of 2026-27: {len(matches)} so far**, through {long_day(t.date.max())}. All of them are in [soccer_matches.csv](soccer_matches.csv).", ""]
+    started = kickoffs(todo) <= now
+    waiting, coming = todo[started], todo[~started]
+    ahead = coming[["home_team", "away_team"]].apply(lambda c: c.map(short)).merge(forecasts, left_on=["home_team", "away_team"], right_on=["home", "away"])
+    if len(coming) and not len(ahead):
         first = coming[coming.date.eq(coming.date.min())]
         lines += [f"Next, {short_day(first.date.iloc[0])}: " + ", ".join(f"{short(f.home_team)} v {short(f.away_team)}" for f in first.itertuples()) + ".", ""]
+    if len(ahead):
+        ahead = ahead.sort_values(["kickoff", "home"])
+        rows = []
+        for r, at in zip(ahead.itertuples(), ahead.kickoff.dt.tz_convert(PACIFIC)):
+            said = [r.home_win, r.draw, r.away_win]
+            names = [f"**{n}**" if c == max(said) else n for n, c in zip((r.home, "Draw", r.away), said)]
+            shares = [f"**{c:.0%}**" if c == max(said) else f"{c:.0%}" for c in said]
+            rows.append((f"{short_day(at)}<br>{at:%-I:%M}&nbsp;{at:%p}".replace(" ", "&nbsp;"), "<br>".join(names), "<br>".join(shares)))
+        lines += ["### Next matches", "", *table(["Pacific", "Home win, draw or away win", "Forecast"], rows), "",
+                  "Forecasts are saved before kickoff and never changed once a match starts.", ""]
+    scored = matches[matches.forecast.str.startswith("saved")]
+    if len(scored):
+        test = json.loads((CLAUDE / "soccer/results/forecast.json").read_text())["test"]
+        missed = model.brier(scored[OUTCOMES].to_numpy(), model.result(scored)).mean()
+        lines += [f"**Record so far: right on {int(scored.right.sum())} of {len(scored)}.** The Brier score is {missed:.3f}. Lower is better: always giving "
+                  f"the league's usual shares scores {test['usual']['brier']:.3f}, and this model scored {test['forecast']['brier']:.3f} over five past seasons.", ""]
+    lines += ["### Latest matches", ""]
+    rows, show = [], matches.iloc[::-1].head(9)
+    any_saved = bool(show.forecast.str.startswith("saved").any())
+    for m in show.itertuples():
+        c = max((m.home_win, m.home), (m.draw, "Draw"), (m.away_win, m.away))
+        said = f"{c[1]} {c[0]:.0%} {'✓' if m.right else '✗'}" if m.forecast.startswith("saved") else ""
+        rows.append((short_day(m.date).replace(" ", "&nbsp;"), stack(f"{m.home} **{m.home_goals}**", f"{m.away} **{m.away_goals}**"),
+                     stack(m.home_passes, m.away_passes), stack(f"{m.home_busiest} {m.home_busiest_passes}", f"{m.away_busiest} {m.away_busiest_passes}"))
+                    + ((said,) if any_saved else ()))
+    lines += [*table(["Date", "Home, then away", "Passes", "Busiest passer"] + ["Forecast"] * any_saved, rows), ""]
+    if len(waiting):
+        lines += ["Still waiting for: " + ", ".join(f"{short(f.home_team)} v {short(f.away_team)} ({short_day(f.date)})" for f in waiting.itertuples()) + ".", ""]
     slope = "goals_per_match_per_point_of_share"
     pairs = [(old["between_clubs"][slope], between[slope]), (old["within_club_goal_difference"]["effect"], within["effect"]),
              (old["goal_lead_on_later_pass_share"]["effect"], lead["effect"])]
@@ -484,9 +560,10 @@ def class_projects(now):
 
 ABOUT = """## How this page works
 
-`update.py` runs once a day. It adds every finished game, then saves forecasts for the NBA games of the next two days.
+`update.py` runs once a day. It adds every finished game, then saves forecasts for the NBA games of the next two days and the Portuguese matches of the next four.
 
 - **NBA forecast:** every team gets a strength rating, fitted by least squares to the winning margins so far. Home court and a game the night before also count. It does not know about injuries. [How it was tested](../nba/REPORT.md)
+- **Soccer forecast:** every club gets an attack and a defence rating from its goals and chances so far. They give each side's expected goals, and from those the chance of each result. It does not know about injuries either. [How it was tested](../soccer/REPORT.md)
 - **Assists stand in for passes in the NBA**, because box scores do not count passes. "Top passer" means the most assists in that game, or per 36 minutes over the season.
 - **Soccer passes** leave out crosses, throw-ins and goalkeeper throws, as Opta does. "Danger" is how much a player's passes raise the chance of scoring.
 - **Late data:** a game posted late is picked up the next day.
