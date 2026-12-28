@@ -14,7 +14,7 @@ Work in this folder was written by Claude. Nothing outside `claude/` was changed
 - The test seasons were looked at twice: with a first version, and again after a simpler rule for promoted clubs. Both scored 0.544, and nothing was changed because of the test.
 - The forecast is too careful with big favorites. It was left that way, because a fix made after seeing the test would spoil the test.
 
-**Checked:** 3,092 scores and 33 kickoff times agree with a second source. The source gives Santa Clara's home matches in Azores time, an hour behind Lisbon, and the code allows for that. In a replay of a month of daily runs with two days skipped, all 37 matches had a forecast before kickoff, and none changed after it.
+**Checked:** 3,092 scores and 33 kickoff times agree with a second source. The source gives Santa Clara's home matches in Azores time, an hour behind Lisbon, and the code allows for that. In a replay of a month of daily runs with two days skipped, all 37 matches had a forecast before kickoff, and none changed after it. The ratings and the chances agree with SciPy.
 
 **What was used / what was wrong:** (for Hakim to fill in)
 
@@ -52,7 +52,7 @@ Work in this folder was written by Claude. Nothing outside `claude/` was changed
 
 - An early version of the NBA test counted a player twice when he was both the top passer and the top scorer. That hid most of the gap. The report now compares teams where they are two different players, and shows the other versions too.
 
-**Checked:** the NBA scores from December 26 and 27 match a second source, 20 out of 20. A replay of December 22 to 28 saved a forecast for every game before tip-off, even with one day skipped, and changed none after the game started. Moving the shared code left every soccer result unchanged.
+**Checked:** nothing is missing through December 27. The records of all 30 NBA teams match the standings from another source, and so does the whole Portuguese table: wins, draws, losses, goals and points for all 18 clubs. The scores of the 25 NBA games since the project started were also checked one by one. A replay of December 22 to 28 saved a forecast for every game before tip-off, even with one day skipped, and changed none after the game started. Moving the shared code left every soccer result unchanged.
 
 **What was used / what was wrong:** (for Hakim to fill in)
 

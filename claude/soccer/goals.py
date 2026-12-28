@@ -104,7 +104,7 @@ def walk(matches, last, keep=KEEP, spread=SPREAD, mix=MIX):
 def chances(home, away, most=15):
     """Chance of a home win, a draw and an away win, if both sides' goals follow Poisson distributions."""
     k = np.arange(most + 1)
-    ways = np.cumprod(np.maximum(k, 1)).astype(float)  # k factorial
+    ways = np.cumprod(np.maximum(k, 1), dtype=float)  # k factorial
     p, q = (np.exp(-r[:, None]) * r[:, None] ** k / ways for r in (np.asarray(home, float), np.asarray(away, float)))
     score = p[:, :, None] * q[:, None, :]
     h, a = np.indices(score.shape[1:])
