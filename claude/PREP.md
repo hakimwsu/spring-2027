@@ -2,7 +2,7 @@
 
 ## What runs by itself
 
-`live/update.py` runs once a day. It adds new NBA games and Portuguese league matches, saves the next NBA forecasts, and picks up each Formula 1 race once the season opens on 14 March 2027. The F1 forecast is frozen in `f1/results/forecast_2027.csv`, so there is nothing to rebuild before then.
+`live/update.py` runs once a day. It adds new NBA games and Portuguese league matches, saves the next NBA forecasts, refreshes the class pages, and picks up each Formula 1 race once the season opens on 14 March 2027. The F1 forecast is frozen in `f1/results/forecast_2027.csv`, so there is nothing to rebuild before then.
 
 Two things still need a person:
 
@@ -18,6 +18,10 @@ The F1 update was rehearsed on 2026 races and the NBA one on last week's games. 
 - [ ] Check what the course allows. This work was written by an AI, and the notes say so.
 - [ ] Rewrite the main findings in your own words.
 - [ ] Make one decision of your own and defend it, such as a different way to handle traffic or to define the top passer.
+
+## Study with the class pages
+
+Start with the practice problems on the [448](classes/math448/README.md#practice), [453](classes/math453/README.md#practice) and [464](classes/math464/README.md#practice) pages. Do them on paper, then open the answers.
 
 ## Be ready to explain
 
@@ -38,5 +42,11 @@ The F1 update was rehearsed on 2026 races and the NBA one on last week's games. 
 **Why use QR for the NBA ratings?** There are far more games than teams, so no ratings fit every score. Least squares picks the closest fit. QR turns that into a triangular system that is easy to solve, and new games can be added without starting over.
 
 **Why does the NBA forecast get a third of its games wrong?** A typical game lands 11 points away from what was expected, and about half of all games are decided by less than that. Always picking the home team is right only 55.5% of the time.
+
+**Why does Simpson's rule lose to the trapezoid rule on NBA leads?** Its smaller error needs a smooth curve. A lead jumps with every basket, so the extra accuracy never shows up.
+
+**Every team could reach every other on November 2. Why was there still no full circle?** Two teams had each beaten only one opponent, and it was the same one. In a circle each team needs its own team to beat.
+
+**How do you know the linear program found the best ratings?** Its dual gives the same total. Any dual answer is a floor under every possible total miss, so nothing can be lower.
 
 **What is the weakest part?** For F1, drivers save their tires, so true wear is hidden. For soccer and the NBA, players do not miss games at random.

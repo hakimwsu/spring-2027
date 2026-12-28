@@ -1,10 +1,22 @@
 # Claude's version
 
-Three questions about sport, answered with real data, and a page that updates itself every day. Everything in this folder was written by Claude. It builds on Grok's work in the main folders, which is unchanged.
+Sports questions answered with real data, one project per class, and a page that updates itself every day. Everything in this folder was written by Claude. It builds on Grok's work in the main folders, which is unchanged.
 
 ## [Live results](live/README.md)
 
 Every NBA game since the project started on December 25, every Portuguese league match of 2026-27, and Formula 1 once the season opens in March. NBA forecasts are saved before tip-off, then scored.
+
+## [One project per class](classes/README.md)
+
+| Class | Project | Sports |
+| --- | --- | --- |
+| **[MATH 448](classes/math448/README.md)**<br>Numerical Analysis | Score progression, interpolation and numerical integration | 🏀 NBA |
+| **[MATH 453](classes/math453/README.md)**<br>Graph Theory | Circular wins, team rankings and network analysis | 🏀 NBA<br>⚽ Liga Portugal |
+| **[MATH 464](classes/math464/README.md)**<br>Linear Optimization | Optimal team ratings with linear programming and the simplex method | 🏀 NBA<br>⚽ Liga Portugal |
+
+Each page has practice problems with answers and numbers that update daily.
+
+![Circle of 30 NBA teams](classes/math453/figures/1_nba_circle.png)
 
 ## [When should an F1 driver pit?](f1/REPORT.md)
 
@@ -41,14 +53,15 @@ The same question in another sport, over ten seasons and 11,977 games.
 | Path | What it is |
 | --- | --- |
 | `live/` | The page that updates every day, the script behind it and its tables |
+| `classes/` | One project per class, with practice problems |
 | `f1/`, `soccer/`, `nba/` | Report, code, data, results and charts for each question |
 | `CLAUDE_NOTES.md` | What was asked, what was done, and what went wrong along the way |
 | `PREP.md` | What is left for Hakim, and questions to be ready to answer |
 | `games/` | Three small browser games. Their numbers are invented |
-| `run_all.py` | Rebuilds every study result and chart in about a minute |
+| `run_all.py` | Rebuilds every study result and chart in about two minutes |
 
 ```bash
 python -m pip install -r requirements.txt     # from the repo's main folder
-python claude/run_all.py                      # rebuild the three studies
+python claude/run_all.py                      # rebuild every study
 python claude/live/update.py                  # download new games and refresh the live page
 ```

@@ -2,6 +2,22 @@
 
 Work in this folder was written by Claude. Nothing outside `claude/` was changed.
 
+## 2026-12-28: one project per class
+
+**What was asked:** organize the project by class, with score progression for MATH 448, circular wins for MATH 453 and ratings with linear programming for MATH 464. Then do as much as possible while Hakim was away.
+
+**What was made:** `classes/`, with a page, code, charts and practice problems for each class. The daily update refreshes the last part of every page.
+
+**What was decided:**
+
+- The methods are written out by hand, because that is what the classes teach. Each one was then checked against a standard library.
+- Every study uses games through December 27, 2026, so the numbers in the text stay true. Newer games only change the daily part.
+- Results that did not work out are kept in. The average lead does not predict better than the final score, and the linear program does not beat least squares.
+
+**Checked:** interpolation and integration against SciPy, graph tools against NetworkX, the simplex method against HiGHS. All agree to rounding error. Every practice answer was worked out in code.
+
+**What was used / what was wrong:** (for Hakim to fill in)
+
 ## 2026-12-28: live page and NBA
 
 **What was asked:** cover every Portuguese league match and every NBA game since the project started, run the analysis after games without being asked, and bring everything up to date.
