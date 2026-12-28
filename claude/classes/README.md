@@ -18,6 +18,8 @@ Each page has the question, the answer, the math behind it, five practice proble
 
 For **MATH 420**, linear algebra, the [NBA ratings](../nba/REPORT.md#3-the-forecast) are found with a QR factorization, where the columns of Q are an orthonormal basis.
 
+Two more tools are at work in the [soccer forecast](../soccer/REPORT.md#5-forecasting-the-next-match): **Newton's method** (MATH 448) and **Poisson regression** (STAT 443 and 530).
+
 ## How to use them for studying
 
 1. Read "What came out" first. It is the reason the math is there.

@@ -93,9 +93,29 @@ def short_day(d):
     return f"{d:%b} {d.day}"
 
 
-def stack(first, second):
-    """Two lines in one table cell, one per team, so nothing breaks in an odd place on a phone."""
-    return f"{first}<br>{second}"
+def stack(*parts):
+    """Several lines in one table cell, one per team, so nothing breaks in an odd place on a phone."""
+    return "<br>".join(map(str, parts))
+
+
+def one_line(text):
+    return text.replace(" ", "&nbsp;")
+
+
+def chance_cells(names, shares):
+    """Two table cells with one line per outcome. The most likely one is bold."""
+    bold = ["**{}**" if c == max(shares) else "{}" for c in shares]
+    return stack(*(b.format(one_line(n)) for b, n in zip(bold, names))), stack(*(b.format(f"{c:.0%}") for b, c in zip(bold, shares)))
+
+
+def how_each_did(rows, file, first_column):
+    """A folded list of the forecasts that have been scored, newest first."""
+    more = ["", f"The {len(rows) - 18} before that are in {file}."] if len(rows) > 18 else []
+    return folded("How each forecast did", [*table([first_column, "Forecast"], rows[:18]), *more])
+
+
+def pick_and_mark(name, share, right):
+    return one_line(f"{name} {share:.0%} {'✓' if right else '✗'}")
 
 
 def table(header, rows):
@@ -223,17 +243,16 @@ def pick(row):
     return (row.home, row.home_chance) if row.home_chance >= 0.5 else (row.away, 1 - row.home_chance)
 
 
+def final_score(g):
+    sides = [(g.away, g.away_points), (g.home, g.home_points)]
+    return stack(*(one_line(f"**{n} {s}**" if s == max(g.away_points, g.home_points) else f"{n} {s}") for n, s in sides))
+
+
 def nba_rows(games):
-    rows = []
-    for g in games.itertuples():
-        sides = [(g.away, g.away_points), (g.home, g.home_points)]
-        score = stack(*(f"**{n} {s}**" if s == max(g.away_points, g.home_points) else f"{n} {s}" for n, s in sides))
-        who, how = pick(g)
-        said = f"{who} {how:.0%} {'✓' if g.right else '✗'}" if g.forecast.startswith("saved") else ""
-        lead = stack(f"{last_name(g.away_top_passer)} {g.away_top_passer_assists}", f"{last_name(g.home_top_passer)} {g.home_top_passer_assists}")
-        rows.append((score, stack(g.away_assists, g.home_assists), lead) + ((said,) if games.forecast.str.startswith("saved").any() else ()))
-    header = ["Game", "Assists", "Most assists"] + (["Forecast"] if games.forecast.str.startswith("saved").any() else [])
-    return table(header, rows)
+    return table(["Game", "Assists", "Most assists"], [
+        (final_score(g), stack(g.away_assists, g.home_assists),
+         stack(f"{last_name(g.away_top_passer)} {g.away_top_passer_assists}", f"{last_name(g.home_top_passer)} {g.home_top_passer_assists}"))
+        for g in games.itertuples()])
 
 
 def nba_page(season, games, done, forecasts, stars, clubs, t, late, now):
@@ -250,9 +269,8 @@ def nba_page(season, games, done, forecasts, stars, clubs, t, late, now):
         rows = []
         for (r, at) in zip(coming.itertuples(), local):
             if at.date() == day:
-                who, how = pick(r)
-                rows.append((f"{at:%-I:%M}&nbsp;{at:%p}", f"{r.away} at {r.home}", f"{who} {how:.0%}"))
-        lines += [f"### Next: {long_day(day)}", "", *table(["Pacific", "Game", "Forecast"], rows), "",
+                rows.append((one_line(f"{at:%-I:%M %p}"), *chance_cells((r.away, r.home), (1 - r.home_chance, r.home_chance))))
+        lines += [f"### Next: {long_day(day)}", "", *table(["Pacific", "Visitors, then home", "Forecast"], rows), "",
                   "Forecasts are saved before tip-off and never changed once a game starts.", ""]
     scored = games[games.forecast.str.startswith("saved")]
     if len(scored):
@@ -260,6 +278,7 @@ def nba_page(season, games, done, forecasts, stars, clubs, t, late, now):
         brier = ((scored.home_chance - won) ** 2).mean()
         lines += [f"**Record so far: right on {int(scored.right.sum())} of {len(scored)}.** The Brier score is {brier:.3f}. Lower is better: "
                   f"a coin flip scores 0.250, and this model scored {past['forecast']['test']['brier']:.3f} over four past seasons.", ""]
+        lines += how_each_did([(final_score(g), pick_and_mark(*pick(g), g.right)) for g in scored.iloc[::-1].itertuples()], "nba_games.csv", "Game")
 
     if len(games):
         days = [(d, g) for d, g in games.groupby("date")][::-1]
@@ -303,6 +322,22 @@ def draw_nba(clubs, last):
 
 def short(club):
     return SHORT.get(club) or re.sub(r"\b(FC|SC|CD|AC|SL)\b", "", club).strip()
+
+
+def brief(club):
+    """Estrela for Estrela da Amadora, so that a phone can keep a club and its score on one line."""
+    return re.sub(" d[ae] .*", "", club)
+
+
+def scoreline(m):
+    return [one_line(f"{brief(club)} **{goals}**") for club, goals in ((m.home, m.home_goals), (m.away, m.away_goals))]
+
+
+def surname(name):
+    """Kiwior for J. Kiwior, van Breemen for F. van Breemen. Names such as Zé Vitor stay whole."""
+    parts = name.split()
+    first = next((i for i, part in enumerate(parts) if i and part.islower()), len(parts) - 1)
+    return name if parts[0] == "Zé" else " ".join(parts[first:])
 
 
 def soccer(now):
@@ -433,10 +468,7 @@ def soccer_page(study, t, matches, top, danger, clubs, todo, forecasts, model, n
         ahead = ahead.sort_values(["kickoff", "home"])
         rows = []
         for r, at in zip(ahead.itertuples(), ahead.kickoff.dt.tz_convert(PACIFIC)):
-            said = [r.home_win, r.draw, r.away_win]
-            names = [f"**{n}**" if c == max(said) else n for n, c in zip((r.home, "Draw", r.away), said)]
-            shares = [f"**{c:.0%}**" if c == max(said) else f"{c:.0%}" for c in said]
-            rows.append((f"{short_day(at)}<br>{at:%-I:%M}&nbsp;{at:%p}".replace(" ", "&nbsp;"), "<br>".join(names), "<br>".join(shares)))
+            rows.append((stack(one_line(short_day(at)), one_line(f"{at:%-I:%M %p}")), *chance_cells((r.home, "Draw", r.away), (r.home_win, r.draw, r.away_win))))
         lines += ["### Next matches", "", *table(["Pacific", "Home win, draw or away win", "Forecast"], rows), "",
                   "Forecasts are saved before kickoff and never changed once a match starts.", ""]
     scored = matches[matches.forecast.str.startswith("saved")]
@@ -445,16 +477,16 @@ def soccer_page(study, t, matches, top, danger, clubs, todo, forecasts, model, n
         missed = model.brier(scored[OUTCOMES].to_numpy(), model.result(scored)).mean()
         lines += [f"**Record so far: right on {int(scored.right.sum())} of {len(scored)}.** The Brier score is {missed:.3f}. Lower is better: always giving "
                   f"the league's usual shares scores {test['usual']['brier']:.3f}, and this model scored {test['forecast']['brier']:.3f} over five past seasons.", ""]
+        rows = []
+        for m in scored.iloc[::-1].itertuples():
+            share, name = max((m.home_win, brief(m.home)), (m.draw, "Draw"), (m.away_win, brief(m.away)))
+            rows.append((stack(*scoreline(m)), pick_and_mark(name, share, m.right)))
+        lines += how_each_did(rows, "soccer_matches.csv", "Match")
     lines += ["### Latest matches", ""]
-    rows, show = [], matches.iloc[::-1].head(9)
-    any_saved = bool(show.forecast.str.startswith("saved").any())
-    for m in show.itertuples():
-        c = max((m.home_win, m.home), (m.draw, "Draw"), (m.away_win, m.away))
-        said = f"{c[1]} {c[0]:.0%} {'✓' if m.right else '✗'}" if m.forecast.startswith("saved") else ""
-        rows.append((short_day(m.date).replace(" ", "&nbsp;"), stack(f"{m.home} **{m.home_goals}**", f"{m.away} **{m.away_goals}**"),
-                     stack(m.home_passes, m.away_passes), stack(f"{m.home_busiest} {m.home_busiest_passes}", f"{m.away_busiest} {m.away_busiest_passes}"))
-                    + ((said,) if any_saved else ()))
-    lines += [*table(["Date", "Home, then away", "Passes", "Busiest passer"] + ["Forecast"] * any_saved, rows), ""]
+    rows = [(stack(short_day(m.date), *scoreline(m)), stack("&nbsp;", m.home_passes, m.away_passes),
+             stack("&nbsp;", *(one_line(f"{surname(name)} {n}") for name, n in ((m.home_busiest, m.home_busiest_passes), (m.away_busiest, m.away_busiest_passes)))))
+            for m in matches.iloc[::-1].head(9).itertuples()]
+    lines += [*table(["Match", "Passes", "Busiest passer"], rows), ""]
     if len(waiting):
         lines += ["Still waiting for: " + ", ".join(f"{short(f.home_team)} v {short(f.away_team)} ({short_day(f.date)})" for f in waiting.itertuples()) + ".", ""]
     slope = "goals_per_match_per_point_of_share"

@@ -10,7 +10,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-STUDIES = [(p, s) for p in ("f1", "soccer", "nba") for s in ("analyze.py", "figures.py")]
+STUDIES = [("f1", "analyze.py"), ("f1", "figures.py"), ("soccer", "analyze.py"), ("soccer", "forecast.py"), ("soccer", "figures.py"),
+           ("nba", "analyze.py"), ("nba", "figures.py")]
 CLASSES = [(f"classes/{c}", "project.py") for c in ("math448", "math453", "math464", "stat443", "stat512", "stat530")]
 
 for folder, script in STUDIES + CLASSES:

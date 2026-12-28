@@ -4,7 +4,7 @@ Sports questions answered with real data, one project per class, and a page that
 
 ## [Live results](live/README.md)
 
-Every NBA game since the project started on December 25, every Portuguese league match of 2026-27, and Formula 1 once the season opens in March. NBA forecasts are saved before tip-off, then scored.
+Every NBA game since the project started on December 25, every Portuguese league match of 2026-27, and Formula 1 once the season opens in March. Forecasts for both leagues are saved before each game starts, then scored.
 
 ## [One project per class](classes/README.md)
 
@@ -38,6 +38,7 @@ Ten seasons of the Portuguese league, 2.45 million passes.
 - The busiest passer makes 14% of his team's passes but creates only about an equal share of the danger.
 - When he does not start, teammates make up 82% of his passes.
 - Clubs that pass more are better. But when a given club passes more than usual, its results are worse, probably because teams that are winning stop needing the ball.
+- A forecast built from goals and chances picks 56.1% of results. The bookmakers get 57.3%.
 
 ![Passing and winning](soccer/figures/3_passing_and_winning.png)
 

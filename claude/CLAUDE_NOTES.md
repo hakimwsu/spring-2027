@@ -2,6 +2,22 @@
 
 Work in this folder was written by Claude. Nothing outside `claude/` was changed.
 
+## 2026-12-28: soccer forecast
+
+**What was asked:** get as much as possible ready before following future games.
+
+**What was made:** `soccer/goals.py`, `soccer/forecast.py` and `soccer/get_odds.py`. The live page now saves a forecast for every Portuguese match before kickoff, as it already did for the NBA.
+
+**What was decided:**
+
+- The settings were chosen on four seasons and tested on the next five, against the bookmakers.
+- The test seasons were looked at twice: with a first version, and again after a simpler rule for promoted clubs. Both scored 0.544, and nothing was changed because of the test.
+- The forecast is too careful with big favorites. It was left that way, because a fix made after seeing the test would spoil the test.
+
+**Checked:** 3,092 scores and 33 kickoff times agree with a second source. The source gives Santa Clara's home matches in Azores time, an hour behind Lisbon, and the code allows for that. In a replay of a month of daily runs with two days skipped, all 37 matches had a forecast before kickoff, and none changed after it.
+
+**What was used / what was wrong:** (for Hakim to fill in)
+
 ## 2026-12-28: one project per class
 
 **What was asked:** organize the project by class, with score progression for MATH 448, circular wins for MATH 453 and ratings with linear programming for MATH 464. Then do as much as possible while Hakim was away.

@@ -92,8 +92,23 @@ def two_answers():
     finish(fig, F / "3_passing_and_winning.png")
 
 
+def forecast():
+    t = pd.read_csv(R / "forecast_test.csv")
+    fig, ax = chart("Close behind the bookmakers in every season", "Average miss per match (Brier score). Further left is better", (8.4, 4.2), "x")
+    y = np.arange(len(t))[::-1]
+    ax.hlines(y, t.bookmakers_brier, t.usual_brier, color=GRAY, lw=1.5, alpha=0.6)
+    for column, color, name, side in (("usual_brier", GRAY, "Always the usual shares", "center"), ("forecast_brier", BLUE, "This forecast", "left"),
+                                      ("bookmakers_brier", ORANGE, "Bookmakers", "right")):
+        dots(ax, t[column], y, color, 85)
+        ax.text(t[column][0], y[0] + 0.3, name, ha=side, fontsize=10.5)
+    ax.set(yticks=y, ylim=(-0.6, len(t) - 0.2), xlim=(0.49, 0.69), xticks=[0.5, 0.55, 0.6, 0.65], xlabel="Brier score")
+    ax.set_yticklabels([f"{s[:4]}-{s[-2:]}" for s in t.season], color=INK)
+    finish(fig, F / "4_forecast.png")
+
+
 if __name__ == "__main__":
     F.mkdir(exist_ok=True)
+    forecast()
     volume_and_danger()
     absence()
     two_answers()

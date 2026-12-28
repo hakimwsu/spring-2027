@@ -1,6 +1,6 @@
 # How much do the top passers contribute to their team?
 
-Written by Claude. The data is every pass in ten seasons of the Portuguese top league, 2016-17 to 2025-26: 3,059 matches and 2.45 million passes. Every number below comes from `results/summary.json`.
+Written by Claude. The data is every pass in ten seasons of the Portuguese top league, 2016-17 to 2025-26: 3,059 matches and 2.45 million passes. Every number below comes from `results/summary.json` or `results/forecast.json`.
 
 ## Short answer
 
@@ -8,6 +8,7 @@ Written by Claude. The data is every pass in ten seasons of the Portuguese top l
 2. **Most of his passes are replaced.** When he does not start, teammates make up 82% of them.
 3. **Losing him costs points, but not clearly more than losing any other regular.** The cost is 0.19 points a match against 0.13.
 4. **Passing more is a sign of a good team, not a way to win a given match.**
+5. **Goals and chances can forecast a match almost as well as the bookmakers.** Those forecasts are saved on the [live page](../live/README.md) before each kickoff.
 
 "Busiest passer" means the outfield player with the most passes per 90 minutes among those who started at least 12 matches.
 
@@ -75,14 +76,44 @@ Yes, so far. The 134 matches of 2026-27 played by 22 December 2026 were kept out
 | Busiest passer's share of passes | 14% | 15% |
 | Same player busiest and most dangerous | 10 of 180 clubs | 1 of 18 clubs |
 
-## 5. What could be wrong
+## 5. Forecasting the next match
+
+Every club gets an attack rating a and a defence rating d. Together they set how many goals each side should score, and the real number is a Poisson count around that. For the home side:
+
+```math
+\text{goals} \sim \text{Poisson}(\lambda), \quad \log \lambda = a_{home} - d_{away} + u + h
+```
+
+Here u is the usual level of scoring and h is the home edge. The visitors get the same formula without h. This is a **Poisson regression**. Because of the logarithm, no formula gives the ratings directly, so they are found with **Newton's method**. Each step solves one linear system $Hd = g$, where $g$ is the slope of the log-likelihood and $H$ is minus its second derivatives. A full season has 612 equations and 38 unknowns, and it takes 5 steps.
+
+- The ratings learn half from goals and half from the value of the chances, which did better than either alone.
+- A club starts a season where it ended the last one. A promoted club starts at the average of the clubs that went down.
+- The settings were chosen on 2017-18 to 2020-21. The test used the next five seasons, and every forecast used only earlier matches.
+
+![Forecast against bookmakers](figures/4_forecast.png)
+
+| 1,529 test matches | Forecast | Bookmakers | Usual shares |
+| --- | ---: | ---: | ---: |
+| Picked the result | 56.1% | 57.3% | 43.3% |
+| Brier score (lower is better) | 0.544 | 0.537 | 0.650 |
+
+"Usual shares" means giving every match the league's normal split of home wins, draws and away wins.
+
+**The bookmakers are still better.** The gap of 0.007 is small but real (95% range 0.004 to 0.011). They know about injuries and line-ups, and this model does not.
+
+**It is too careful with big favorites.** It gave 275 favorites more than a 70% chance, and 78% on average. They won 87% of the time.
+
+**It never picks a draw.** One match in four ends level, but a draw was never the single most likely result. That is a big part of why even the bookmakers get only 57% right.
+
+## 6. What could be wrong
 
 - **Absences are not random.** Coaches rest players in easier matches, and injuries cluster. Allowing for the opponent and other missing regulars helps but does not remove this.
 - **Replacing passes is partly built in.** Another player takes his position and its passes. That is the point: the volume belongs to the role more than the person.
 - **Threat only counts passes.** Dribbles, runs and defending are not included, so this is not a measure of overall value.
 - **Goals are rare.** Ten seasons still leave a wide range on the points gap.
+- **The forecast test has one small leak.** The value of a chance comes from a table built on 2016-17 to 2024-25, which includes four of the five test seasons. Only 2025-26 is free of it, and it scored about the same: 0.545, against 0.540 for the bookmakers.
 
-## 6. How this builds on Grok's version
+## 7. How this builds on Grok's version
 
 Grok's league table and pass counts are right. Its totals match the event data to within 32 passes out of 247,808. Its warning that the links are "associations, not causal effects" is also right. This version adds:
 
@@ -98,8 +129,12 @@ Grok's league table and pass counts are right. Its totals match the event data t
 
 ```bash
 python get_data.py     # optional, downloads about 200 MB; the tables are already here
+python get_odds.py     # optional, downloads about 45 MB to check every score and get the odds
 python analyze.py      # about 10 seconds
+python forecast.py     # about 8 seconds
 python figures.py
 ```
 
 **Source:** Opta match events from the public [pannadata](https://github.com/peteowen1/pannadata) release. No licence was found for this data. It should be fine for coursework, but check before publishing it more widely. The top eight and bottom two of the 2025-26 table were checked against [published](https://rsssf.org/tablesp/port2026.html) [results](https://bolanarede.pt/?p=523988).
+
+**Second source:** scores and Bet365 odds from [Club Football Match Data](https://github.com/xgabora/Club-Football-Match-Data-2000-2025) (MIT License, Copyright (c) 2025 xgabora), which takes them from football-data.co.uk. All 3,092 scores found in both sources agree.

@@ -15,7 +15,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent), str(HERE.parents[1])]
 from games import LEAGUES, load, put_daily, table, teams
-from graphs import blocking_set, chain, fewest_upsets, full_circle, levels, pagerank, reachable, steps, trios, win_matrix
+from graphs import blocking_set, fewest_upsets, full_circle, levels, pagerank, reachable, steps, trios, win_matrix
 
 OUT, FIG = HERE / "results", HERE / "figures"
 FIVE = ["Celtics", "Heat", "Jazz", "Rockets", "Warriors"]  # each pair had played exactly once
