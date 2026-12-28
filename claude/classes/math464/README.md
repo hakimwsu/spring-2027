@@ -27,7 +27,7 @@ There is one equation for every game g. Here m is the home side's winning margin
 
 ## 2. The simplex method
 
-The best answer is always at a **vertex**, where many constraints are tight at once. The simplex method walks from vertex to vertex, and each step lowers the total miss or leaves it the same.
+There is always a best answer at a **vertex**, a corner where many constraints are tight at once. The simplex method walks from vertex to vertex, and each step lowers the total miss or leaves it the same.
 
 Rating every team 0 is already a vertex, so no phase one is needed.
 
@@ -45,11 +45,11 @@ Every linear program has a partner, called its dual. Here the partner gives each
 \textstyle\sum_g m_g\, y_g
 ```
 
-with one rule: for every team, the prices of its home games and of its away games must add up to the same number.
+with two rules. For every team, the prices of its home games and of its away games must add up to the same number. And because of home court, the prices of all games with a home side must add up to 0.
 
 Any allowed prices give a total no larger than any ratings' total miss (**weak duality**). Here both come to exactly 4,971.75, so no ratings can do better (**strong duality**).
 
-**What the prices mean.** A game's price is +1 if the home side beat its rating, -1 if it fell short, and in between only if the game was fit exactly. Balancing them means each team beats its rating about as often as it falls short. So this rating works like a **median**, and least squares works like a **mean**. A median does not care how far away the extremes are.
+**What the prices mean.** A game's price is +1 if the home side beat its rating, -1 if it fell short, and in between only if the game was fit exactly. Balancing them means each team beats its rating about as often as it falls short. In this fit it is within one game for every team. So this rating works like a **median**, and least squares works like a **mean**. A median does not care how far away the extremes are.
 
 **The link to [MATH 453](../math453/README.md).** The prices can be built from circles of games. Leave home court aside, and suppose the winning margins around a circle add up to 12. Then every possible rating misses those games by at least 12 in total.
 

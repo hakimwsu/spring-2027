@@ -19,7 +19,7 @@ A circle through every vertex is a **Hamiltonian cycle**. The search is backtrac
 
 **Being connected is not enough.** By November 2 every team could reach every other through a chain of wins, so the graph was **strongly connected**. Still there was no full circle. The Bucks and the Nets had each beaten only one team, and it was the same one: the Pacers. In a circle every team needs its own team to beat. That is **Hall's theorem**, and it proves the circle was impossible that day.
 
-Today every NBA team is at most 3 wins away from every other. The 4-26 Kings do not even need a chain: they beat the Celtics on November 21.
+By December 27 every NBA team was at most 3 wins away from every other. The Kings, 4-26 at the time, do not even need a chain: they beat the Celtics on November 21.
 
 ## 2. Three levels in Portugal
 
@@ -54,7 +54,7 @@ The last row is the **minimum feedback arc set**: the fewest arrows that must po
 | 4 | Celtics | Sporting |
 | 5 | Lakers | Gil Vicente |
 
-Académico de Viseu are third because they beat Sporting, and one big win is worth a lot here.
+Académico de Viseu are third because they beat Sporting, and one big win is worth a lot here. Without that one result they would be seventh.
 
 **Does it work?** Each method ranked the teams halfway through ten seasons, then picked winners in the second half. In the NBA, PageRank got 62.7% and the fewest-upsets ranking 62.6%. Plain win percentage got 63.9%. In Portugal it was 66.6%, 67.4% and 69.1%. The [full comparison](../math464/README.md#4-does-it-work) is in MATH 464.
 
