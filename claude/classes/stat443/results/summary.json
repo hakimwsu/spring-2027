@@ -1,0 +1,86 @@
+{
+  "NBA": {
+    "team_seasons": 300,
+    "games_each": 79.84666666666666,
+    "total_sd": 0.149007832139463,
+    "luck_sd": 0.053925837979619785,
+    "real_sd": 0.1389076601095065,
+    "luck_share": 0.13097114139295993,
+    "one_game_variance": 0.2314421938993694,
+    "half_luck_after": 11.994720872699254,
+    "halves_theory": 0.7689682123852489,
+    "halves_real": {
+      "odd_even": 0.7711533226055773,
+      "first_second": 0.7042497848138956
+    },
+    "average": 0.5,
+    "shrink_test": [
+      {
+        "games": 10,
+        "as_it_stands": 0.16058446233530185,
+        "pulled_to_average": 0.12023116500707237
+      },
+      {
+        "games": 20,
+        "as_it_stands": 0.13017692150987573,
+        "pulled_to_average": 0.11039586724761806
+      }
+    ]
+  },
+  "Liga Portugal": {
+    "team_seasons": 180,
+    "games_each": 33.98888888888889,
+    "total_sd": 0.5475547754228551,
+    "luck_sd": 0.21105531654466758,
+    "real_sd": 0.5052443819050377,
+    "luck_share": 0.1485721647940663,
+    "one_game_variance": 1.5140566201227965,
+    "half_luck_after": 5.931153042858294,
+    "halves_theory": 0.7412868717535828,
+    "halves_real": {
+      "odd_even": 0.6996385238300067,
+      "first_second": 0.7719458674513632
+    },
+    "average": 1.3793723439032364,
+    "shrink_test": [
+      {
+        "games": 5,
+        "as_it_stands": 0.5662911245210254,
+        "pulled_to_average": 0.41068247864554863
+      },
+      {
+        "games": 10,
+        "as_it_stands": 0.4038249583494405,
+        "pulled_to_average": 0.33714488749898935
+      }
+    ]
+  },
+  "goals": {
+    "matches": 3060,
+    "goals": 7936,
+    "minutes_per_match": 98.04428758169935,
+    "total": {
+      "mean": 2.593464052287582,
+      "variance": 2.568901366801488,
+      "chi_square": 5.927755922208043,
+      "degrees": 6,
+      "p_value": 0.4313314488222161
+    },
+    "home": {
+      "mean": 1.441830065359477,
+      "variance": 1.6131565059280768,
+      "chi_square": 22.567236489101244,
+      "degrees": 5,
+      "p_value": 0.00040831215298324703
+    },
+    "away": {
+      "mean": 1.1516339869281045,
+      "variance": 1.2918083785764496,
+      "chi_square": 21.4754810253242,
+      "degrees": 5,
+      "p_value": 0.0006584914332948638
+    },
+    "covariance": -0.16803175885151916,
+    "correlation": -0.11640029281563845
+  }
+}
