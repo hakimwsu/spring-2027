@@ -17,13 +17,13 @@ An absolute value is not linear. The trick is to split each miss into two parts 
 
 ```math
 \begin{aligned}
-\text{minimize}\quad & \sum_g (o_g + u_g) \\
-\text{subject to}\quad & r_{home} - r_{away} + h + o_g - u_g = \text{margin}_g \quad \text{for every game } g \\
+\min\ & \textstyle\sum_g (o_g + u_g) \\
+& r_{home} - r_{away} + h + o_g - u_g = m_g \\
 & o_g,\, u_g \ge 0
 \end{aligned}
 ```
 
-Here r is a team's rating and h is home court. The NBA version has 477 constraints. Only differences between ratings matter, so one team is fixed at 0 and the ratings are shifted afterwards to average 0.
+There is one equation for every game g. Here m is the home side's winning margin, r is a team's rating and h is home court. The NBA version has 477 constraints. Only differences between ratings matter, so one team is fixed at 0 and the ratings are shifted afterwards to average 0.
 
 ## 2. The simplex method
 
@@ -39,11 +39,13 @@ Rating every team 0 is already a vertex, so no phase one is needed.
 
 ## 3. Duality: how to know it is the best
 
-Every linear program has a partner. Here the partner gives each game a price y between -1 and 1:
+Every linear program has a partner, called its dual. Here the partner gives each game a price y between -1 and 1, and maximizes
 
 ```math
-\text{maximize } \sum_g \text{margin}_g\, y_g \quad \text{so that every team's prices balance out, home games minus away games}
+\textstyle\sum_g m_g\, y_g
 ```
+
+with one rule: for every team, the prices of its home games and of its away games must add up to the same number.
 
 Any allowed prices give a total no larger than any ratings' total miss (**weak duality**). Here both come to exactly 4,971.75, so no ratings can do better (**strong duality**).
 

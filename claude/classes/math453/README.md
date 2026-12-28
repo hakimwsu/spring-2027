@@ -27,7 +27,7 @@ Today every NBA team is at most 3 wins away from every other. The 4-26 Kings do 
 
 These levels are the **strong components** of the graph. Inside a component every team can reach every other. Between components the arrows only point down.
 
-Porto have no arrow coming in, so they can never be part of a circle. One win over Porto by any of the bottom 16 would join all three levels into one.
+Porto have no arrow coming in, so they cannot be part of a circle while they stay unbeaten. One win over Porto by any of the bottom 16 would join all three levels into one.
 
 ## 3. Upsets that no ranking can avoid
 
