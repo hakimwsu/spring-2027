@@ -1,0 +1,5 @@
+model,wear,robust_se,r2
+Tire age alone,-0.00050,0.00718,0.00002
+Add drivers,-0.00628,0.00594,0.22933
+Add compound and traffic,0.00790,0.00456,0.53445
+Add fuel,0.05305,0.00306,0.83907
