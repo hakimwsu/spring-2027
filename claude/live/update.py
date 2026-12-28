@@ -272,6 +272,9 @@ def nba_page(season, games, done, forecasts, stars, clubs, t, late, now):
                 rows.append((one_line(f"{at:%-I:%M %p}"), *chance_cells((r.away, r.home), (1 - r.home_chance, r.home_chance))))
         lines += [f"### Next: {long_day(day)}", "", *table(["Pacific", "Visitors, then home", "Forecast"], rows), "",
                   "Forecasts are saved before tip-off and never changed once a game starts.", ""]
+    else:
+        later = season[~season.played & (season.tip_off > now)].tip_off
+        lines += [f"Next games: {long_day(later.min().tz_convert(PACIFIC))}." if len(later) else "No more games are on the schedule yet.", ""]
     scored = games[games.forecast.str.startswith("saved")]
     if len(scored):
         won = scored.home_points > scored.away_points

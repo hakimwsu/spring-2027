@@ -62,4 +62,4 @@ def walk(games, clubs, last, keep=KEEP, weight=WEIGHT):
 
 def chance(expected, typical_miss):
     """Chance that the home side wins, if misses follow a bell curve."""
-    return 0.5 * (1 + np.vectorize(math.erf)(np.asarray(expected) / (typical_miss * math.sqrt(2))))
+    return 0.5 * (1 + np.vectorize(math.erf, otypes=[float])(np.asarray(expected) / (typical_miss * math.sqrt(2))))
