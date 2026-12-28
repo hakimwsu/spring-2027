@@ -1,0 +1,206 @@
+{
+  "NBA": {
+    "teams": 30,
+    "games_with_a_winner": 477,
+    "circles_of_three": 501,
+    "possible_trios": 4060,
+    "levels": [
+      [
+        "76ers",
+        "Bucks",
+        "Bulls",
+        "Cavaliers",
+        "Celtics",
+        "Clippers",
+        "Grizzlies",
+        "Hawks",
+        "Heat",
+        "Hornets",
+        "Jazz",
+        "Kings",
+        "Knicks",
+        "Lakers",
+        "Magic",
+        "Mavericks",
+        "Nets",
+        "Nuggets",
+        "Pacers",
+        "Pelicans",
+        "Pistons",
+        "Raptors",
+        "Rockets",
+        "Spurs",
+        "Suns",
+        "Thunder",
+        "Timberwolves",
+        "Trail Blazers",
+        "Warriors",
+        "Wizards"
+      ]
+    ],
+    "most_steps": 3,
+    "pairs_three_apart": 14,
+    "fewest_upsets": 115,
+    "lower_bound": 114.5,
+    "upsets_by_win_share": 140,
+    "top_five": [
+      "Rockets",
+      "Spurs",
+      "Pistons",
+      "Celtics",
+      "Lakers"
+    ],
+    "one_group": {
+      "date": "2026-11-02",
+      "games": 107,
+      "blocked_by": [
+        [
+          "Bucks",
+          "Nets"
+        ],
+        [
+          "Pacers"
+        ]
+      ]
+    },
+    "full_circle": {
+      "date": "2026-11-04",
+      "games": 121,
+      "circle": [
+        "Bucks",
+        "Pacers",
+        "Nets",
+        "Hornets",
+        "Wizards",
+        "Magic",
+        "Raptors",
+        "Clippers",
+        "Kings",
+        "Mavericks",
+        "Thunder",
+        "Spurs",
+        "Jazz",
+        "Pelicans",
+        "Grizzlies",
+        "Trail Blazers",
+        "Nuggets",
+        "Suns",
+        "Warriors",
+        "Lakers",
+        "Heat",
+        "Hawks",
+        "Cavaliers",
+        "Timberwolves",
+        "Rockets",
+        "Celtics",
+        "Knicks",
+        "Pistons",
+        "76ers",
+        "Bulls"
+      ]
+    }
+  },
+  "Liga Portugal": {
+    "teams": 18,
+    "games_with_a_winner": 103,
+    "circles_of_three": 29,
+    "possible_trios": 816,
+    "levels": [
+      [
+        "Porto"
+      ],
+      [
+        "Benfica"
+      ],
+      [
+        "Académico de Viseu",
+        "Alverca",
+        "Arouca",
+        "Braga",
+        "Casa Pia",
+        "Estoril",
+        "Estrela da Amadora",
+        "Famalicão",
+        "Gil Vicente",
+        "Marítimo",
+        "Moreirense",
+        "Nacional",
+        "Rio Ave",
+        "Santa Clara",
+        "Sporting",
+        "Vitória SC"
+      ]
+    ],
+    "most_steps": null,
+    "pairs_three_apart": 49,
+    "fewest_upsets": 11,
+    "lower_bound": 11.0,
+    "upsets_by_win_share": 20,
+    "top_five": [
+      "Porto",
+      "Benfica",
+      "Académico de Viseu",
+      "Sporting",
+      "Gil Vicente"
+    ],
+    "circle_of_the_rest": [
+      "Estoril",
+      "Santa Clara",
+      "Casa Pia",
+      "Estrela da Amadora",
+      "Nacional",
+      "Académico de Viseu",
+      "Sporting",
+      "Gil Vicente",
+      "Braga",
+      "Rio Ave",
+      "Marítimo",
+      "Famalicão",
+      "Arouca",
+      "Vitória SC",
+      "Alverca",
+      "Moreirense"
+    ]
+  },
+  "kings_beat_celtics": 1,
+  "five_teams": {
+    "games": 10,
+    "wins": [
+      2,
+      2,
+      1,
+      3,
+      2
+    ],
+    "trace_of_cube": 12,
+    "circles": [
+      [
+        "Celtics",
+        "Heat",
+        "Rockets"
+      ],
+      [
+        "Celtics",
+        "Jazz",
+        "Warriors"
+      ],
+      [
+        "Heat",
+        "Jazz",
+        "Warriors"
+      ],
+      [
+        "Heat",
+        "Rockets",
+        "Warriors"
+      ]
+    ],
+    "full_circle": [
+      "Jazz",
+      "Warriors",
+      "Celtics",
+      "Heat",
+      "Rockets"
+    ]
+  }
+}

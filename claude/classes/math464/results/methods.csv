@@ -1,0 +1,19 @@
+league,input,method,games,right,ties,percent,gap,low,high
+Liga Portugal,chances,least_squares,1163,806.0000,0,69.3035,0.0000,0.0000,0.0000
+Liga Portugal,chances,win_share,1163,803.5000,41,69.0886,-0.2150,-1.8455,1.2249
+Liga Portugal,chances,least_absolute,1163,801.5000,1,68.9166,-0.3869,-2.7205,1.9183
+Liga Portugal,chances,fewest_upsets,1163,784.0000,0,67.4119,-1.8917,-4.9738,1.0954
+Liga Portugal,chances,smallest_worst,1163,776.5000,9,66.7670,-2.5365,-4.3517,-0.8474
+Liga Portugal,chances,pagerank,1163,775.0000,0,66.6380,-2.6655,-5.3429,0.0838
+Liga Portugal,goals,least_squares,1163,815.5000,11,70.1204,0.0000,0.0000,0.0000
+Liga Portugal,goals,win_share,1163,803.5000,41,69.0886,-1.0318,-2.2882,0.1742
+Liga Portugal,goals,least_absolute,1163,791.5000,243,68.0567,-2.0636,-4.0457,-0.1696
+Liga Portugal,goals,fewest_upsets,1163,784.0000,0,67.4119,-2.7085,-5.1725,-0.2659
+Liga Portugal,goals,smallest_worst,1163,784.0000,60,67.4119,-2.7085,-5.3155,-0.6487
+Liga Portugal,goals,pagerank,1163,775.0000,0,66.6380,-3.4824,-6.0684,-1.1537
+NBA,points,win_share,5990,3830.5000,81,63.9482,0.1920,-1.1953,1.4635
+NBA,points,least_squares,5990,3819.0000,0,63.7563,0.0000,0.0000,0.0000
+NBA,points,least_absolute,5990,3814.0000,268,63.6728,-0.0835,-1.2847,1.1874
+NBA,points,pagerank,5990,3754.0000,0,62.6711,-1.0851,-2.2693,0.0676
+NBA,points,fewest_upsets,5990,3750.0000,0,62.6043,-1.1519,-2.4708,0.1319
+NBA,points,smallest_worst,5990,3408.0000,266,56.8948,-6.8614,-8.4553,-5.4819

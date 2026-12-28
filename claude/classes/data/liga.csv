@@ -1,0 +1,136 @@
+date,home,away,home_goals,away_goals,home_chance_value,away_chance_value
+2026-08-07,Estoril,Famalicão,1,1,1.486,0.978
+2026-08-08,Estrela da Amadora,Sporting,2,2,1.004,2.086
+2026-08-08,Marítimo,Casa Pia,1,0,1.309,0.834
+2026-08-08,Vitória SC,Arouca,0,1,2.737,0.301
+2026-08-09,Gil Vicente,Rio Ave,1,0,1.665,0.247
+2026-08-09,Moreirense,Braga,2,2,0.295,0.999
+2026-08-09,Porto,Alverca,2,0,2.285,1.663
+2026-08-09,Benfica,Académico de Viseu,2,2,3.324,1.104
+2026-08-10,Santa Clara,Nacional,2,2,1.585,1.449
+2026-08-14,Sporting,Vitória SC,3,2,0.496,1.312
+2026-08-15,Académico de Viseu,Santa Clara,0,1,0.741,1.245
+2026-08-15,Alverca,Estrela da Amadora,2,2,1.515,1.058
+2026-08-15,Rio Ave,Porto,0,2,0.928,1.851
+2026-08-16,Arouca,Moreirense,4,0,1.799,0.46
+2026-08-16,Famalicão,Marítimo,1,2,0.888,1.529
+2026-08-16,Nacional,Estoril,2,0,1.965,0.575
+2026-08-17,Casa Pia,Benfica,0,7,0.228,1.994
+2026-08-22,Estoril,Rio Ave,0,2,1.18,0.621
+2026-08-22,Marítimo,Académico de Viseu,2,2,1.861,1.671
+2026-08-22,Sporting,Alverca,3,1,1.277,0.67
+2026-08-23,Porto,Arouca,2,0,2.252,0.562
+2026-08-23,Santa Clara,Famalicão,1,0,1.224,0.984
+2026-08-23,Vitória SC,Nacional,1,0,2.763,0.516
+2026-08-24,Gil Vicente,Casa Pia,2,0,1.516,0.789
+2026-08-28,Rio Ave,Sporting,0,4,0.461,1.088
+2026-08-29,Académico de Viseu,Porto,0,3,1.095,0.759
+2026-08-29,Alverca,Santa Clara,1,1,0.533,1.461
+2026-08-29,Arouca,Marítimo,2,1,1.529,1.134
+2026-08-30,Casa Pia,Moreirense,0,1,1.59,0.564
+2026-08-30,Famalicão,Gil Vicente,0,0,0.482,0.415
+2026-08-30,Nacional,Estrela da Amadora,2,3,0.655,2.426
+2026-08-31,Braga,Vitória SC,1,0,0.672,0.591
+2026-08-31,Benfica,Estoril,2,1,2.33,0.302
+2026-09-04,Porto,Moreirense,2,1,2.627,0.894
+2026-09-05,Alverca,Braga,1,2,1.38,1.764
+2026-09-05,Estrela da Amadora,Famalicão,2,2,1.409,1.67
+2026-09-05,Marítimo,Benfica,0,3,0.756,1.679
+2026-09-05,Sporting,Nacional,2,0,2.28,0.065
+2026-09-06,Gil Vicente,Académico de Viseu,0,1,2.81,0.264
+2026-09-06,Santa Clara,Rio Ave,4,0,1.85,0.32
+2026-09-06,Vitória SC,Casa Pia,0,0,3.039,0.466
+2026-09-07,Estoril,Arouca,0,0,1.192,0.685
+2026-09-09,Moreirense,Benfica,0,4,0.447,3.57
+2026-09-10,Estrela da Amadora,Braga,2,1,0.795,0.882
+2026-09-12,Académico de Viseu,Vitória SC,2,1,1.034,2.284
+2026-09-12,Casa Pia,Porto,1,4,1.791,3.196
+2026-09-12,Nacional,Alverca,1,3,1.734,0.961
+2026-09-13,Arouca,Santa Clara,1,2,0.689,1.102
+2026-09-13,Famalicão,Sporting,1,1,0.542,2.492
+2026-09-13,Benfica,Gil Vicente,3,1,2.451,0.717
+2026-09-14,Braga,Estoril,1,0,2.19,0.708
+2026-09-14,Moreirense,Marítimo,3,1,1.905,1.249
+2026-09-14,Rio Ave,Estrela da Amadora,3,3,1.445,2.568
+2026-09-19,Alverca,Rio Ave,1,0,2.171,0.397
+2026-09-19,Gil Vicente,Marítimo,1,1,1.261,1.165
+2026-09-19,Nacional,Famalicão,0,4,1.406,0.86
+2026-09-19,Sporting,Arouca,2,2,1.188,2.247
+2026-09-20,Estrela da Amadora,Académico de Viseu,0,2,1.304,1.288
+2026-09-20,Estoril,Casa Pia,1,2,1.154,1.885
+2026-09-20,Porto,Benfica,3,1,1.607,1.072
+2026-09-20,Santa Clara,Braga,0,0,0.685,0.707
+2026-09-20,Vitória SC,Moreirense,1,1,1.801,0.463
+2026-10-09,Braga,Sporting,1,3,1.624,0.808
+2026-10-09,Moreirense,Gil Vicente,0,1,1.55,1.614
+2026-10-10,Académico de Viseu,Estoril,2,1,0.942,1.138
+2026-10-10,Casa Pia,Santa Clara,0,1,0.312,0.864
+2026-10-10,Marítimo,Porto,1,2,0.259,2.595
+2026-10-11,Arouca,Estrela da Amadora,1,0,0.955,1.602
+2026-10-11,Rio Ave,Nacional,3,2,1.595,1.487
+2026-10-11,Benfica,Vitória SC,2,0,2.199,1.049
+2026-10-12,Famalicão,Alverca,1,4,0.561,2.355
+2026-10-19,Braga,Gil Vicente,1,2,1.755,1.192
+2026-10-23,Vitória SC,Marítimo,5,0,1.96,0.983
+2026-10-24,Alverca,Arouca,0,1,0.856,1.274
+2026-10-24,Estrela da Amadora,Casa Pia,0,2,2.076,0.933
+2026-10-24,Gil Vicente,Porto,0,1,0.644,1.036
+2026-10-25,Estoril,Moreirense,1,3,2.55,1.204
+2026-10-25,Nacional,Braga,1,0,0.626,2.127
+2026-10-25,Rio Ave,Famalicão,0,4,0.457,1.416
+2026-10-25,Sporting,Académico de Viseu,1,2,3.224,0.614
+2026-10-26,Santa Clara,Benfica,1,2,1.641,1.459
+2026-10-30,Casa Pia,Sporting,0,2,0.765,1.715
+2026-10-31,Moreirense,Estrela da Amadora,2,1,0.662,0.83
+2026-10-31,Porto,Estoril,4,0,3.144,0.662
+2026-11-01,Académico de Viseu,Rio Ave,2,1,0.689,1.093
+2026-11-01,Arouca,Nacional,1,0,0.931,0.35
+2026-11-01,Braga,Famalicão,3,0,1.693,0.15
+2026-11-01,Marítimo,Santa Clara,0,2,2.221,0.732
+2026-11-02,Gil Vicente,Vitória SC,0,0,0.952,0.741
+2026-11-02,Benfica,Alverca,1,0,1.8,0.544
+2026-11-06,Famalicão,Arouca,1,0,1.008,0.344
+2026-11-07,Alverca,Casa Pia,1,1,1.534,1.22
+2026-11-07,Sporting,Moreirense,1,0,2.86,1.175
+2026-11-08,Estrela da Amadora,Benfica,2,3,1.36,1.062
+2026-11-08,Nacional,Académico de Viseu,1,0,1.456,1.245
+2026-11-08,Rio Ave,Braga,0,1,0.138,2.338
+2026-11-08,Santa Clara,Gil Vicente,1,2,0.479,1.304
+2026-11-08,Vitória SC,Porto,1,2,1.466,1.232
+2026-11-27,Marítimo,Nacional,1,2,0.914,1.678
+2026-11-28,Académico de Viseu,Alverca,1,2,1.721,1.339
+2026-11-28,Arouca,Rio Ave,0,0,1.439,0.573
+2026-11-28,Moreirense,Santa Clara,0,2,1.625,0.65
+2026-11-28,Vitória SC,Estrela da Amadora,1,1,1.436,1.177
+2026-11-29,Gil Vicente,Estoril,4,1,1.926,0.808
+2026-11-29,Porto,Sporting,2,0,1.639,0.447
+2026-11-30,Casa Pia,Braga,1,1,1.002,3.343
+2026-11-30,Benfica,Famalicão,4,0,3.542,0.869
+2026-12-04,Sporting,Marítimo,3,2,2.061,1.424
+2026-12-05,Braga,Arouca,3,2,1.864,1.756
+2026-12-05,Nacional,Benfica,0,4,0.601,1.315
+2026-12-05,Santa Clara,Porto,2,2,1.285,1.66
+2026-12-06,Estrela da Amadora,Gil Vicente,1,0,0.677,1.368
+2026-12-06,Estoril,Vitória SC,0,0,1.367,1.294
+2026-12-06,Famalicão,Académico de Viseu,3,1,2.065,0.931
+2026-12-06,Rio Ave,Casa Pia,2,2,0.742,1.481
+2026-12-07,Alverca,Moreirense,4,2,1.194,0.917
+2026-12-11,Académico de Viseu,Arouca,1,1,2.342,1.54
+2026-12-12,Estoril,Santa Clara,2,0,1.587,2.332
+2026-12-12,Gil Vicente,Sporting,0,4,1.323,1.336
+2026-12-12,Marítimo,Rio Ave,1,2,1.769,0.898
+2026-12-13,Casa Pia,Nacional,0,1,1.166,0.455
+2026-12-13,Moreirense,Famalicão,2,2,0.597,1.391
+2026-12-13,Porto,Estrela da Amadora,3,2,1.978,1.345
+2026-12-13,Vitória SC,Alverca,2,1,1.003,1.168
+2026-12-14,Benfica,Braga,3,2,3.172,0.799
+2026-12-19,Alverca,Gil Vicente,0,1,1.119,1.035
+2026-12-19,Arouca,Casa Pia,1,1,2.491,2.027
+2026-12-20,Estrela da Amadora,Marítimo,1,1,0.996,1.422
+2026-12-20,Nacional,Moreirense,1,1,1.81,0.969
+2026-12-20,Santa Clara,Vitória SC,1,1,2.65,1.79
+2026-12-21,Famalicão,Porto,3,4,0.591,2.336
+2026-12-21,Rio Ave,Benfica,2,5,0.351,3.998
+2026-12-22,Braga,Académico de Viseu,3,2,3.954,0.596
+2026-12-22,Sporting,Estoril,3,1,1.827,1.057
+2026-12-27,Santa Clara,Estrela da Amadora,4,0,1.31,0.127

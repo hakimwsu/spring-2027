@@ -1,0 +1,93 @@
+{
+  "games": 477,
+  "known_scores": {
+    "3": {
+      "straight_lines": 5.126076214486022,
+      "cubic_spline": 5.2529441666789465,
+      "polynomial": 5.3476589422769205,
+      "polynomial_chebyshev": 4.865235464423924
+    },
+    "5": {
+      "straight_lines": 3.5470997996680356,
+      "cubic_spline": 3.6840402000022743,
+      "polynomial": 4.235877836737337,
+      "polynomial_chebyshev": 3.8082888380769306
+    },
+    "7": {
+      "straight_lines": 2.9854439328233635,
+      "cubic_spline": 3.0898096519917697,
+      "polynomial": 4.398588809941136,
+      "polynomial_chebyshev": 3.2961787685824686
+    },
+    "9": {
+      "straight_lines": 2.5987210597619583,
+      "cubic_spline": 2.699589125424584,
+      "polynomial": 5.678709530008396,
+      "polynomial_chebyshev": 2.9242622147144384
+    },
+    "13": {
+      "straight_lines": 2.171634816282595,
+      "cubic_spline": 2.257655660944979,
+      "polynomial": 24.18065083405186,
+      "polynomial_chebyshev": 2.5200069283121977
+    },
+    "17": {
+      "straight_lines": 1.9158276228827482,
+      "cubic_spline": 1.991397837088717,
+      "polynomial": 180.95650852715337,
+      "polynomial_chebyshev": 2.2391477212967748
+    },
+    "25": {
+      "straight_lines": 1.6294957960148861,
+      "cubic_spline": 1.6950437940851975,
+      "polynomial": 14545.275164426572,
+      "polynomial_chebyshev": 1.909247328714316
+    },
+    "33": {
+      "straight_lines": 1.4605196958864155,
+      "cubic_spline": 1.526227546864189,
+      "polynomial": 1833353.479017037,
+      "polynomial_chebyshev": 1.7119926377503205
+    },
+    "49": {
+      "straight_lines": 1.266870842306928,
+      "cubic_spline": 1.3300750239365198,
+      "polynomial": 45921395778.71821,
+      "polynomial_chebyshev": 1.4836372505868365
+    }
+  },
+  "spread_at_the_end": 15.518645287227598,
+  "orders": {
+    "trapezoid": 0.8605758042385675,
+    "simpson": 0.8864462578810345,
+    "smooth_trapezoid": 2.001520633211475,
+    "smooth_simpson": 4.017731600992058
+  },
+  "simpson_over_trapezoid": [
+    1.1460145950785505,
+    1.1888888746679094,
+    1.195272462566635,
+    1.210055194282741,
+    1.1216548833234288,
+    1.1117767901194324,
+    1.0422326945392872
+  ],
+  "random_walk_ratio": 1.1547005383792515,
+  "winner_behind_on_average": 90,
+  "share_behind": 0.18867924528301888,
+  "average_lead_vs_margin": 0.8567130906832379,
+  "past": {
+    "final_margin": {
+      "games": 3690,
+      "right": 0.664769647696477,
+      "brier": 0.2096979737189801
+    },
+    "average_lead": {
+      "games": 3690,
+      "right": 0.6644986449864498,
+      "brier": 0.21250772325719647
+    },
+    "winner_trailed_on_average": 0.18189211168338304,
+    "past_games": 3689
+  }
+}

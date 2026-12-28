@@ -30,13 +30,14 @@ FILES = {
     "players": "espn_nba_player_boxscores/player_box_{}.parquet",
     "teams": "espn_nba_team_boxscores/team_box_{}.parquet",
     "schedule": "espn_nba_schedules/nba_schedule_{}.parquet",
+    "plays": "espn_nba_pbp/play_by_play_{}.parquet",
 }
 SEASONS = range(2017, 2027)
 CLUBS = range(1, 31)  # ESPN's numbers for the 30 clubs. All-Star teams have other numbers.
 START_SHARE = 0.35  # a "regular" starts at least 35% of his club's games, the same bar as in soccer
 
 
-def fetch(kind, year, fresh=False):
+def fetch(kind, year, fresh=False, columns=None):
     CACHE.mkdir(exist_ok=True)
     name = FILES[kind].format(year)
     path = CACHE / name.split("/")[-1]
@@ -44,7 +45,7 @@ def fetch(kind, year, fresh=False):
         part = path.with_suffix(".part")
         urllib.request.urlretrieve(RELEASE + name, part)
         part.replace(path)
-    return pd.read_parquet(path)
+    return pd.read_parquet(path, columns=columns)
 
 
 def read_schedule(year, fresh=False, kinds=(2,)):
@@ -146,7 +147,7 @@ def main():
     keep = ["season", "game", "date", "home", "away", "neutral", "home_tired", "away_tired", "home_points", "away_points"]
     for table, name in ((pd.concat(games)[keep], "games"), (pd.concat(teams), "team_games"), (pd.concat(regulars), "regulars")):
         table.to_csv(DATA / f"{name}.csv", index=False, float_format="%.2f", lineterminator="\n")
-    files = [CACHE / f.format(year).split("/")[-1] for year in SEASONS for f in FILES.values()]
+    files = [CACHE / f.format(year).split("/")[-1] for year in SEASONS for f in (FILES["players"], FILES["teams"], FILES["schedule"])]
     pd.DataFrame({"file": [f.name for f in files], "sha256": [hashlib.sha256(f.read_bytes()).hexdigest() for f in files]}).to_csv(
         DATA / "sources.csv", index=False, lineterminator="\n")
 

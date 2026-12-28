@@ -1,4 +1,4 @@
-"""Bring the live page up to date: NBA, Portuguese league and Formula 1. Written by Claude.
+"""Bring the live page up to date: NBA, Portuguese league, Formula 1 and the class projects. Written by Claude.
 
     python claude/live/update.py
 
@@ -9,12 +9,15 @@ changes. If one sport fails, the others still update and the command ends with a
 What it writes here:
     README.md            the page to read
     nba_games.csv        every NBA game since 25 December 2026, when this project started
+    nba_season.csv       every NBA result of 2026-27, for the class projects
     nba_forecasts.csv    forecasts saved before tip-off. A row is never changed once its game has started
     nba_teams.csv        each team's strength, top passer, and record with and without him
     soccer_matches.csv   every Portuguese league match of 2026-27
     soccer_clubs.csv     each club's passing, points and busiest passer
     soccer/              the tables behind those two, in the same format as claude/soccer/data
     nba.png, soccer.png
+
+It also refreshes the last part of each page in claude/classes/.
 """
 
 import importlib.util
@@ -49,7 +52,7 @@ SHORT = {"Club Foot Estrela": "Estrela da Amadora", "CS Marítimo Funchal": "Mar
 
 def tool(project, name):
     """Load claude/<project>/<name>.py under its own name, because every project has a get_data.py."""
-    spec = importlib.util.spec_from_file_location(f"{project}_{name}", CLAUDE / project / f"{name}.py")
+    spec = importlib.util.spec_from_file_location(f"{project}_{name}".replace("/", "_"), CLAUDE / project / f"{name}.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -106,6 +109,7 @@ def nba(now):
     done["home_chance"] = chance(done.expected, typical)
 
     forecasts = save_forecasts(season, clubs, ratings, typical, now)
+    save(done[["game", "date", "home", "away", "neutral", "home_points", "away_points"]], "nba_season")
     before = known("nba_games", ["game"])
     games = nba_games(done, t, p, forecasts)
     save(games, "nba_games")
@@ -326,7 +330,8 @@ def soccer_matches(t, p):
     busy = p.sort_values(["passes", "minutes"], ascending=False).drop_duplicates(["match", "team"]).set_index(["match", "team"])
     risky = p.sort_values(["threat", "minutes"], ascending=False).drop_duplicates(["match", "team"]).set_index(["match", "team"])
     m = pd.DataFrame({"date": out.date, "home": out.team.map(short), "away": out.opponent.map(short), "home_goals": out.goals, "away_goals": out.conceded,
-                      "home_passes": out.passes, "away_passes": away.passes, "home_pass_share": out.pass_share})
+                      "home_passes": out.passes, "away_passes": away.passes, "home_pass_share": out.pass_share,
+                      "home_chance_value": out.chance_value, "away_chance_value": away.chance_value})
     for side, d in (("home", out), ("away", away)):
         key = list(zip(d.index, d.team))
         m[f"{side}_busiest"] = busy.name.loc[key].to_numpy()
@@ -458,6 +463,20 @@ def f1(now):
     return lines, news
 
 
+# ---------------------------------------------------------------- class projects
+
+
+def class_projects(now):
+    """Refresh the daily part of every class page, using the results saved above."""
+    today = [
+        ("math448", "MATH 448", "Numerical Analysis", tool("classes/math448", "project").daily(tool("nba", "get_data"))),
+        ("math453", "MATH 453", "Graph Theory", tool("classes/math453", "project").daily()),
+        ("math464", "MATH 464", "Linear Optimization", tool("classes/math464", "project").daily()),
+    ]
+    rows = [(f"[{code}](../classes/{folder}/README.md)<br>{title}", line[0].upper() + line[1:]) for folder, code, title, line in today]
+    return table(["Class", "Today"], rows), "Class projects: refreshed"
+
+
 # ---------------------------------------------------------------- the page
 
 ABOUT = """## How this page works
@@ -479,7 +498,7 @@ def main():
     path = LIVE / "README.md"
     old = path.read_text() if path.exists() else ""
     parts, failed = [], []
-    for name, job in (("NBA", nba), ("Portuguese league", soccer), ("Formula 1", f1)):
+    for name, job in (("NBA", nba), ("Portuguese league", soccer), ("Formula 1", f1), ("Class projects", class_projects)):
         try:
             lines, news = job(now)
             parts.append("\n".join([f"## {name}", "", *lines]))

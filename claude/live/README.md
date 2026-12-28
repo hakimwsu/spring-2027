@@ -1,6 +1,6 @@
 # Live results
 
-Updated Monday, December 28, 2026, 11:09 AM Pacific.
+Updated Monday, December 28, 2026, 11:25 AM Pacific.
 
 ## NBA
 
@@ -176,6 +176,14 @@ In league order. Shares are for the minutes he played. Matches in brackets.
 ## Formula 1
 
 The 2027 season opens with the Bahrain Grand Prix on Sunday, March 14. The forecast puts the chance of a mostly two-stop race at **83%**. All the forecasts were [saved in December](../f1/results/forecast_2027.csv), before the season. [Full study](../f1/REPORT.md)
+
+## Class projects
+
+| Class | Today |
+| --- | --- |
+| [MATH 448](../classes/math448/README.md)<br>Numerical Analysis | The winner was behind on average in 90 of 477 NBA games (19%) |
+| [MATH 453](../classes/math453/README.md)<br>Graph Theory | No ranking of the NBA can avoid 115 upsets, or 11 in Portugal |
+| [MATH 464](../classes/math464/README.md)<br>Linear Optimization | The linear program rates the Rockets and Benfica highest |
 
 ## How this page works
 

@@ -1,0 +1,89 @@
+{
+  "NBA": {
+    "total_miss": 4971.749999999996,
+    "dual_value": 4971.75,
+    "largest_price": 1.000000000000008,
+    "largest_imbalance": 8.881784197001252e-15,
+    "exact_games": 32,
+    "free_ratings": 30,
+    "games": 477,
+    "pivots": 206,
+    "pivots_bland": 883,
+    "home_court": 0.7500000000000006,
+    "furthest_from_whole_number_without_home_court": 4.440892098500626e-16,
+    "new_games_last_day": 12,
+    "pivots_from_yesterday": 5,
+    "blowout": {
+      "winner": "Warriors",
+      "loser": "Pelicans",
+      "date": "2026-11-09",
+      "margin": 51.0,
+      "extra": 30,
+      "lp_change": 0.0,
+      "least_squares_change": 0.8727361640703536
+    },
+    "different_ratings": 24
+  },
+  "Liga Portugal": {
+    "total_miss": 142.0,
+    "dual_value": 142.0,
+    "largest_price": 1.0000000000000018,
+    "largest_imbalance": 1.1102230246251565e-15,
+    "exact_games": 45,
+    "free_ratings": 18,
+    "games": 135,
+    "pivots": 143,
+    "pivots_bland": 295,
+    "home_court": -1.6930901125533586e-15,
+    "furthest_from_whole_number_without_home_court": 0.0,
+    "new_games_last_day": 1,
+    "pivots_from_yesterday": 0,
+    "blowout": {
+      "winner": "Benfica",
+      "loser": "Casa Pia",
+      "date": "2026-08-17",
+      "margin": 7.0,
+      "extra": 30,
+      "lp_change": 0.0,
+      "least_squares_change": 1.8759650670414514
+    },
+    "different_ratings": 4
+  },
+  "76ers": {
+    "won": 21,
+    "lost": 11,
+    "average": -1.21875,
+    "median": 5.0,
+    "worst": [
+      -38,
+      -32,
+      -27
+    ]
+  },
+  "methods": {
+    "Liga Portugal, chances": {
+      "least_squares": 69.30352536543423,
+      "win_share": 69.08856405846947,
+      "least_absolute": 68.91659501289767,
+      "fewest_upsets": 67.41186586414446,
+      "smallest_worst": 66.76698194325022,
+      "pagerank": 66.63800515907137
+    },
+    "Liga Portugal, goals": {
+      "least_squares": 70.12037833190026,
+      "win_share": 69.08856405846947,
+      "least_absolute": 68.05674978503869,
+      "fewest_upsets": 67.41186586414446,
+      "smallest_worst": 67.41186586414446,
+      "pagerank": 66.63800515907137
+    },
+    "NBA, points": {
+      "win_share": 63.94824707846411,
+      "least_squares": 63.75626043405676,
+      "least_absolute": 63.672787979966614,
+      "pagerank": 62.67111853088481,
+      "fewest_upsets": 62.60434056761269,
+      "smallest_worst": 56.89482470784641
+    }
+  }
+}
