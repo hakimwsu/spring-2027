@@ -1,0 +1,366 @@
+team_id,display_name,location,abbreviation,conference_id,conference,wins,losses,win_percent,record,win_pct_rank
+84,Indiana Hoosiers,Indiana,IU,7,Big Ten Conference,14,0,1.0,14-0,1
+99,LSU Tigers,LSU,LSU,23,Southeastern Conference,14,0,1.0,14-0,2
+251,Texas Longhorns,Texas,TEX,23,Southeastern Conference,13,0,1.0,13-0,3
+238,Vanderbilt Commodores,Vanderbilt,VAN,23,Southeastern Conference,13,0,1.0,13-0,4
+2272,High Point Panthers,High Point,HPU,6,Big South Conference,13,1,0.9285714285714286,13-1,5
+93,Murray State Racers,Murray State,MUR,18,Missouri Valley Conference,13,1,0.9285714285714286,13-1,6
+145,Ole Miss Rebels,Ole Miss,MISS,23,Southeastern Conference,13,1,0.9285714285714286,13-1,7
+221,Pittsburgh Panthers,Pittsburgh,PITT,2,Atlantic Coast Conference,13,1,0.9285714285714286,13-1,8
+30,USC Trojans,USC,USC,7,Big Ten Conference,13,1,0.9285714285714286,13-1,9
+2132,Cincinnati Bearcats,Cincinnati,CIN,8,Big 12 Conference,12,1,0.9230769230769231,12-1,10
+248,Houston Cougars,Houston,HOU,8,Big 12 Conference,12,1,0.9230769230769231,12-1,11
+127,Michigan State Spartans,Michigan State,MSU,7,Big Ten Conference,12,1,0.9230769230769231,12-1,12
+158,Nebraska Cornhuskers,Nebraska,NEB,7,Big Ten Conference,12,1,0.9230769230769231,12-1,13
+245,Texas A&M Aggies,Texas A&M,TA&M,23,Southeastern Conference,12,1,0.9230769230769231,12-1,14
+26,UCLA Bruins,UCLA,UCLA,7,Big Ten Conference,12,1,0.9230769230769231,12-1,15
+258,Virginia Cavaliers,Virginia,UVA,2,Atlantic Coast Conference,12,1,0.9230769230769231,12-1,16
+356,Illinois Fighting Illini,Illinois,ILL,7,Big Ten Conference,11,1,0.9166666666666666,11-1,17
+350,UNC Wilmington Seahawks,UNC Wilmington,UNCW,10,Coastal Athletic Association,10,1,0.9090909090909091,10-1,18
+204,Oregon State Beavers,Oregon State,ORST,21,Pac-12 Conference,13,2,0.8666666666666667,13-2,19
+326,Texas State Bobcats,Texas State,TXST,21,Pac-12 Conference,13,2,0.8666666666666667,13-2,20
+12,Arizona Wildcats,Arizona,ARIZ,8,Big 12 Conference,12,2,0.8571428571428571,12-2,21
+2166,Davidson Wildcats,Davidson,DAV,3,Atlantic 10 Conference,12,2,0.8571428571428571,12-2,22
+2567,SMU Mustangs,SMU,SMU,2,Atlantic Coast Conference,12,2,0.8571428571428571,12-2,23
+2550,Seton Hall Pirates,Seton Hall,HALL,4,Big East Conference,12,2,0.8571428571428571,12-2,24
+2599,St. John's Red Storm,St. John's,SJU,4,Big East Conference,12,2,0.8571428571428571,12-2,25
+277,West Virginia Mountaineers,West Virginia,WVU,8,Big 12 Conference,12,2,0.8571428571428571,12-2,26
+2429,Charlotte 49ers,Charlotte,CLT,62,American Conference,11,2,0.8461538461538461,11-2,27
+150,Duke Blue Devils,Duke,DUKE,2,Atlantic Coast Conference,11,2,0.8461538461538461,11-2,28
+57,Florida Gators,Florida,FLA,23,Southeastern Conference,11,2,0.8461538461538461,11-2,29
+2244,George Mason Patriots,George Mason,GMU,3,Atlantic 10 Conference,11,2,0.8461538461538461,11-2,30
+45,George Washington Revolutionaries,George Washington,GW,3,Atlantic 10 Conference,11,2,0.8461538461538461,11-2,31
+2253,Grand Canyon Lopes,Grand Canyon,GCU,44,Mountain West Conference,11,2,0.8461538461538461,11-2,32
+2305,Kansas Jayhawks,Kansas,KU,8,Big 12 Conference,11,2,0.8461538461538461,11-2,33
+2579,South Carolina Gamecocks,South Carolina,SC,23,Southeastern Conference,11,2,0.8461538461538461,11-2,34
+183,Syracuse Orange,Syracuse,SYR,2,Atlantic Coast Conference,11,2,0.8461538461538461,11-2,35
+2628,TCU Horned Frogs,TCU,TCU,8,Big 12 Conference,11,2,0.8461538461538461,11-2,36
+328,Utah State Aggies,Utah State,USU,21,Pac-12 Conference,11,2,0.8461538461538461,11-2,37
+2230,Fordham Rams,Fordham,FOR,3,Atlantic 10 Conference,10,2,0.8333333333333334,10-2,38
+2440,Nevada Wolf Pack,Nevada,NEV,44,Mountain West Conference,10,2,0.8333333333333334,10-2,39
+227,Rhode Island Rams,Rhode Island,URI,3,Atlantic 10 Conference,10,2,0.8333333333333334,10-2,40
+2603,Saint Joseph's Hawks,Saint Joseph's,JOES,3,Atlantic 10 Conference,10,2,0.8333333333333334,10-2,41
+21,San Diego State Aztecs,San Diego State,SDSU,21,Pac-12 Conference,10,2,0.8333333333333334,10-2,42
+2377,McNeese Cowboys,McNeese,MCN,25,Southland Conference,9,2,0.8181818181818182,9-2,43
+193,Miami (OH) RedHawks,Miami (OH),M-OH,14,Mid-American Conference,9,2,0.8181818181818182,9-2,44
+2540,UC Santa Barbara Gauchos,UC Santa Barbara,UCSB,9,Big West Conference,8,2,0.8,8-2,45
+252,BYU Cougars,BYU,BYU,8,Big 12 Conference,11,3,0.7857142857142857,11-3,46
+103,Boston College Eagles,Boston College,BC,2,Atlantic Coast Conference,11,3,0.7857142857142857,11-3,47
+96,Kentucky Wildcats,Kentucky,UK,23,Southeastern Conference,11,3,0.7857142857142857,11-3,48
+2390,Miami Hurricanes,Miami,MIA,2,Atlantic Coast Conference,11,3,0.7857142857142857,11-3,49
+87,Notre Dame Fighting Irish,Notre Dame,ND,2,Atlantic Coast Conference,11,3,0.7857142857142857,11-3,50
+259,Virginia Tech Hokies,Virginia Tech,VT,2,Atlantic Coast Conference,11,3,0.7857142857142857,11-3,51
+9,Arizona State Sun Devils,Arizona State,ASU,8,Big 12 Conference,10,3,0.7692307692307693,10-3,52
+2032,Arkansas State Red Wolves,Arkansas State,ARST,27,Sun Belt Conference,10,3,0.7692307692307693,10-3,53
+25,California Golden Bears,California,CAL,2,Atlantic Coast Conference,10,3,0.7692307692307693,10-3,54
+61,Georgia Bulldogs,Georgia,UGA,23,Southeastern Conference,10,3,0.7692307692307693,10-3,55
+66,Iowa State Cyclones,Iowa State,ISU,8,Big 12 Conference,10,3,0.7692307692307693,10-3,56
+167,New Mexico Lobos,New Mexico,UNM,44,Mountain West Conference,10,3,0.7692307692307693,10-3,57
+197,Oklahoma State Cowboys,Oklahoma State,OKST,8,Big 12 Conference,10,3,0.7692307692307693,10-3,58
+2547,Seattle U Redhawks,Seattle U,SEA,29,West Coast Conference,10,3,0.7692307692307693,10-3,59
+2633,Tennessee Volunteers,Tennessee,TENN,23,Southeastern Conference,10,3,0.7692307692307693,10-3,60
+2641,Texas Tech Red Raiders,Texas Tech,TTU,8,Big 12 Conference,10,3,0.7692307692307693,10-3,61
+2670,VCU Rams,VCU,VCU,3,Atlantic 10 Conference,10,3,0.7692307692307693,10-3,62
+231,Furman Paladins,Furman,FUR,24,Southern Conference,9,3,0.75,9-3,63
+2635,Tennessee Tech Golden Eagles,Tennessee Tech,TNTC,24,Southern Conference,9,3,0.75,9-3,64
+2724,Wichita State Shockers,Wichita State,WICH,62,American Conference,9,3,0.75,9-3,65
+239,Baylor Bears,Baylor,BAY,8,Big 12 Conference,8,3,0.7272727272727273,8-3,66
+2309,Kent State Golden Flashes,Kent State,KENT,14,Mid-American Conference,8,3,0.7272727272727273,8-3,67
+195,Ohio Bobcats,Ohio,OHIO,14,Mid-American Conference,8,3,0.7272727272727273,8-3,68
+156,Creighton Bluejays,Creighton,CREI,4,Big East Conference,10,4,0.7142857142857143,10-4,69
+52,Florida State Seminoles,Florida State,FSU,2,Atlantic Coast Conference,10,4,0.7142857142857143,10-4,70
+269,Marquette Golden Eagles,Marquette,MARQ,4,Big East Conference,10,4,0.7142857142857143,10-4,71
+344,Mississippi State Bulldogs,Mississippi State,MSST,23,Southeastern Conference,10,4,0.7142857142857143,10-4,72
+152,NC State Wolfpack,NC State,NCSU,2,Atlantic Coast Conference,10,4,0.7142857142857143,10-4,73
+2608,Saint Mary's Gaels,Saint Mary's,SMC,29,West Coast Conference,10,4,0.7142857142857143,10-4,74
+2561,Siena Saints,Siena,SIE,13,Metro Conference,10,4,0.7142857142857143,10-4,75
+24,Stanford Cardinal,Stanford,STAN,2,Atlantic Coast Conference,10,4,0.7142857142857143,10-4,76
+154,Wake Forest Demon Deacons,Wake Forest,WAKE,2,Atlantic Coast Conference,10,4,0.7142857142857143,10-4,77
+2752,Xavier Musketeers,Xavier,XAV,4,Big East Conference,10,4,0.7142857142857143,10-4,78
+338,Kennesaw State Owls,Kennesaw State,KENN,11,Conference USA,7,3,0.7,7-3,79
+300,UC Irvine Anteaters,UC Irvine,UCI,9,Big West Conference,7,3,0.7,7-3,80
+8,Arkansas Razorbacks,Arkansas,ARK,23,Southeastern Conference,9,4,0.6923076923076923,9-4,81
+2,Auburn Tigers,Auburn,AUB,23,Southeastern Conference,9,4,0.6923076923076923,9-4,82
+305,DePaul Blue Demons,DePaul,DEP,4,Big East Conference,9,4,0.6923076923076923,9-4,83
+2294,Iowa Hawkeyes,Iowa,IOWA,7,Big Ten Conference,9,4,0.6923076923076923,9-4,84
+256,James Madison Dukes,James Madison,JMU,27,Sun Belt Conference,9,4,0.6923076923076923,9-4,85
+97,Louisville Cardinals,Louisville,LOU,2,Atlantic Coast Conference,9,4,0.6923076923076923,9-4,86
+135,Minnesota Golden Gophers,Minnesota,MINN,7,Big Ten Conference,9,4,0.6923076923076923,9-4,87
+153,North Carolina Tar Heels,North Carolina,UNC,2,Atlantic Coast Conference,9,4,0.6923076923076923,9-4,88
+295,Old Dominion Monarchs,Old Dominion,ODU,27,Sun Belt Conference,9,4,0.6923076923076923,9-4,89
+139,Saint Louis Billikens,Saint Louis,SLU,3,Atlantic 10 Conference,9,4,0.6923076923076923,9-4,90
+301,San Diego Toreros,San Diego,USD,29,West Coast Conference,9,4,0.6923076923076923,9-4,91
+179,St. Bonaventure Bonnies,St. Bonaventure,SBU,3,Atlantic 10 Conference,9,4,0.6923076923076923,9-4,92
+41,UConn Huskies,UConn,CONN,4,Big East Conference,9,4,0.6923076923076923,9-4,93
+222,Villanova Wildcats,Villanova,VILL,4,Big East Conference,9,4,0.6923076923076923,9-4,94
+2751,Wyoming Cowboys,Wyoming,WYO,44,Mountain West Conference,9,4,0.6923076923076923,9-4,95
+2541,Santa Clara Broncos,Santa Clara,SCU,29,West Coast Conference,10,5,0.6666666666666666,10-5,96
+104,Boston University Terriers,Boston University,BU,22,Patriot League,8,4,0.6666666666666666,8-4,97
+171,Columbia Lions,Columbia,COLU,12,Ivy League,8,4,0.6666666666666666,8-4,98
+2217,Fairfield Stags,Fairfield,FAIR,13,Metro Conference,8,4,0.6666666666666666,8-4,99
+219,Pennsylvania Quakers,Pennsylvania,PENN,12,Ivy League,8,4,0.6666666666666666,8-4,100
+2492,Pepperdine Waves,Pepperdine,PEPP,29,West Coast Conference,8,4,0.6666666666666666,8-4,101
+164,Rutgers Scarlet Knights,Rutgers,RUTG,7,Big Ten Conference,8,4,0.6666666666666666,8-4,102
+2571,South Dakota State Jackrabbits,South Dakota State,SDST,49,Summit League,8,4,0.6666666666666666,8-4,103
+202,Tulsa Golden Hurricane,Tulsa,TLSA,62,American Conference,8,4,0.6666666666666666,8-4,104
+82,UIC Flames,UIC,UIC,18,Missouri Valley Conference,8,4,0.6666666666666666,8-4,105
+2006,Akron Zips,Akron,AKR,14,Mid-American Conference,6,3,0.6666666666666666,6-3,106
+36,Colorado State Rams,Colorado State,CSU,21,Pac-12 Conference,9,5,0.6428571428571429,9-5,107
+46,Georgetown Hoyas,Georgetown,GTWN,4,Big East Conference,9,5,0.6428571428571429,9-5,108
+201,Oklahoma Sooners,Oklahoma,OU,23,Southeastern Conference,9,5,0.6428571428571429,9-5,109
+213,Penn State Nittany Lions,Penn State,PSU,7,Big Ten Conference,9,5,0.6428571428571429,9-5,110
+58,South Florida Bulls,South Florida,USF,62,American Conference,9,5,0.6428571428571429,9-5,111
+2110,Central Arkansas Bears,Central Arkansas,CARK,30,United Athletic Conference,7,4,0.6363636363636364,7-4,112
+2229,Florida International Panthers,Florida International,FIU,11,Conference USA,7,4,0.6363636363636364,7-4,113
+2277,Houston Christian Huskies,Houston Christian,HCU,25,Southland Conference,7,4,0.6363636363636364,7-4,114
+2335,Liberty Flames,Liberty,LIB,11,Conference USA,7,4,0.6363636363636364,7-4,115
+2619,Stony Brook Seawolves,Stony Brook,STBK,10,Coastal Athletic Association,7,4,0.6363636363636364,7-4,116
+2638,UTEP Miners,UTEP,UTEP,44,Mountain West Conference,7,4,0.6363636363636364,7-4,117
+2674,Valparaiso Beacons,Valparaiso,VAL,18,Missouri Valley Conference,7,4,0.6363636363636364,7-4,118
+98,Western Kentucky Hilltoppers,Western Kentucky,WKU,11,Conference USA,7,4,0.6363636363636364,7-4,119
+333,Alabama Crimson Tide,Alabama,ALA,23,Southeastern Conference,8,5,0.6153846153846154,8-5,120
+68,Boise State Broncos,Boise State,BOIS,21,Pac-12 Conference,8,5,0.6153846153846154,8-5,121
+2193,East Tennessee State Buccaneers,East Tennessee State,ETSU,24,Southern Conference,8,5,0.6153846153846154,8-5,122
+278,Fresno State Bulldogs,Fresno State,FRES,21,Pac-12 Conference,8,5,0.6153846153846154,8-5,123
+2348,Louisiana Tech Bulldogs,Louisiana Tech,LT,27,Sun Belt Conference,8,5,0.6153846153846154,8-5,124
+235,Memphis Tigers,Memphis,MEM,62,American Conference,8,5,0.6153846153846154,8-5,125
+130,Michigan Wolverines,Michigan,MICH,7,Big Ten Conference,8,5,0.6153846153846154,8-5,126
+2459,Northern Illinois Huskies,Northern Illinois,NIU,45,Horizon League,8,5,0.6153846153846154,8-5,127
+279,Pacific Tigers,Pacific,PAC,29,West Coast Conference,8,5,0.6153846153846154,8-5,128
+257,Richmond Spiders,Richmond,RICH,3,Atlantic 10 Conference,8,5,0.6153846153846154,8-5,129
+23,San José State Spartans,San José State,SJSU,44,Mountain West Conference,8,5,0.6153846153846154,8-5,130
+275,Wisconsin Badgers,Wisconsin,WIS,7,Big Ten Conference,8,5,0.6153846153846154,8-5,131
+2239,Cal State Fullerton Titans,Cal State Fullerton,CSUF,9,Big West Conference,6,4,0.6,6-4,132
+62,Hawai'i Rainbow Warriors,Hawai'i,HAW,44,Mountain West Conference,6,4,0.6,6-4,133
+2711,Western Michigan Broncos,Western Michigan,WMU,14,Mid-American Conference,6,4,0.6,6-4,134
+2005,Air Force Falcons,Air Force,AF,44,Mountain West Conference,7,5,0.5833333333333334,7-5,135
+2026,App State Mountaineers,App State,APP,27,Sun Belt Conference,7,5,0.5833333333333334,7-5,136
+2057,Belmont Bruins,Belmont,BEL,18,Missouri Valley Conference,7,5,0.5833333333333334,7-5,137
+2184,Duquesne Dukes,Duquesne,DUQ,3,Atlantic 10 Conference,7,5,0.5833333333333334,7-5,138
+2350,Loyola Chicago Ramblers,Loyola Chicago,LUC,3,Atlantic 10 Conference,7,5,0.5833333333333334,7-5,139
+249,North Texas Mean Green,North Texas,UNT,62,American Conference,7,5,0.5833333333333334,7-5,140
+2483,Oregon Ducks,Oregon,ORE,7,Big Ten Conference,7,5,0.5833333333333334,7-5,141
+242,Rice Owls,Rice,RICE,62,American Conference,7,5,0.5833333333333334,7-5,142
+302,UC Davis Aggies,UC Davis,UCD,44,Mountain West Conference,7,5,0.5833333333333334,7-5,143
+2750,Wright State Raiders,Wright State,WRST,45,Horizon League,7,5,0.5833333333333334,7-5,144
+2086,Butler Bulldogs,Butler,BTLR,4,Big East Conference,8,6,0.5714285714285714,8-6,145
+59,Georgia Tech Yellow Jackets,Georgia Tech,GT,2,Atlantic Coast Conference,8,6,0.5714285714285714,8-6,146
+142,Missouri Tigers,Missouri,MIZ,23,Southeastern Conference,8,6,0.5714285714285714,8-6,147
+194,Ohio State Buckeyes,Ohio State,OSU,7,Big Ten Conference,8,6,0.5714285714285714,8-6,148
+2507,Providence Friars,Providence,PROV,4,Big East Conference,8,6,0.5714285714285714,8-6,149
+2509,Purdue Boilermakers,Purdue,PUR,7,Big Ten Conference,8,6,0.5714285714285714,8-6,150
+2539,San Francisco Dons,San Francisco,SF,29,West Coast Conference,8,6,0.5714285714285714,8-6,151
+2116,UCF Knights,UCF,UCF,8,Big 12 Conference,8,6,0.5714285714285714,8-6,152
+48,Delaware Blue Hens,Delaware,DEL,11,Conference USA,6,5,0.5454545454545454,6-5,153
+2199,Eastern Michigan Eagles,Eastern Michigan,EMU,14,Mid-American Conference,6,5,0.5454545454545454,6-5,154
+2250,Gonzaga Bulldogs,Gonzaga,GONZ,21,Pac-12 Conference,6,5,0.5454545454545454,6-5,155
+113,Massachusetts Minutemen,Massachusetts,MASS,14,Mid-American Conference,6,5,0.5454545454545454,6-5,156
+2393,Middle Tennessee Blue Raiders,Middle Tennessee,MTSU,11,Conference USA,6,5,0.5454545454545454,6-5,157
+2617,Stephen F. Austin Lumberjacks,Stephen F. Austin,SFA,25,Southland Conference,6,5,0.5454545454545454,6-5,158
+2627,Tarleton State Texans,Tarleton State,TAR,30,United Athletic Conference,6,5,0.5454545454545454,6-5,159
+2729,William & Mary Tribe,William & Mary,W&M,10,Coastal Athletic Association,6,5,0.5454545454545454,6-5,160
+38,Colorado Buffaloes,Colorado,COLO,8,Big 12 Conference,7,6,0.5384615384615384,7-6,161
+2181,Drake Bulldogs,Drake,DRKE,18,Missouri Valley Conference,7,6,0.5384615384615384,7-6,162
+2182,Drexel Dragons,Drexel,DREX,10,Coastal Athletic Association,7,6,0.5384615384615384,7-6,163
+2306,Kansas State Wildcats,Kansas State,KSU,8,Big 12 Conference,7,6,0.5384615384615384,7-6,164
+218,Temple Owls,Temple,TEM,62,American Conference,7,6,0.5384615384615384,7-6,165
+2439,UNLV Rebels,UNLV,UNLV,44,Mountain West Conference,7,6,0.5384615384615384,7-6,166
+254,Utah Utes,Utah,UTAH,8,Big 12 Conference,7,6,0.5384615384615384,7-6,167
+264,Washington Huskies,Washington,WASH,7,Big Ten Conference,7,6,0.5384615384615384,7-6,168
+2511,Queens University Royals,Queens University,QUC,46,Atlantic Sun Conference,8,8,0.5,8-8,169
+228,Clemson Tigers,Clemson,CLEM,2,Atlantic Coast Conference,7,7,0.5,7-7,170
+2168,Dayton Flyers,Dayton,DAY,3,Atlantic 10 Conference,7,7,0.5,7-7,171
+47,Howard Bison,Howard,HOW,16,Mid-Eastern Athletic Conference,7,7,0.5,7-7,172
+140,Kansas City Roos,Kansas City,KC,49,Summit League,7,7,0.5,7-7,173
+2066,Binghamton Bearcats,Binghamton,BING,1,America East Conference,6,6,0.5,6-6,174
+161,Fairleigh Dickinson Knights,Fairleigh Dickinson,FDU,19,Northeast Conference,6,6,0.5,6-6,175
+85,IU Indianapolis Jaguars,IU Indianapolis,IUIN,45,Horizon League,6,6,0.5,6-6,176
+2287,Illinois State Redbirds,Illinois State,ILST,18,Missouri Valley Conference,6,6,0.5,6-6,177
+55,Jacksonville State Gamecocks,Jacksonville State,JXST,11,Conference USA,6,6,0.5,6-6,178
+2325,La Salle Explorers,La Salle,LAS,3,Atlantic 10 Conference,6,6,0.5,6-6,179
+276,Marshall Thundering Herd,Marshall,MRSH,27,Sun Belt Conference,6,6,0.5,6-6,180
+2454,North Florida Ospreys,North Florida,UNF,46,Atlantic Sun Conference,6,6,0.5,6-6,181
+94,Northern Kentucky Norse,Northern Kentucky,NKU,45,Horizon League,6,6,0.5,6-6,182
+163,Princeton Tigers,Princeton,PRIN,12,Ivy League,6,6,0.5,6-6,183
+79,Southern Illinois Salukis,Southern Illinois,SIU,18,Missouri Valley Conference,6,6,0.5,6-6,184
+2649,Toledo Rockets,Toledo,TOL,14,Mid-American Conference,6,6,0.5,6-6,185
+119,Towson Tigers,Towson,TOW,10,Coastal Athletic Association,6,6,0.5,6-6,186
+2934,Cal State Bakersfield Roadrunners,Cal State Bakersfield,CSUB,9,Big West Conference,5,5,0.5,5-5,187
+2463,Cal State Northridge Matadors,Cal State Northridge,CSUN,9,Big West Conference,5,5,0.5,5-5,188
+2502,Portland State Vikings,Portland State,PRST,5,Big Sky Conference,5,5,0.5,5-5,189
+2535,Samford Bulldogs,Samford,SAM,24,Southern Conference,5,5,0.5,5-5,190
+3084,Utah Valley Wolverines,Utah Valley,UVU,9,Big West Conference,5,5,0.5,5-5,191
+2634,Tennessee State Tigers,Tennessee State,TNST,20,Ohio Valley Conference,4,4,0.5,4-4,192
+2900,St. Thomas Tommies,St. Thomas,STMN,49,Summit League,7,8,0.4666666666666667,7-8,193
+44,American University Eagles,American University,AMER,22,Patriot League,6,7,0.46153846153846156,6-7,194
+91,Bellarmine Knights,Bellarmine,BELL,46,Atlantic Sun Conference,6,7,0.46153846153846156,6-7,195
+324,Coastal Carolina Chanticleers,Coastal Carolina,CCU,27,Sun Belt Conference,6,7,0.46153846153846156,6-7,196
+2344,Longwood Lancers,Longwood,LONG,6,Big South Conference,6,7,0.46153846153846156,6-7,197
+2363,Manhattan Jaspers,Manhattan,MAN,13,Metro Conference,6,7,0.46153846153846156,6-7,198
+120,Maryland Terrapins,Maryland,MD,7,Big Ten Conference,6,7,0.46153846153846156,6-7,199
+77,Northwestern Wildcats,Northwestern,NU,7,Big Ten Conference,6,7,0.46153846153846156,6-7,200
+6,South Alabama Jaguars,South Alabama,USA,27,Sun Belt Conference,6,7,0.46153846153846156,6-7,201
+2655,Tulane Green Wave,Tulane,TULN,62,American Conference,6,7,0.46153846153846156,6-7,202
+5,UAB Blazers,UAB,UAB,62,American Conference,6,7,0.46153846153846156,6-7,203
+2349,UMass Lowell River Hawks,UMass Lowell,UML,1,America East Conference,6,7,0.46153846153846156,6-7,204
+189,Bowling Green Falcons,Bowling Green,BGSU,14,Mid-American Conference,5,6,0.45454545454545453,5-6,205
+232,Charleston Cougars,Charleston,COFC,10,Coastal Athletic Association,5,6,0.45454545454545453,5-6,206
+236,Chattanooga Mocs,Chattanooga,UTC,24,Southern Conference,5,6,0.45454545454545453,5-6,207
+172,Cornell Big Red,Cornell,COR,12,Ivy League,5,6,0.45454545454545453,5-6,208
+339,Evansville Purple Aces,Evansville,EVAN,18,Missouri Valley Conference,5,6,0.45454545454545453,5-6,209
+2226,Florida Atlantic Owls,Florida Atlantic,FAU,62,American Conference,5,6,0.45454545454545453,5-6,210
+2755,Grambling Tigers,Grambling,GRAM,26,Southwestern Athletic Conference,5,6,0.45454545454545453,5-6,211
+2320,Lamar Cardinals,Lamar,LAM,25,Southland Conference,5,6,0.45454545454545453,5-6,212
+2534,Sam Houston Bearkats,Sam Houston,SHSU,11,Conference USA,5,6,0.45454545454545453,5-6,213
+357,Texas A&M-Corpus Christi Islanders,Texas A&M-Corpus Christi,AMCC,25,Southland Conference,5,6,0.45454545454545453,5-6,214
+292,UT Rio Grande Valley Vaqueros,UT Rio Grande Valley,RGV,25,Southland Conference,5,6,0.45454545454545453,5-6,215
+43,Yale Bulldogs,Yale,YALE,12,Ivy League,5,6,0.45454545454545453,5-6,216
+2754,Youngstown State Penguins,Youngstown State,YSU,45,Horizon League,5,6,0.45454545454545453,5-6,217
+2097,Campbell Fighting Camels,Campbell,CAM,10,Coastal Athletic Association,6,8,0.42857142857142855,6-8,218
+314,Iona Gaels,Iona,IONA,13,Metro Conference,6,8,0.42857142857142855,6-8,219
+2351,Loyola Marymount Lions,Loyola Marymount,LMU,29,West Coast Conference,6,8,0.42857142857142855,6-8,220
+155,North Dakota Fighting Hawks,North Dakota,UND,49,Summit League,6,8,0.42857142857142855,6-8,221
+2856,California Baptist Lancers,California Baptist,CBU,9,Big West Conference,5,7,0.4166666666666667,5-7,222
+2142,Colgate Raiders,Colgate,COLG,22,Patriot League,5,7,0.4166666666666667,5-7,223
+2210,Elon Phoenix,Elon,ELON,10,Coastal Athletic Association,5,7,0.4166666666666667,5-7,224
+2426,Navy Midshipmen,Navy,NAVY,22,Patriot League,5,7,0.4166666666666667,5-7,225
+315,Niagara Purple Eagles,Niagara,NIA,13,Metro Conference,5,7,0.4166666666666667,5-7,226
+2630,UT Martin Skyhawks,UT Martin,UTM,20,Ohio Valley Conference,5,7,0.4166666666666667,5-7,227
+2545,SE Louisiana Lions,SE Louisiana,SELA,25,Southland Conference,6,9,0.4,6-9,228
+2000,Abilene Christian Wildcats,Abilene Christian,ACU,30,United Athletic Conference,4,6,0.4,4-6,229
+159,Dartmouth Big Green,Dartmouth,DART,12,Ivy League,4,6,0.4,4-6,230
+147,Montana State Bobcats,Montana State,MTST,5,Big Sky Conference,4,6,0.4,4-6,231
+2448,North Carolina A&T Aggies,North Carolina A&T,NCAT,10,Coastal Athletic Association,4,6,0.4,4-6,232
+198,Oral Roberts Golden Eagles,Oral Roberts,ORU,49,Summit League,4,6,0.4,4-6,233
+250,UT Arlington Mavericks,UT Arlington,UTA,30,United Athletic Conference,4,6,0.4,4-6,234
+2678,VMI Keydets,VMI,VMI,24,Southern Conference,4,6,0.4,4-6,235
+2382,Mercer Bears,Mercer,MER,24,Southern Conference,5,8,0.38461538461538464,5-8,236
+2385,Mercyhurst Lakers,Mercyhurst,MERC,19,Northeast Conference,5,8,0.38461538461538464,5-8,237
+2771,Merrimack Warriors,Merrimack,MRMK,13,Metro Conference,5,8,0.38461538461538464,5-8,238
+2501,Portland Pilots,Portland,PORT,29,West Coast Conference,5,8,0.38461538461538464,5-8,239
+233,South Dakota Coyotes,South Dakota,SDAK,49,Summit League,5,8,0.38461538461538464,5-8,240
+2115,Central Connecticut Blue Devils,Central Connecticut,CCSU,19,Northeast Conference,4,7,0.36363636363636365,4-7,241
+2329,Lehigh Mountain Hawks,Lehigh,LEH,22,Patriot League,4,7,0.36363636363636365,4-7,242
+2466,Northwestern State Demons,Northwestern State,NWST,25,Southland Conference,4,7,0.36363636363636365,4-7,243
+2870,Purdue Fort Wayne Mastodons,Purdue Fort Wayne,PFW,45,Horizon League,4,7,0.36363636363636365,4-7,244
+2636,UTSA Roadrunners,UTSA,UTSA,62,American Conference,4,7,0.36363636363636365,4-7,245
+3101,Utah Tech Trailblazers,Utah Tech,UTU,5,Big Sky Conference,4,7,0.36363636363636365,4-7,246
+160,New Hampshire Wildcats,New Hampshire,UNH,1,America East Conference,5,9,0.35714285714285715,5-9,247
+111,Northeastern Huskies,Northeastern,NE,10,Coastal Athletic Association,5,9,0.35714285714285715,5-9,248
+265,Washington State Cougars,Washington State,WSU,21,Pac-12 Conference,5,10,0.3333333333333333,5-10,249
+349,Army Black Knights,Army,ARMY,22,Patriot League,4,8,0.3333333333333333,4-8,250
+225,Brown Bears,Brown,BRWN,12,Ivy League,4,8,0.3333333333333333,4-8,251
+151,East Carolina Pirates,East Carolina,ECU,62,American Conference,4,8,0.3333333333333333,4-8,252
+526,Florida Gulf Coast Eagles,Florida Gulf Coast,FGCU,46,Atlantic Sun Conference,4,8,0.3333333333333333,4-8,253
+2739,Green Bay Phoenix,Green Bay,GB,45,Horizon League,4,8,0.3333333333333333,4-8,254
+299,Long Beach State Beach,Long Beach State,LBSU,9,Big West Conference,4,8,0.3333333333333333,4-8,255
+2413,Morehead State Eagles,Morehead State,MORE,20,Ohio Valley Conference,4,8,0.3333333333333333,4-8,256
+2460,Northern Iowa Panthers,Northern Iowa,UNI,18,Missouri Valley Conference,4,8,0.3333333333333333,4-8,257
+2506,Presbyterian Blue Hose,Presbyterian,PRES,6,Big South Conference,4,8,0.3333333333333333,4-8,258
+2515,Radford Highlanders,Radford,RAD,6,Big South Conference,4,8,0.3333333333333333,4-8,259
+2653,Troy Trojans,Troy,TROY,27,Sun Belt Conference,4,8,0.3333333333333333,4-8,260
+2747,Wofford Terriers,Wofford,WOF,24,Southern Conference,4,8,0.3333333333333333,4-8,261
+2803,Bryant Bulldogs,Bryant,BRY,1,America East Conference,4,9,0.3076923076923077,4-9,262
+2083,Bucknell Bison,Bucknell,BUCK,22,Patriot League,4,9,0.3076923076923077,4-9,263
+2127,Charleston Southern Buccaneers,Charleston Southern,CHSO,6,Big South Conference,4,9,0.3076923076923077,4-9,264
+2172,Denver Pioneers,Denver,DEN,29,West Coast Conference,4,9,0.3076923076923077,4-9,265
+2247,Georgia State Panthers,Georgia State,GAST,27,Sun Belt Conference,4,9,0.3076923076923077,4-9,266
+2572,Southern Miss Golden Eagles,Southern Miss,USM,27,Sun Belt Conference,4,9,0.3076923076923077,4-9,267
+2378,UMBC Retrievers,UMBC,UMBC,1,America East Conference,4,9,0.3076923076923077,4-9,268
+2010,Alabama A&M Bulldogs,Alabama A&M,AAMU,26,Southwestern Athletic Conference,3,7,0.3,3-7,269
+325,Cleveland State Vikings,Cleveland State,CLE,45,Horizon League,3,7,0.3,3-7,270
+149,Montana Grizzlies,Montana,MONT,5,Big Sky Conference,3,7,0.3,3-7,271
+2453,North Alabama Lions,North Alabama,UNA,30,United Athletic Conference,3,7,0.3,3-7,272
+2458,Northern Colorado Bears,Northern Colorado,UNCO,5,Big Sky Conference,3,7,0.3,3-7,273
+28,UC San Diego Tritons,UC San Diego,UCSD,9,Big West Conference,3,7,0.3,3-7,274
+2717,Western Carolina Catamounts,Western Carolina,WCU,24,Southern Conference,3,7,0.3,3-7,275
+290,Georgia Southern Eagles,Georgia Southern,GASO,27,Sun Belt Conference,4,10,0.2857142857142857,4-10,276
+311,Maine Black Bears,Maine,ME,1,America East Conference,4,10,0.2857142857142857,4-10,277
+261,Vermont Catamounts,Vermont,UVM,1,America East Conference,4,10,0.2857142857142857,4-10,278
+2084,Buffalo Bulls,Buffalo,BUF,14,Mid-American Conference,3,8,0.2727272727272727,3-8,279
+2117,Central Michigan Chippewas,Central Michigan,CMU,14,Mid-American Conference,3,8,0.2727272727272727,3-8,280
+2169,Delaware State Hornets,Delaware State,DSU,16,Mid-Eastern Athletic Conference,3,8,0.2727272727272727,3-8,281
+2368,Marist Red Foxes,Marist,MRST,13,Metro Conference,3,8,0.2727272727272727,3-8,282
+2441,New Haven Chargers,New Haven,NHVN,19,Northeast Conference,3,8,0.2727272727272727,3-8,283
+2565,SIU Edwardsville Cougars,SIU Edwardsville,SIUE,20,Ohio Valley Conference,3,8,0.2727272727272727,3-8,284
+2546,Southeast Missouri State Redhawks,Southeast Missouri State,SEMO,20,Ohio Valley Conference,3,8,0.2727272727272727,3-8,285
+284,Stonehill Skyhawks,Stonehill,STO,19,Northeast Conference,3,8,0.2727272727272727,3-8,286
+2643,The Citadel Bulldogs,The Citadel,CIT,24,Southern Conference,3,8,0.2727272727272727,3-8,287
+2698,West Georgia Wolves,West Georgia,WGA,30,United Athletic Conference,3,8,0.2727272727272727,3-8,288
+2130,Chicago State Cougars,Chicago State,CHST,19,Northeast Conference,4,11,0.26666666666666666,4-11,289
+2837,East Texas A&M Lions,East Texas A&M,ETAM,25,Southland Conference,3,9,0.25,3-9,290
+2275,Hofstra Pride,Hofstra,HOF,10,Coastal Athletic Association,3,9,0.25,3-9,291
+282,Indiana State Sycamores,Indiana State,INST,18,Missouri Valley Conference,3,9,0.25,3-9,292
+322,Lafayette Leopards,Lafayette,LAF,22,Patriot League,3,9,0.25,3-9,293
+2031,Little Rock Trojans,Little Rock,LR,30,United Athletic Conference,3,9,0.25,3-9,294
+116,Mount St. Mary's Mountaineers,Mount St. Mary's,MSM,13,Metro Conference,3,9,0.25,3-9,295
+2437,Omaha Mavericks,Omaha,OMA,49,Summit League,3,9,0.25,3-9,296
+2514,Quinnipiac Bobcats,Quinnipiac,QUIN,13,Metro Conference,3,9,0.25,3-9,297
+2692,Weber State Wildcats,Weber State,WEB,5,Big Sky Conference,3,9,0.25,3-9,298
+2099,Canisius Golden Griffins,Canisius,CAN,13,Metro Conference,3,10,0.23076923076923078,3-10,299
+2330,Le Moyne Dolphins,Le Moyne,LEM,19,Northeast Conference,3,10,0.23076923076923078,3-10,300
+2529,Sacred Heart Pioneers,Sacred Heart,SHU,13,Metro Conference,3,10,0.23076923076923078,3-10,301
+2569,South Carolina State Bulldogs,South Carolina State,SCST,16,Mid-Eastern Athletic Conference,3,10,0.23076923076923078,3-10,302
+2908,South Carolina Upstate Spartans,South Carolina Upstate,UPST,6,Big South Conference,3,10,0.23076923076923078,3-10,303
+2427,UNC Asheville Bulldogs,UNC Asheville,UNCA,6,Big South Conference,3,10,0.23076923076923078,3-10,304
+2623,Missouri State Bears,Missouri State,MOST,11,Conference USA,2,7,0.2222222222222222,2-7,305
+288,Lipscomb Bisons,Lipscomb,LIP,46,Atlantic Sun Conference,3,11,0.21428571428571427,3-11,306
+399,UAlbany Great Danes,UAlbany,UALB,1,America East Conference,3,11,0.21428571428571427,3-11,307
+2885,NJIT Highlanders,NJIT,NJIT,1,America East Conference,3,12,0.2,3-12,308
+2449,North Dakota State Bison,North Dakota State,NDSU,49,Summit League,3,12,0.2,3-12,309
+2046,Austin Peay Governors,Austin Peay,APSU,30,United Athletic Conference,2,8,0.2,2-8,310
+2050,Ball State Cardinals,Ball State,BALL,14,Mid-American Conference,2,8,0.2,2-8,311
+13,Cal Poly Mustangs,Cal Poly,CP,9,Big West Conference,2,8,0.2,2-8,312
+2198,Eastern Kentucky Colonels,Eastern Kentucky,EKU,30,United Athletic Conference,2,8,0.2,2-8,313
+70,Idaho Vandals,Idaho,IDHO,5,Big Sky Conference,2,8,0.2,2-8,314
+166,New Mexico State Aggies,New Mexico State,NMSU,11,Conference USA,2,8,0.2,2-8,315
+2464,Northern Arizona Lumberjacks,Northern Arizona,NAU,5,Big Sky Conference,2,8,0.2,2-8,316
+27,UC Riverside Highlanders,UC Riverside,UCR,9,Big West Conference,2,8,0.2,2-8,317
+2011,Alabama State Hornets,Alabama State,ALST,26,Southwestern Athletic Conference,2,9,0.18181818181818182,2-9,318
+71,Bradley Braves,Bradley,BRAD,18,Missouri Valley Conference,2,9,0.18181818181818182,2-9,319
+331,Eastern Washington Eagles,Eastern Washington,EWU,5,Big Sky Conference,2,9,0.18181818181818182,2-9,320
+2261,Hampton Pirates,Hampton,HAMP,10,Coastal Athletic Association,2,9,0.18181818181818182,2-9,321
+304,Idaho State Bengals,Idaho State,IDST,5,Big Sky Conference,2,9,0.18181818181818182,2-9,322
+2815,Lindenwood Lions,Lindenwood,LIN,20,Ohio Valley Conference,2,9,0.18181818181818182,2-9,323
+309,Louisiana Ragin' Cajuns,Louisiana,UL,27,Sun Belt Conference,2,9,0.18181818181818182,2-9,324
+2352,Loyola Maryland Greyhounds,Loyola Maryland,L-MD,22,Patriot League,2,9,0.18181818181818182,2-9,325
+2612,Saint Peter's Peacocks,Saint Peter's,SPU,13,Metro Conference,2,9,0.18181818181818182,2-9,326
+88,Southern Indiana Screaming Eagles,Southern Indiana,USI,20,Ohio Valley Conference,2,9,0.18181818181818182,2-9,327
+2430,UNC Greensboro Spartans,UNC Greensboro,UNCG,24,Southern Conference,2,9,0.18181818181818182,2-9,328
+2681,Wagner Seahawks,Wagner,WAG,19,Northeast Conference,2,9,0.18181818181818182,2-9,329
+2415,Morgan State Bears,Morgan State,MORG,16,Mid-Eastern Athletic Conference,2,10,0.16666666666666666,2-10,330
+2447,Nicholls Colonels,Nicholls,NICH,25,Southland Conference,2,10,0.16666666666666666,2-10,331
+2520,Rider Broncs,Rider,RID,13,Metro Conference,2,10,0.16666666666666666,2-10,332
+2523,Robert Morris Colonials,Robert Morris,RMU,45,Horizon League,2,11,0.15384615384615385,2-11,333
+2296,Jackson State Tigers,Jackson State,JKST,26,Southwestern Athletic Conference,2,12,0.14285714285714285,2-12,334
+112358,Long Island University Sharks,Long Island University,LIU,19,Northeast Conference,2,12,0.14285714285714285,2-12,335
+2405,Monmouth Hawks,Monmouth,MONM,10,Coastal Athletic Association,2,12,0.14285714285714285,2-12,336
+16,Sacramento State Hornets,Sacramento State,SAC,9,Big West Conference,1,8,0.1111111111111111,1-8,337
+2174,Detroit Mercy Titans,Detroit Mercy,DETM,45,Horizon League,1,9,0.1,1-9,338
+108,Harvard Crimson,Harvard,HARV,12,Ivy League,1,10,0.09090909090909091,1-10,339
+294,Jacksonville Dolphins,Jacksonville,JAX,46,Atlantic Sun Conference,1,10,0.09090909090909091,1-10,340
+2443,LSU New Orleans Privateers,LSU New Orleans,NOLA,25,Southland Conference,1,10,0.09090909090909091,1-10,341
+2065,Bethune-Cookman Wildcats,Bethune-Cookman,BCU,26,Southwestern Athletic Conference,1,11,0.08333333333333333,1-11,342
+2197,Eastern Illinois Panthers,Eastern Illinois,EIU,20,Ohio Valley Conference,1,11,0.08333333333333333,1-11,343
+2241,Gardner-Webb Runnin' Bulldogs,Gardner-Webb,GWEB,6,Big South Conference,1,11,0.08333333333333333,1-11,344
+107,Holy Cross Crusaders,Holy Cross,HC,22,Patriot League,1,11,0.08333333333333333,1-11,345
+56,Stetson Hatters,Stetson,STET,46,Atlantic Sun Conference,1,11,0.08333333333333333,1-11,346
+2640,Texas Southern Tigers,Texas Southern,TXSO,26,Southwestern Athletic Conference,1,11,0.08333333333333333,1-11,347
+2710,Western Illinois Leathernecks,Western Illinois,WIU,20,Ohio Valley Conference,1,11,0.08333333333333333,1-11,348
+2737,Winthrop Eagles,Winthrop,WIN,6,Big South Conference,1,11,0.08333333333333333,1-11,349
+270,Milwaukee Panthers,Milwaukee,MILW,45,Horizon League,1,12,0.07692307692307693,1-12,350
+2450,Norfolk State Spartans,Norfolk State,NORF,16,Mid-Eastern Athletic Conference,1,12,0.07692307692307693,1-12,351
+2433,UL Monroe Warhawks,UL Monroe,ULM,27,Sun Belt Conference,1,12,0.07692307692307693,1-12,352
+2697,West Florida Argonauts,West Florida,UWF,46,Atlantic Sun Conference,1,12,0.07692307692307693,1-12,353
+2154,Coppin State Eagles,Coppin State,COPP,16,Mid-Eastern Athletic Conference,1,13,0.07142857142857142,1-13,354
+2916,Incarnate Word Cardinals,Incarnate Word,UIW,25,Southland Conference,1,13,0.07142857142857142,1-13,355
+2473,Oakland Golden Grizzlies,Oakland,OAK,45,Horizon League,1,13,0.07142857142857142,1-13,356
+2016,Alcorn State Braves,Alcorn State,ALCN,26,Southwestern Athletic Conference,0,13,0.0,0-13,357
+2029,Arkansas-Pine Bluff Golden Lions,Arkansas-Pine Bluff,UAPB,26,Southwestern Athletic Conference,0,12,0.0,0-12,358
+50,Florida A&M Rattlers,Florida A&M,FAMU,26,Southwestern Athletic Conference,0,12,0.0,0-12,359
+2379,Maryland Eastern Shore Hawks,Maryland Eastern Shore,UMES,16,Mid-Eastern Athletic Conference,0,15,0.0,0-15,360
+2400,Mississippi Valley State Delta Devils,Mississippi Valley State,MVSU,26,Southwestern Athletic Conference,0,13,0.0,0-13,361
+2428,North Carolina Central Eagles,North Carolina Central,NCCU,16,Mid-Eastern Athletic Conference,0,12,0.0,0-12,362
+2504,Prairie View A&M Panthers,Prairie View A&M,PV,26,Southwestern Athletic Conference,0,9,0.0,0-9,363
+2582,Southern Jaguars,Southern,SOU,26,Southwestern Athletic Conference,0,11,0.0,0-11,364
+253,Southern Utah Thunderbirds,Southern Utah,SUU,5,Big Sky Conference,0,11,0.0,0-11,365

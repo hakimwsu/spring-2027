@@ -1,0 +1,7 @@
+espn_id,datetime_utc,status,detail,home_espn,away_espn,home,away,home_score,away_score,source_url,completed
+401885351,2026-12-27T15:30Z,STATUS_FULL_TIME,FT,Santa Clara,Estrela,Santa Clara,Estrela,4,0,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227,True
+401885354,2026-12-28T18:00Z,STATUS_FULL_TIME,FT,Maritimo,Braga,Marítimo,Sporting Braga,0,2,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,True
+401885355,2026-12-28T18:45Z,STATUS_FULL_TIME,FT,Gil Vicente,Arouca,Gil Vicente,Arouca,1,1,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,True
+401885352,2026-12-28T20:45Z,STATUS_FULL_TIME,FT,FC Porto,C.D. Nacional,Porto,Nacional,3,1,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228,True
+401885357,2026-12-29T18:45Z,STATUS_SCHEDULED,"Tue, December 29th at 1:45 PM EST",Casa Pia,FC Famalicao,Casa Pia,FC Famalicao,0,0,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229,False
+401885350,2026-12-29T20:45Z,STATUS_SCHEDULED,"Tue, December 29th at 3:45 PM EST",Benfica,Sporting CP,Benfica,Sporting CP,0,0,https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229,False

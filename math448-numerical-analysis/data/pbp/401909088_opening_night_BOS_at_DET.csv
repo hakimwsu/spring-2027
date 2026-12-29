@@ -1,0 +1,509 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401909088,4,1,12:00,0.0,0,0,False,0,2026-10-20T19:07:39Z,Mitchell Robinson vs. Jalen Duren (Jayson Tatum gains possession),0
+401909088,7,1,11:48,12.0,0,0,False,0,2026-10-20T19:07:50Z,Mitchell Robinson offensive foul,0
+401909088,9,1,11:48,12.0,0,0,False,0,2026-10-20T19:07:50Z,Mitchell Robinson offensive foul turnover,0
+401909088,10,1,11:32,28.0,0,0,False,0,2026-10-20T19:08:19Z,John Collins misses 24-foot three point jumper,0
+401909088,11,1,11:32,28.0,0,0,False,0,2026-10-20T19:08:19Z,Jordan Walsh defensive rebound,0
+401909088,12,1,11:24,36.0,0,0,False,0,2026-10-20T19:08:27Z,Mitchell Robinson out of bounds lost ball turnover,0
+401909088,13,1,11:12,48.0,0,0,False,0,2026-10-20T19:08:46Z,Duncan Robinson misses 26-foot three point pullup jump shot,0
+401909088,14,1,11:12,48.0,0,0,False,0,2026-10-20T19:08:46Z,John Collins offensive rebound,0
+401909088,15,1,11:09,51.0,2,0,True,2,2026-10-20T19:08:48Z,John Collins makes two point shot,2
+401909088,16,1,10:51,69.0,2,0,False,0,2026-10-20T19:09:06Z,"Derrick White bad pass
+turnover (Duncan Robinson steals)",2
+401909088,19,1,10:36,84.0,4,0,True,2,2026-10-20T19:09:35Z,Jalen Duren makes 3-foot alley oop dunk (Cade Cunningham assists),4
+401909088,21,1,10:19,101.0,4,2,True,2,2026-10-20T19:09:56Z,Jayson Tatum makes layup (Mitchell Robinson assists),2
+401909088,23,1,10:19,101.0,4,2,False,0,2026-10-20T19:09:56Z,Duncan Robinson shooting foul,2
+401909088,25,1,10:19,101.0,4,3,True,1,2026-10-20T19:09:56Z,Jayson Tatum makes free throw 1 of 1,1
+401909088,26,1,10:07,113.0,4,3,False,0,2026-10-20T19:10:40Z,Mitchell Robinson blocks Jalen Duren 's 9-foot pullup jump shot,1
+401909088,27,1,10:07,113.0,4,3,False,0,2026-10-20T19:10:40Z,Mitchell Robinson defensive rebound,1
+401909088,29,1,9:46,134.0,4,3,False,0,2026-10-20T19:11:02Z,Derrick White misses 26-foot three point jumper,1
+401909088,30,1,9:46,134.0,4,3,False,0,2026-10-20T19:11:02Z,Jordan Walsh offensive rebound,1
+401909088,31,1,9:41,139.0,4,6,True,3,2026-10-20T19:11:07Z,Paul George makes 26-foot three point jumper (Jordan Walsh assists),-2
+401909088,33,1,9:25,155.0,7,6,True,3,2026-10-20T19:11:23Z,Duncan Robinson makes 24-foot three point jumper (Jalen Duren assists),1
+401909088,35,1,9:10,170.0,7,6,False,0,2026-10-20T19:11:37Z,"Paul George bad pass
+turnover (John Collins steals)",1
+401909088,79,1,8:52,188.0,7,6,False,0,2026-10-20T19:11:56Z,Jordan Walsh blocks Jalen Duren 's 3-foot layup,1
+401909088,81,1,8:52,188.0,7,6,False,0,2026-10-20T19:11:56Z,Jordan Walsh defensive rebound,1
+401909088,40,1,8:43,197.0,7,6,False,0,2026-10-20T19:12:04Z,Jayson Tatum misses 25-foot three point jumper,1
+401909088,41,1,8:43,197.0,7,6,False,0,2026-10-20T19:12:04Z,Jalen Duren defensive rebound,1
+401909088,42,1,8:33,207.0,7,6,False,0,2026-10-20T19:12:15Z,"Cade Cunningham bad pass
+turnover (Paul George steals)",1
+401909088,44,1,8:28,212.0,7,8,True,2,2026-10-20T19:12:19Z,Paul George makes running layup (Jayson Tatum assists),-1
+401909088,46,1,8:11,229.0,7,8,False,0,2026-10-20T19:12:37Z,Jayson Tatum shooting foul,-1
+401909088,48,1,8:11,229.0,8,8,True,1,2026-10-20T19:13:07Z,Ausar Thompson makes free throw 1 of 2,0
+401909088,49,1,8:11,229.0,9,8,True,1,2026-10-20T19:13:47Z,Ausar Thompson makes free throw 2 of 2,1
+401909088,51,1,8:11,229.0,9,8,False,0,2026-10-20T19:13:07Z,Neemias Queta enters the game for Mitchell Robinson,1
+401909088,52,1,8:05,235.0,9,8,False,0,2026-10-20T19:13:54Z,Duncan Robinson personal foul,1
+401909088,55,1,8:05,235.0,9,8,False,0,2026-10-20T19:13:54Z,Isaiah Joe enters the game for Duncan Robinson,1
+401909088,56,1,7:58,242.0,9,11,True,3,2026-10-20T19:14:31Z,Derrick White makes 26-foot three point jumper (Jayson Tatum assists),-2
+401909088,58,1,7:42,258.0,9,11,False,0,2026-10-20T19:14:47Z,Cade Cunningham misses 22-foot three point jumper,-2
+401909088,59,1,7:42,258.0,9,11,False,0,2026-10-20T19:14:47Z,Jayson Tatum defensive rebound,-2
+401909088,60,1,7:32,268.0,9,11,False,0,2026-10-20T19:14:57Z,Paul George misses 25-foot three point jumper,-2
+401909088,61,1,7:32,268.0,9,11,False,0,2026-10-20T19:14:57Z,Ausar Thompson defensive rebound,-2
+401909088,62,1,7:24,276.0,11,11,True,2,2026-10-20T19:15:04Z,John Collins makes running layup (Ausar Thompson assists),0
+401909088,64,1,7:16,284.0,11,11,False,0,2026-10-20T19:15:13Z,"Paul George bad pass
+turnover (Jalen Duren steals)",0
+401909088,66,1,7:07,293.0,11,11,False,0,2026-10-20T19:15:21Z,Jalen Duren offensive foul,0
+401909088,68,1,7:07,293.0,11,11,False,0,2026-10-20T19:15:21Z,Jalen Duren offensive foul turnover,0
+401909088,70,1,7:07,293.0,11,11,False,0,2026-10-20T19:15:21Z,Paul Reed enters the game for Jalen Duren,0
+401909088,71,1,6:56,304.0,11,11,False,0,2026-10-20T19:16:06Z,Jayson Tatum misses 4-foot reverse layup,0
+401909088,72,1,6:56,304.0,11,11,False,0,2026-10-20T19:16:06Z,Ausar Thompson defensive rebound,0
+401909088,73,1,6:48,312.0,13,11,True,2,2026-10-20T19:16:14Z,Paul Reed makes 4-foot reverse layup (Cade Cunningham assists),2
+401909088,75,1,6:22,338.0,13,11,False,0,2026-10-20T19:16:40Z,Paul George misses 22-foot step back jumpshot,2
+401909088,76,1,6:22,338.0,13,11,False,0,2026-10-20T19:16:40Z,Jordan Walsh offensive rebound,2
+401909088,77,1,6:15,345.0,13,13,True,2,2026-10-20T19:16:48Z,Derrick White makes driving layup,0
+401909088,78,1,6:14,346.0,13,13,False,0,2026-10-20T19:16:48Z,Pistons Full timeout,0
+401909088,85,1,6:14,346.0,13,13,False,0,2026-10-20T19:16:48Z,Sam Hauser enters the game for Paul George,0
+401909088,86,1,6:14,346.0,13,13,False,0,2026-10-20T19:16:48Z,Payton Pritchard enters the game for Derrick White,0
+401909088,87,1,6:14,346.0,13,13,False,0,2026-10-20T19:16:48Z,Baylor Scheierman enters the game for Jordan Walsh,0
+401909088,88,1,6:00,360.0,13,13,False,0,2026-10-20T19:20:46Z,Paul Reed misses 4-foot two point shot,0
+401909088,89,1,6:00,360.0,13,13,False,0,2026-10-20T19:20:46Z,Ausar Thompson offensive rebound,0
+401909088,90,1,5:56,364.0,15,13,True,2,2026-10-20T19:20:49Z,Ausar Thompson makes 4-foot dunk,2
+401909088,91,1,5:45,375.0,15,13,False,0,2026-10-20T19:21:01Z,Paul Reed personal foul,2
+401909088,93,1,5:37,383.0,15,13,False,0,2026-10-20T19:21:30Z,Jayson Tatum misses 21-foot pullup jump shot,2
+401909088,94,1,5:37,383.0,15,13,False,0,2026-10-20T19:21:30Z,Paul Reed defensive rebound,2
+401909088,95,1,5:23,397.0,15,13,False,0,2026-10-20T19:21:44Z,Isaiah Joe misses 14-foot pullup jump shot,2
+401909088,96,1,5:23,397.0,15,13,False,0,2026-10-20T19:21:44Z,Sam Hauser defensive rebound,2
+401909088,97,1,5:12,408.0,15,15,True,2,2026-10-20T19:21:55Z,Jayson Tatum makes 14-foot pullup jump shot (Sam Hauser assists),0
+401909088,99,1,4:59,421.0,17,15,True,2,2026-10-20T19:22:07Z,Cade Cunningham makes 4-foot driving floating jump shot,2
+401909088,100,1,4:43,437.0,17,18,True,3,2026-10-20T19:22:24Z,Sam Hauser makes 25-foot three point jumper (Jayson Tatum assists),-1
+401909088,102,1,4:26,454.0,17,18,False,0,2026-10-20T19:22:41Z,"Cade Cunningham bad pass
+turnover (Neemias Queta steals)",-1
+401909088,104,1,4:22,458.0,17,18,False,0,2026-10-20T19:22:45Z,Sam Hauser misses running pullup jump shot,-1
+401909088,105,1,4:22,458.0,17,18,False,0,2026-10-20T19:22:45Z,John Collins defensive rebound,-1
+401909088,106,1,4:03,477.0,17,18,False,0,2026-10-20T19:23:04Z,Cade Cunningham misses 16-foot pullup jump shot,-1
+401909088,107,1,4:03,477.0,17,18,False,0,2026-10-20T19:23:04Z,Jayson Tatum defensive rebound,-1
+401909088,108,1,3:44,496.0,17,18,False,0,2026-10-20T19:23:23Z,Neemias Queta lost ball turnover (Cade Cunningham steals),-1
+401909088,110,1,3:40,500.0,19,18,True,2,2026-10-20T19:23:26Z,Cade Cunningham makes 3-foot running dunk,1
+401909088,111,1,3:25,515.0,19,18,False,0,2026-10-20T19:23:41Z,Jayson Tatum misses 25-foot three point pullup jump shot,1
+401909088,112,1,3:25,515.0,19,18,False,0,2026-10-20T19:23:41Z,Ausar Thompson defensive rebound,1
+401909088,113,1,3:05,535.0,21,18,True,2,2026-10-20T19:24:01Z,Cade Cunningham makes 9-foot turnaround jump shot,3
+401909088,115,1,2:53,547.0,21,18,False,0,2026-10-20T19:24:14Z,Jayson Tatum misses driving layup,3
+401909088,116,1,2:53,547.0,21,18,False,0,2026-10-20T19:24:14Z,Jayson Tatum offensive rebound,3
+401909088,117,1,2:49,551.0,21,18,False,0,2026-10-20T19:24:18Z,Isaiah Joe blocks Jayson Tatum's tip shot,3
+401909088,118,1,2:49,551.0,21,18,False,0,2026-10-20T19:24:18Z,John Collins defensive rebound,3
+401909088,119,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Isaiah Joe misses 26-foot running jump shot,3
+401909088,120,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Celtics defensive team rebound,3
+401909088,121,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Paul Reed loose ball foul,3
+401909088,123,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Celtics Full timeout,3
+401909088,129,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Ronald Holland II enters the game for John Collins,3
+401909088,130,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Daniss Jenkins enters the game for Ausar Thompson,3
+401909088,131,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Kevin Huerter enters the game for Cade Cunningham,3
+401909088,132,1,2:45,555.0,21,18,False,0,2026-10-20T19:24:22Z,Jalen Duren enters the game for Paul Reed,3
+401909088,133,1,2:25,575.0,21,21,True,3,2026-10-20T19:28:14Z,Payton Pritchard makes 25-foot three point jumper (Neemias Queta assists),0
+401909088,135,1,2:08,592.0,24,21,True,3,2026-10-20T19:28:32Z,Kevin Huerter makes 26-foot three point jumper (Isaiah Joe assists),3
+401909088,137,1,1:57,603.0,24,21,False,0,2026-10-20T19:28:43Z,Daniss Jenkins personal foul,3
+401909088,139,1,1:57,603.0,24,22,True,1,2026-10-20T19:29:12Z,Payton Pritchard makes free throw 1 of 2,2
+401909088,140,1,1:57,603.0,24,23,True,1,2026-10-20T19:29:33Z,Payton Pritchard makes free throw 2 of 2,1
+401909088,141,1,1:46,614.0,24,23,False,0,2026-10-20T19:29:44Z,Sam Hauser personal foul,1
+401909088,143,1,1:37,623.0,24,23,False,0,2026-10-20T19:30:12Z,Neemias Queta shooting foul,1
+401909088,145,1,1:37,623.0,24,23,False,0,2026-10-20T19:30:13Z,Jalen Duren misses free throw 1 of 2,1
+401909088,146,1,1:37,623.0,24,23,False,0,2026-10-20T19:30:13Z,Pistons offensive team rebound,1
+401909088,147,1,1:37,623.0,25,23,True,1,2026-10-20T19:30:55Z,Jalen Duren makes free throw 2 of 2,2
+401909088,148,1,1:17,643.0,25,23,False,0,2026-10-20T19:31:17Z,Ronald Holland II shooting foul,2
+401909088,150,1,1:17,643.0,25,24,True,1,2026-10-20T19:31:44Z,Payton Pritchard makes free throw 1 of 2,1
+401909088,151,1,1:17,643.0,25,24,False,0,2026-10-20T19:31:44Z,Payton Pritchard misses free throw 2 of 2,1
+401909088,152,1,1:17,643.0,25,24,False,0,2026-10-20T19:31:44Z,Kevin Huerter defensive rebound,1
+401909088,153,1,1:04,656.0,25,24,False,0,2026-10-20T19:32:16Z,Isaiah Joe misses 25-foot three point step back jumpshot,1
+401909088,154,1,1:04,656.0,25,24,False,0,2026-10-20T19:32:16Z,Ronald Holland II offensive rebound,1
+401909088,155,1,54.1,665.9,25,24,False,0,2026-10-20T19:32:27Z,Ronald Holland II misses 24-foot three point jumper,1
+401909088,156,1,54.1,665.9,25,24,False,0,2026-10-20T19:32:27Z,Baylor Scheierman defensive rebound,1
+401909088,157,1,47.6,672.4,25,26,True,2,2026-10-20T19:32:34Z,Neemias Queta makes running layup (Jayson Tatum assists),-1
+401909088,159,1,40.6,679.4,25,26,False,0,2026-10-20T19:32:46Z,Ronald Holland II offensive foul,-1
+401909088,161,1,40.6,679.4,25,26,False,0,2026-10-20T19:32:46Z,Ronald Holland II offensive foul turnover,-1
+401909088,162,1,28.5,691.5,25,26,False,0,2026-10-20T19:33:18Z,Ronald Holland II blocks Payton Pritchard 's 12-foot fade away jump shot,-1
+401909088,163,1,28.5,691.5,25,26,False,0,2026-10-20T19:33:18Z,Jalen Duren defensive rebound,-1
+401909088,165,1,14.0,706.0,27,26,True,2,2026-10-20T19:33:33Z,Jalen Duren makes 4-foot dunk (Ronald Holland II assists),1
+401909088,167,1,0.3,719.7,27,28,True,2,2026-10-20T19:33:52Z,Jayson Tatum makes 8-foot pullup jump shot,-1
+401909088,168,1,0.0,720.0,27,28,False,0,2026-10-20T19:33:52Z,(00:00) [Celtics] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL),-1
+401909088,169,1,0.0,720.0,27,28,False,0,2026-10-20T19:33:53Z,End of the 1st Quarter,-1
+401909088,171,2,12:00,720.0,27,28,False,0,2026-10-20T19:37:33Z,Ausar Thompson enters the game for Ronald Holland II,-1
+401909088,175,2,12:00,720.0,27,28,False,0,2026-10-20T19:37:33Z,Mitchell Robinson enters the game for Neemias Queta,-1
+401909088,176,2,12:00,720.0,27,28,False,0,2026-10-20T19:37:33Z,Hugo Gonzalez enters the game for Jayson Tatum,-1
+401909088,177,2,12:00,720.0,27,28,False,0,2026-10-20T19:37:33Z,Derrick White enters the game for Sam Hauser,-1
+401909088,179,2,11:45,735.0,27,28,False,0,2026-10-20T19:37:48Z,Daniss Jenkins misses 13-foot pullup jump shot,-1
+401909088,180,2,11:45,735.0,27,28,False,0,2026-10-20T19:37:48Z,Payton Pritchard defensive rebound,-1
+401909088,181,2,11:38,742.0,27,31,True,3,2026-10-20T19:37:55Z,Baylor Scheierman makes 25-foot running jump shot (Derrick White assists),-4
+401909088,183,2,11:21,759.0,27,31,False,0,2026-10-20T19:38:12Z,Ausar Thompson misses 24-foot three point jumper,-4
+401909088,184,2,11:21,759.0,27,31,False,0,2026-10-20T19:38:12Z,Jalen Duren offensive rebound,-4
+401909088,185,2,11:15,765.0,30,31,True,3,2026-10-20T19:38:17Z,Isaiah Joe makes 26-foot three point jumper (Daniss Jenkins assists),-1
+401909088,187,2,11:05,775.0,30,33,True,2,2026-10-20T19:38:27Z,Mitchell Robinson makes 3-foot alley oop dunk (Derrick White assists),-3
+401909088,189,2,10:55,785.0,30,33,False,0,2026-10-20T19:38:37Z,Kevin Huerter misses 26-foot three point jumper,-3
+401909088,190,2,10:55,785.0,30,33,False,0,2026-10-20T19:38:37Z,Hugo Gonzalez defensive rebound,-3
+401909088,191,2,10:33,807.0,30,33,False,0,2026-10-20T19:38:59Z,Payton Pritchard misses 26-foot three point step back jumpshot,-3
+401909088,192,2,10:33,807.0,30,33,False,0,2026-10-20T19:38:59Z,Jalen Duren defensive rebound,-3
+401909088,193,2,10:24,816.0,30,33,False,0,2026-10-20T19:39:09Z,Kevin Huerter misses 23-foot running jump shot,-3
+401909088,194,2,10:24,816.0,30,33,False,0,2026-10-20T19:39:09Z,Daniss Jenkins offensive rebound,-3
+401909088,195,2,10:20,820.0,32,33,True,2,2026-10-20T19:39:12Z,Ausar Thompson makes 4-foot reverse layup (Daniss Jenkins assists),-1
+401909088,197,2,10:13,827.0,32,33,False,0,2026-10-20T19:39:19Z,Celtics Full timeout,-1
+401909088,198,2,9:55,845.0,32,33,False,0,2026-10-20T19:43:14Z,Hugo Gonzalez misses 24-foot three point step back jumpshot,-1
+401909088,199,2,9:55,845.0,32,33,False,0,2026-10-20T19:43:14Z,Kevin Huerter defensive rebound,-1
+401909088,200,2,9:32,868.0,32,33,False,0,2026-10-20T19:43:38Z,Mitchell Robinson blocks Isaiah Joe 's 9-foot pullup jump shot,-1
+401909088,201,2,9:32,868.0,32,33,False,0,2026-10-20T19:43:38Z,Jalen Duren offensive rebound,-1
+401909088,203,2,9:29,871.0,34,33,True,2,2026-10-20T19:43:41Z,Jalen Duren makes 2-foot dunk,1
+401909088,204,2,9:18,882.0,34,33,False,0,2026-10-20T19:43:52Z,Kevin Huerter personal foul,1
+401909088,206,2,9:05,895.0,34,33,False,0,2026-10-20T19:44:20Z,Daniss Jenkins shooting foul,1
+401909088,208,2,9:05,895.0,34,34,True,1,2026-10-20T19:44:47Z,Payton Pritchard makes free throw 1 of 2,0
+401909088,209,2,9:05,895.0,34,35,True,1,2026-10-20T19:45:13Z,Payton Pritchard makes free throw 2 of 2,-1
+401909088,211,2,9:05,895.0,34,35,False,0,2026-10-20T19:44:47Z,Luka Garza enters the game for Mitchell Robinson,-1
+401909088,212,2,8:51,909.0,34,35,False,0,2026-10-20T19:45:31Z,Luka Garza shooting foul,-1
+401909088,214,2,8:51,909.0,35,35,True,1,2026-10-20T19:46:05Z,Jalen Duren makes free throw 1 of 2,0
+401909088,215,2,8:51,909.0,36,35,True,1,2026-10-20T19:46:35Z,Jalen Duren makes free throw 2 of 2,1
+401909088,217,2,8:51,909.0,36,35,False,0,2026-10-20T19:46:05Z,Duncan Robinson enters the game for Isaiah Joe,1
+401909088,219,2,8:51,909.0,36,35,False,0,2026-10-20T19:46:05Z,Paul George enters the game for Baylor Scheierman,1
+401909088,220,2,8:43,917.0,36,35,False,0,2026-10-20T19:46:43Z,Derrick White out of bounds bad pass turnover,1
+401909088,221,2,8:29,931.0,36,35,False,0,2026-10-20T19:47:03Z,Luka Garza personal foul,1
+401909088,223,2,8:18,942.0,36,35,False,0,2026-10-20T19:47:36Z,Kevin Huerter misses 23-foot three point jumper,1
+401909088,224,2,8:18,942.0,36,35,False,0,2026-10-20T19:47:36Z,Ausar Thompson offensive rebound,1
+401909088,225,2,8:14,946.0,39,35,True,3,2026-10-20T19:47:40Z,Daniss Jenkins makes 26-foot three pointer (Ausar Thompson assists),4
+401909088,227,2,7:58,962.0,39,35,False,0,2026-10-20T19:47:56Z,Derrick White misses 26-foot three point jumper,4
+401909088,228,2,7:58,962.0,39,35,False,0,2026-10-20T19:47:56Z,Luka Garza offensive rebound,4
+401909088,229,2,7:54,966.0,39,37,True,2,2026-10-20T19:48:01Z,Luka Garza makes two point shot,2
+401909088,230,2,7:43,977.0,39,37,False,0,2026-10-20T19:48:11Z,Jalen Duren misses driving layup,2
+401909088,231,2,7:43,977.0,39,37,False,0,2026-10-20T19:48:11Z,Hugo Gonzalez defensive rebound,2
+401909088,232,2,7:33,987.0,39,37,False,0,2026-10-20T19:48:21Z,Derrick White misses driving floating jump shot,2
+401909088,233,2,7:33,987.0,39,37,False,0,2026-10-20T19:48:21Z,Luka Garza offensive rebound,2
+401909088,234,2,7:24,996.0,39,39,True,2,2026-10-20T19:48:30Z,Paul George makes 19-foot pullup jump shot,0
+401909088,236,2,7:21,999.0,39,39,False,0,2026-10-20T19:48:33Z,Pistons Full timeout,0
+401909088,240,2,7:21,999.0,39,39,False,0,2026-10-20T19:48:33Z,John Collins enters the game for Daniss Jenkins,0
+401909088,241,2,7:21,999.0,39,39,False,0,2026-10-20T19:48:33Z,Cade Cunningham enters the game for Jalen Duren,0
+401909088,242,2,7:21,999.0,39,39,False,0,2026-10-20T19:48:33Z,Paul Reed enters the game for Kevin Huerter,0
+401909088,243,2,7:06,1014.0,39,39,False,0,2026-10-20T19:52:19Z,Duncan Robinson misses 26-foot three point jumper,0
+401909088,244,2,7:06,1014.0,39,39,False,0,2026-10-20T19:52:19Z,Paul George defensive rebound,0
+401909088,246,2,6:40,1040.0,39,39,False,0,2026-10-20T19:53:04Z,Payton Pritchard misses 19-foot two point shot,0
+401909088,247,2,6:40,1040.0,39,39,False,0,2026-10-20T19:53:04Z,Paul Reed defensive rebound,0
+401909088,248,2,6:15,1065.0,39,39,False,0,2026-10-20T19:53:30Z,Duncan Robinson misses 24-foot three point jumper,0
+401909088,249,2,6:15,1065.0,39,39,False,0,2026-10-20T19:53:30Z,Celtics defensive team rebound,0
+401909088,252,2,6:15,1065.0,39,39,False,0,2026-10-20T19:53:30Z,Sam Hauser enters the game for Hugo Gonzalez,0
+401909088,254,2,6:15,1065.0,39,39,False,0,2026-10-20T19:53:30Z,Jayson Tatum enters the game for Payton Pritchard,0
+401909088,255,2,6:01,1079.0,39,39,False,0,2026-10-20T19:54:10Z,Derrick White lost ball turnover (Ausar Thompson steals),0
+401909088,257,2,5:59,1081.0,39,39,False,0,2026-10-20T19:54:12Z,Luka Garza personal foul,0
+401909088,260,2,5:59,1081.0,39,39,False,0,2026-10-20T19:54:12Z,Neemias Queta enters the game for Luka Garza,0
+401909088,261,2,5:51,1089.0,39,39,False,0,2026-10-20T19:54:59Z,Ausar Thompson misses driving layup,0
+401909088,262,2,5:51,1089.0,39,39,False,0,2026-10-20T19:54:59Z,Neemias Queta defensive rebound,0
+401909088,263,2,5:40,1100.0,39,39,False,0,2026-10-20T19:55:10Z,Paul George misses 26-foot three point jumper,0
+401909088,264,2,5:40,1100.0,39,39,False,0,2026-10-20T19:55:10Z,Cade Cunningham defensive rebound,0
+401909088,265,2,5:31,1109.0,39,39,False,0,2026-10-20T19:55:19Z,Cade Cunningham lost ball turnover (Paul George steals),0
+401909088,267,2,5:27,1113.0,39,39,False,0,2026-10-20T19:55:22Z,Ausar Thompson shooting foul,0
+401909088,269,2,5:27,1113.0,39,40,True,1,2026-10-20T19:55:55Z,Paul George makes free throw 1 of 2,-1
+401909088,270,2,5:27,1113.0,39,41,True,1,2026-10-20T19:56:18Z,Paul George makes free throw 2 of 2,-2
+401909088,271,2,5:05,1135.0,39,41,False,0,2026-10-20T19:56:42Z,Ausar Thompson misses 16-foot pullup jump shot,-2
+401909088,272,2,5:05,1135.0,39,41,False,0,2026-10-20T19:56:42Z,Paul George defensive rebound,-2
+401909088,273,2,4:54,1146.0,39,43,True,2,2026-10-20T19:56:53Z,Jayson Tatum makes driving layup,-4
+401909088,298,2,4:38,1162.0,39,43,False,0,2026-10-20T19:57:09Z,Cade Cunningham misses 14-foot fade away jump shot,-4
+401909088,299,2,4:38,1162.0,39,43,False,0,2026-10-20T19:57:09Z,Ausar Thompson offensive rebound,-4
+401909088,274,2,4:36,1164.0,39,43,False,0,2026-10-20T19:57:11Z,Ausar Thompson misses 9-foot tip shot,-4
+401909088,275,2,4:36,1164.0,39,43,False,0,2026-10-20T19:57:11Z,Sam Hauser defensive rebound,-4
+401909088,277,2,4:28,1172.0,39,43,False,0,2026-10-20T19:57:19Z,Jayson Tatum misses 27-foot three point jumper,-4
+401909088,278,2,4:28,1172.0,39,43,False,0,2026-10-20T19:57:19Z,Sam Hauser offensive rebound,-4
+401909088,279,2,4:27,1173.0,39,45,True,2,2026-10-20T19:57:20Z,Sam Hauser makes tip shot,-6
+401909088,280,2,4:07,1193.0,39,45,False,0,2026-10-20T19:57:40Z,John Collins misses 26-foot three point jumper,-6
+401909088,281,2,4:07,1193.0,39,45,False,0,2026-10-20T19:57:40Z,Paul Reed offensive rebound,-6
+401909088,351,2,4:04,1196.0,39,45,False,0,2026-10-20T19:57:43Z,Paul Reed lost ball turnover (Paul George steals),-6
+401909088,282,2,3:56,1204.0,39,45,False,0,2026-10-20T19:57:51Z,Derrick White misses 24-foot running jump shot,-6
+401909088,283,2,3:56,1204.0,39,45,False,0,2026-10-20T19:57:51Z,Ausar Thompson defensive rebound,-6
+401909088,284,2,3:41,1219.0,39,45,False,0,2026-10-20T19:58:06Z,Paul Reed offensive foul,-6
+401909088,286,2,3:41,1219.0,39,45,False,0,2026-10-20T19:58:06Z,Paul Reed offensive foul turnover,-6
+401909088,288,2,3:41,1219.0,39,45,False,0,2026-10-20T19:58:06Z,Kevin Huerter enters the game for Ausar Thompson,-6
+401909088,289,2,3:35,1225.0,39,45,False,0,2026-10-20T19:58:44Z,Kevin Huerter personal foul,-6
+401909088,292,2,3:35,1225.0,39,45,False,0,2026-10-20T19:58:44Z,Jalen Duren enters the game for Paul Reed,-6
+401909088,293,2,3:27,1233.0,39,47,True,2,2026-10-20T19:59:21Z,Jayson Tatum makes 11-foot two point shot,-8
+401909088,296,2,3:10,1250.0,39,47,False,0,2026-10-20T19:59:38Z,Celtics Coach's Challenge,-8
+401909088,297,2,3:10,1250.0,39,47,False,0,2026-10-20T20:00:02Z,(03:10) [Celtics] COACH'S CHALLENGE (CALL OVERTURNED) [Celtics] retain their timeout,-8
+401909088,349,2,3:10,1250.0,39,47,False,0,2026-10-20T19:59:38Z,Duncan Robinson out of bounds lost ball turnover,-8
+401909088,300,2,2:50,1270.0,39,50,True,3,2026-10-20T20:02:37Z,Sam Hauser makes 26-foot three point jumper (Jayson Tatum assists),-11
+401909088,294,2,2:34,1286.0,39,47,False,0,2026-10-20T20:02:53Z,Jayson Tatum personal foul,-8
+401909088,305,2,2:27,1293.0,39,50,False,0,2026-10-20T20:03:22Z,Duncan Robinson lost ball turnover (Paul George steals),-11
+401909088,307,2,2:20,1300.0,39,50,False,0,2026-10-20T20:03:29Z,Jayson Tatum misses 25-foot three point pullup jump shot,-11
+401909088,308,2,2:20,1300.0,39,50,False,0,2026-10-20T20:03:29Z,Cade Cunningham defensive rebound,-11
+401909088,309,2,2:14,1306.0,41,50,True,2,2026-10-20T20:03:35Z,Jalen Duren makes running layup (Cade Cunningham assists),-9
+401909088,311,2,2:02,1318.0,41,53,True,3,2026-10-20T20:03:48Z,Paul George makes 23-foot three point jumper (Jayson Tatum assists),-12
+401909088,313,2,1:50,1330.0,43,53,True,2,2026-10-20T20:03:59Z,Jalen Duren makes 4-foot alley oop dunk (Cade Cunningham assists),-10
+401909088,315,2,1:40,1340.0,43,56,True,3,2026-10-20T20:04:10Z,Paul George makes 25-foot three pointer,-13
+401909088,316,2,1:27,1353.0,43,56,False,0,2026-10-20T20:04:23Z,Neemias Queta blocks Jalen Duren 's 3-foot layup,-13
+401909088,317,2,1:27,1353.0,43,56,False,0,2026-10-20T20:04:23Z,Celtics defensive team rebound,-13
+401909088,320,2,1:11,1369.0,43,56,False,0,2026-10-20T20:04:47Z,Duncan Robinson shooting foul,-13
+401909088,322,2,1:11,1369.0,43,57,True,1,2026-10-20T20:05:15Z,Paul George makes free throw 1 of 2,-14
+401909088,323,2,1:11,1369.0,43,58,True,1,2026-10-20T20:05:47Z,Paul George makes free throw 2 of 2,-15
+401909088,325,2,1:11,1369.0,43,58,False,0,2026-10-20T20:05:15Z,Ausar Thompson enters the game for Duncan Robinson,-15
+401909088,328,2,1:11,1369.0,43,58,False,0,2026-10-20T20:05:15Z,Mitchell Robinson enters the game for Derrick White,-15
+401909088,329,2,1:11,1369.0,43,58,False,0,2026-10-20T20:05:15Z,Payton Pritchard enters the game for Sam Hauser,-15
+401909088,330,2,1:01,1379.0,43,58,False,0,2026-10-20T20:05:59Z,Cade Cunningham misses 26-foot three point pullup jump shot,-15
+401909088,331,2,1:01,1379.0,43,58,False,0,2026-10-20T20:05:59Z,Jayson Tatum defensive rebound,-15
+401909088,332,2,47.7,1392.3,43,58,False,0,2026-10-20T20:06:12Z,Paul George misses 14-foot jumper,-15
+401909088,333,2,47.7,1392.3,43,58,False,0,2026-10-20T20:06:12Z,Pistons defensive team rebound,-15
+401909088,335,2,35.5,1404.5,43,58,False,0,2026-10-20T20:06:38Z,Paul George shooting foul,-15
+401909088,337,2,35.5,1404.5,44,58,True,1,2026-10-20T20:07:06Z,Cade Cunningham makes free throw 1 of 2,-14
+401909088,338,2,35.5,1404.5,45,58,True,1,2026-10-20T20:07:40Z,Cade Cunningham makes free throw 2 of 2,-13
+401909088,340,2,35.5,1404.5,45,58,False,0,2026-10-20T20:07:06Z,Isaiah Joe enters the game for John Collins,-13
+401909088,342,2,35.5,1404.5,45,58,False,0,2026-10-20T20:07:06Z,Sam Hauser enters the game for Neemias Queta,-13
+401909088,343,2,21.2,1418.8,45,58,False,0,2026-10-20T20:07:56Z,"Paul George bad pass
+turnover (Isaiah Joe steals)",-13
+401909088,347,2,0.0,1440.0,45,58,False,0,2026-10-20T20:08:17Z,(00:00) [Celtics] REF-INITIATED REVIEW (CALL OVERTURNED),-13
+401909088,348,2,0.0,1440.0,45,58,False,0,2026-10-20T20:08:17Z,End of the 2nd Quarter,-13
+401909088,355,3,12:00,1440.0,45,58,False,0,2026-10-20T20:24:47Z,Duncan Robinson enters the game for Kevin Huerter,-13
+401909088,356,3,12:00,1440.0,45,58,False,0,2026-10-20T20:24:47Z,John Collins enters the game for Isaiah Joe,-13
+401909088,360,3,12:00,1440.0,45,58,False,0,2026-10-20T20:24:47Z,Derrick White enters the game for Payton Pritchard,-13
+401909088,361,3,12:00,1440.0,45,58,False,0,2026-10-20T20:24:47Z,Jordan Walsh enters the game for Sam Hauser,-13
+401909088,362,3,11:41,1459.0,45,58,False,0,2026-10-20T20:25:06Z,John Collins misses driving floating jump shot,-13
+401909088,363,3,11:41,1459.0,45,58,False,0,2026-10-20T20:25:06Z,Paul George defensive rebound,-13
+401909088,364,3,11:33,1467.0,45,58,False,0,2026-10-20T20:25:14Z,Jayson Tatum misses 25-foot three point jumper,-13
+401909088,365,3,11:33,1467.0,45,58,False,0,2026-10-20T20:25:14Z,Derrick White offensive rebound,-13
+401909088,366,3,11:25,1475.0,45,58,False,0,2026-10-20T20:25:22Z,Jayson Tatum misses 14-foot jumper,-13
+401909088,367,3,11:25,1475.0,45,58,False,0,2026-10-20T20:25:22Z,Ausar Thompson defensive rebound,-13
+401909088,368,3,11:12,1488.0,45,58,False,0,2026-10-20T20:25:35Z,Cade Cunningham misses 25-foot three point jumper,-13
+401909088,369,3,11:12,1488.0,45,58,False,0,2026-10-20T20:25:35Z,Pistons offensive team rebound,-13
+401909088,371,3,11:08,1492.0,47,58,True,2,2026-10-20T20:25:55Z,John Collins makes layup (Cade Cunningham assists),-11
+401909088,373,3,10:49,1511.0,47,60,True,2,2026-10-20T20:26:15Z,Paul George makes 14-foot pullup jump shot (Jayson Tatum assists),-13
+401909088,375,3,10:30,1530.0,47,60,False,0,2026-10-20T20:26:34Z,"Cade Cunningham bad pass
+turnover (Mitchell Robinson steals)",-13
+401909088,377,3,10:12,1548.0,47,63,True,3,2026-10-20T20:26:52Z,Derrick White makes 27-foot three point jumper (Paul George assists),-16
+401909088,379,3,10:09,1551.0,47,63,False,0,2026-10-20T20:26:55Z,Pistons Full timeout,-16
+401909088,382,3,9:48,1572.0,49,63,True,2,2026-10-20T20:30:53Z,Jalen Duren makes layup (John Collins assists),-14
+401909088,384,3,9:48,1572.0,49,63,False,0,2026-10-20T20:30:53Z,Paul George shooting foul,-14
+401909088,386,3,9:48,1572.0,50,63,True,1,2026-10-20T20:30:53Z,Jalen Duren makes free throw 1 of 1,-13
+401909088,387,3,9:24,1596.0,50,66,True,3,2026-10-20T20:31:51Z,Paul George makes 23-foot three point jumper (Derrick White assists),-16
+401909088,389,3,9:12,1608.0,50,66,False,0,2026-10-20T20:32:03Z,John Collins misses 26-foot three point jumper,-16
+401909088,390,3,9:12,1608.0,50,66,False,0,2026-10-20T20:32:03Z,Jordan Walsh defensive rebound,-16
+401909088,391,3,8:57,1623.0,50,69,True,3,2026-10-20T20:32:18Z,Paul George makes 26-foot three pointer (Derrick White assists),-19
+401909088,392,3,8:44,1636.0,50,69,False,0,2026-10-20T20:32:31Z,Ausar Thompson out of bounds bad pass turnover,-19
+401909088,393,3,8:32,1648.0,50,72,True,3,2026-10-20T20:32:51Z,Paul George makes 26-foot three point jumper (Derrick White assists),-22
+401909088,395,3,8:19,1661.0,50,72,False,0,2026-10-20T20:33:04Z,Cade Cunningham misses 25-foot three point pullup jump shot,-22
+401909088,396,3,8:19,1661.0,50,72,False,0,2026-10-20T20:33:04Z,Mitchell Robinson defensive rebound,-22
+401909088,397,3,8:07,1673.0,50,72,False,0,2026-10-20T20:33:15Z,Jayson Tatum misses 23-foot three point jumper,-22
+401909088,398,3,8:07,1673.0,50,72,False,0,2026-10-20T20:33:15Z,Jalen Duren defensive rebound,-22
+401909088,399,3,8:00,1680.0,50,72,False,0,2026-10-20T20:33:23Z,Cade Cunningham misses running pullup jump shot,-22
+401909088,400,3,8:00,1680.0,50,72,False,0,2026-10-20T20:33:23Z,Jalen Duren offensive rebound,-22
+401909088,401,3,7:59,1681.0,52,72,True,2,2026-10-20T20:33:26Z,Jalen Duren makes two point shot,-20
+401909088,402,3,7:59,1681.0,52,72,False,0,2026-10-20T20:33:26Z,Paul George shooting foul,-20
+401909088,404,3,7:59,1681.0,53,72,True,1,2026-10-20T20:33:26Z,Jalen Duren makes free throw 1 of 1,-19
+401909088,406,3,7:59,1681.0,53,72,False,0,2026-10-20T20:33:26Z,Neemias Queta enters the game for Mitchell Robinson,-19
+401909088,407,3,7:42,1698.0,53,74,True,2,2026-10-20T20:34:16Z,Derrick White makes 7-foot driving floating jump shot (Neemias Queta assists),-21
+401909088,409,3,7:35,1705.0,53,74,False,0,2026-10-20T20:34:22Z,Duncan Robinson palming turnover,-21
+401909088,410,3,7:26,1714.0,53,74,False,0,2026-10-20T20:34:43Z,Jayson Tatum out of bounds bad pass turnover,-21
+401909088,412,3,7:26,1714.0,53,74,False,0,2026-10-20T20:34:43Z,Javonte Green enters the game for John Collins,-21
+401909088,413,3,7:11,1729.0,53,74,False,0,2026-10-20T20:35:17Z,Javonte Green misses 23-foot three point jumper,-21
+401909088,414,3,7:11,1729.0,53,74,False,0,2026-10-20T20:35:17Z,Pistons offensive team rebound,-21
+401909088,415,3,7:11,1729.0,53,74,False,0,2026-10-20T20:35:17Z,Neemias Queta loose ball foul,-21
+401909088,418,3,7:11,1729.0,53,74,False,0,2026-10-20T20:35:17Z,Kevin Huerter enters the game for Ausar Thompson,-21
+401909088,419,3,7:04,1736.0,56,74,True,3,2026-10-20T20:35:58Z,Cade Cunningham makes 26-foot three pointer,-18
+401909088,420,3,6:53,1747.0,56,74,False,0,2026-10-20T20:36:09Z,Jalen Duren blocks Neemias Queta's layup,-18
+401909088,421,3,6:53,1747.0,56,74,False,0,2026-10-20T20:36:09Z,Jordan Walsh offensive rebound,-18
+401909088,423,3,6:50,1750.0,56,74,False,0,2026-10-20T20:36:12Z,Cade Cunningham blocks Jordan Walsh's layup,-18
+401909088,424,3,6:50,1750.0,56,74,False,0,2026-10-20T20:36:12Z,Pistons defensive team rebound,-18
+401909088,427,3,6:40,1760.0,59,74,True,3,2026-10-20T20:36:48Z,Duncan Robinson makes 27-foot three point jumper (Cade Cunningham assists),-15
+401909088,429,3,6:30,1770.0,59,76,True,2,2026-10-20T20:37:06Z,Paul George makes driving layup (Derrick White assists),-17
+401909088,430,3,6:30,1770.0,59,76,False,0,2026-10-20T20:37:06Z,Jalen Duren shooting foul,-17
+401909088,432,3,6:30,1770.0,59,77,True,1,2026-10-20T20:37:06Z,Paul George makes free throw 1 of 1,-18
+401909088,434,3,6:30,1770.0,59,77,False,0,2026-10-20T20:37:06Z,Paul Reed enters the game for Jalen Duren,-18
+401909088,436,3,6:30,1770.0,59,77,False,0,2026-10-20T20:37:06Z,Hugo Gonzalez enters the game for Jordan Walsh,-18
+401909088,437,3,6:21,1779.0,61,77,True,2,2026-10-20T20:38:05Z,Cade Cunningham makes driving layup (Kevin Huerter assists),-16
+401909088,439,3,6:21,1779.0,61,77,False,0,2026-10-20T20:38:05Z,Neemias Queta shooting foul,-16
+401909088,441,3,6:21,1779.0,62,77,True,1,2026-10-20T20:38:05Z,Cade Cunningham makes free throw 1 of 1,-15
+401909088,442,3,6:05,1795.0,62,77,False,0,2026-10-20T20:38:47Z,Jayson Tatum misses 18-foot pullup jump shot,-15
+401909088,443,3,6:05,1795.0,62,77,False,0,2026-10-20T20:38:47Z,Pistons defensive team rebound,-15
+401909088,445,3,5:52,1808.0,62,77,False,0,2026-10-20T20:39:11Z,Neemias Queta blocks Cade Cunningham's driving layup,-15
+401909088,446,3,5:52,1808.0,62,77,False,0,2026-10-20T20:39:11Z,Paul Reed offensive rebound,-15
+401909088,448,3,5:46,1814.0,64,77,True,2,2026-10-20T20:39:17Z,Paul Reed makes 3-foot two point shot,-13
+401909088,449,3,5:33,1827.0,64,77,False,0,2026-10-20T20:39:29Z,Javonte Green shooting foul,-13
+401909088,451,3,5:33,1827.0,64,77,False,0,2026-10-20T20:39:29Z,Neemias Queta misses free throw 1 of 2,-13
+401909088,452,3,5:33,1827.0,64,77,False,0,2026-10-20T20:39:29Z,Celtics offensive team rebound,-13
+401909088,453,3,5:33,1827.0,64,78,True,1,2026-10-20T20:40:31Z,Neemias Queta makes free throw 2 of 2,-14
+401909088,455,3,5:33,1827.0,64,78,False,0,2026-10-20T20:39:29Z,Payton Pritchard enters the game for Paul George,-14
+401909088,456,3,5:22,1838.0,64,78,False,0,2026-10-20T20:40:43Z,Duncan Robinson misses driving layup,-14
+401909088,457,3,5:22,1838.0,64,78,False,0,2026-10-20T20:40:43Z,Payton Pritchard defensive rebound,-14
+401909088,458,3,5:09,1851.0,64,78,False,0,2026-10-20T20:40:57Z,Neemias Queta misses layup,-14
+401909088,459,3,5:09,1851.0,64,78,False,0,2026-10-20T20:40:57Z,Pistons defensive team rebound,-14
+401909088,461,3,5:09,1851.0,64,78,False,0,2026-10-20T20:40:57Z,Neemias Queta loose ball foul,-14
+401909088,463,3,5:09,1851.0,65,78,True,1,2026-10-20T20:41:44Z,Javonte Green makes free throw 1 of 2,-13
+401909088,464,3,5:09,1851.0,66,78,True,1,2026-10-20T20:42:07Z,Javonte Green makes free throw 2 of 2,-12
+401909088,466,3,5:09,1851.0,66,78,False,0,2026-10-20T20:41:44Z,Isaiah Joe enters the game for Duncan Robinson,-12
+401909088,468,3,5:09,1851.0,66,78,False,0,2026-10-20T20:41:44Z,Luka Garza enters the game for Neemias Queta,-12
+401909088,469,3,4:51,1869.0,66,78,False,0,2026-10-20T20:42:27Z,Luka Garza lost ball turnover (Paul Reed steals),-12
+401909088,471,3,4:40,1880.0,69,78,True,3,2026-10-20T20:42:38Z,Javonte Green makes 24-foot three point jumper (Paul Reed assists),-9
+401909088,473,3,4:40,1880.0,69,78,False,0,2026-10-20T20:42:38Z,Celtics Full timeout,-9
+401909088,475,3,4:40,1880.0,69,78,False,0,2026-10-20T20:42:38Z,Sam Hauser enters the game for Derrick White,-9
+401909088,476,3,4:20,1900.0,69,81,True,3,2026-10-20T20:46:26Z,Sam Hauser makes 27-foot three point jumper (Jayson Tatum assists),-12
+401909088,478,3,4:01,1919.0,72,81,True,3,2026-10-20T20:46:45Z,Javonte Green makes 24-foot three point jumper (Paul Reed assists),-9
+401909088,480,3,3:42,1938.0,72,81,False,0,2026-10-20T20:47:04Z,Jayson Tatum misses driving layup,-9
+401909088,481,3,3:42,1938.0,72,81,False,0,2026-10-20T20:47:04Z,Javonte Green defensive rebound,-9
+401909088,482,3,3:34,1946.0,72,81,False,0,2026-10-20T20:47:12Z,Javonte Green misses 27-foot running jump shot,-9
+401909088,483,3,3:34,1946.0,72,81,False,0,2026-10-20T20:47:12Z,Hugo Gonzalez defensive rebound,-9
+401909088,484,3,3:18,1962.0,72,81,False,0,2026-10-20T20:47:28Z,Luka Garza misses 26-foot three point jumper,-9
+401909088,485,3,3:18,1962.0,72,81,False,0,2026-10-20T20:47:28Z,Isaiah Joe defensive rebound,-9
+401909088,486,3,3:06,1974.0,75,81,True,3,2026-10-20T20:47:40Z,Javonte Green makes 26-foot three point jumper (Isaiah Joe assists),-6
+401909088,488,3,2:55,1985.0,75,81,False,0,2026-10-20T20:47:51Z,Jayson Tatum out of bounds bad pass turnover,-6
+401909088,490,3,2:55,1985.0,75,81,False,0,2026-10-20T20:47:51Z,Daniss Jenkins enters the game for Cade Cunningham,-6
+401909088,491,3,2:32,2008.0,75,81,False,0,2026-10-20T20:48:30Z,Sam Hauser shooting foul,-6
+401909088,493,3,2:32,2008.0,76,81,True,1,2026-10-20T20:49:13Z,Isaiah Joe makes free throw 1 of 3,-5
+401909088,494,3,2:32,2008.0,77,81,True,1,2026-10-20T20:49:28Z,Isaiah Joe makes free throw 2 of 3,-4
+401909088,495,3,2:32,2008.0,77,81,False,0,2026-10-20T20:49:28Z,Isaiah Joe misses free throw 3 of 3,-4
+401909088,498,3,2:32,2008.0,77,81,False,0,2026-10-20T20:49:28Z,Baylor Scheierman enters the game for Hugo Gonzalez,-4
+401909088,499,3,2:32,2008.0,77,81,False,0,2026-10-20T20:49:28Z,Sam Hauser defensive rebound,-4
+401909088,500,3,2:21,2019.0,77,81,False,0,2026-10-20T20:49:57Z,Daniss Jenkins shooting foul,-4
+401909088,502,3,2:21,2019.0,77,82,True,1,2026-10-20T20:50:28Z,Payton Pritchard makes free throw 1 of 2,-5
+401909088,503,3,2:21,2019.0,77,83,True,1,2026-10-20T20:50:44Z,Payton Pritchard makes free throw 2 of 2,-6
+401909088,504,3,2:12,2028.0,77,83,False,0,2026-10-20T20:50:55Z,Luka Garza shooting foul,-6
+401909088,506,3,2:12,2028.0,78,83,True,1,2026-10-20T20:51:24Z,Paul Reed makes free throw 1 of 2,-5
+401909088,507,3,2:12,2028.0,79,83,True,1,2026-10-20T20:51:42Z,Paul Reed makes free throw 2 of 2,-4
+401909088,508,3,1:47,2053.0,79,85,True,2,2026-10-20T20:52:09Z,Payton Pritchard makes 15-foot two point shot (Jayson Tatum assists),-6
+401909088,510,3,1:23,2077.0,79,85,False,0,2026-10-20T20:52:33Z,Daniss Jenkins misses 10-foot pullup jump shot,-6
+401909088,511,3,1:23,2077.0,79,85,False,0,2026-10-20T20:52:33Z,Baylor Scheierman defensive rebound,-6
+401909088,512,3,1:03,2097.0,79,85,False,0,2026-10-20T20:52:53Z,Sam Hauser misses 26-foot three point jumper,-6
+401909088,513,3,1:03,2097.0,79,85,False,0,2026-10-20T20:52:53Z,Kevin Huerter defensive rebound,-6
+401909088,514,3,53.8,2106.2,82,85,True,3,2026-10-20T20:53:04Z,Isaiah Joe makes 27-foot three point jumper (Kevin Huerter assists),-3
+401909088,516,3,37.3,2122.7,82,85,False,0,2026-10-20T20:53:23Z,Luka Garza misses 27-foot three point jumper,-3
+401909088,517,3,37.3,2122.7,82,85,False,0,2026-10-20T20:53:23Z,Isaiah Joe defensive rebound,-3
+401909088,518,3,13.7,2146.3,82,85,False,0,2026-10-20T20:53:46Z,Isaiah Joe misses 27-foot three point jumper,-3
+401909088,519,3,13.7,2146.3,82,85,False,0,2026-10-20T20:53:46Z,Javonte Green offensive rebound,-3
+401909088,520,3,9.8,2150.2,82,85,False,0,2026-10-20T20:53:50Z,Javonte Green misses tip shot,-3
+401909088,521,3,9.8,2150.2,82,85,False,0,2026-10-20T20:53:50Z,Baylor Scheierman defensive rebound,-3
+401909088,522,3,1.2,2158.8,82,88,True,3,2026-10-20T20:54:00Z,Baylor Scheierman makes 25-foot three point jumper (Jayson Tatum assists),-6
+401909088,524,3,0.0,2160.0,82,88,False,0,2026-10-20T20:54:04Z,End of the 3rd Quarter,-6
+401909088,528,4,12:00,2160.0,82,88,False,0,2026-10-20T20:57:43Z,Mitchell Robinson enters the game for Luka Garza,-6
+401909088,529,4,12:00,2160.0,82,88,False,0,2026-10-20T20:57:43Z,Derrick White enters the game for Jayson Tatum,-6
+401909088,530,4,12:00,2160.0,82,88,False,0,2026-10-20T20:57:43Z,Paul George enters the game for Sam Hauser,-6
+401909088,533,4,12:00,2160.0,82,88,False,0,2026-10-20T20:57:43Z,John Collins enters the game for Kevin Huerter,-6
+401909088,534,4,12:00,2160.0,82,88,False,0,2026-10-20T20:57:43Z,Cade Cunningham enters the game for Paul Reed,-6
+401909088,536,4,11:48,2172.0,82,90,True,2,2026-10-20T20:57:59Z,Paul George makes 4-foot layup (Derrick White assists),-8
+401909088,538,4,11:48,2172.0,82,90,False,0,2026-10-20T20:57:59Z,Daniss Jenkins shooting foul,-8
+401909088,540,4,11:48,2172.0,82,90,False,0,2026-10-20T20:57:59Z,Paul George misses free throw 1 of 1,-8
+401909088,542,4,11:48,2172.0,82,90,False,0,2026-10-20T20:57:59Z,John Collins defensive rebound,-8
+401909088,543,4,11:33,2187.0,84,90,True,2,2026-10-20T20:58:42Z,Cade Cunningham makes 15-foot step back jumpshot,-6
+401909088,544,4,11:15,2205.0,84,92,True,2,2026-10-20T20:59:01Z,Payton Pritchard makes driving layup,-8
+401909088,545,4,11:03,2217.0,84,92,False,0,2026-10-20T20:59:13Z,Isaiah Joe misses 26-foot three point jumper,-8
+401909088,546,4,11:03,2217.0,84,92,False,0,2026-10-20T20:59:13Z,Celtics defensive team rebound,-8
+401909088,548,4,10:48,2232.0,84,92,False,0,2026-10-20T20:59:37Z,Baylor Scheierman traveling turnover,-8
+401909088,549,4,10:38,2242.0,84,92,False,0,2026-10-20T20:59:57Z,Isaiah Joe misses 26-foot three point jumper,-8
+401909088,550,4,10:38,2242.0,84,92,False,0,2026-10-20T20:59:57Z,Daniss Jenkins offensive rebound,-8
+401909088,551,4,10:34,2246.0,84,92,False,0,2026-10-20T21:00:01Z,Cade Cunningham out of bounds bad pass turnover,-8
+401909088,552,4,10:18,2262.0,84,94,True,2,2026-10-20T21:00:24Z,Mitchell Robinson makes 3-foot alley oop dunk (Derrick White assists),-10
+401909088,554,4,9:55,2285.0,84,94,False,0,2026-10-20T21:00:48Z,"Isaiah Joe bad pass
+turnover (Baylor Scheierman steals)",-10
+401909088,556,4,9:49,2291.0,84,96,True,2,2026-10-20T21:00:53Z,Baylor Scheierman makes two point shot,-12
+401909088,557,4,9:41,2299.0,84,96,False,0,2026-10-20T21:01:01Z,Paul George personal foul,-12
+401909088,561,4,9:41,2299.0,84,96,False,0,2026-10-20T21:01:01Z,Duncan Robinson enters the game for Isaiah Joe,-12
+401909088,562,4,9:41,2299.0,84,96,False,0,2026-10-20T21:01:01Z,Ausar Thompson enters the game for Daniss Jenkins,-12
+401909088,563,4,9:36,2304.0,86,96,True,2,2026-10-20T21:01:37Z,Ausar Thompson makes driving layup,-10
+401909088,564,4,9:36,2304.0,86,96,False,0,2026-10-20T21:01:37Z,Mitchell Robinson shooting foul,-10
+401909088,566,4,9:36,2304.0,87,96,True,1,2026-10-20T21:01:37Z,Ausar Thompson makes free throw 1 of 1,-9
+401909088,568,4,9:36,2304.0,87,96,False,0,2026-10-20T21:01:37Z,Jordan Walsh enters the game for Paul George,-9
+401909088,569,4,9:30,2310.0,87,96,False,0,2026-10-20T21:02:20Z,Derrick White offensive foul,-9
+401909088,571,4,9:30,2310.0,87,96,False,0,2026-10-20T21:02:20Z,Derrick White offensive foul turnover,-9
+401909088,573,4,9:15,2325.0,87,96,False,0,2026-10-20T21:03:05Z,Cade Cunningham misses 10-foot two point shot,-9
+401909088,574,4,9:15,2325.0,87,96,False,0,2026-10-20T21:03:05Z,Pistons offensive team rebound,-9
+401909088,575,4,9:14,2326.0,87,96,False,0,2026-10-20T21:03:06Z,Baylor Scheierman loose ball foul,-9
+401909088,577,4,9:04,2336.0,87,96,False,0,2026-10-20T21:03:43Z,Javonte Green misses 23-foot three point jumper,-9
+401909088,578,4,9:04,2336.0,87,96,False,0,2026-10-20T21:03:43Z,John Collins offensive rebound,-9
+401909088,579,4,9:01,2339.0,87,96,False,0,2026-10-20T21:03:47Z,Ausar Thompson lost ball turnover (Jordan Walsh steals),-9
+401909088,581,4,8:46,2354.0,87,96,False,0,2026-10-20T21:04:02Z,Jordan Walsh misses 26-foot three point jumper,-9
+401909088,582,4,8:46,2354.0,87,96,False,0,2026-10-20T21:04:02Z,Mitchell Robinson offensive rebound,-9
+401909088,583,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Ausar Thompson shooting foul,-9
+401909088,585,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Mitchell Robinson misses free throw 1 of 2,-9
+401909088,586,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Celtics offensive team rebound,-9
+401909088,587,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Mitchell Robinson misses free throw 2 of 2,-9
+401909088,589,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Jalen Duren enters the game for Javonte Green,-9
+401909088,591,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Sam Hauser enters the game for Baylor Scheierman,-9
+401909088,592,4,8:44,2356.0,87,96,False,0,2026-10-20T21:04:03Z,Ausar Thompson defensive rebound,-9
+401909088,593,4,8:36,2364.0,87,96,False,0,2026-10-20T21:05:18Z,Payton Pritchard shooting foul,-9
+401909088,595,4,8:36,2364.0,87,96,False,0,2026-10-20T21:05:18Z,Duncan Robinson misses free throw 1 of 3,-9
+401909088,596,4,8:36,2364.0,87,96,False,0,2026-10-20T21:05:18Z,Pistons offensive team rebound,-9
+401909088,597,4,8:36,2364.0,88,96,True,1,2026-10-20T21:06:15Z,Duncan Robinson makes free throw 2 of 3,-8
+401909088,598,4,8:36,2364.0,89,96,True,1,2026-10-20T21:06:32Z,Duncan Robinson makes free throw 3 of 3,-7
+401909088,599,4,8:19,2381.0,89,99,True,3,2026-10-20T21:06:51Z,Derrick White makes 28-foot three point jumper (Payton Pritchard assists),-10
+401909088,601,4,8:00,2400.0,92,99,True,3,2026-10-20T21:07:10Z,Duncan Robinson makes 25-foot three pointer (Ausar Thompson assists),-7
+401909088,603,4,7:43,2417.0,92,99,False,0,2026-10-20T21:07:27Z,John Collins blocks Sam Hauser 's 6-foot layup,-7
+401909088,604,4,7:43,2417.0,92,99,False,0,2026-10-20T21:07:27Z,Duncan Robinson defensive rebound,-7
+401909088,606,4,7:34,2426.0,95,99,True,3,2026-10-20T21:07:36Z,Duncan Robinson makes 26-foot three pointer (Cade Cunningham assists),-4
+401909088,608,4,7:34,2426.0,95,99,False,0,2026-10-20T21:07:36Z,Celtics Full timeout,-4
+401909088,610,4,7:34,2426.0,95,99,False,0,2026-10-20T21:07:36Z,Daniss Jenkins enters the game for Cade Cunningham,-4
+401909088,612,4,7:34,2426.0,95,99,False,0,2026-10-20T21:07:36Z,Jayson Tatum enters the game for Payton Pritchard,-4
+401909088,615,4,7:24,2436.0,95,99,False,0,2026-10-20T21:11:14Z,Baylor Scheierman enters the game for Jordan Walsh,-4
+401909088,616,4,7:16,2444.0,95,99,False,0,2026-10-20T21:11:45Z,Derrick White misses driving floating jump shot,-4
+401909088,617,4,7:16,2444.0,95,99,False,0,2026-10-20T21:11:45Z,Jalen Duren defensive rebound,-4
+401909088,618,4,7:07,2453.0,95,99,False,0,2026-10-20T21:11:54Z,Sam Hauser shooting foul,-4
+401909088,620,4,7:07,2453.0,96,99,True,1,2026-10-20T21:12:29Z,Duncan Robinson makes free throw 1 of 3,-3
+401909088,621,4,7:07,2453.0,97,99,True,1,2026-10-20T21:12:51Z,Duncan Robinson makes free throw 2 of 3,-2
+401909088,622,4,7:07,2453.0,98,99,True,1,2026-10-20T21:13:15Z,Duncan Robinson makes free throw 3 of 3,-1
+401909088,624,4,7:07,2453.0,98,99,False,0,2026-10-20T21:12:51Z,Javonte Green enters the game for John Collins,-1
+401909088,626,4,7:07,2453.0,98,99,False,0,2026-10-20T21:12:51Z,Paul George enters the game for Sam Hauser,-1
+401909088,627,4,6:47,2473.0,98,99,False,0,2026-10-20T21:13:39Z,Paul George misses 26-foot three point pullup jump shot,-1
+401909088,628,4,6:47,2473.0,98,99,False,0,2026-10-20T21:13:39Z,Jalen Duren defensive rebound,-1
+401909088,629,4,6:41,2479.0,101,99,True,3,2026-10-20T21:13:45Z,Javonte Green makes 23-foot running jump shot (Duncan Robinson assists),2
+401909088,631,4,6:23,2497.0,101,99,False,0,2026-10-20T21:14:12Z,Paul George misses 26-foot three point jumper,2
+401909088,632,4,6:23,2497.0,101,99,False,0,2026-10-20T21:14:12Z,Duncan Robinson defensive rebound,2
+401909088,633,4,6:10,2510.0,101,99,False,0,2026-10-20T21:14:25Z,"Daniss Jenkins bad pass
+turnover (Derrick White steals)",2
+401909088,635,4,5:58,2522.0,101,99,False,0,2026-10-20T21:14:37Z,Jayson Tatum misses 27-foot three point pullup jump shot,2
+401909088,636,4,5:58,2522.0,101,99,False,0,2026-10-20T21:14:37Z,Ausar Thompson defensive rebound,2
+401909088,637,4,5:50,2530.0,103,99,True,2,2026-10-20T21:14:48Z,Jalen Duren makes running layup (Ausar Thompson assists),4
+401909088,639,4,5:50,2530.0,103,99,False,0,2026-10-20T21:14:48Z,Jayson Tatum shooting foul,4
+401909088,641,4,5:50,2530.0,104,99,True,1,2026-10-20T21:14:48Z,Jalen Duren makes free throw 1 of 1,5
+401909088,643,4,5:50,2530.0,104,99,False,0,2026-10-20T21:14:48Z,Neemias Queta enters the game for Mitchell Robinson,5
+401909088,644,4,5:25,2555.0,104,99,False,0,2026-10-20T21:15:50Z,Derrick White misses 26-foot three point pullup jump shot,5
+401909088,645,4,5:25,2555.0,104,99,False,0,2026-10-20T21:15:50Z,Javonte Green defensive rebound,5
+401909088,646,4,5:13,2567.0,107,99,True,3,2026-10-20T21:16:02Z,Duncan Robinson makes 26-foot three point jumper (Daniss Jenkins assists),8
+401909088,648,4,5:10,2570.0,107,99,False,0,2026-10-20T21:16:05Z,Celtics Full timeout,8
+401909088,651,4,5:10,2570.0,107,99,False,0,2026-10-20T21:16:05Z,Cade Cunningham enters the game for Jalen Duren,8
+401909088,652,4,5:10,2570.0,107,99,False,0,2026-10-20T21:16:05Z,Paul Reed enters the game for Daniss Jenkins,8
+401909088,653,4,4:56,2584.0,107,99,False,0,2026-10-20T21:19:42Z,Ausar Thompson personal foul,8
+401909088,655,4,4:48,2592.0,107,99,False,0,2026-10-20T21:20:15Z,Paul George misses driving layup,8
+401909088,656,4,4:48,2592.0,107,99,False,0,2026-10-20T21:20:15Z,Neemias Queta offensive rebound,8
+401909088,657,4,4:45,2595.0,107,99,False,0,2026-10-20T21:20:18Z,Baylor Scheierman misses 19-foot jumper,8
+401909088,658,4,4:45,2595.0,107,99,False,0,2026-10-20T21:20:18Z,Paul Reed defensive rebound,8
+401909088,659,4,4:27,2613.0,109,99,True,2,2026-10-20T21:20:37Z,Cade Cunningham makes 15-foot step back jumpshot (Duncan Robinson assists),10
+401909088,661,4,4:21,2619.0,109,99,False,0,2026-10-20T21:20:42Z,Duncan Robinson personal foul,10
+401909088,664,4,4:21,2619.0,109,99,False,0,2026-10-20T21:20:42Z,Payton Pritchard enters the game for Baylor Scheierman,10
+401909088,665,4,4:06,2634.0,109,99,False,0,2026-10-20T21:21:27Z,Paul George misses 16-foot two point shot,10
+401909088,666,4,4:06,2634.0,109,99,False,0,2026-10-20T21:21:27Z,Cade Cunningham defensive rebound,10
+401909088,667,4,3:50,2650.0,109,99,False,0,2026-10-20T21:21:43Z,Javonte Green misses 8-foot floating jump shot,10
+401909088,668,4,3:50,2650.0,109,99,False,0,2026-10-20T21:21:43Z,Paul George defensive rebound,10
+401909088,669,4,3:43,2657.0,109,99,False,0,2026-10-20T21:21:50Z,Jayson Tatum misses running layup,10
+401909088,670,4,3:43,2657.0,109,99,False,0,2026-10-20T21:21:50Z,Paul Reed defensive rebound,10
+401909088,671,4,3:33,2667.0,112,99,True,3,2026-10-20T21:22:00Z,Javonte Green makes 28-foot three point jumper (Ausar Thompson assists),13
+401909088,673,4,3:18,2682.0,112,101,True,2,2026-10-20T21:22:15Z,Derrick White makes 7-foot driving floating jump shot (Paul George assists),11
+401909088,675,4,3:06,2694.0,112,101,False,0,2026-10-20T21:22:27Z,Pistons Full timeout,11
+401909088,677,4,3:06,2694.0,112,101,False,0,2026-10-20T21:22:27Z,Jalen Duren enters the game for Paul Reed,11
+401909088,678,4,2:57,2703.0,112,101,False,0,2026-10-20T21:24:25Z,Duncan Robinson misses 27-foot three point jumper,11
+401909088,679,4,2:57,2703.0,112,101,False,0,2026-10-20T21:24:25Z,Neemias Queta defensive rebound,11
+401909088,680,4,2:45,2715.0,112,101,False,0,2026-10-20T21:24:37Z,Payton Pritchard misses 28-foot three point pullup jump shot,11
+401909088,681,4,2:45,2715.0,112,101,False,0,2026-10-20T21:24:37Z,Ausar Thompson defensive rebound,11
+401909088,683,4,2:42,2718.0,112,101,False,0,2026-10-20T21:24:41Z,Ausar Thompson lost ball turnover (Paul George steals),11
+401909088,685,4,2:31,2729.0,112,103,True,2,2026-10-20T21:24:51Z,Jayson Tatum makes 17-foot two point shot (Paul George assists),9
+401909088,686,4,2:16,2744.0,114,103,True,2,2026-10-20T21:25:06Z,Cade Cunningham makes driving layup,11
+401909088,687,4,2:04,2756.0,114,103,False,0,2026-10-20T21:25:18Z,Jayson Tatum misses 17-foot two point shot,11
+401909088,688,4,2:04,2756.0,114,103,False,0,2026-10-20T21:25:18Z,Payton Pritchard offensive rebound,11
+401909088,689,4,2:02,2758.0,114,103,False,0,2026-10-20T21:25:20Z,Javonte Green personal foul,11
+401909088,691,4,2:02,2758.0,114,104,True,1,2026-10-20T21:26:06Z,Paul George makes free throw 1 of 2,10
+401909088,692,4,2:02,2758.0,114,105,True,1,2026-10-20T21:26:31Z,Paul George makes free throw 2 of 2,9
+401909088,693,4,1:38,2782.0,114,105,False,0,2026-10-20T21:27:00Z,Cade Cunningham misses 14-foot pullup jump shot,9
+401909088,694,4,1:38,2782.0,114,105,False,0,2026-10-20T21:27:00Z,Paul George defensive rebound,9
+401909088,695,4,1:26,2794.0,114,107,True,2,2026-10-20T21:27:12Z,Derrick White makes 7-foot driving floating jump shot,7
+401909088,696,4,1:13,2807.0,114,107,False,0,2026-10-20T21:27:28Z,Jalen Duren misses alley oop layup,7
+401909088,697,4,1:13,2807.0,114,107,False,0,2026-10-20T21:27:28Z,Neemias Queta defensive rebound,7
+401909088,698,4,1:06,2814.0,114,110,True,3,2026-10-20T21:27:36Z,Paul George makes 26-foot three point jumper (Jayson Tatum assists),4
+401909088,700,4,41.0,2839.0,116,110,True,2,2026-10-20T21:28:05Z,Ausar Thompson makes 6-foot pullup jump shot (Cade Cunningham assists),6
+401909088,702,4,41.0,2839.0,116,110,False,0,2026-10-20T21:28:05Z,(00:41) [Celtics] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL),6
+401909088,703,4,30.5,2849.5,116,110,False,0,2026-10-20T21:29:47Z,Jayson Tatum misses 11-foot pullup jump shot,6
+401909088,704,4,30.5,2849.5,116,110,False,0,2026-10-20T21:29:47Z,Javonte Green defensive rebound,6
+401909088,705,4,18.2,2861.8,116,110,False,0,2026-10-20T21:29:59Z,Payton Pritchard personal take foul,6
+401909088,707,4,18.2,2861.8,116,110,False,0,2026-10-20T21:29:59Z,Duncan Robinson misses free throw 1 of 2,6
+401909088,708,4,18.2,2861.8,116,110,False,0,2026-10-20T21:29:59Z,Pistons offensive team rebound,6
+401909088,709,4,18.2,2861.8,117,110,True,1,2026-10-20T21:30:52Z,Duncan Robinson makes free throw 2 of 2,7
+401909088,710,4,18.2,2861.8,117,110,False,0,2026-10-20T21:30:52Z,Celtics Full timeout,7
+401909088,712,4,18.2,2861.8,117,110,False,0,2026-10-20T21:30:52Z,Daniss Jenkins enters the game for Duncan Robinson,7
+401909088,713,4,11.2,2868.8,117,110,False,0,2026-10-20T21:32:39Z,Paul George misses 25-foot three point pullup jump shot,7
+401909088,714,4,11.2,2868.8,117,110,False,0,2026-10-20T21:32:39Z,Payton Pritchard offensive rebound,7
+401909088,715,4,7.5,2872.5,117,113,True,3,2026-10-20T21:32:44Z,Payton Pritchard makes 25-foot three point jumper,4
+401909088,717,4,6.7,2873.3,117,113,False,0,2026-10-20T21:32:49Z,Derrick White personal foul,4
+401909088,719,4,6.7,2873.3,118,113,True,1,2026-10-20T21:33:28Z,Javonte Green makes free throw 1 of 2,5
+401909088,721,4,6.7,2873.3,119,113,True,1,2026-10-20T21:33:47Z,Javonte Green makes free throw 2 of 2,6
+401909088,722,4,6.7,2873.3,119,113,False,0,2026-10-20T21:33:47Z,Celtics Full timeout,6
+401909088,724,4,6.7,2873.3,119,113,False,0,2026-10-20T21:33:47Z,Luka Garza enters the game for Neemias Queta,6
+401909088,725,4,1.3,2878.7,119,113,False,0,2026-10-20T21:35:24Z,Payton Pritchard misses 28-foot three point jumper,6
+401909088,726,4,1.3,2878.7,119,113,False,0,2026-10-20T21:35:24Z,Cade Cunningham defensive rebound,6
+401909088,727,4,0.6,2879.4,119,113,False,0,2026-10-20T21:35:25Z,Paul George personal take foul,6
+401909088,729,4,0.6,2879.4,120,113,True,1,2026-10-20T21:35:59Z,Cade Cunningham makes free throw 1 of 2,7
+401909088,730,4,0.6,2879.4,121,113,True,1,2026-10-20T21:36:14Z,Cade Cunningham makes free throw 2 of 2,8
+401909088,731,4,0.0,2880.0,121,113,False,0,2026-10-20T21:36:16Z,End of the 4th Quarter,8
+401909088,732,4,0.0,2880.0,121,113,False,0,2026-10-20T21:36:16Z,End of Game,8

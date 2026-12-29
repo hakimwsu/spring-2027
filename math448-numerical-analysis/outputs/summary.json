@@ -1,0 +1,1171 @@
+{
+  "nba_cutoff": "2026-12-27",
+  "n_regular_season_games": 477,
+  "n_pbp_games": 8,
+  "runge": [
+    {
+      "degree": 4,
+      "n_nodes": 5,
+      "equispaced_max_abs": 0.4383566395255679,
+      "chebyshev_max_abs": 0.4020167419379089,
+      "natural_spline_max_abs": 0.2793113811580945
+    },
+    {
+      "degree": 8,
+      "n_nodes": 9,
+      "equispaced_max_abs": 1.045173911783697,
+      "chebyshev_max_abs": 0.17083373973357008,
+      "natural_spline_max_abs": 0.056073644925167976
+    },
+    {
+      "degree": 12,
+      "n_nodes": 13,
+      "equispaced_max_abs": 3.657717137851007,
+      "chebyshev_max_abs": 0.06920674868706878,
+      "natural_spline_max_abs": 0.006907490740556854
+    },
+    {
+      "degree": 16,
+      "n_nodes": 17,
+      "equispaced_max_abs": 14.363077716697429,
+      "chebyshev_max_abs": 0.03261337068205694,
+      "natural_spline_max_abs": 0.003745402833396083
+    }
+  ],
+  "games": {
+    "401909088": {
+      "meta": {
+        "game_id": "401909088",
+        "home": "DET",
+        "away": "BOS",
+        "home_score": 121,
+        "away_score": 113,
+        "home_linescores": [
+          27,
+          18,
+          37,
+          39
+        ],
+        "away_linescores": [
+          28,
+          30,
+          30,
+          25
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909088",
+        "n_plays": 499,
+        "slug": "opening_night_BOS_at_DET",
+        "file": "math448-numerical-analysis/data/pbp/401909088_opening_night_BOS_at_DET.csv",
+        "retrieved_utc": "2026-12-28T19:16:18+00:00",
+        "date": "2026-10-20",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 89,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 1.8772670106629126,
+            "max_abs": 2.7017543859649122,
+            "n_hold": 17
+          },
+          "natural_cubic": {
+            "rmse": 2.4906520149135885,
+            "max_abs": 4.154954787232762,
+            "n_hold": 17
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.4879167025546467,
+            "max_abs": 4.154954787258302,
+            "n_hold": 17
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.7518802981150619,
+            "max_abs": 3.0,
+            "n": 87
+          },
+          "natural_cubic": {
+            "rmse": 2.5553330045984506,
+            "max_abs": 6.221809438121621,
+            "n": 87
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.5921156605082225,
+            "max_abs": 6.221809438121621,
+            "n": 87
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 177.71337927423417,
+        "chebyshev_lagrange_max_abs": 6.361317223214801,
+        "natural_spline_dense_max_abs": 12.565529119499624,
+        "equispaced_lagrange_rmse": 44.39429392420193,
+        "chebyshev_lagrange_rmse": 2.3847930708072607
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": -10623.7,
+        "signed_integral": -10623.7,
+        "positive_lead_area": 3936.399999999999,
+        "negative_lead_area": -14560.1,
+        "rms_margin": 8.51364713269231,
+        "romberg": -10900.04888986347,
+        "romberg_abs_err": 276.3488898634696,
+        "adaptive_simpson": -10641.696716308594,
+        "adaptive_abs_err": 17.996716308593022,
+        "step_trapezoid_errors": [
+          401.2999999999993,
+          333.7999999999993,
+          142.54999999999927,
+          13.174999999999272,
+          0.8875000000007276
+        ],
+        "step_simpson_errors": [
+          686.2999999999993,
+          311.2999999999993,
+          78.79999999999927,
+          29.950000000000728,
+          5.575000000000728
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          -10957.5,
+          -10935.0,
+          -10910.0,
+          -10902.603174603175,
+          -10900.684469343294,
+          -10900.200486841853,
+          -10900.079222678522,
+          -10900.04888986347
+        ]
+      }
+    },
+    "401909312": {
+      "meta": {
+        "game_id": "401909312",
+        "home": "DEN",
+        "away": "HOU",
+        "home_score": 133,
+        "away_score": 124,
+        "home_linescores": [
+          31,
+          31,
+          37,
+          34
+        ],
+        "away_linescores": [
+          33,
+          27,
+          42,
+          22
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909312",
+        "n_plays": 472,
+        "slug": "most_lead_changes_HOU_at_DEN",
+        "file": "math448-numerical-analysis/data/pbp/401909312_most_lead_changes_HOU_at_DEN.csv",
+        "retrieved_utc": "2026-12-28T19:16:19+00:00",
+        "date": "2026-11-20",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 109,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 1.8116733391560946,
+            "max_abs": 2.8636363636363638,
+            "n_hold": 21
+          },
+          "natural_cubic": {
+            "rmse": 2.9744346046373633,
+            "max_abs": 6.073976661933546,
+            "n_hold": 21
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.9719529165065404,
+            "max_abs": 6.073976661933546,
+            "n_hold": 21
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.8995581955193903,
+            "max_abs": 3.2745098039215685,
+            "n": 107
+          },
+          "natural_cubic": {
+            "rmse": 2.809113621055832,
+            "max_abs": 6.038481678909973,
+            "n": 107
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.8464909920472583,
+            "max_abs": 6.038481678909973,
+            "n": 107
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 101.17691624869063,
+        "chebyshev_lagrange_max_abs": 6.6214086028426875,
+        "natural_spline_dense_max_abs": 5.131988971173863,
+        "equispaced_lagrange_rmse": 24.551118419862302,
+        "chebyshev_lagrange_rmse": 2.2577480370621146
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 1114.6000000000013,
+        "signed_integral": 1114.6000000000013,
+        "positive_lead_area": 3453.400000000001,
+        "negative_lead_area": -2338.7999999999993,
+        "rms_margin": 2.680148213148752,
+        "romberg": 1302.7071696806358,
+        "romberg_abs_err": 188.10716968063457,
+        "adaptive_simpson": 1209.28662109375,
+        "adaptive_abs_err": 94.68662109374873,
+        "step_trapezoid_errors": [
+          167.89999999999873,
+          179.14999999999873,
+          106.02499999999873,
+          37.41250000000127,
+          11.806249999998727
+        ],
+        "step_simpson_errors": [
+          130.39999999999873,
+          182.89999999999873,
+          81.64999999999873,
+          85.22500000000127,
+          28.212499999998727
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          1293.75,
+          1297.5,
+          1301.0,
+          1302.2539682539682,
+          1302.5934640522876,
+          1302.6799930268621,
+          1302.701729150449,
+          1302.7071696806358
+        ]
+      }
+    },
+    "401909456": {
+      "meta": {
+        "game_id": "401909456",
+        "home": "BOS",
+        "away": "SA",
+        "home_score": 94,
+        "away_score": 84,
+        "home_linescores": [
+          28,
+          25,
+          18,
+          23
+        ],
+        "away_linescores": [
+          21,
+          19,
+          19,
+          25
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909456",
+        "n_plays": 481,
+        "slug": "nba_cup_final_SA_at_BOS",
+        "file": "math448-numerical-analysis/data/pbp/401909456_nba_cup_final_SA_at_BOS.csv",
+        "retrieved_utc": "2026-12-28T19:16:19+00:00",
+        "date": "2026-12-11",
+        "is_cup_final": true
+      },
+      "interpolation": {
+        "n_scoring_nodes": 69,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 2.40880881667549,
+            "max_abs": 3.897435897435898,
+            "n_hold": 13
+          },
+          "natural_cubic": {
+            "rmse": 3.194931564844325,
+            "max_abs": 5.82261614179162,
+            "n_hold": 13
+          },
+          "not_a_knot_cubic": {
+            "rmse": 3.195256842874423,
+            "max_abs": 5.809970711322713,
+            "n_hold": 13
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 2.0356923293890334,
+            "max_abs": 3.897435897435898,
+            "n": 67
+          },
+          "natural_cubic": {
+            "rmse": 2.8672628124914814,
+            "max_abs": 6.584082226157883,
+            "n": 67
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.861570993369517,
+            "max_abs": 6.584082226157883,
+            "n": 67
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 33.51605040535736,
+        "chebyshev_lagrange_max_abs": 7.4163692170804705,
+        "natural_spline_dense_max_abs": 4.490638434285339,
+        "equispaced_lagrange_rmse": 8.77567668330815,
+        "chebyshev_lagrange_rmse": 1.8682059073914514
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 22696.499999999996,
+        "signed_integral": 22696.499999999996,
+        "positive_lead_area": 23591.499999999996,
+        "negative_lead_area": -895.0,
+        "rms_margin": 9.35075197510874,
+        "romberg": 22707.04751567156,
+        "romberg_abs_err": 10.547515671561996,
+        "adaptive_simpson": 22921.41879272461,
+        "adaptive_abs_err": 224.918792724613,
+        "step_trapezoid_errors": [
+          73.50000000000364,
+          28.500000000003638,
+          50.24999999999636,
+          39.75000000000364,
+          14.437500000003638
+        ],
+        "step_simpson_errors": [
+          43.50000000000364,
+          13.500000000003638,
+          76.49999999999636,
+          69.75000000000364,
+          6.000000000003638
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          22725.0,
+          22710.0,
+          22708.0,
+          22707.301587301587,
+          22707.111360099596,
+          22707.06278130238,
+          22707.050572034754,
+          22707.04751567156
+        ]
+      }
+    },
+    "401909959": {
+      "meta": {
+        "game_id": "401909959",
+        "home": "GS",
+        "away": "NO",
+        "home_score": 138,
+        "away_score": 87,
+        "home_linescores": [
+          35,
+          37,
+          40,
+          26
+        ],
+        "away_linescores": [
+          20,
+          23,
+          22,
+          22
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909959",
+        "n_plays": 451,
+        "slug": "largest_margin_NO_at_GS",
+        "file": "math448-numerical-analysis/data/pbp/401909959_largest_margin_NO_at_GS.csv",
+        "retrieved_utc": "2026-12-28T19:16:18+00:00",
+        "date": "2026-11-09",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 96,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 1.650897271564528,
+            "max_abs": 3.0,
+            "n_hold": 19
+          },
+          "natural_cubic": {
+            "rmse": 2.2039557815868647,
+            "max_abs": 4.143129178333301,
+            "n_hold": 19
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.1946746698524753,
+            "max_abs": 4.1431299322562465,
+            "n_hold": 19
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.6783037518106383,
+            "max_abs": 3.0,
+            "n": 94
+          },
+          "natural_cubic": {
+            "rmse": 2.5609511776008658,
+            "max_abs": 10.806708428007838,
+            "n": 94
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.6753559356834127,
+            "max_abs": 10.806708428007838,
+            "n": 94
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 33.403170540196484,
+        "chebyshev_lagrange_max_abs": 4.552428688808007,
+        "natural_spline_dense_max_abs": 5.608916615974352,
+        "equispaced_lagrange_rmse": 7.160030040336811,
+        "chebyshev_lagrange_rmse": 1.5325020933612163
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 82536.69999999998,
+        "signed_integral": 82536.69999999998,
+        "positive_lead_area": 82549.69999999998,
+        "negative_lead_area": -13.0,
+        "rms_margin": 32.38291033777607,
+        "romberg": 82473.79382881719,
+        "romberg_abs_err": 62.90617118279624,
+        "adaptive_simpson": 82579.69021606445,
+        "adaptive_abs_err": 42.99021606447059,
+        "step_trapezoid_errors": [
+          240.80000000001746,
+          27.050000000017462,
+          43.92500000001746,
+          1.7375000000174623,
+          13.731249999982538
+        ],
+        "step_simpson_errors": [
+          158.30000000001746,
+          44.19999999998254,
+          49.55000000001746,
+          12.324999999982538,
+          18.887499999982538
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          82563.75,
+          82492.5,
+          82479.0,
+          82475.14285714286,
+          82474.13059446,
+          82473.87422272481,
+          82473.80991823827,
+          82473.79382881719
+        ]
+      }
+    },
+    "401910024": {
+      "meta": {
+        "game_id": "401910024",
+        "home": "NY",
+        "away": "POR",
+        "home_score": 97,
+        "away_score": 96,
+        "home_linescores": [
+          40,
+          26,
+          15,
+          16
+        ],
+        "away_linescores": [
+          23,
+          20,
+          29,
+          24
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910024",
+        "n_plays": 451,
+        "slug": "one_point_POR_at_NY",
+        "file": "math448-numerical-analysis/data/pbp/401910024_one_point_POR_at_NY.csv",
+        "retrieved_utc": "2026-12-28T19:16:19+00:00",
+        "date": "2026-11-21",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 73,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 2.321512608636573,
+            "max_abs": 4.266666666666666,
+            "n_hold": 14
+          },
+          "natural_cubic": {
+            "rmse": 2.7095169470472067,
+            "max_abs": 4.2207079137581385,
+            "n_hold": 14
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.6917522737787047,
+            "max_abs": 4.220707921540152,
+            "n_hold": 14
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.9450692077451328,
+            "max_abs": 4.266666666666666,
+            "n": 71
+          },
+          "natural_cubic": {
+            "rmse": 2.5552831239743528,
+            "max_abs": 5.262573863932841,
+            "n": 71
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.5415197355121233,
+            "max_abs": 5.2663505889073265,
+            "n": 71
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 131.6796408459432,
+        "chebyshev_lagrange_max_abs": 6.340438282015594,
+        "natural_spline_dense_max_abs": 5.813165390184022,
+        "equispaced_lagrange_rmse": 35.03033008532283,
+        "chebyshev_lagrange_rmse": 2.4629991479731808
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 34873.0,
+        "signed_integral": 34873.0,
+        "positive_lead_area": 34879.4,
+        "negative_lead_area": -6.399999999999636,
+        "rms_margin": 13.196677296451051,
+        "romberg": 35088.60806568252,
+        "romberg_abs_err": 215.60806568252156,
+        "adaptive_simpson": 34693.793060302734,
+        "adaptive_abs_err": 179.20693969726562,
+        "step_trapezoid_errors": [
+          24.5,
+          170.75,
+          30.125,
+          0.8125,
+          13.46875
+        ],
+        "step_simpson_errors": [
+          242.0,
+          219.5,
+          16.75,
+          11.125,
+          17.6875
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          35043.75,
+          35092.5,
+          35091.0,
+          35089.30158730159,
+          35088.785558667914,
+          35088.650694286625,
+          35088.61660984888,
+          35088.60806568252
+        ]
+      }
+    },
+    "401910194": {
+      "meta": {
+        "game_id": "401910194",
+        "home": "LAC",
+        "away": "MEM",
+        "home_score": 100,
+        "away_score": 122,
+        "home_linescores": [
+          19,
+          28,
+          31,
+          22
+        ],
+        "away_linescores": [
+          32,
+          36,
+          31,
+          23
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910194",
+        "n_plays": 514,
+        "slug": "MEM_at_LAC_2026_12_26",
+        "file": "math448-numerical-analysis/data/pbp/401910194_MEM_at_LAC_2026_12_26.csv",
+        "retrieved_utc": "2026-12-28T19:16:19+00:00",
+        "date": "2026-12-26",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 98,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 1.8171053601138436,
+            "max_abs": 3.0,
+            "n_hold": 19
+          },
+          "natural_cubic": {
+            "rmse": 2.27373244687147,
+            "max_abs": 4.841922226028284,
+            "n_hold": 19
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.297634740182177,
+            "max_abs": 4.841922226028295,
+            "n_hold": 19
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.8186895888868386,
+            "max_abs": 3.205479452054796,
+            "n": 96
+          },
+          "natural_cubic": {
+            "rmse": 2.56711281713083,
+            "max_abs": 5.8782192919177305,
+            "n": 96
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.6572628364289534,
+            "max_abs": 7.374807088056613,
+            "n": 96
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 132.14240102042334,
+        "chebyshev_lagrange_max_abs": 6.067996743931786,
+        "natural_spline_dense_max_abs": 3.3972987097484966,
+        "equispaced_lagrange_rmse": 33.230833407600464,
+        "chebyshev_lagrange_rmse": 2.204630285755051
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": -49756.1,
+        "signed_integral": -49756.1,
+        "positive_lead_area": 52.0,
+        "negative_lead_area": -49808.1,
+        "rms_margin": 18.390077902982842,
+        "romberg": -49730.45860182172,
+        "romberg_abs_err": 25.641398178275267,
+        "adaptive_simpson": -49725.09146118164,
+        "adaptive_abs_err": 31.00853881835792,
+        "step_trapezoid_errors": [
+          148.90000000000146,
+          13.900000000001455,
+          42.349999999998545,
+          19.849999999998545,
+          0.1624999999985448
+        ],
+        "step_simpson_errors": [
+          76.09999999999854,
+          31.099999999998545,
+          61.099999999998545,
+          12.349999999998545,
+          6.400000000001455
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          -49770.0,
+          -49725.0,
+          -49728.0,
+          -49729.77777777778,
+          -49730.28621226268,
+          -49730.41730774204,
+          -49730.45033056129,
+          -49730.45860182172
+        ]
+      }
+    },
+    "401910204": {
+      "meta": {
+        "game_id": "401910204",
+        "home": "GS",
+        "away": "MIN",
+        "home_score": 105,
+        "away_score": 104,
+        "home_linescores": [
+          33,
+          22,
+          20,
+          30
+        ],
+        "away_linescores": [
+          16,
+          32,
+          31,
+          25
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910204",
+        "n_plays": 512,
+        "slug": "one_point_MIN_at_GS_2026_12_27",
+        "file": "math448-numerical-analysis/data/pbp/401910204_one_point_MIN_at_GS_2026_12_27.csv",
+        "retrieved_utc": "2026-12-28T19:16:19+00:00",
+        "date": "2026-12-27",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 86,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 1.77739317751459,
+            "max_abs": 3.0,
+            "n_hold": 17
+          },
+          "natural_cubic": {
+            "rmse": 3.010359663061338,
+            "max_abs": 5.060056211798447,
+            "n_hold": 17
+          },
+          "not_a_knot_cubic": {
+            "rmse": 3.00792418486144,
+            "max_abs": 5.060056211798642,
+            "n_hold": 17
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.9636203884630805,
+            "max_abs": 3.242424242424242,
+            "n": 84
+          },
+          "natural_cubic": {
+            "rmse": 2.849402319506993,
+            "max_abs": 4.964268335740803,
+            "n": 84
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.8655173636586664,
+            "max_abs": 4.964268335740801,
+            "n": 84
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 63.444269569110496,
+        "chebyshev_lagrange_max_abs": 6.774832341346658,
+        "natural_spline_dense_max_abs": 7.026144392234382,
+        "equispaced_lagrange_rmse": 15.247934970372562,
+        "chebyshev_lagrange_rmse": 2.089105096924258
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 16301.300000000012,
+        "signed_integral": 16301.300000000012,
+        "positive_lead_area": 17854.100000000006,
+        "negative_lead_area": -1552.7999999999997,
+        "rms_margin": 9.056840186658187,
+        "romberg": 16477.529936893865,
+        "romberg_abs_err": 176.22993689385294,
+        "adaptive_simpson": 16354.098205566406,
+        "adaptive_abs_err": 52.798205566394245,
+        "step_trapezoid_errors": [
+          146.199999999988,
+          157.449999999988,
+          39.425000000012005,
+          14.112500000012005,
+          26.668749999987995
+        ],
+        "step_simpson_errors": [
+          3.6999999999879947,
+          161.199999999988,
+          105.050000000012,
+          5.675000000012005,
+          40.262499999987995
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          16458.75,
+          16462.5,
+          16473.0,
+          16476.349206349205,
+          16477.23498288204,
+          16477.459515732,
+          16477.515842949142,
+          16477.529936893865
+        ]
+      }
+    },
+    "401937111": {
+      "meta": {
+        "game_id": "401937111",
+        "home": "MIA",
+        "away": "CLE",
+        "home_score": 139,
+        "away_score": 89,
+        "home_linescores": [
+          39,
+          30,
+          36,
+          34
+        ],
+        "away_linescores": [
+          15,
+          27,
+          26,
+          21
+        ],
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937111",
+        "n_plays": 465,
+        "slug": "fifty_point_CLE_at_MIA",
+        "file": "math448-numerical-analysis/data/pbp/401937111_fifty_point_CLE_at_MIA.csv",
+        "retrieved_utc": "2026-12-28T19:16:20+00:00",
+        "date": "2026-12-10",
+        "is_cup_final": false
+      },
+      "interpolation": {
+        "n_scoring_nodes": 94,
+        "held_out": {
+          "piecewise_linear": {
+            "rmse": 2.0330594211791015,
+            "max_abs": 3.37777777777778,
+            "n_hold": 18
+          },
+          "natural_cubic": {
+            "rmse": 2.491979638508424,
+            "max_abs": 4.33772552042354,
+            "n_hold": 18
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.5000637751883756,
+            "max_abs": 4.337725536107143,
+            "n_hold": 18
+          }
+        },
+        "leave_one_out": {
+          "piecewise_linear": {
+            "rmse": 1.9352815491284248,
+            "max_abs": 3.752808988764045,
+            "n": 92
+          },
+          "natural_cubic": {
+            "rmse": 2.69153796966573,
+            "max_abs": 7.969980858820435,
+            "n": 92
+          },
+          "not_a_knot_cubic": {
+            "rmse": 2.7543152927613272,
+            "max_abs": 7.969980858820435,
+            "n": 92
+          }
+        },
+        "polynomial_nodes": 13,
+        "equispaced_lagrange_max_abs": 231.61900246755434,
+        "chebyshev_lagrange_max_abs": 6.455767592557052,
+        "natural_spline_dense_max_abs": 4.19623323586341,
+        "equispaced_lagrange_rmse": 62.25710623218073,
+        "chebyshev_lagrange_rmse": 2.1257685712018697
+      },
+      "quadrature": {
+        "t_end": 2880.0,
+        "exact_step_integral": 80354.70000000001,
+        "signed_integral": 80354.70000000001,
+        "positive_lead_area": 80354.70000000001,
+        "negative_lead_area": 0.0,
+        "rms_margin": 30.576636982615774,
+        "romberg": 80396.81157351265,
+        "romberg_abs_err": 42.111573512636824,
+        "adaptive_simpson": 79639.89974975586,
+        "adaptive_abs_err": 714.8002502441523,
+        "step_trapezoid_errors": [
+          389.70000000001164,
+          97.20000000001164,
+          63.45000000001164,
+          26.54999999998836,
+          1.5750000000116415
+        ],
+        "step_simpson_errors": [
+          464.70000000001164,
+          0.29999999998835847,
+          52.20000000001164,
+          56.54999999998836,
+          10.950000000011642
+        ],
+        "step_n_intervals": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "smooth_trapezoid_orders": [
+          2.0006957742685225,
+          2.0001738462484764,
+          2.000043455483408,
+          2.0000108634959957
+        ],
+        "smooth_simpson_orders": [
+          4.00497702177323,
+          4.001242202588058,
+          4.000310487667979,
+          4.000077384148363
+        ],
+        "smooth_trapezoid_errors": [
+          5.894274649039289,
+          1.4728581697870595,
+          0.3681701748857904,
+          0.09203977134552588,
+          0.02300976957212697
+        ],
+        "smooth_simpson_errors": [
+          0.015209552390388126,
+          0.0009473232967138756,
+          5.915674842071894e-05,
+          3.696501153171994e-06,
+          2.3101893020793796e-07
+        ],
+        "romberg_table_last": [
+          80257.5,
+          80355.0,
+          80386.0,
+          80394.09523809524,
+          80396.13918456271,
+          80396.65140425671,
+          80396.779535834,
+          80396.81157351265
+        ]
+      }
+    }
+  },
+  "smooth_orders": {
+    "trapezoid": [
+      2.0006957742685225,
+      2.0001738462484764,
+      2.000043455483408,
+      2.0000108634959957
+    ],
+    "simpson": [
+      4.00497702177323,
+      4.001242202588058,
+      4.000310487667979,
+      4.000077384148363
+    ]
+  }
+}

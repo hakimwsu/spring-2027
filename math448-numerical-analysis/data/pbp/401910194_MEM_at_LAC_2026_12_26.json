@@ -1,0 +1,26 @@
+{
+  "game_id": "401910194",
+  "home": "LAC",
+  "away": "MEM",
+  "home_score": 100,
+  "away_score": 122,
+  "home_linescores": [
+    19,
+    28,
+    31,
+    22
+  ],
+  "away_linescores": [
+    32,
+    36,
+    31,
+    23
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910194",
+  "n_plays": 514,
+  "slug": "MEM_at_LAC_2026_12_26",
+  "file": "math448-numerical-analysis/data/pbp/401910194_MEM_at_LAC_2026_12_26.csv",
+  "retrieved_utc": "2026-12-28T19:16:19+00:00",
+  "date": "2026-12-26",
+  "is_cup_final": false
+}

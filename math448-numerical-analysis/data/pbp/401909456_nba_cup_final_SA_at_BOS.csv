@@ -1,0 +1,485 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401909456,4,1,12:00,0.0,0,0,False,0,2026-12-12T01:14:44Z,Victor Wembanyama vs. Neemias Queta (Dylan Harper gains possession),0
+401909456,7,1,11:42,18.0,0,3,True,3,2026-12-12T01:15:02Z,Devin Vassell makes 26-foot three point jumper (Dylan Harper assists),-3
+401909456,9,1,11:29,31.0,0,3,False,0,2026-12-12T01:15:15Z,Derrick White misses driving floating jump shot,-3
+401909456,10,1,11:29,31.0,0,3,False,0,2026-12-12T01:15:16Z,Victor Wembanyama defensive rebound,-3
+401909456,11,1,11:11,49.0,0,6,True,3,2026-12-12T01:15:32Z,Stephon Castle makes 28-foot three point jumper (Dylan Harper assists),-6
+401909456,13,1,11:00,60.0,0,6,False,0,2026-12-12T01:15:43Z,Paul George misses 15-foot step back jumpshot,-6
+401909456,14,1,11:00,60.0,0,6,False,0,2026-12-12T01:15:46Z,Victor Wembanyama defensive rebound,-6
+401909456,15,1,10:45,75.0,0,6,False,0,2026-12-12T01:15:59Z,Stephon Castle misses 28-foot three point jumper,-6
+401909456,16,1,10:45,75.0,0,6,False,0,2026-12-12T01:16:01Z,Jayson Tatum defensive rebound,-6
+401909456,17,1,10:30,90.0,0,6,False,0,2026-12-12T01:16:14Z,Neemias Queta misses driving layup,-6
+401909456,18,1,10:30,90.0,0,6,False,0,2026-12-12T01:16:15Z,De'Aaron Fox defensive rebound,-6
+401909456,19,1,10:25,95.0,0,6,False,0,2026-12-12T01:16:19Z,Devin Vassell misses 26-foot running jump shot,-6
+401909456,20,1,10:25,95.0,0,6,False,0,2026-12-12T01:16:21Z,Paul George defensive rebound,-6
+401909456,21,1,10:15,105.0,3,6,True,3,2026-12-12T01:16:28Z,Neemias Queta makes 27-foot three point jumper (Derrick White assists),-3
+401909456,23,1,10:01,119.0,3,6,False,0,2026-12-12T01:16:43Z,Jordan Walsh personal foul,-3
+401909456,25,1,9:55,125.0,3,6,False,0,2026-12-12T01:17:06Z,Victor Wembanyama misses 24-foot three point jumper,-3
+401909456,26,1,9:55,125.0,3,6,False,0,2026-12-12T01:17:09Z,Stephon Castle offensive rebound,-3
+401909456,27,1,9:44,136.0,3,6,False,0,2026-12-12T01:17:18Z,Victor Wembanyama lost ball turnover,-3
+401909456,29,1,9:44,136.0,3,6,False,0,2026-12-12T01:17:18Z,Victor Wembanyama loose ball foul,-3
+401909456,31,1,9:32,148.0,3,6,False,0,2026-12-12T01:17:41Z,Jayson Tatum misses 17-foot fade away jump shot,-3
+401909456,32,1,9:32,148.0,3,6,False,0,2026-12-12T01:17:43Z,Devin Vassell defensive rebound,-3
+401909456,33,1,9:11,169.0,3,6,False,0,2026-12-12T01:18:02Z,Paul George shooting foul,-3
+401909456,35,1,9:11,169.0,3,6,False,0,2026-12-12T01:18:36Z,Victor Wembanyama misses free throw 1 of 2,-3
+401909456,36,1,9:11,169.0,3,6,False,0,2026-12-12T01:18:36Z,Spurs offensive team rebound,-3
+401909456,37,1,9:11,169.0,3,7,True,1,2026-12-12T01:19:02Z,Victor Wembanyama makes free throw 2 of 2,-4
+401909456,39,1,9:11,169.0,3,7,False,0,2026-12-12T01:18:37Z,Mitchell Robinson enters the game for Neemias Queta,-4
+401909456,40,1,8:52,188.0,5,7,True,2,2026-12-12T01:19:22Z,Jayson Tatum makes 12-foot pullup jump shot,-2
+401909456,41,1,8:40,200.0,5,9,True,2,2026-12-12T01:19:34Z,Dylan Harper makes driving dunk,-4
+401909456,42,1,8:21,219.0,8,9,True,3,2026-12-12T01:19:53Z,Derrick White makes 30-foot three point jumper (Jayson Tatum assists),-1
+401909456,44,1,8:01,239.0,8,9,False,0,2026-12-12T01:20:13Z,Dylan Harper misses 23-foot three point jumper,-1
+401909456,45,1,8:01,239.0,8,9,False,0,2026-12-12T01:20:15Z,Paul George defensive rebound,-1
+401909456,46,1,7:46,254.0,10,9,True,2,2026-12-12T01:20:28Z,Mitchell Robinson makes 1-foot dunk (Paul George assists),1
+401909456,48,1,7:34,266.0,10,12,True,3,2026-12-12T01:20:39Z,Victor Wembanyama makes 26-foot three point jumper (Dylan Harper assists),-2
+401909456,50,1,7:20,280.0,12,12,True,2,2026-12-12T01:20:54Z,Mitchell Robinson makes 1-foot dunk (Jordan Walsh assists),0
+401909456,52,1,7:19,281.0,12,12,False,0,2026-12-12T01:20:55Z,Spurs Full timeout,0
+401909456,55,1,7:19,281.0,12,12,False,0,2026-12-12T01:23:54Z,Baylor Scheierman enters the game for Jordan Walsh,0
+401909456,56,1,7:19,281.0,12,12,False,0,2026-12-12T01:23:54Z,Neemias Queta enters the game for Mitchell Robinson,0
+401909456,59,1,7:19,281.0,12,12,False,0,2026-12-12T01:23:54Z,Tarris Reed Jr. enters the game for De'Aaron Fox,0
+401909456,60,1,7:19,281.0,12,12,False,0,2026-12-12T01:23:54Z,Julian Champagnie enters the game for Victor Wembanyama,0
+401909456,61,1,6:56,304.0,12,12,False,0,2026-12-12T01:25:08Z,Stephon Castle misses 30-foot three point pullup jump shot,0
+401909456,62,1,6:56,304.0,12,12,False,0,2026-12-12T01:25:10Z,Paul George defensive rebound,0
+401909456,63,1,6:40,320.0,12,12,False,0,2026-12-12T01:25:24Z,Jayson Tatum misses 16-foot two point shot,0
+401909456,64,1,6:40,320.0,12,12,False,0,2026-12-12T01:25:26Z,Stephon Castle defensive rebound,0
+401909456,65,1,6:29,331.0,12,12,False,0,2026-12-12T01:25:35Z,Dylan Harper misses 12-foot step back jumpshot,0
+401909456,66,1,6:29,331.0,12,12,False,0,2026-12-12T01:25:37Z,Paul George defensive rebound,0
+401909456,67,1,6:18,342.0,14,12,True,2,2026-12-12T01:25:46Z,Paul George makes driving layup,2
+401909456,68,1,6:07,353.0,14,12,False,0,2026-12-12T01:25:57Z,Devin Vassell misses 23-foot three point jumper,2
+401909456,69,1,6:07,353.0,14,12,False,0,2026-12-12T01:25:59Z,Spurs offensive team rebound,2
+401909456,70,1,6:05,355.0,14,12,False,0,2026-12-12T01:25:59Z,Neemias Queta loose ball foul,2
+401909456,72,1,5:51,369.0,14,15,True,3,2026-12-12T01:26:36Z,Stephon Castle makes 24-foot three point jumper (Julian Champagnie assists),-1
+401909456,74,1,5:37,383.0,14,15,False,0,2026-12-12T01:26:50Z,Derrick White misses driving floating jump shot,-1
+401909456,75,1,5:37,383.0,14,15,False,0,2026-12-12T01:26:52Z,Celtics offensive team rebound,-1
+401909456,76,1,5:33,387.0,14,15,False,0,2026-12-12T01:26:54Z,Tarris Reed Jr. loose ball foul,-1
+401909456,79,1,5:33,387.0,14,15,False,0,2026-12-12T01:27:09Z,Payton Pritchard enters the game for Derrick White,-1
+401909456,80,1,5:25,395.0,14,15,False,0,2026-12-12T01:27:30Z,Paul George misses 23-foot three point jumper,-1
+401909456,81,1,5:25,395.0,14,15,False,0,2026-12-12T01:27:32Z,Tarris Reed Jr. defensive rebound,-1
+401909456,82,1,5:19,401.0,14,15,False,0,2026-12-12T01:27:36Z,"Stephon Castle bad pass
+turnover (Paul George steals)",-1
+401909456,84,1,5:16,404.0,16,15,True,2,2026-12-12T01:27:39Z,Baylor Scheierman makes layup (Paul George assists),1
+401909456,86,1,4:57,423.0,16,15,False,0,2026-12-12T01:27:58Z,Devin Vassell out of bounds bad pass turnover,1
+401909456,88,1,4:57,423.0,16,15,False,0,2026-12-12T01:28:01Z,Sam Hauser enters the game for Paul George,1
+401909456,89,1,4:43,437.0,16,15,False,0,2026-12-12T01:28:29Z,Payton Pritchard misses 29-foot three point jumper,1
+401909456,90,1,4:43,437.0,16,15,False,0,2026-12-12T01:28:31Z,Julian Champagnie defensive rebound,1
+401909456,91,1,4:39,441.0,16,15,False,0,2026-12-12T01:28:33Z,"Julian Champagnie bad pass
+turnover (Payton Pritchard steals)",1
+401909456,93,1,4:28,452.0,19,15,True,3,2026-12-12T01:28:44Z,Baylor Scheierman makes 26-foot three point jumper (Payton Pritchard assists),4
+401909456,95,1,4:10,470.0,19,15,False,0,2026-12-12T01:29:02Z,Stephon Castle misses 25-foot three point jumper,4
+401909456,96,1,4:10,470.0,19,15,False,0,2026-12-12T01:29:04Z,Spurs offensive team rebound,4
+401909456,99,1,4:07,473.0,19,15,False,0,2026-12-12T01:29:07Z,Mitchell Robinson enters the game for Neemias Queta,4
+401909456,103,1,4:07,473.0,19,15,False,0,2026-12-12T01:29:07Z,Victor Wembanyama enters the game for Dylan Harper,4
+401909456,104,1,4:07,473.0,19,15,False,0,2026-12-12T01:29:07Z,Harrison Barnes enters the game for Tarris Reed Jr.,4
+401909456,105,1,4:07,473.0,19,15,False,0,2026-12-12T01:29:07Z,De'Aaron Fox enters the game for Devin Vassell,4
+401909456,106,1,4:04,476.0,19,15,False,0,2026-12-12T01:29:31Z,Julian Champagnie misses 24-foot three point jumper,4
+401909456,107,1,4:04,476.0,19,15,False,0,2026-12-12T01:29:32Z,Jayson Tatum defensive rebound,4
+401909456,108,1,3:41,499.0,19,15,False,0,2026-12-12T01:29:54Z,Payton Pritchard misses 29-foot three point step back jumpshot,4
+401909456,109,1,3:41,499.0,19,15,False,0,2026-12-12T01:29:56Z,Sam Hauser offensive rebound,4
+401909456,110,1,3:33,507.0,21,15,True,2,2026-12-12T01:30:02Z,Sam Hauser makes 20-foot jumper (Jayson Tatum assists),6
+401909456,112,1,3:21,519.0,21,15,False,0,2026-12-12T01:30:14Z,De'Aaron Fox misses 7-foot pullup jump shot,6
+401909456,113,1,3:21,519.0,21,15,False,0,2026-12-12T01:30:16Z,Sam Hauser defensive rebound,6
+401909456,114,1,3:11,529.0,21,15,False,0,2026-12-12T01:30:24Z,Sam Hauser misses 27-foot three point jumper,6
+401909456,115,1,3:11,529.0,21,15,False,0,2026-12-12T01:30:26Z,Victor Wembanyama defensive rebound,6
+401909456,116,1,3:00,540.0,21,15,False,0,2026-12-12T01:30:35Z,Stephon Castle misses 27-foot running jump shot,6
+401909456,117,1,3:00,540.0,21,15,False,0,2026-12-12T01:30:37Z,Baylor Scheierman defensive rebound,6
+401909456,118,1,2:40,560.0,24,15,True,3,2026-12-12T01:30:55Z,Baylor Scheierman makes 25-foot three point jumper (Jayson Tatum assists),9
+401909456,120,1,2:22,578.0,24,17,True,2,2026-12-12T01:31:13Z,Victor Wembanyama makes 14-foot jumper (De'Aaron Fox assists),7
+401909456,122,1,2:03,597.0,24,17,False,0,2026-12-12T01:31:32Z,Julian Champagnie blocks Sam Hauser 's 15-foot pullup jump shot,7
+401909456,123,1,2:03,597.0,24,17,False,0,2026-12-12T01:31:33Z,Julian Champagnie defensive rebound,7
+401909456,125,1,1:55,605.0,24,19,True,2,2026-12-12T01:31:41Z,Victor Wembanyama makes two point shot (Julian Champagnie assists),5
+401909456,127,1,1:54,606.0,24,19,False,0,2026-12-12T01:31:41Z,Celtics Full timeout,5
+401909456,129,1,1:54,606.0,24,19,False,0,2026-12-12T01:34:42Z,Carter Bryant enters the game for Stephon Castle,5
+401909456,130,1,1:42,618.0,24,19,False,0,2026-12-12T01:35:41Z,Carter Bryant personal foul,5
+401909456,132,1,1:33,627.0,24,19,False,0,2026-12-12T01:36:09Z,Jayson Tatum misses 15-foot fade away jump shot,5
+401909456,133,1,1:33,627.0,24,19,False,0,2026-12-12T01:36:12Z,Mitchell Robinson offensive rebound,5
+401909456,134,1,1:14,646.0,24,19,False,0,2026-12-12T01:36:28Z,Sam Hauser misses 24-foot three point pullup jump shot,5
+401909456,135,1,1:14,646.0,24,19,False,0,2026-12-12T01:36:31Z,Victor Wembanyama defensive rebound,5
+401909456,136,1,1:00,660.0,24,21,True,2,2026-12-12T01:36:42Z,Victor Wembanyama makes 14-foot pullup jump shot (De'Aaron Fox assists),3
+401909456,138,1,43.4,676.6,26,21,True,2,2026-12-12T01:37:04Z,Payton Pritchard makes 15-foot step back jumpshot,5
+401909456,139,1,36.6,683.4,26,21,False,0,2026-12-12T01:37:14Z,De'Aaron Fox misses driving layup,5
+401909456,140,1,36.6,683.4,26,21,False,0,2026-12-12T01:37:15Z,Jayson Tatum defensive rebound,5
+401909456,141,1,23.3,696.7,28,21,True,2,2026-12-12T01:37:27Z,Jayson Tatum makes 1-foot driving dunk,7
+401909456,142,1,0.7,719.3,28,21,False,0,2026-12-12T01:37:53Z,"De'Aaron Fox bad pass
+turnover (Sam Hauser steals)",7
+401909456,144,1,0.4,719.6,28,21,False,0,2026-12-12T01:37:54Z,Sam Hauser misses heave jump shot,7
+401909456,145,1,0.4,719.6,28,21,False,0,2026-12-12T01:37:54Z,Celtics offensive team rebound,7
+401909456,146,1,0.0,720.0,28,21,False,0,2026-12-12T01:37:54Z,End of the 1st Quarter,7
+401909456,148,2,12:00,720.0,28,21,False,0,2026-12-12T01:41:43Z,Dylan Harper enters the game for Julian Champagnie,7
+401909456,151,2,12:00,720.0,28,21,False,0,2026-12-12T01:41:43Z,Derrick White enters the game for Jayson Tatum,7
+401909456,152,2,12:00,720.0,28,21,False,0,2026-12-12T01:41:43Z,Paul George enters the game for Baylor Scheierman,7
+401909456,154,2,11:46,734.0,28,21,False,0,2026-12-12T01:41:57Z,Paul George misses 18-foot pullup jump shot,7
+401909456,155,2,11:46,734.0,28,21,False,0,2026-12-12T01:41:59Z,Carter Bryant defensive rebound,7
+401909456,156,2,11:39,741.0,28,21,False,0,2026-12-12T01:42:04Z,Dylan Harper misses layup,7
+401909456,157,2,11:39,741.0,28,21,False,0,2026-12-12T01:42:05Z,Mitchell Robinson defensive rebound,7
+401909456,158,2,11:30,750.0,31,21,True,3,2026-12-12T01:42:13Z,Payton Pritchard makes 27-foot three pointer,10
+401909456,159,2,11:04,776.0,31,21,False,0,2026-12-12T01:42:39Z,Dylan Harper misses 17-foot two point shot,10
+401909456,160,2,11:04,776.0,31,21,False,0,2026-12-12T01:42:41Z,Spurs offensive team rebound,10
+401909456,162,2,11:01,779.0,31,21,False,0,2026-12-12T01:42:42Z,shot clock turnover ,10
+401909456,163,2,10:40,800.0,33,21,True,2,2026-12-12T01:43:20Z,Paul George makes 13-foot two point shot,12
+401909456,164,2,10:26,814.0,33,21,False,0,2026-12-12T01:43:34Z,De'Aaron Fox misses 22-foot three point jumper,12
+401909456,165,2,10:26,814.0,33,21,False,0,2026-12-12T01:43:36Z,Derrick White defensive rebound,12
+401909456,166,2,10:17,823.0,35,21,True,2,2026-12-12T01:43:44Z,Derrick White makes 4-foot two point shot,14
+401909456,167,2,10:16,824.0,35,21,False,0,2026-12-12T01:43:44Z,Spurs Full timeout,14
+401909456,169,2,10:16,824.0,35,21,False,0,2026-12-12T01:46:58Z,Julian Champagnie enters the game for Harrison Barnes,14
+401909456,170,2,10:10,830.0,35,21,False,0,2026-12-12T01:47:52Z,De'Aaron Fox out of bounds bad pass turnover,14
+401909456,171,2,10:04,836.0,35,21,False,0,2026-12-12T01:48:05Z,Payton Pritchard traveling turnover,14
+401909456,172,2,9:53,847.0,35,24,True,3,2026-12-12T01:48:28Z,Julian Champagnie makes 24-foot three point jumper (Dylan Harper assists),11
+401909456,174,2,9:36,864.0,35,24,False,0,2026-12-12T01:48:46Z,Sam Hauser offensive foul,11
+401909456,176,2,9:36,864.0,35,24,False,0,2026-12-12T01:48:46Z,Sam Hauser offensive foul turnover,11
+401909456,177,2,9:27,873.0,35,27,True,3,2026-12-12T01:49:10Z,Carter Bryant makes 23-foot three point jumper (De'Aaron Fox assists),8
+401909456,179,2,9:11,889.0,35,27,False,0,2026-12-12T01:49:26Z,Sam Hauser misses 23-foot three point pullup jump shot,8
+401909456,180,2,9:11,889.0,35,27,False,0,2026-12-12T01:49:28Z,De'Aaron Fox defensive rebound,8
+401909456,181,2,8:54,906.0,35,27,False,0,2026-12-12T01:49:42Z,Payton Pritchard blocks De'Aaron Fox 's 6-foot turnaround jump shot,8
+401909456,182,2,8:54,906.0,35,27,False,0,2026-12-12T01:49:42Z,Paul George defensive rebound,8
+401909456,184,2,8:37,923.0,37,27,True,2,2026-12-12T01:50:00Z,Payton Pritchard makes 10-foot fade away jump shot,10
+401909456,185,2,8:16,944.0,37,27,False,0,2026-12-12T01:50:21Z,De'Aaron Fox misses 13-foot pullup jump shot,10
+401909456,186,2,8:16,944.0,37,27,False,0,2026-12-12T01:50:23Z,Victor Wembanyama offensive rebound,10
+401909456,187,2,8:13,947.0,37,27,False,0,2026-12-12T01:50:24Z,Mitchell Robinson personal foul,10
+401909456,191,2,8:13,947.0,37,27,False,0,2026-12-12T01:50:43Z,Baylor Scheierman enters the game for Sam Hauser,10
+401909456,192,2,8:13,947.0,37,27,False,0,2026-12-12T01:50:43Z,Jayson Tatum enters the game for Derrick White,10
+401909456,195,2,8:13,947.0,37,27,False,0,2026-12-12T01:50:43Z,Devin Vassell enters the game for De'Aaron Fox,10
+401909456,196,2,8:13,947.0,37,27,False,0,2026-12-12T01:50:43Z,Stephon Castle enters the game for Carter Bryant,10
+401909456,197,2,8:04,956.0,37,27,False,0,2026-12-12T01:51:13Z,Victor Wembanyama misses 22-foot three point pullup jump shot,10
+401909456,198,2,8:04,956.0,37,27,False,0,2026-12-12T01:51:14Z,Baylor Scheierman defensive rebound,10
+401909456,199,2,7:43,977.0,37,27,False,0,2026-12-12T01:51:34Z,Payton Pritchard misses 29-foot three point jumper,10
+401909456,200,2,7:43,977.0,37,27,False,0,2026-12-12T01:51:36Z,Devin Vassell defensive rebound,10
+401909456,201,2,7:37,983.0,37,29,True,2,2026-12-12T01:51:40Z,Julian Champagnie makes running layup (Devin Vassell assists),8
+401909456,203,2,7:26,994.0,37,29,False,0,2026-12-12T01:51:51Z,Paul George misses 12-foot fade away jump shot,8
+401909456,204,2,7:26,994.0,37,29,False,0,2026-12-12T01:51:53Z,Devin Vassell defensive rebound,8
+401909456,205,2,7:13,1007.0,37,29,False,0,2026-12-12T01:52:04Z,Victor Wembanyama misses 26-foot three point jumper,8
+401909456,206,2,7:13,1007.0,37,29,False,0,2026-12-12T01:52:07Z,Celtics defensive team rebound,8
+401909456,209,2,7:11,1009.0,37,29,False,0,2026-12-12T01:52:10Z,Neemias Queta enters the game for Mitchell Robinson,8
+401909456,211,2,7:11,1009.0,37,29,False,0,2026-12-12T01:52:10Z,Tarris Reed Jr. enters the game for Victor Wembanyama,8
+401909456,212,2,6:53,1027.0,40,29,True,3,2026-12-12T01:52:44Z,Baylor Scheierman makes 26-foot three point jumper (Jayson Tatum assists),11
+401909456,216,2,6:38,1042.0,40,29,False,0,2026-12-12T01:52:59Z,Dylan Harper misses layup,11
+401909456,217,2,6:38,1042.0,40,29,False,0,2026-12-12T01:52:59Z,Jayson Tatum defensive rebound,11
+401909456,218,2,6:30,1050.0,40,29,False,0,2026-12-12T01:53:07Z,Jayson Tatum misses 25-foot three point pullup jump shot,11
+401909456,219,2,6:30,1050.0,40,29,False,0,2026-12-12T01:53:09Z,Baylor Scheierman offensive rebound,11
+401909456,220,2,6:24,1056.0,42,29,True,2,2026-12-12T01:53:13Z,Jayson Tatum makes driving layup (Baylor Scheierman assists),13
+401909456,222,2,6:24,1056.0,42,29,False,0,2026-12-12T01:53:13Z,Julian Champagnie shooting foul,13
+401909456,224,2,6:24,1056.0,42,29,False,0,2026-12-12T01:53:41Z,Jayson Tatum misses free throw 1 of 1,13
+401909456,225,2,6:24,1056.0,42,29,False,0,2026-12-12T01:53:41Z,Dylan Harper defensive rebound,13
+401909456,226,2,6:13,1067.0,42,29,False,0,2026-12-12T01:53:53Z,Tarris Reed Jr. offensive foul,13
+401909456,228,2,6:13,1067.0,42,29,False,0,2026-12-12T01:53:53Z,Tarris Reed Jr. offensive foul turnover,13
+401909456,230,2,6:13,1067.0,42,29,False,0,2026-12-12T01:54:05Z,Carter Bryant enters the game for Dylan Harper,13
+401909456,231,2,5:56,1084.0,42,29,False,0,2026-12-12T01:54:37Z,Julian Champagnie personal foul,13
+401909456,233,2,5:47,1093.0,42,29,False,0,2026-12-12T01:55:10Z,Jayson Tatum misses 24-foot three point pullup jump shot,13
+401909456,234,2,5:47,1093.0,42,29,False,0,2026-12-12T01:55:12Z,Celtics offensive team rebound,13
+401909456,235,2,5:45,1095.0,42,29,False,0,2026-12-12T01:55:12Z,Tarris Reed Jr. loose ball foul,13
+401909456,238,2,5:45,1095.0,42,29,False,0,2026-12-12T01:55:26Z,Derrick White enters the game for Paul George,13
+401909456,240,2,5:45,1095.0,42,29,False,0,2026-12-12T01:55:26Z,Victor Wembanyama enters the game for Tarris Reed Jr.,13
+401909456,241,2,5:37,1103.0,42,29,False,0,2026-12-12T01:55:53Z,Jayson Tatum misses 15-foot step back jumpshot,13
+401909456,242,2,5:37,1103.0,42,29,False,0,2026-12-12T01:55:56Z,Celtics offensive team rebound,13
+401909456,244,2,5:35,1105.0,42,29,False,0,2026-12-12T01:55:56Z,Celtics Full timeout,13
+401909456,245,2,5:35,1105.0,42,29,False,0,2026-12-12T01:56:13Z,(05:35) [Celtics] COACH'S CHALLENGE (CALL OVERTURNED) [Celtics] retain their timeout,13
+401909456,246,2,5:28,1112.0,42,29,False,0,2026-12-12T02:00:30Z,Payton Pritchard misses 30-foot three point pullup jump shot,13
+401909456,247,2,5:28,1112.0,42,29,False,0,2026-12-12T02:00:31Z,Devin Vassell defensive rebound,13
+401909456,248,2,5:06,1134.0,42,31,True,2,2026-12-12T02:00:51Z,Victor Wembanyama makes 17-foot turnaround jump shot,11
+401909456,249,2,4:51,1149.0,42,31,False,0,2026-12-12T02:01:07Z,Victor Wembanyama personal foul,11
+401909456,252,2,4:51,1149.0,42,31,False,0,2026-12-12T02:01:21Z,Paul George enters the game for Payton Pritchard,11
+401909456,253,2,4:40,1160.0,42,31,False,0,2026-12-12T02:01:47Z,Jayson Tatum misses 10-foot pullup jump shot,11
+401909456,254,2,4:40,1160.0,42,31,False,0,2026-12-12T02:01:49Z,Victor Wembanyama defensive rebound,11
+401909456,255,2,4:14,1186.0,42,31,False,0,2026-12-12T02:02:13Z,Stephon Castle misses 16-foot pullup jump shot,11
+401909456,256,2,4:14,1186.0,42,31,False,0,2026-12-12T02:02:14Z,Neemias Queta defensive rebound,11
+401909456,257,2,3:58,1202.0,42,31,False,0,2026-12-12T02:02:29Z,Neemias Queta misses 7-foot pullup jump shot,11
+401909456,258,2,3:58,1202.0,42,31,False,0,2026-12-12T02:02:30Z,Victor Wembanyama defensive rebound,11
+401909456,259,2,3:37,1223.0,42,31,False,0,2026-12-12T02:02:50Z,Neemias Queta personal foul,11
+401909456,262,2,3:37,1223.0,42,31,False,0,2026-12-12T02:02:59Z,Mitchell Robinson enters the game for Neemias Queta,11
+401909456,264,2,3:37,1223.0,42,31,False,0,2026-12-12T02:02:59Z,De'Aaron Fox enters the game for Carter Bryant,11
+401909456,265,2,3:33,1227.0,42,33,True,2,2026-12-12T02:03:21Z,Devin Vassell makes driving layup (De'Aaron Fox assists),9
+401909456,267,2,3:08,1252.0,42,33,False,0,2026-12-12T02:03:46Z,Baylor Scheierman misses driving layup,9
+401909456,268,2,3:08,1252.0,42,33,False,0,2026-12-12T02:03:47Z,Victor Wembanyama defensive rebound,9
+401909456,269,2,2:55,1265.0,42,33,False,0,2026-12-12T02:03:59Z,Julian Champagnie misses 22-foot three point jumper,9
+401909456,270,2,2:55,1265.0,42,33,False,0,2026-12-12T02:04:01Z,Devin Vassell offensive rebound,9
+401909456,271,2,2:51,1269.0,42,36,True,3,2026-12-12T02:04:05Z,Victor Wembanyama makes 28-foot three point jumper (Devin Vassell assists),6
+401909456,273,2,2:50,1270.0,42,36,False,0,2026-12-12T02:04:05Z,Mitchell Robinson flagrant foul type 1,6
+401909456,275,2,2:50,1270.0,42,37,True,1,2026-12-12T02:06:54Z,Victor Wembanyama makes free throw flagrant 1 of 1,5
+401909456,276,2,2:50,1270.0,42,37,False,0,2026-12-12T02:04:05Z,(02:50) [Spurs] REF-INITIATED REVIEW (CALL OVERTURNED),5
+401909456,278,2,2:50,1270.0,42,37,False,0,2026-12-12T02:06:19Z,Neemias Queta enters the game for Mitchell Robinson,5
+401909456,279,2,2:41,1279.0,42,39,True,2,2026-12-12T02:07:18Z,Victor Wembanyama makes 1-foot alley oop dunk (De'Aaron Fox assists),3
+401909456,281,2,2:23,1297.0,45,39,True,3,2026-12-12T02:07:36Z,Paul George makes 26-foot three pointer,6
+401909456,282,2,2:07,1313.0,45,39,False,0,2026-12-12T02:07:52Z,Baylor Scheierman blocks Devin Vassell 's 3-foot driving layup,6
+401909456,283,2,2:07,1313.0,45,39,False,0,2026-12-12T02:07:53Z,Jayson Tatum defensive rebound,6
+401909456,285,2,2:01,1319.0,47,39,True,2,2026-12-12T02:07:58Z,Jayson Tatum makes running layup,8
+401909456,286,2,2:01,1319.0,47,39,False,0,2026-12-12T02:07:58Z,Julian Champagnie shooting foul,8
+401909456,288,2,2:01,1319.0,48,39,True,1,2026-12-12T02:08:54Z,Jayson Tatum makes free throw 1 of 1,9
+401909456,290,2,2:01,1319.0,48,39,False,0,2026-12-12T02:08:15Z,Mitchell Robinson enters the game for Neemias Queta,9
+401909456,292,2,2:01,1319.0,48,39,False,0,2026-12-12T02:08:28Z,Dylan Harper enters the game for Julian Champagnie,9
+401909456,293,2,1:42,1338.0,48,39,False,0,2026-12-12T02:09:17Z,Baylor Scheierman personal foul,9
+401909456,295,2,1:38,1342.0,48,39,False,0,2026-12-12T02:09:43Z,Victor Wembanyama misses driving layup,9
+401909456,296,2,1:38,1342.0,48,39,False,0,2026-12-12T02:09:45Z,Jayson Tatum defensive rebound,9
+401909456,297,2,1:23,1357.0,48,39,False,0,2026-12-12T02:09:58Z,Jayson Tatum misses 27-foot three point pullup jump shot,9
+401909456,298,2,1:23,1357.0,48,39,False,0,2026-12-12T02:10:00Z,Mitchell Robinson offensive rebound,9
+401909456,299,2,1:16,1364.0,48,39,False,0,2026-12-12T02:10:05Z,Baylor Scheierman misses 24-foot three point jumper,9
+401909456,300,2,1:16,1364.0,48,39,False,0,2026-12-12T02:10:07Z,Jayson Tatum offensive rebound,9
+401909456,301,2,1:00,1380.0,48,39,False,0,2026-12-12T02:10:21Z,Baylor Scheierman misses 21-foot fade away jump shot,9
+401909456,302,2,1:00,1380.0,48,39,False,0,2026-12-12T02:10:22Z,De'Aaron Fox defensive rebound,9
+401909456,303,2,45.0,1395.0,48,39,False,0,2026-12-12T02:10:36Z,Baylor Scheierman shooting foul,9
+401909456,305,2,45.0,1395.0,48,39,False,0,2026-12-12T02:11:22Z,Stephon Castle misses free throw 1 of 2,9
+401909456,306,2,45.0,1395.0,48,39,False,0,2026-12-12T02:11:22Z,Spurs offensive team rebound,9
+401909456,307,2,45.0,1395.0,48,40,True,1,2026-12-12T02:11:43Z,Stephon Castle makes free throw 2 of 2,8
+401909456,309,2,45.0,1395.0,48,40,False,0,2026-12-12T02:11:23Z,Payton Pritchard enters the game for Baylor Scheierman,8
+401909456,310,2,34.1,1405.9,50,40,True,2,2026-12-12T02:11:57Z,Mitchell Robinson makes 2-foot alley oop dunk (Paul George assists),10
+401909456,312,2,11.2,1428.8,50,40,False,0,2026-12-12T02:12:26Z,De'Aaron Fox misses driving layup,10
+401909456,313,2,11.2,1428.8,50,40,False,0,2026-12-12T02:12:28Z,Mitchell Robinson defensive rebound,10
+401909456,314,2,2.5,1437.5,50,40,False,0,2026-12-12T02:12:35Z,Devin Vassell shooting foul,10
+401909456,316,2,2.5,1437.5,51,40,True,1,2026-12-12T02:13:05Z,Jayson Tatum makes free throw 1 of 3,11
+401909456,317,2,2.5,1437.5,52,40,True,1,2026-12-12T02:13:20Z,Jayson Tatum makes free throw 2 of 3,12
+401909456,318,2,2.5,1437.5,53,40,True,1,2026-12-12T02:13:40Z,Jayson Tatum makes free throw 3 of 3,13
+401909456,321,2,2.5,1437.5,53,40,False,0,2026-12-12T02:13:20Z,Jordan Walsh enters the game for Paul George,13
+401909456,322,2,2.5,1437.5,53,40,False,0,2026-12-12T02:13:20Z,Baylor Scheierman enters the game for Payton Pritchard,13
+401909456,324,2,2.5,1437.5,53,40,False,0,2026-12-12T02:13:20Z,Julian Champagnie enters the game for Dylan Harper,13
+401909456,325,2,0.1,1439.9,53,40,False,0,2026-12-12T02:13:52Z,De'Aaron Fox misses heave jump shot,13
+401909456,326,2,0.1,1439.9,53,40,False,0,2026-12-12T02:13:52Z,Spurs offensive team rebound,13
+401909456,327,2,0.0,1440.0,53,40,False,0,2026-12-12T02:13:52Z,End of the 2nd Quarter,13
+401909456,330,3,12:00,1440.0,53,40,False,0,2026-12-12T02:31:04Z,Paul George enters the game for Mitchell Robinson,13
+401909456,331,3,12:00,1440.0,53,40,False,0,2026-12-12T02:31:04Z,Neemias Queta enters the game for Baylor Scheierman,13
+401909456,333,3,12:00,1440.0,53,40,False,0,2026-12-12T02:31:04Z,Dylan Harper enters the game for Julian Champagnie,13
+401909456,335,3,11:47,1453.0,53,40,False,0,2026-12-12T02:31:17Z,Neemias Queta misses 9-foot jumper,13
+401909456,336,3,11:47,1453.0,53,40,False,0,2026-12-12T02:31:18Z,Neemias Queta offensive rebound,13
+401909456,337,3,11:44,1456.0,53,40,False,0,2026-12-12T02:31:19Z,Neemias Queta misses two point shot,13
+401909456,338,3,11:44,1456.0,53,40,False,0,2026-12-12T02:31:20Z,De'Aaron Fox defensive rebound,13
+401909456,339,3,11:36,1464.0,53,40,False,0,2026-12-12T02:31:27Z,Neemias Queta shooting foul,13
+401909456,341,3,11:36,1464.0,53,40,False,0,2026-12-12T02:31:58Z,Devin Vassell misses free throw 1 of 3,13
+401909456,342,3,11:36,1464.0,53,40,False,0,2026-12-12T02:31:58Z,Spurs offensive team rebound,13
+401909456,343,3,11:36,1464.0,53,41,True,1,2026-12-12T02:32:14Z,Devin Vassell makes free throw 2 of 3,12
+401909456,344,3,11:36,1464.0,53,42,True,1,2026-12-12T02:32:31Z,Devin Vassell makes free throw 3 of 3,11
+401909456,345,3,11:17,1483.0,53,42,False,0,2026-12-12T02:32:52Z,Jordan Walsh misses 25-foot three point step back jumpshot,11
+401909456,346,3,11:17,1483.0,53,42,False,0,2026-12-12T02:32:54Z,Stephon Castle defensive rebound,11
+401909456,347,3,10:57,1503.0,53,45,True,3,2026-12-12T02:33:12Z,De'Aaron Fox makes 25-foot three point jumper (Stephon Castle assists),8
+401909456,349,3,10:40,1520.0,53,45,False,0,2026-12-12T02:33:30Z,Derrick White misses 9-foot pullup jump shot,8
+401909456,350,3,10:40,1520.0,53,45,False,0,2026-12-12T02:33:32Z,De'Aaron Fox defensive rebound,8
+401909456,351,3,10:34,1526.0,53,45,False,0,2026-12-12T02:33:35Z,Dylan Harper lost ball turnover (Derrick White steals),8
+401909456,353,3,10:29,1531.0,56,45,True,3,2026-12-12T02:33:40Z,Derrick White makes 25-foot running jump shot (Jayson Tatum assists),11
+401909456,355,3,10:08,1552.0,56,45,False,0,2026-12-12T02:34:01Z,Victor Wembanyama misses 26-foot three point jumper,11
+401909456,356,3,10:08,1552.0,56,45,False,0,2026-12-12T02:34:04Z,Jayson Tatum defensive rebound,11
+401909456,357,3,9:56,1564.0,56,45,False,0,2026-12-12T02:34:14Z,Paul George misses 18-foot pullup jump shot,11
+401909456,358,3,9:56,1564.0,56,45,False,0,2026-12-12T02:34:16Z,Spurs defensive team rebound,11
+401909456,360,3,9:41,1579.0,56,45,False,0,2026-12-12T02:34:40Z,Stephon Castle misses 28-foot three point jumper,11
+401909456,361,3,9:41,1579.0,56,45,False,0,2026-12-12T02:34:43Z,Celtics defensive team rebound,11
+401909456,363,3,9:32,1588.0,56,45,False,0,2026-12-12T02:35:03Z,De'Aaron Fox personal foul,11
+401909456,365,3,9:21,1599.0,56,45,False,0,2026-12-12T02:35:34Z,Jayson Tatum misses 26-foot three point pullup jump shot,11
+401909456,366,3,9:21,1599.0,56,45,False,0,2026-12-12T02:35:36Z,Victor Wembanyama defensive rebound,11
+401909456,367,3,9:07,1613.0,56,45,False,0,2026-12-12T02:35:49Z,De'Aaron Fox misses driving layup,11
+401909456,368,3,9:07,1613.0,56,45,False,0,2026-12-12T02:35:51Z,Jayson Tatum defensive rebound,11
+401909456,369,3,8:59,1621.0,56,45,False,0,2026-12-12T02:35:57Z,Jordan Walsh misses 24-foot running jump shot,11
+401909456,370,3,8:59,1621.0,56,45,False,0,2026-12-12T02:35:59Z,Devin Vassell defensive rebound,11
+401909456,371,3,8:51,1629.0,56,45,False,0,2026-12-12T02:36:04Z,Jordan Walsh blocks Stephon Castle 's 5-foot running layup,11
+401909456,372,3,8:51,1629.0,56,45,False,0,2026-12-12T02:36:05Z,Jayson Tatum defensive rebound,11
+401909456,374,3,8:44,1636.0,56,45,False,0,2026-12-12T02:36:11Z,Jordan Walsh misses 25-foot running jump shot,11
+401909456,375,3,8:44,1636.0,56,45,False,0,2026-12-12T02:36:13Z,Stephon Castle defensive rebound,11
+401909456,376,3,8:27,1653.0,56,45,False,0,2026-12-12T02:36:28Z,Derrick White shooting foul,11
+401909456,378,3,8:27,1653.0,56,45,False,0,2026-12-12T02:37:03Z,Stephon Castle misses free throw 1 of 2,11
+401909456,379,3,8:27,1653.0,56,45,False,0,2026-12-12T02:37:03Z,Spurs offensive team rebound,11
+401909456,380,3,8:27,1653.0,56,46,True,1,2026-12-12T02:37:32Z,Stephon Castle makes free throw 2 of 2,10
+401909456,382,3,8:27,1653.0,56,46,False,0,2026-12-12T02:37:04Z,Mitchell Robinson enters the game for Neemias Queta,10
+401909456,385,3,8:27,1653.0,56,46,False,0,2026-12-12T02:37:04Z,Carter Bryant enters the game for Dylan Harper,10
+401909456,386,3,8:27,1653.0,56,46,False,0,2026-12-12T02:37:04Z,Julian Champagnie enters the game for De'Aaron Fox,10
+401909456,387,3,8:14,1666.0,56,46,False,0,2026-12-12T02:37:45Z,Jayson Tatum misses 11-foot fade away jump shot,10
+401909456,388,3,8:14,1666.0,56,46,False,0,2026-12-12T02:37:48Z,Julian Champagnie defensive rebound,10
+401909456,389,3,8:07,1673.0,56,48,True,2,2026-12-12T02:37:52Z,Stephon Castle makes running layup (Devin Vassell assists),8
+401909456,391,3,7:48,1692.0,59,48,True,3,2026-12-12T02:38:11Z,Jordan Walsh makes 22-foot three point jumper (Paul George assists),11
+401909456,393,3,7:30,1710.0,59,48,False,0,2026-12-12T02:38:29Z,Jordan Walsh personal foul,11
+401909456,396,3,7:30,1710.0,59,48,False,0,2026-12-12T02:38:40Z,Baylor Scheierman enters the game for Jordan Walsh,11
+401909456,397,3,7:19,1721.0,59,48,False,0,2026-12-12T02:39:11Z,Victor Wembanyama misses 18-foot two point shot,11
+401909456,398,3,7:19,1721.0,59,48,False,0,2026-12-12T02:39:13Z,Jayson Tatum defensive rebound,11
+401909456,399,3,7:03,1737.0,59,48,False,0,2026-12-12T02:39:27Z,Jayson Tatum misses 25-foot three point jumper,11
+401909456,400,3,7:03,1737.0,59,48,False,0,2026-12-12T02:39:29Z,Mitchell Robinson offensive rebound,11
+401909456,401,3,6:59,1741.0,59,48,False,0,2026-12-12T02:39:31Z,Mitchell Robinson misses two point shot,11
+401909456,402,3,6:59,1741.0,59,48,False,0,2026-12-12T02:39:32Z,Victor Wembanyama defensive rebound,11
+401909456,403,3,6:50,1750.0,59,48,False,0,2026-12-12T02:39:40Z,Devin Vassell misses 15-foot turnaround jump shot,11
+401909456,404,3,6:50,1750.0,59,48,False,0,2026-12-12T02:39:42Z,Jayson Tatum defensive rebound,11
+401909456,405,3,6:38,1762.0,59,48,False,0,2026-12-12T02:39:52Z,Derrick White misses 22-foot three point jumper,11
+401909456,406,3,6:38,1762.0,59,48,False,0,2026-12-12T02:39:54Z,Celtics offensive team rebound,11
+401909456,408,3,6:36,1764.0,59,48,False,0,2026-12-12T02:39:54Z,Celtics Full timeout,11
+401909456,410,3,6:36,1764.0,59,48,False,0,2026-12-12T02:43:05Z,Neemias Queta enters the game for Mitchell Robinson,11
+401909456,412,3,6:36,1764.0,59,48,False,0,2026-12-12T02:43:05Z,Tarris Reed Jr. enters the game for Victor Wembanyama,11
+401909456,413,3,6:28,1772.0,62,48,True,3,2026-12-12T02:43:47Z,Derrick White makes 23-foot three point jumper (Paul George assists),14
+401909456,415,3,6:01,1799.0,62,48,False,0,2026-12-12T02:44:14Z,Stephon Castle misses 27-foot three point jumper,14
+401909456,416,3,6:01,1799.0,62,48,False,0,2026-12-12T02:44:17Z,Jayson Tatum defensive rebound,14
+401909456,417,3,5:46,1814.0,62,48,False,0,2026-12-12T02:44:30Z,Paul George misses 25-foot three point pullup jump shot,14
+401909456,418,3,5:46,1814.0,62,48,False,0,2026-12-12T02:44:32Z,Stephon Castle defensive rebound,14
+401909456,419,3,5:38,1822.0,62,50,True,2,2026-12-12T02:44:38Z,Carter Bryant makes 3-foot two point shot (Stephon Castle assists),12
+401909456,421,3,5:21,1839.0,62,50,False,0,2026-12-12T02:44:55Z,Stephon Castle shooting foul,12
+401909456,423,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:24Z,Neemias Queta misses free throw 1 of 2,12
+401909456,424,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:24Z,Celtics offensive team rebound,12
+401909456,425,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:44Z,Neemias Queta misses free throw 2 of 2,12
+401909456,427,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:25Z,Payton Pritchard enters the game for Paul George,12
+401909456,429,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:25Z,Dylan Harper enters the game for Julian Champagnie,12
+401909456,430,3,5:21,1839.0,62,50,False,0,2026-12-12T02:45:47Z,Dylan Harper defensive rebound,12
+401909456,431,3,5:15,1845.0,62,50,False,0,2026-12-12T02:45:51Z,Tarris Reed Jr. offensive foul,12
+401909456,433,3,5:15,1845.0,62,50,False,0,2026-12-12T02:45:51Z,Tarris Reed Jr. offensive foul turnover,12
+401909456,434,3,5:03,1857.0,62,50,False,0,2026-12-12T02:46:19Z,Derrick White misses 25-foot three point pullup jump shot,12
+401909456,435,3,5:03,1857.0,62,50,False,0,2026-12-12T02:46:20Z,Neemias Queta offensive rebound,12
+401909456,436,3,4:49,1871.0,62,50,False,0,2026-12-12T02:46:32Z,Carter Bryant blocks Neemias Queta 's 3-foot driving layup,12
+401909456,437,3,4:49,1871.0,62,50,False,0,2026-12-12T02:46:34Z,Neemias Queta offensive rebound,12
+401909456,438,3,4:47,1873.0,64,50,True,2,2026-12-12T02:46:35Z,Neemias Queta makes two point shot,14
+401909456,439,3,4:36,1884.0,64,50,False,0,2026-12-12T02:46:45Z,Stephon Castle misses driving layup,14
+401909456,440,3,4:36,1884.0,64,50,False,0,2026-12-12T02:46:46Z,Baylor Scheierman defensive rebound,14
+401909456,441,3,4:18,1902.0,64,50,False,0,2026-12-12T02:47:03Z,Carter Bryant blocks Jayson Tatum's layup,14
+401909456,442,3,4:18,1902.0,64,50,False,0,2026-12-12T02:47:04Z,Celtics offensive team rebound,14
+401909456,446,3,4:17,1903.0,64,50,False,0,2026-12-12T02:47:15Z,Harrison Barnes enters the game for Stephon Castle,14
+401909456,448,3,4:10,1910.0,64,50,False,0,2026-12-12T02:47:37Z,Payton Pritchard misses 19-foot step back jumpshot,14
+401909456,449,3,4:10,1910.0,64,50,False,0,2026-12-12T02:47:38Z,Derrick White offensive rebound,14
+401909456,450,3,3:55,1925.0,64,50,False,0,2026-12-12T02:47:52Z,Jayson Tatum misses 24-foot three point step back jumpshot,14
+401909456,451,3,3:55,1925.0,64,50,False,0,2026-12-12T02:47:53Z,Dylan Harper defensive rebound,14
+401909456,452,3,3:48,1932.0,64,53,True,3,2026-12-12T02:47:59Z,Devin Vassell makes 27-foot running jump shot (Dylan Harper assists),11
+401909456,454,3,3:45,1935.0,64,53,False,0,2026-12-12T02:48:02Z,Celtics Full timeout,11
+401909456,456,3,3:45,1935.0,64,53,False,0,2026-12-12T02:51:08Z,Sam Hauser enters the game for Derrick White,11
+401909456,457,3,3:29,1951.0,66,53,True,2,2026-12-12T02:52:09Z,Neemias Queta makes alley oop layup (Baylor Scheierman assists),13
+401909456,459,3,3:16,1964.0,66,53,False,0,2026-12-12T02:52:22Z,Dylan Harper misses 26-foot three point step back jumpshot,13
+401909456,460,3,3:16,1964.0,66,53,False,0,2026-12-12T02:52:25Z,Carter Bryant offensive rebound,13
+401909456,461,3,3:11,1969.0,66,53,False,0,2026-12-12T02:52:27Z,Devin Vassell misses 24-foot three point jumper,13
+401909456,462,3,3:11,1969.0,66,53,False,0,2026-12-12T02:52:28Z,Jayson Tatum defensive rebound,13
+401909456,463,3,3:01,1979.0,69,53,True,3,2026-12-12T02:52:36Z,Baylor Scheierman makes 25-foot three point jumper (Neemias Queta assists),16
+401909456,465,3,2:59,1981.0,69,53,False,0,2026-12-12T02:52:38Z,Spurs Full timeout,16
+401909456,467,3,2:59,1981.0,69,53,False,0,2026-12-12T02:53:50Z,Mitchell Robinson enters the game for Neemias Queta,16
+401909456,469,3,2:59,1981.0,69,53,False,0,2026-12-12T02:53:50Z,Victor Wembanyama enters the game for Tarris Reed Jr.,16
+401909456,470,3,2:48,1992.0,69,55,True,2,2026-12-12T02:54:36Z,Carter Bryant makes dunk (Dylan Harper assists),14
+401909456,472,3,2:28,2012.0,69,55,False,0,2026-12-12T02:54:57Z,Baylor Scheierman misses 11-foot fade away jump shot,14
+401909456,473,3,2:28,2012.0,69,55,False,0,2026-12-12T02:54:59Z,Harrison Barnes defensive rebound,14
+401909456,474,3,2:19,2021.0,69,55,False,0,2026-12-12T02:55:06Z,Dylan Harper misses 13-foot pullup jump shot,14
+401909456,475,3,2:19,2021.0,69,55,False,0,2026-12-12T02:55:07Z,Payton Pritchard defensive rebound,14
+401909456,476,3,2:09,2031.0,69,55,False,0,2026-12-12T02:55:15Z,Payton Pritchard misses 15-foot step back jumpshot,14
+401909456,477,3,2:09,2031.0,69,55,False,0,2026-12-12T02:55:17Z,Sam Hauser offensive rebound,14
+401909456,478,3,1:58,2042.0,69,55,False,0,2026-12-12T02:55:27Z,Jayson Tatum misses 6-foot pullup jump shot,14
+401909456,479,3,1:58,2042.0,69,55,False,0,2026-12-12T02:55:28Z,Spurs defensive team rebound,14
+401909456,480,3,1:54,2046.0,69,55,False,0,2026-12-12T02:55:30Z,Mitchell Robinson loose ball foul,14
+401909456,483,3,1:54,2046.0,69,55,False,0,2026-12-12T02:55:39Z,Julian Champagnie enters the game for Devin Vassell,14
+401909456,484,3,1:38,2062.0,69,55,False,0,2026-12-12T02:56:14Z,Victor Wembanyama misses 23-foot three point jumper,14
+401909456,485,3,1:38,2062.0,69,55,False,0,2026-12-12T02:56:17Z,Baylor Scheierman defensive rebound,14
+401909456,486,3,1:16,2084.0,69,55,False,0,2026-12-12T02:56:37Z,Sam Hauser misses 23-foot three point jumper,14
+401909456,487,3,1:16,2084.0,69,55,False,0,2026-12-12T02:56:38Z,Baylor Scheierman offensive rebound,14
+401909456,488,3,1:01,2099.0,69,55,False,0,2026-12-12T02:56:51Z,Payton Pritchard misses 12-foot pullup jump shot,14
+401909456,489,3,1:01,2099.0,69,55,False,0,2026-12-12T02:56:52Z,Victor Wembanyama defensive rebound,14
+401909456,490,3,53.9,2106.1,69,57,True,2,2026-12-12T02:56:59Z,Dylan Harper makes running layup (Victor Wembanyama assists),12
+401909456,492,3,33.0,2127.0,71,57,True,2,2026-12-12T02:57:23Z,Jayson Tatum makes 12-foot pullup jump shot (Payton Pritchard assists),14
+401909456,494,3,11.0,2149.0,71,59,True,2,2026-12-12T02:57:50Z,Victor Wembanyama makes 10-foot two point shot,12
+401909456,495,3,3.5,2156.5,71,59,False,0,2026-12-12T02:58:01Z,Jayson Tatum out of bounds lost ball turnover,12
+401909456,497,3,3.5,2156.5,71,59,False,0,2026-12-12T02:58:10Z,Jordan Walsh enters the game for Payton Pritchard,12
+401909456,499,3,3.5,2156.5,71,59,False,0,2026-12-12T02:58:10Z,Devin Vassell enters the game for Carter Bryant,12
+401909456,501,3,0.0,2160.0,71,59,False,0,2026-12-12T02:58:55Z,Dylan Harper misses 39-foot three point pullup jump shot,12
+401909456,502,3,0.0,2160.0,71,59,False,0,2026-12-12T02:58:55Z,Spurs offensive team rebound,12
+401909456,503,3,0.0,2160.0,71,59,False,0,2026-12-12T02:58:55Z,End of the 3rd Quarter,12
+401909456,507,4,12:00,2160.0,71,59,False,0,2026-12-12T03:02:44Z,Derrick White enters the game for Jayson Tatum,12
+401909456,508,4,12:00,2160.0,71,59,False,0,2026-12-12T03:02:44Z,Payton Pritchard enters the game for Sam Hauser,12
+401909456,509,4,12:00,2160.0,71,59,False,0,2026-12-12T03:02:44Z,Paul George enters the game for Jordan Walsh,12
+401909456,512,4,12:00,2160.0,71,59,False,0,2026-12-12T03:02:44Z,Carter Bryant enters the game for Harrison Barnes,12
+401909456,513,4,12:00,2160.0,71,59,False,0,2026-12-12T03:02:44Z,Jordan McLaughlin enters the game for Devin Vassell,12
+401909456,515,4,11:50,2170.0,71,61,True,2,2026-12-12T03:02:53Z,Dylan Harper makes 1-foot two point shot,10
+401909456,516,4,11:33,2187.0,71,61,False,0,2026-12-12T03:03:10Z,Paul George misses 24-foot three point step back jumpshot,10
+401909456,517,4,11:33,2187.0,71,61,False,0,2026-12-12T03:03:12Z,Baylor Scheierman offensive rebound,10
+401909456,522,4,11:18,2202.0,71,61,False,0,2026-12-12T03:03:48Z,Derrick White misses 25-foot three point pullup jump shot,10
+401909456,523,4,11:18,2202.0,71,61,False,0,2026-12-12T03:03:49Z,Victor Wembanyama defensive rebound,10
+401909456,524,4,10:59,2221.0,71,61,False,0,2026-12-12T03:04:06Z,Carter Bryant misses 28-foot three point jumper,10
+401909456,525,4,10:59,2221.0,71,61,False,0,2026-12-12T03:04:09Z,Derrick White defensive rebound,10
+401909456,526,4,10:48,2232.0,71,61,False,0,2026-12-12T03:04:18Z,Baylor Scheierman misses 25-foot three point jumper,10
+401909456,527,4,10:48,2232.0,71,61,False,0,2026-12-12T03:04:20Z,Victor Wembanyama defensive rebound,10
+401909456,528,4,10:36,2244.0,71,61,False,0,2026-12-12T03:04:30Z,Victor Wembanyama misses 28-foot three point pullup jump shot,10
+401909456,529,4,10:36,2244.0,71,61,False,0,2026-12-12T03:04:31Z,Baylor Scheierman defensive rebound,10
+401909456,530,4,10:21,2259.0,71,61,False,0,2026-12-12T03:04:45Z,Baylor Scheierman misses 24-foot three point jumper,10
+401909456,531,4,10:21,2259.0,71,61,False,0,2026-12-12T03:04:47Z,Carter Bryant defensive rebound,10
+401909456,532,4,10:04,2276.0,71,61,False,0,2026-12-12T03:05:02Z,Dylan Harper out of bounds lost ball turnover,10
+401909456,535,4,10:04,2276.0,71,61,False,0,2026-12-12T03:05:07Z,Stephon Castle enters the game for Dylan Harper,10
+401909456,536,4,10:04,2276.0,71,61,False,0,2026-12-12T03:05:07Z,Harrison Barnes enters the game for Carter Bryant,10
+401909456,537,4,9:55,2285.0,71,61,False,0,2026-12-12T03:05:36Z,Julian Champagnie personal foul,10
+401909456,540,4,9:55,2285.0,71,61,False,0,2026-12-12T03:05:43Z,Neemias Queta enters the game for Mitchell Robinson,10
+401909456,541,4,9:49,2291.0,71,61,False,0,2026-12-12T03:06:07Z,Payton Pritchard misses 25-foot three point pullup jump shot,10
+401909456,542,4,9:49,2291.0,71,61,False,0,2026-12-12T03:06:09Z,Harrison Barnes defensive rebound,10
+401909456,543,4,9:43,2297.0,71,63,True,2,2026-12-12T03:06:14Z,Victor Wembanyama makes 2-foot running dunk (Stephon Castle assists),8
+401909456,545,4,9:43,2297.0,71,63,False,0,2026-12-12T03:06:14Z,Baylor Scheierman shooting foul,8
+401909456,547,4,9:43,2297.0,71,64,True,1,2026-12-12T03:06:49Z,Victor Wembanyama makes free throw 1 of 1,7
+401909456,548,4,9:27,2313.0,71,64,False,0,2026-12-12T03:07:07Z,Neemias Queta offensive foul,7
+401909456,550,4,9:27,2313.0,71,64,False,0,2026-12-12T03:07:07Z,Neemias Queta offensive foul turnover,7
+401909456,552,4,9:27,2313.0,71,64,False,0,2026-12-12T03:07:16Z,Sam Hauser enters the game for Baylor Scheierman,7
+401909456,553,4,9:14,2326.0,71,66,True,2,2026-12-12T03:07:50Z,Victor Wembanyama makes 19-foot jumper (Stephon Castle assists),5
+401909456,555,4,8:55,2345.0,73,66,True,2,2026-12-12T03:08:10Z,Paul George makes 8-foot pullup jump shot (Neemias Queta assists),7
+401909456,557,4,8:34,2366.0,73,68,True,2,2026-12-12T03:08:31Z,Stephon Castle makes driving layup,5
+401909456,558,4,8:33,2367.0,73,68,False,0,2026-12-12T03:08:31Z,Celtics Full timeout,5
+401909456,561,4,8:33,2367.0,73,68,False,0,2026-12-12T03:11:53Z,Jayson Tatum enters the game for Neemias Queta,5
+401909456,562,4,8:33,2367.0,73,68,False,0,2026-12-12T03:11:53Z,Mitchell Robinson enters the game for Sam Hauser,5
+401909456,563,4,8:11,2389.0,73,68,False,0,2026-12-12T03:12:40Z,Jordan McLaughlin blocks Payton Pritchard 's 10-foot pullup jump shot,5
+401909456,564,4,8:11,2389.0,73,68,False,0,2026-12-12T03:12:41Z,Jordan McLaughlin defensive rebound,5
+401909456,566,4,7:51,2409.0,73,70,True,2,2026-12-12T03:12:59Z,Victor Wembanyama makes 18-foot jumper (Julian Champagnie assists),3
+401909456,568,4,7:39,2421.0,73,70,False,0,2026-12-12T03:13:12Z,Julian Champagnie personal foul,3
+401909456,570,4,7:30,2430.0,76,70,True,3,2026-12-12T03:13:44Z,Paul George makes 23-foot three point jumper (Derrick White assists),6
+401909456,572,4,7:04,2456.0,76,70,False,0,2026-12-12T03:14:10Z,Victor Wembanyama misses 18-foot pullup jump shot,6
+401909456,573,4,7:04,2456.0,76,70,False,0,2026-12-12T03:14:12Z,Jayson Tatum defensive rebound,6
+401909456,574,4,6:44,2476.0,76,70,False,0,2026-12-12T03:14:30Z,Payton Pritchard misses 23-foot three point jumper,6
+401909456,575,4,6:44,2476.0,76,70,False,0,2026-12-12T03:14:32Z,Julian Champagnie defensive rebound,6
+401909456,576,4,6:33,2487.0,76,70,False,0,2026-12-12T03:14:41Z,Paul George personal foul,6
+401909456,578,4,6:33,2487.0,76,70,False,0,2026-12-12T03:14:41Z,Spurs Full timeout,6
+401909456,582,4,6:33,2487.0,76,70,False,0,2026-12-12T03:18:05Z,Dylan Harper enters the game for Julian Champagnie,6
+401909456,583,4,6:33,2487.0,76,70,False,0,2026-12-12T03:18:05Z,Carter Bryant enters the game for Jordan McLaughlin,6
+401909456,584,4,6:33,2487.0,76,70,False,0,2026-12-12T03:18:05Z,Devin Vassell enters the game for Harrison Barnes,6
+401909456,585,4,6:19,2501.0,76,72,True,2,2026-12-12T03:19:09Z,Victor Wembanyama makes 20-foot jumper (Dylan Harper assists),4
+401909456,587,4,5:56,2524.0,76,72,False,0,2026-12-12T03:19:33Z,Carter Bryant shooting foul,4
+401909456,589,4,5:56,2524.0,77,72,True,1,2026-12-12T03:20:09Z,Derrick White makes free throw 1 of 3,5
+401909456,590,4,5:56,2524.0,78,72,True,1,2026-12-12T03:20:32Z,Derrick White makes free throw 2 of 3,6
+401909456,591,4,5:56,2524.0,79,72,True,1,2026-12-12T03:20:57Z,Derrick White makes free throw 3 of 3,7
+401909456,592,4,5:37,2543.0,79,72,False,0,2026-12-12T03:21:22Z,Stephon Castle misses 26-foot three point jumper,7
+401909456,593,4,5:37,2543.0,79,72,False,0,2026-12-12T03:21:24Z,Paul George defensive rebound,7
+401909456,594,4,5:26,2554.0,82,72,True,3,2026-12-12T03:21:32Z,Paul George makes 25-foot three pointer,10
+401909456,595,4,5:11,2569.0,82,72,False,0,2026-12-12T03:21:47Z,Dylan Harper misses 12-foot turnaround jump shot,10
+401909456,596,4,5:11,2569.0,82,72,False,0,2026-12-12T03:21:50Z,Derrick White defensive rebound,10
+401909456,597,4,4:52,2588.0,82,72,False,0,2026-12-12T03:22:07Z,Jayson Tatum misses 9-foot pullup jump shot,10
+401909456,598,4,4:52,2588.0,82,72,False,0,2026-12-12T03:22:08Z,Victor Wembanyama defensive rebound,10
+401909456,599,4,4:45,2595.0,82,72,False,0,2026-12-12T03:22:14Z,Mitchell Robinson shooting foul,10
+401909456,601,4,4:45,2595.0,82,72,False,0,2026-12-12T03:22:47Z,Victor Wembanyama misses free throw 1 of 2,10
+401909456,602,4,4:45,2595.0,82,72,False,0,2026-12-12T03:22:47Z,Spurs offensive team rebound,10
+401909456,603,4,4:45,2595.0,82,73,True,1,2026-12-12T03:23:17Z,Victor Wembanyama makes free throw 2 of 2,9
+401909456,605,4,4:45,2595.0,82,73,False,0,2026-12-12T03:22:48Z,Neemias Queta enters the game for Mitchell Robinson,9
+401909456,607,4,4:45,2595.0,82,73,False,0,2026-12-12T03:22:48Z,Julian Champagnie enters the game for Dylan Harper,9
+401909456,608,4,4:26,2614.0,82,73,False,0,2026-12-12T03:23:38Z,Derrick White misses 25-foot three point step back jumpshot,9
+401909456,609,4,4:26,2614.0,82,73,False,0,2026-12-12T03:23:39Z,Julian Champagnie defensive rebound,9
+401909456,610,4,4:18,2622.0,82,73,False,0,2026-12-12T03:23:46Z,Paul George personal foul,9
+401909456,613,4,4:18,2622.0,82,73,False,0,2026-12-12T03:24:05Z,Dylan Harper enters the game for Carter Bryant,9
+401909456,614,4,4:10,2630.0,82,73,False,0,2026-12-12T03:24:38Z,Julian Champagnie misses 24-foot three point jumper,9
+401909456,615,4,4:10,2630.0,82,73,False,0,2026-12-12T03:24:40Z,Jayson Tatum defensive rebound,9
+401909456,616,4,4:00,2640.0,84,73,True,2,2026-12-12T03:24:48Z,Paul George makes running dunk (Jayson Tatum assists),11
+401909456,618,4,3:58,2642.0,84,73,False,0,2026-12-12T03:24:50Z,Spurs Full timeout,11
+401909456,619,4,3:44,2656.0,84,73,False,0,2026-12-12T03:27:01Z,Victor Wembanyama misses 28-foot three point jumper,11
+401909456,620,4,3:44,2656.0,84,73,False,0,2026-12-12T03:27:03Z,Jayson Tatum defensive rebound,11
+401909456,621,4,3:25,2675.0,87,73,True,3,2026-12-12T03:27:20Z,Paul George makes 23-foot three point jumper (Jayson Tatum assists),14
+401909456,623,4,3:14,2686.0,87,75,True,2,2026-12-12T03:27:31Z,Dylan Harper makes driving layup,12
+401909456,624,4,3:14,2686.0,87,75,False,0,2026-12-12T03:27:31Z,Payton Pritchard shooting foul,12
+401909456,626,4,3:14,2686.0,87,76,True,1,2026-12-12T03:28:03Z,Dylan Harper makes free throw 1 of 1,11
+401909456,628,4,3:14,2686.0,87,76,False,0,2026-12-12T03:27:42Z,Baylor Scheierman enters the game for Payton Pritchard,11
+401909456,629,4,3:02,2698.0,87,76,False,0,2026-12-12T03:28:16Z,Paul George misses 28-foot three point jumper,11
+401909456,630,4,3:02,2698.0,87,76,False,0,2026-12-12T03:28:18Z,Neemias Queta offensive rebound,11
+401909456,631,4,2:58,2702.0,87,76,False,0,2026-12-12T03:28:20Z,Neemias Queta misses two point shot,11
+401909456,632,4,2:58,2702.0,87,76,False,0,2026-12-12T03:28:21Z,Baylor Scheierman offensive rebound,11
+401909456,633,4,2:49,2711.0,87,76,False,0,2026-12-12T03:28:29Z,Jayson Tatum misses 25-foot three point step back jumpshot,11
+401909456,634,4,2:49,2711.0,87,76,False,0,2026-12-12T03:28:31Z,Dylan Harper defensive rebound,11
+401909456,635,4,2:42,2718.0,87,78,True,2,2026-12-12T03:28:36Z,Dylan Harper makes running layup,9
+401909456,636,4,2:18,2742.0,90,78,True,3,2026-12-12T03:29:00Z,Derrick White makes 26-foot three pointer (Neemias Queta assists),12
+401909456,641,4,1:54,2766.0,90,78,False,0,2026-12-12T03:29:36Z,Mitchell Robinson enters the game for Neemias Queta,12
+401909456,644,4,1:52,2768.0,90,78,False,0,2026-12-12T03:30:01Z,Dylan Harper lost ball turnover (Baylor Scheierman steals),12
+401909456,646,4,1:38,2782.0,90,78,False,0,2026-12-12T03:30:15Z,Paul George misses 26-foot three point jumper,12
+401909456,647,4,1:38,2782.0,90,78,False,0,2026-12-12T03:30:19Z,Baylor Scheierman offensive rebound,12
+401909456,648,4,1:21,2799.0,90,78,False,0,2026-12-12T03:30:33Z,Paul George lost ball turnover (Dylan Harper steals),12
+401909456,650,4,1:17,2803.0,90,81,True,3,2026-12-12T03:30:37Z,Devin Vassell makes 26-foot running jump shot (Stephon Castle assists),9
+401909456,652,4,1:09,2811.0,90,81,False,0,2026-12-12T03:30:45Z,Julian Champagnie personal foul,9
+401909456,655,4,1:09,2811.0,90,81,False,0,2026-12-12T03:30:59Z,Carter Bryant enters the game for Julian Champagnie,9
+401909456,656,4,1:03,2817.0,90,81,False,0,2026-12-12T03:31:14Z,Devin Vassell personal foul,9
+401909456,658,4,1:03,2817.0,91,81,True,1,2026-12-12T03:31:55Z,Derrick White makes free throw 1 of 2,10
+401909456,659,4,1:03,2817.0,92,81,True,1,2026-12-12T03:32:22Z,Derrick White makes free throw 2 of 2,11
+401909456,660,4,56.4,2823.6,92,84,True,3,2026-12-12T03:32:33Z,Stephon Castle makes 24-foot three point step back jumpshot,8
+401909456,662,4,39.9,2840.1,92,84,False,0,2026-12-12T03:33:21Z,Derrick White misses 14-foot turnaround jump shot,8
+401909456,663,4,39.9,2840.1,92,84,False,0,2026-12-12T03:33:24Z,Mitchell Robinson offensive rebound,8
+401909456,664,4,29.2,2850.8,92,84,False,0,2026-12-12T03:33:32Z,Devin Vassell personal foul,8
+401909456,666,4,29.2,2850.8,93,84,True,1,2026-12-12T03:34:06Z,Paul George makes free throw 1 of 2,9
+401909456,667,4,29.2,2850.8,94,84,True,1,2026-12-12T03:34:29Z,Paul George makes free throw 2 of 2,10
+401909456,668,4,29.2,2850.8,94,84,False,0,2026-12-12T03:34:29Z,Spurs Full timeout,10
+401909456,670,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,Neemias Queta enters the game for Mitchell Robinson,10
+401909456,676,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,Jordan McLaughlin enters the game for Stephon Castle,10
+401909456,677,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,Tarris Reed Jr. enters the game for Devin Vassell,10
+401909456,678,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,Ja'Kobi Gillespie enters the game for Victor Wembanyama,10
+401909456,679,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,David Jones Garcia enters the game for Dylan Harper,10
+401909456,680,4,29.2,2850.8,94,84,False,0,2026-12-12T03:35:36Z,Maliq Brown enters the game for Carter Bryant,10
+401909456,681,4,25.1,2854.9,94,84,False,0,2026-12-12T03:36:42Z,Jordan McLaughlin misses driving layup,10
+401909456,682,4,25.1,2854.9,94,84,False,0,2026-12-12T03:36:43Z,Tarris Reed Jr. offensive rebound,10
+401909456,683,4,17.6,2862.4,94,84,False,0,2026-12-12T03:36:49Z,Ja'Kobi Gillespie misses driving layup,10
+401909456,684,4,17.6,2862.4,94,84,False,0,2026-12-12T03:36:50Z,Jayson Tatum defensive rebound,10
+401909456,686,4,0.0,2880.0,94,84,False,0,2026-12-12T03:37:07Z,End of the 4th Quarter,10
+401909456,687,4,0.0,2880.0,94,84,False,0,2026-12-12T03:37:07Z,End of Game,10

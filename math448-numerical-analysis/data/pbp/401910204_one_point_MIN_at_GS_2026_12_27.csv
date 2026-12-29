@@ -1,0 +1,531 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401910204,4,1,12:00,0.0,0,0,False,0,2026-12-28T01:42:54Z,delay of game violation,0
+401910204,6,1,12:00,0.0,0,0,False,0,2026-12-28T01:42:55Z,Rudy Gobert vs. Yaxel Lendeborg (Jaden McDaniels gains possession),0
+401910204,9,1,11:47,13.0,0,2,True,2,2026-12-28T01:43:07Z,LaMelo Ball makes 15-foot driving floating jump shot,-2
+401910204,10,1,11:22,38.0,0,2,False,0,2026-12-28T01:43:32Z,Rudy Gobert shooting foul,-2
+401910204,12,1,11:22,38.0,1,2,True,1,2026-12-28T01:43:56Z,Draymond Green makes free throw 1 of 2,-1
+401910204,13,1,11:22,38.0,1,2,False,0,2026-12-28T01:44:09Z,Draymond Green misses free throw 2 of 2,-1
+401910204,14,1,11:22,38.0,1,2,False,0,2026-12-28T01:44:11Z,Jaden McDaniels defensive rebound,-1
+401910204,15,1,11:11,49.0,1,2,False,0,2026-12-28T01:44:20Z,Ayo Dosunmu misses 25-foot three point pullup jump shot,-1
+401910204,16,1,11:09,51.0,1,2,False,0,2026-12-28T01:44:21Z,Yaxel Lendeborg defensive rebound,-1
+401910204,17,1,11:02,58.0,1,2,False,0,2026-12-28T01:44:28Z,Ayo Dosunmu shooting foul,-1
+401910204,19,1,11:02,58.0,2,2,True,1,2026-12-28T01:44:55Z,Stephen Curry makes free throw 1 of 2,0
+401910204,20,1,11:02,58.0,3,2,True,1,2026-12-28T01:45:09Z,Stephen Curry makes free throw 2 of 2,1
+401910204,21,1,10:50,70.0,3,2,False,0,2026-12-28T01:45:23Z,LaMelo Ball misses driving layup,1
+401910204,22,1,10:49,71.0,3,2,False,0,2026-12-28T01:45:24Z,Brandin Podziemski defensive rebound,1
+401910204,23,1,10:31,89.0,3,2,False,0,2026-12-28T01:45:43Z,Brandin Podziemski misses driving floating jump shot,1
+401910204,24,1,10:30,90.0,3,2,False,0,2026-12-28T01:45:44Z,LaMelo Ball defensive rebound,1
+401910204,25,1,10:12,108.0,3,5,True,3,2026-12-28T01:46:02Z,Jaden McDaniels makes 22-foot three point jumper (Ayo Dosunmu assists),-2
+401910204,27,1,10:03,117.0,3,5,False,0,2026-12-28T01:46:10Z,Gui Santos discontinue dribble turnover,-2
+401910204,28,1,9:58,122.0,3,5,False,0,2026-12-28T01:46:35Z,LaMelo Ball discontinue dribble turnover,-2
+401910204,29,1,9:48,132.0,6,5,True,3,2026-12-28T01:46:56Z,Stephen Curry makes 26-foot three pointer,1
+401910204,30,1,9:22,158.0,6,5,False,0,2026-12-28T01:47:22Z,Jonathan Kuminga misses 26-foot three point jumper,1
+401910204,31,1,9:20,160.0,6,5,False,0,2026-12-28T01:47:25Z,Gui Santos defensive rebound,1
+401910204,32,1,9:08,172.0,8,5,True,2,2026-12-28T01:47:36Z,Draymond Green makes 2-foot layup (Yaxel Lendeborg assists),3
+401910204,34,1,8:48,192.0,8,7,True,2,2026-12-28T01:47:56Z,Jonathan Kuminga makes 10-foot pullup jump shot (LaMelo Ball assists),1
+401910204,36,1,8:34,206.0,11,7,True,3,2026-12-28T01:48:10Z,Yaxel Lendeborg makes 24-foot three point jumper (Brandin Podziemski assists),4
+401910204,78,1,8:19,221.0,11,7,False,0,2026-12-28T01:48:25Z,Gui Santos blocks Jonathan Kuminga 's 23-foot three point jumper,4
+401910204,80,1,8:18,222.0,11,7,False,0,2026-12-28T01:48:26Z,Timberwolves offensive team rebound,4
+401910204,39,1,8:08,232.0,11,7,False,0,2026-12-28T01:48:59Z,Jaden McDaniels misses 25-foot three point jumper,4
+401910204,40,1,8:05,235.0,11,7,False,0,2026-12-28T01:49:02Z,Stephen Curry defensive rebound,4
+401910204,41,1,7:57,243.0,11,7,False,0,2026-12-28T01:49:10Z,Gui Santos misses 23-foot three point jumper,4
+401910204,42,1,7:54,246.0,11,7,False,0,2026-12-28T01:49:14Z,Yaxel Lendeborg offensive rebound,4
+401910204,43,1,7:44,256.0,11,7,False,0,2026-12-28T01:49:24Z,Brandin Podziemski misses 26-foot three point jumper,4
+401910204,44,1,7:41,259.0,11,7,False,0,2026-12-28T01:49:26Z,Jonathan Kuminga defensive rebound,4
+401910204,45,1,7:35,265.0,11,7,False,0,2026-12-28T01:49:33Z,Draymond Green personal foul,4
+401910204,48,1,7:35,265.0,11,7,False,0,2026-12-28T01:49:33Z,Timberwolves Full timeout,4
+401910204,49,1,7:35,265.0,11,7,False,0,2026-12-28T01:49:51Z,(07:35) [Timberwolves] COACH'S CHALLENGE (CALL OVERTURNED) [Timberwolves] retain their timeout,4
+401910204,52,1,7:35,265.0,11,7,False,0,2026-12-28T01:52:27Z,Gary Payton II enters the game for Gui Santos,4
+401910204,53,1,7:35,265.0,11,7,False,0,2026-12-28T01:52:27Z,Will Richard enters the game for Brandin Podziemski,4
+401910204,54,1,7:29,271.0,11,7,False,0,2026-12-28T01:53:07Z,Rudy Gobert misses dunk,4
+401910204,55,1,7:28,272.0,11,7,False,0,2026-12-28T01:53:08Z,Yaxel Lendeborg defensive rebound,4
+401910204,56,1,7:16,284.0,13,7,True,2,2026-12-28T01:53:21Z,Draymond Green makes 6-foot two point shot (Will Richard assists),6
+401910204,58,1,6:58,302.0,13,7,False,0,2026-12-28T01:53:39Z,Jaden McDaniels misses 6-foot pullup jump shot,6
+401910204,59,1,6:56,304.0,13,7,False,0,2026-12-28T01:53:41Z,Draymond Green defensive rebound,6
+401910204,60,1,6:49,311.0,13,7,False,0,2026-12-28T01:53:48Z,"Will Richard bad pass
+turnover (Jonathan Kuminga steals)",6
+401910204,62,1,6:45,315.0,13,7,False,0,2026-12-28T01:53:51Z,Ayo Dosunmu misses running layup,6
+401910204,63,1,6:44,316.0,13,7,False,0,2026-12-28T01:53:52Z,Yaxel Lendeborg defensive rebound,6
+401910204,64,1,6:40,320.0,13,7,False,0,2026-12-28T01:53:56Z,Will Richard misses 26-foot running jump shot,6
+401910204,65,1,6:38,322.0,13,7,False,0,2026-12-28T01:53:58Z,Rudy Gobert defensive rebound,6
+401910204,66,1,6:34,326.0,13,7,False,0,2026-12-28T01:54:03Z,"Rudy Gobert bad pass
+turnover (Stephen Curry steals)",6
+401910204,68,1,6:32,328.0,13,7,False,0,2026-12-28T01:54:05Z,Yaxel Lendeborg misses 27-foot three point jumper,6
+401910204,69,1,6:30,330.0,13,7,False,0,2026-12-28T01:54:07Z,Rudy Gobert defensive rebound,6
+401910204,70,1,6:25,335.0,13,7,False,0,2026-12-28T01:54:12Z,Jonathan Kuminga offensive charge,6
+401910204,72,1,6:25,335.0,13,7,False,0,2026-12-28T01:54:12Z,Jonathan Kuminga offensive foul turnover,6
+401910204,74,1,6:25,335.0,13,7,False,0,2026-12-28T01:54:23Z,Al Horford enters the game for Draymond Green,6
+401910204,75,1,6:12,348.0,13,7,False,0,2026-12-28T01:54:52Z,Yaxel Lendeborg offensive foul,6
+401910204,77,1,6:12,348.0,13,7,False,0,2026-12-28T01:54:52Z,Yaxel Lendeborg offensive foul turnover,6
+401910204,81,1,5:58,362.0,13,9,True,2,2026-12-28T01:55:21Z,Jaden McDaniels makes 6-foot driving floating jump shot (Ayo Dosunmu assists),4
+401910204,83,1,5:46,374.0,13,9,False,0,2026-12-28T01:55:33Z,Stephen Curry misses two point shot,4
+401910204,84,1,5:45,375.0,13,9,False,0,2026-12-28T01:55:34Z,Jaden McDaniels defensive rebound,4
+401910204,85,1,5:36,384.0,13,9,False,0,2026-12-28T01:55:43Z,Jonathan Kuminga misses 24-foot three point pullup jump shot,4
+401910204,86,1,5:30,390.0,13,9,False,0,2026-12-28T01:55:49Z,Stephen Curry defensive rebound,4
+401910204,87,1,5:24,396.0,13,9,False,0,2026-12-28T01:55:55Z,Jaden McDaniels shooting foul,4
+401910204,89,1,5:24,396.0,14,9,True,1,2026-12-28T01:56:24Z,Yaxel Lendeborg makes free throw 1 of 2,5
+401910204,92,1,5:24,396.0,14,9,False,0,2026-12-28T01:56:25Z,Brandon Williams enters the game for Will Richard,5
+401910204,93,1,5:24,396.0,14,9,False,0,2026-12-28T01:56:25Z,Brandin Podziemski enters the game for Stephen Curry,5
+401910204,95,1,5:24,396.0,14,9,False,0,2026-12-28T01:56:25Z,Zyon Pullin enters the game for LaMelo Ball,5
+401910204,96,1,5:24,396.0,15,9,True,1,2026-12-28T01:56:54Z,Yaxel Lendeborg makes free throw 2 of 2,6
+401910204,97,1,5:04,416.0,15,9,False,0,2026-12-28T01:57:17Z,"Zyon Pullin bad pass
+turnover (Yaxel Lendeborg steals)",6
+401910204,99,1,4:58,422.0,18,9,True,3,2026-12-28T01:57:22Z,Brandin Podziemski makes 26-foot running pullup jump shot (Yaxel Lendeborg assists),9
+401910204,101,1,4:46,434.0,18,11,True,2,2026-12-28T01:57:34Z,Jonathan Kuminga makes driving layup,7
+401910204,102,1,4:28,452.0,18,11,False,0,2026-12-28T01:57:52Z,Brandin Podziemski misses 27-foot three point pullup jump shot,7
+401910204,103,1,4:26,454.0,18,11,False,0,2026-12-28T01:57:54Z,Zyon Pullin defensive rebound,7
+401910204,104,1,4:04,476.0,18,13,True,2,2026-12-28T01:58:16Z,Rudy Gobert makes 1-foot dunk (Jaden McDaniels assists),5
+401910204,106,1,3:52,488.0,18,13,False,0,2026-12-28T01:58:29Z,Gary Payton II misses layup,5
+401910204,107,1,3:50,490.0,18,13,False,0,2026-12-28T01:58:31Z,Jaden McDaniels defensive rebound,5
+401910204,108,1,3:38,502.0,18,13,False,0,2026-12-28T01:58:43Z,"Jaden McDaniels bad pass
+turnover (Brandin Podziemski steals)",5
+401910204,110,1,3:32,508.0,20,13,True,2,2026-12-28T01:58:48Z,Yaxel Lendeborg makes 2-foot running dunk (Brandin Podziemski assists),7
+401910204,112,1,3:20,520.0,20,13,False,0,2026-12-28T01:59:01Z,"Zyon Pullin bad pass
+turnover (Al Horford steals)",7
+401910204,114,1,3:11,529.0,20,13,False,0,2026-12-28T01:59:10Z,Al Horford misses 26-foot three point jumper,7
+401910204,115,1,3:09,531.0,20,13,False,0,2026-12-28T01:59:11Z,Rudy Gobert defensive rebound,7
+401910204,116,1,3:00,540.0,20,13,False,0,2026-12-28T01:59:21Z,Jonathan Kuminga misses two point shot,7
+401910204,117,1,2:58,542.0,20,13,False,0,2026-12-28T01:59:23Z,Al Horford defensive rebound,7
+401910204,118,1,2:53,547.0,20,13,False,0,2026-12-28T01:59:28Z,Brandon Williams misses 26-foot running jump shot,7
+401910204,119,1,2:51,549.0,20,13,False,0,2026-12-28T01:59:30Z,Warriors offensive team rebound,7
+401910204,121,1,2:50,550.0,20,13,False,0,2026-12-28T01:59:30Z,Warriors Full timeout,7
+401910204,122,1,2:50,550.0,20,13,False,0,2026-12-28T02:00:21Z,(02:50) [Warriors] COACH'S CHALLENGE (CALL OVERTURNED) [Warriors] retain their timeout,7
+401910204,125,1,2:50,550.0,20,13,False,0,2026-12-28T02:02:35Z,Georges Niang enters the game for Gary Payton II,7
+401910204,126,1,2:50,550.0,20,13,False,0,2026-12-28T02:02:35Z,Gui Santos enters the game for Yaxel Lendeborg,7
+401910204,130,1,2:50,550.0,20,13,False,0,2026-12-28T02:02:35Z,Cody Williams enters the game for Jonathan Kuminga,7
+401910204,131,1,2:50,550.0,20,13,False,0,2026-12-28T02:02:35Z,Trey Lyles enters the game for Ayo Dosunmu,7
+401910204,132,1,2:50,550.0,20,13,False,0,2026-12-28T02:02:35Z,Johni Broome enters the game for Rudy Gobert,7
+401910204,133,1,2:39,561.0,20,13,False,0,2026-12-28T02:03:00Z,Gui Santos misses driving floating jump shot,7
+401910204,134,1,2:37,563.0,20,13,False,0,2026-12-28T02:03:02Z,Trey Lyles defensive rebound,7
+401910204,135,1,2:25,575.0,20,13,False,0,2026-12-28T02:03:14Z,Jaden McDaniels misses 18-foot pullup jump shot,7
+401910204,136,1,2:23,577.0,20,13,False,0,2026-12-28T02:03:16Z,Georges Niang defensive rebound,7
+401910204,137,1,2:15,585.0,22,13,True,2,2026-12-28T02:03:23Z,Brandon Williams makes 5-foot two point shot,9
+401910204,138,1,2:05,595.0,22,13,False,0,2026-12-28T02:03:34Z,"Zyon Pullin bad pass
+turnover (Georges Niang steals)",9
+401910204,140,1,2:02,598.0,22,13,False,0,2026-12-28T02:03:37Z,Zyon Pullin shooting foul,9
+401910204,142,1,2:02,598.0,23,13,True,1,2026-12-28T02:04:05Z,Georges Niang makes free throw 1 of 2,10
+401910204,144,1,2:02,598.0,23,13,False,0,2026-12-28T02:04:06Z,Charles Bassey enters the game for Al Horford,10
+401910204,146,1,2:02,598.0,23,13,False,0,2026-12-28T02:04:06Z,LaMelo Ball enters the game for Jaden McDaniels,10
+401910204,147,1,2:02,598.0,24,13,True,1,2026-12-28T02:04:32Z,Georges Niang makes free throw 2 of 2,11
+401910204,148,1,1:42,618.0,24,13,False,0,2026-12-28T02:04:54Z,Zyon Pullin misses 9-foot pullup jump shot,11
+401910204,149,1,1:37,623.0,24,13,False,0,2026-12-28T02:04:59Z,Brandin Podziemski defensive rebound,11
+401910204,150,1,1:29,631.0,24,13,False,0,2026-12-28T02:05:07Z,Cody Williams personal foul,11
+401910204,152,1,1:29,631.0,25,13,True,1,2026-12-28T02:05:39Z,Brandin Podziemski makes free throw 1 of 2,12
+401910204,153,1,1:29,631.0,26,13,True,1,2026-12-28T02:05:58Z,Brandin Podziemski makes free throw 2 of 2,13
+401910204,154,1,1:21,639.0,26,13,False,0,2026-12-28T02:06:07Z,LaMelo Ball misses driving floating jump shot,13
+401910204,155,1,1:19,641.0,26,13,False,0,2026-12-28T02:06:08Z,Gui Santos defensive rebound,13
+401910204,156,1,1:07,653.0,29,13,True,3,2026-12-28T02:06:20Z,Gui Santos makes 26-foot three point jumper (Brandin Podziemski assists),16
+401910204,158,1,54.4,665.6,29,13,False,0,2026-12-28T02:06:33Z,Trey Lyles misses 25-foot three point jumper,16
+401910204,159,1,52.3,667.7,29,13,False,0,2026-12-28T02:06:36Z,Gui Santos defensive rebound,16
+401910204,160,1,34.8,685.2,32,13,True,3,2026-12-28T02:06:53Z,Gui Santos makes 26-foot three point step back jumpshot (Brandon Williams assists),19
+401910204,162,1,22.0,698.0,32,16,True,3,2026-12-28T02:07:10Z,Cody Williams makes 26-foot three point jumper (Zyon Pullin assists),16
+401910204,164,1,5.6,714.4,32,16,False,0,2026-12-28T02:07:31Z,Zyon Pullin shooting foul,16
+401910204,166,1,5.6,714.4,33,16,True,1,2026-12-28T02:08:07Z,Brandon Williams makes free throw 1 of 2,17
+401910204,169,1,5.6,714.4,33,16,False,0,2026-12-28T02:08:09Z,Draymond Green enters the game for Georges Niang,17
+401910204,170,1,5.6,714.4,33,16,False,0,2026-12-28T02:08:09Z,Gary Payton II enters the game for Gui Santos,17
+401910204,171,1,5.6,714.4,33,16,False,0,2026-12-28T02:08:32Z,Brandon Williams misses free throw 2 of 2,17
+401910204,172,1,5.6,714.4,33,16,False,0,2026-12-28T02:08:34Z,Trey Lyles defensive rebound,17
+401910204,175,1,0.0,720.0,33,16,False,0,2026-12-28T02:08:38Z,End of the 1st Quarter,17
+401910204,179,2,12:00,720.0,33,16,False,0,2026-12-28T02:11:23Z,Stephen Curry enters the game for Brandon Williams,17
+401910204,180,2,12:00,720.0,33,16,False,0,2026-12-28T02:11:23Z,Yaxel Lendeborg enters the game for Brandin Podziemski,17
+401910204,181,2,12:00,720.0,33,16,False,0,2026-12-28T02:11:23Z,Will Richard enters the game for Charles Bassey,17
+401910204,183,2,12:00,720.0,33,16,False,0,2026-12-28T02:11:23Z,Ayo Dosunmu enters the game for LaMelo Ball,17
+401910204,185,2,11:44,736.0,35,16,True,2,2026-12-28T02:11:39Z,Gary Payton II makes 3-foot layup (Yaxel Lendeborg assists),19
+401910204,187,2,11:25,755.0,35,16,False,0,2026-12-28T02:11:58Z,Ayo Dosunmu misses 23-foot three point pullup jump shot,19
+401910204,188,2,11:24,756.0,35,16,False,0,2026-12-28T02:11:59Z,Timberwolves offensive team rebound,19
+401910204,189,2,11:24,756.0,35,16,False,0,2026-12-28T02:11:59Z,Gary Payton II loose ball foul,19
+401910204,191,2,11:12,768.0,35,16,False,0,2026-12-28T02:12:25Z,Will Richard shooting foul,19
+401910204,193,2,11:12,768.0,35,16,False,0,2026-12-28T02:12:50Z,Ayo Dosunmu misses free throw 1 of 2,19
+401910204,194,2,11:12,768.0,35,16,False,0,2026-12-28T02:12:50Z,Timberwolves offensive team rebound,19
+401910204,195,2,11:12,768.0,35,17,True,1,2026-12-28T02:13:03Z,Ayo Dosunmu makes free throw 2 of 2,18
+401910204,196,2,11:00,780.0,35,17,False,0,2026-12-28T02:13:16Z,Gary Payton II misses driving layup,18
+401910204,197,2,10:59,781.0,35,17,False,0,2026-12-28T02:13:17Z,Trey Lyles defensive rebound,18
+401910204,198,2,10:57,783.0,35,17,False,0,2026-12-28T02:13:19Z,Trey Lyles out of bounds bad pass turnover,18
+401910204,199,2,10:43,797.0,35,17,False,0,2026-12-28T02:13:40Z,"Gary Payton II bad pass
+turnover (Ayo Dosunmu steals)",18
+401910204,201,2,10:39,801.0,35,17,False,0,2026-12-28T02:13:44Z,Ayo Dosunmu misses running layup,18
+401910204,202,2,10:37,803.0,35,17,False,0,2026-12-28T02:13:45Z,Stephen Curry defensive rebound,18
+401910204,203,2,10:35,805.0,35,17,False,0,2026-12-28T02:13:48Z,"Stephen Curry bad pass
+turnover (Zyon Pullin steals)",18
+401910204,205,2,10:31,809.0,35,19,True,2,2026-12-28T02:13:51Z,Zyon Pullin makes running layup,16
+401910204,206,2,10:31,809.0,35,19,False,0,2026-12-28T02:13:51Z,Warriors Full timeout,16
+401910204,207,2,10:20,820.0,35,19,False,0,2026-12-28T02:17:07Z,Yaxel Lendeborg misses 23-foot three point jumper,16
+401910204,208,2,10:17,823.0,35,19,False,0,2026-12-28T02:17:10Z,Gary Payton II offensive rebound,16
+401910204,209,2,10:14,826.0,38,19,True,3,2026-12-28T02:17:13Z,Stephen Curry makes 29-foot three point jumper (Gary Payton II assists),19
+401910204,211,2,9:58,842.0,38,21,True,2,2026-12-28T02:17:29Z,Johni Broome makes driving layup (Ayo Dosunmu assists),17
+401910204,213,2,9:40,860.0,38,21,False,0,2026-12-28T02:17:47Z,Gary Payton II misses 23-foot three point jumper,17
+401910204,214,2,9:37,863.0,38,21,False,0,2026-12-28T02:17:50Z,Will Richard offensive rebound,17
+401910204,215,2,9:25,875.0,38,21,False,0,2026-12-28T02:18:02Z,Stephen Curry misses 17-foot pullup jump shot,17
+401910204,216,2,9:24,876.0,38,21,False,0,2026-12-28T02:18:03Z,Trey Lyles defensive rebound,17
+401910204,217,2,9:18,882.0,38,21,False,0,2026-12-28T02:18:09Z,Draymond Green blocks Johni Broome 's 1-foot running layup,17
+401910204,218,2,9:17,883.0,38,21,False,0,2026-12-28T02:18:10Z,Stephen Curry defensive rebound,17
+401910204,220,2,9:09,891.0,38,21,False,0,2026-12-28T02:18:17Z,Will Richard misses layup,17
+401910204,221,2,9:07,893.0,38,21,False,0,2026-12-28T02:18:19Z,Gary Payton II offensive rebound,17
+401910204,222,2,9:04,896.0,41,21,True,3,2026-12-28T02:18:22Z,Stephen Curry makes 24-foot three point jumper (Gary Payton II assists),20
+401910204,224,2,8:48,912.0,41,24,True,3,2026-12-28T02:18:39Z,Cody Williams makes 24-foot three point jumper (Zyon Pullin assists),17
+401910204,226,2,8:26,934.0,41,24,False,0,2026-12-28T02:19:01Z,Gary Payton II misses 25-foot three point jumper,17
+401910204,227,2,8:24,936.0,41,24,False,0,2026-12-28T02:19:03Z,Ayo Dosunmu defensive rebound,17
+401910204,228,2,8:17,943.0,41,26,True,2,2026-12-28T02:19:09Z,Ayo Dosunmu makes running layup,15
+401910204,229,2,8:04,956.0,41,26,False,0,2026-12-28T02:19:23Z,Zyon Pullin shooting foul,15
+401910204,231,2,8:04,956.0,42,26,True,1,2026-12-28T02:19:52Z,Stephen Curry makes free throw 1 of 2,16
+401910204,235,2,8:04,956.0,42,26,False,0,2026-12-28T02:19:53Z,Brandin Podziemski enters the game for Draymond Green,16
+401910204,236,2,8:04,956.0,42,26,False,0,2026-12-28T02:19:53Z,Al Horford enters the game for Gary Payton II,16
+401910204,237,2,8:04,956.0,42,26,False,0,2026-12-28T02:19:53Z,Gui Santos enters the game for Will Richard,16
+401910204,240,2,8:04,956.0,42,26,False,0,2026-12-28T02:19:53Z,Rudy Gobert enters the game for Johni Broome,16
+401910204,241,2,8:04,956.0,42,26,False,0,2026-12-28T02:19:53Z,Jonathan Kuminga enters the game for Zyon Pullin,16
+401910204,242,2,8:04,956.0,43,26,True,1,2026-12-28T02:20:19Z,Stephen Curry makes free throw 2 of 2,17
+401910204,243,2,7:49,971.0,43,26,False,0,2026-12-28T02:20:36Z,"Cody Williams bad pass
+turnover (Al Horford steals)",17
+401910204,245,2,7:43,977.0,45,26,True,2,2026-12-28T02:20:42Z,Stephen Curry makes two point shot (Yaxel Lendeborg assists),19
+401910204,247,2,7:27,993.0,45,28,True,2,2026-12-28T02:20:58Z,Ayo Dosunmu makes 14-foot pullup jump shot (Jonathan Kuminga assists),17
+401910204,249,2,7:04,1016.0,48,28,True,3,2026-12-28T02:21:21Z,Al Horford makes 26-foot three point jumper (Gui Santos assists),20
+401910204,251,2,6:51,1029.0,48,28,False,0,2026-12-28T02:21:34Z,Trey Lyles misses 23-foot three point jumper,20
+401910204,252,2,6:48,1032.0,48,28,False,0,2026-12-28T02:21:37Z,Al Horford defensive rebound,20
+401910204,253,2,6:25,1055.0,48,28,False,0,2026-12-28T02:22:00Z,Brandin Podziemski misses 27-foot three point jumper,20
+401910204,254,2,6:23,1057.0,48,28,False,0,2026-12-28T02:22:02Z,Trey Lyles defensive rebound,20
+401910204,255,2,6:15,1065.0,48,28,False,0,2026-12-28T02:22:10Z,Gui Santos shooting foul,20
+401910204,257,2,6:15,1065.0,48,29,True,1,2026-12-28T02:22:45Z,Jonathan Kuminga makes free throw 1 of 2,19
+401910204,260,2,6:15,1065.0,48,29,False,0,2026-12-28T02:22:46Z,Georges Niang enters the game for Stephen Curry,19
+401910204,261,2,6:15,1065.0,48,29,False,0,2026-12-28T02:22:46Z,Brandon Williams enters the game for Yaxel Lendeborg,19
+401910204,265,2,6:15,1065.0,48,29,False,0,2026-12-28T02:22:46Z,Isaiah Evans enters the game for Ayo Dosunmu,19
+401910204,266,2,6:15,1065.0,48,29,False,0,2026-12-28T02:22:46Z,LaMelo Ball enters the game for Trey Lyles,19
+401910204,267,2,6:15,1065.0,48,29,False,0,2026-12-28T02:22:46Z,Jaden McDaniels enters the game for Cody Williams,19
+401910204,268,2,6:15,1065.0,48,29,False,0,2026-12-28T02:23:06Z,Jonathan Kuminga misses free throw 2 of 2,19
+401910204,269,2,6:15,1065.0,48,29,False,0,2026-12-28T02:23:06Z,Gui Santos defensive rebound,19
+401910204,270,2,6:01,1079.0,48,29,False,0,2026-12-28T02:23:20Z,Georges Niang misses 5-foot two point shot,19
+401910204,271,2,5:58,1082.0,48,29,False,0,2026-12-28T02:23:23Z,Jonathan Kuminga defensive rebound,19
+401910204,272,2,5:51,1089.0,48,31,True,2,2026-12-28T02:23:30Z,Rudy Gobert makes alley oop dunk (Jonathan Kuminga assists),17
+401910204,274,2,5:31,1109.0,48,31,False,0,2026-12-28T02:23:50Z,Brandon Williams misses 19-foot step back jumpshot,17
+401910204,275,2,5:29,1111.0,48,31,False,0,2026-12-28T02:23:52Z,Rudy Gobert defensive rebound,17
+401910204,276,2,5:23,1117.0,48,33,True,2,2026-12-28T02:23:58Z,Jaden McDaniels makes two point shot (LaMelo Ball assists),15
+401910204,278,2,5:11,1129.0,48,33,False,0,2026-12-28T02:24:10Z,Gui Santos misses 6-foot floating jump shot,15
+401910204,279,2,5:08,1132.0,48,33,False,0,2026-12-28T02:24:13Z,Rudy Gobert defensive rebound,15
+401910204,280,2,5:01,1139.0,48,33,False,0,2026-12-28T02:24:20Z,Brandin Podziemski personal foul,15
+401910204,282,2,4:53,1147.0,48,33,False,0,2026-12-28T02:24:56Z,"Jaden McDaniels bad pass
+turnover (Brandon Williams steals)",15
+401910204,284,2,4:45,1155.0,50,33,True,2,2026-12-28T02:25:04Z,Brandon Williams makes two point shot,17
+401910204,285,2,4:44,1156.0,50,33,False,0,2026-12-28T02:25:05Z,Timberwolves Full timeout,17
+401910204,286,2,4:34,1166.0,50,33,False,0,2026-12-28T02:28:14Z,Jonathan Kuminga misses 26-foot three point jumper,17
+401910204,287,2,4:32,1168.0,50,33,False,0,2026-12-28T02:28:15Z,Rudy Gobert offensive rebound,17
+401910204,288,2,4:32,1168.0,50,33,False,0,2026-12-28T02:28:15Z,Al Horford shooting foul,17
+401910204,290,2,4:32,1168.0,50,33,False,0,2026-12-28T02:28:43Z,Rudy Gobert misses free throw 1 of 2,17
+401910204,291,2,4:32,1168.0,50,33,False,0,2026-12-28T02:28:43Z,Timberwolves offensive team rebound,17
+401910204,292,2,4:32,1168.0,50,34,True,1,2026-12-28T02:29:02Z,Rudy Gobert makes free throw 2 of 2,16
+401910204,293,2,4:24,1176.0,50,34,False,0,2026-12-28T02:29:10Z,Isaiah Evans personal foul,16
+401910204,295,2,4:20,1180.0,50,34,False,0,2026-12-28T02:29:36Z,Brandon Williams misses 25-foot three point pullup jump shot,16
+401910204,296,2,4:18,1182.0,50,34,False,0,2026-12-28T02:29:39Z,Rudy Gobert defensive rebound,16
+401910204,297,2,4:11,1189.0,50,34,False,0,2026-12-28T02:29:45Z,LaMelo Ball offensive foul,16
+401910204,299,2,4:11,1189.0,50,34,False,0,2026-12-28T02:29:45Z,LaMelo Ball offensive foul turnover,16
+401910204,300,2,4:01,1199.0,50,34,False,0,2026-12-28T02:30:09Z,"Georges Niang bad pass
+turnover (Rudy Gobert steals)",16
+401910204,302,2,3:55,1205.0,50,36,True,2,2026-12-28T02:30:15Z,Jonathan Kuminga makes running dunk (Isaiah Evans assists),14
+401910204,304,2,3:38,1222.0,50,36,False,0,2026-12-28T02:30:32Z,Gui Santos misses 27-foot three point jumper,14
+401910204,305,2,3:36,1224.0,50,36,False,0,2026-12-28T02:30:34Z,LaMelo Ball defensive rebound,14
+401910204,306,2,3:23,1237.0,50,39,True,3,2026-12-28T02:30:47Z,LaMelo Ball makes 29-foot three point jumper (Jaden McDaniels assists),11
+401910204,308,2,3:19,1241.0,50,39,False,0,2026-12-28T02:30:51Z,Warriors Full timeout,11
+401910204,312,2,3:19,1241.0,50,39,False,0,2026-12-28T02:32:12Z,Stephen Curry enters the game for Al Horford,11
+401910204,313,2,3:19,1241.0,50,39,False,0,2026-12-28T02:32:12Z,Yaxel Lendeborg enters the game for Georges Niang,11
+401910204,314,2,3:19,1241.0,50,39,False,0,2026-12-28T02:32:12Z,Draymond Green enters the game for Brandon Williams,11
+401910204,315,2,3:08,1252.0,52,39,True,2,2026-12-28T02:32:52Z,Gui Santos makes 6-foot layup (Draymond Green assists),13
+401910204,317,2,2:50,1270.0,52,41,True,2,2026-12-28T02:33:10Z,Jonathan Kuminga makes 9-foot two point shot,11
+401910204,318,2,2:29,1291.0,52,41,False,0,2026-12-28T02:33:32Z,Isaiah Evans blocks Stephen Curry 's 8-foot fade away jump shot,11
+401910204,319,2,2:28,1292.0,52,41,False,0,2026-12-28T02:33:33Z,Jaden McDaniels defensive rebound,11
+401910204,321,2,2:19,1301.0,52,41,False,0,2026-12-28T02:33:42Z,LaMelo Ball lost ball turnover (Brandin Podziemski steals),11
+401910204,323,2,2:15,1305.0,52,41,False,0,2026-12-28T02:33:46Z,Brandin Podziemski misses running pullup jump shot,11
+401910204,324,2,2:12,1308.0,52,41,False,0,2026-12-28T02:33:49Z,Isaiah Evans defensive rebound,11
+401910204,325,2,2:02,1318.0,52,41,False,0,2026-12-28T02:33:59Z,Jaden McDaniels misses 27-foot three point jumper,11
+401910204,326,2,2:00,1320.0,52,41,False,0,2026-12-28T02:34:00Z,Draymond Green defensive rebound,11
+401910204,327,2,1:49,1331.0,52,41,False,0,2026-12-28T02:34:12Z,Yaxel Lendeborg lost ball turnover (Jonathan Kuminga steals),11
+401910204,329,2,1:44,1336.0,52,43,True,2,2026-12-28T02:34:16Z,Jaden McDaniels makes 1-foot running dunk (Jonathan Kuminga assists),9
+401910204,331,2,1:28,1352.0,52,43,False,0,2026-12-28T02:34:32Z,Isaiah Evans blocks Gui Santos 's 6-foot driving layup,9
+401910204,332,2,1:27,1353.0,52,43,False,0,2026-12-28T02:34:33Z,Yaxel Lendeborg offensive rebound,9
+401910204,334,2,1:24,1356.0,52,43,False,0,2026-12-28T02:34:36Z,Brandin Podziemski misses 25-foot three point step back jumpshot,9
+401910204,335,2,1:22,1358.0,52,43,False,0,2026-12-28T02:34:38Z,Gui Santos offensive rebound,9
+401910204,336,2,1:15,1365.0,55,43,True,3,2026-12-28T02:34:45Z,Yaxel Lendeborg makes 24-foot three point jumper (Draymond Green assists),12
+401910204,338,2,1:02,1378.0,55,46,True,3,2026-12-28T02:34:59Z,Isaiah Evans makes 25-foot three point jumper (LaMelo Ball assists),9
+401910204,340,2,51.8,1388.2,55,46,False,0,2026-12-28T02:35:11Z,8 second turnover,9
+401910204,342,2,51.8,1388.2,55,46,False,0,2026-12-28T02:35:22Z,Gary Payton II enters the game for Gui Santos,9
+401910204,343,2,43.4,1396.6,55,46,False,0,2026-12-28T02:35:44Z,Stephen Curry blocks Jaden McDaniels 's 3-foot layup,9
+401910204,344,2,43.1,1396.9,55,46,False,0,2026-12-28T02:36:26Z,Timberwolves offensive team rebound,9
+401910204,347,2,37.3,1402.7,55,46,False,0,2026-12-28T02:36:44Z,"Jaden McDaniels bad pass
+turnover (Brandin Podziemski steals)",9
+401910204,349,2,29.7,1410.3,55,46,False,0,2026-12-28T02:36:52Z,Stephen Curry misses 27-foot three point jumper,9
+401910204,350,2,27.7,1412.3,55,46,False,0,2026-12-28T02:36:54Z,Jonathan Kuminga defensive rebound,9
+401910204,351,2,25.2,1414.8,55,46,False,0,2026-12-28T02:36:56Z,Yaxel Lendeborg personal foul,9
+401910204,353,2,25.2,1414.8,55,47,True,1,2026-12-28T02:37:37Z,Jonathan Kuminga makes free throw 1 of 2,8
+401910204,355,2,25.2,1414.8,55,47,False,0,2026-12-28T02:37:39Z,Ayo Dosunmu enters the game for LaMelo Ball,8
+401910204,357,2,25.2,1414.8,55,47,False,0,2026-12-28T02:37:49Z,Gui Santos enters the game for Gary Payton II,8
+401910204,358,2,25.2,1414.8,55,48,True,1,2026-12-28T02:38:05Z,Jonathan Kuminga makes free throw 2 of 2,7
+401910204,359,2,10.4,1429.6,55,48,False,0,2026-12-28T02:38:21Z,Ayo Dosunmu personal foul,7
+401910204,361,2,4.3,1435.7,55,48,False,0,2026-12-28T02:38:52Z,Jonathan Kuminga kicked ball violation,7
+401910204,362,2,4.0,1436.0,55,48,False,0,2026-12-28T02:39:06Z,Stephen Curry misses 15-foot turnaround jump shot,7
+401910204,363,2,2.6,1437.4,55,48,False,0,2026-12-28T02:39:07Z,Jonathan Kuminga defensive rebound,7
+401910204,364,2,0.8,1439.2,55,48,False,0,2026-12-28T02:39:10Z,Jonathan Kuminga misses heave jump shot,7
+401910204,365,2,0.0,1440.0,55,48,False,0,2026-12-28T02:39:10Z,Timberwolves offensive team rebound,7
+401910204,366,2,0.0,1440.0,55,48,False,0,2026-12-28T02:39:10Z,End of the 2nd Quarter,7
+401910204,368,3,12:00,1440.0,55,48,False,0,2026-12-28T02:54:31Z,LaMelo Ball enters the game for Isaiah Evans,7
+401910204,370,3,11:53,1447.0,55,48,False,0,2026-12-28T02:54:38Z,LaMelo Ball personal foul,7
+401910204,372,3,11:53,1447.0,55,48,False,0,2026-12-28T02:54:38Z,Timberwolves Full timeout,7
+401910204,375,3,11:53,1447.0,55,48,False,0,2026-12-28T02:56:56Z,Trey Lyles enters the game for Jonathan Kuminga,7
+401910204,376,3,11:48,1452.0,55,48,False,0,2026-12-28T02:58:21Z,Yaxel Lendeborg misses 23-foot three point jumper,7
+401910204,377,3,11:46,1454.0,55,48,False,0,2026-12-28T02:58:23Z,Rudy Gobert defensive rebound,7
+401910204,378,3,11:28,1472.0,55,48,False,0,2026-12-28T02:58:41Z,Gui Santos shooting foul,7
+401910204,380,3,11:28,1472.0,55,49,True,1,2026-12-28T02:59:07Z,Rudy Gobert makes free throw 1 of 2,6
+401910204,381,3,11:28,1472.0,55,50,True,1,2026-12-28T02:59:23Z,Rudy Gobert makes free throw 2 of 2,5
+401910204,382,3,11:09,1491.0,55,50,False,0,2026-12-28T02:59:44Z,Yaxel Lendeborg misses 17-foot pullup jump shot,5
+401910204,383,3,11:07,1493.0,55,50,False,0,2026-12-28T02:59:46Z,Rudy Gobert defensive rebound,5
+401910204,384,3,10:55,1505.0,55,50,False,0,2026-12-28T02:59:58Z,LaMelo Ball misses 25-foot three point pullup jump shot,5
+401910204,385,3,10:51,1509.0,55,50,False,0,2026-12-28T03:00:02Z,Draymond Green defensive rebound,5
+401910204,386,3,10:47,1513.0,58,50,True,3,2026-12-28T03:00:06Z,Brandin Podziemski makes 25-foot running jump shot (Stephen Curry assists),8
+401910204,388,3,10:27,1533.0,58,52,True,2,2026-12-28T03:00:26Z,Rudy Gobert makes layup (LaMelo Ball assists),6
+401910204,390,3,10:27,1533.0,58,52,False,0,2026-12-28T03:00:26Z,Draymond Green shooting foul,6
+401910204,392,3,10:27,1533.0,58,52,False,0,2026-12-28T03:00:58Z,Rudy Gobert misses free throw 1 of 1,6
+401910204,393,3,10:27,1533.0,58,52,False,0,2026-12-28T03:01:00Z,Trey Lyles offensive rebound,6
+401910204,394,3,10:22,1538.0,58,54,True,2,2026-12-28T03:01:03Z,Rudy Gobert makes 5-foot two point shot (Trey Lyles assists),4
+401910204,395,3,10:06,1554.0,58,54,False,0,2026-12-28T03:01:19Z,Stephen Curry misses 26-foot three point jumper,4
+401910204,396,3,10:04,1556.0,58,54,False,0,2026-12-28T03:01:21Z,Trey Lyles defensive rebound,4
+401910204,397,3,9:59,1561.0,58,56,True,2,2026-12-28T03:01:26Z,Jaden McDaniels makes 10-foot running pullup jump shot (Ayo Dosunmu assists),2
+401910204,399,3,9:50,1570.0,58,56,False,0,2026-12-28T03:01:35Z,Stephen Curry back court turnover,2
+401910204,400,3,9:45,1575.0,58,56,False,0,2026-12-28T03:01:54Z,LaMelo Ball misses driving layup,2
+401910204,401,3,9:44,1576.0,58,56,False,0,2026-12-28T03:01:55Z,Rudy Gobert offensive rebound,2
+401910204,404,3,9:40,1580.0,58,58,True,2,2026-12-28T03:02:00Z,Rudy Gobert makes two point shot,0
+401910204,405,3,9:20,1600.0,60,58,True,2,2026-12-28T03:02:19Z,Brandin Podziemski makes 1-foot two point shot,2
+401910204,406,3,9:04,1616.0,60,60,True,2,2026-12-28T03:02:35Z,Jaden McDaniels makes 10-foot two point shot,0
+401910204,407,3,8:50,1630.0,60,60,False,0,2026-12-28T03:02:49Z,Ayo Dosunmu personal foul,0
+401910204,409,3,8:46,1634.0,63,60,True,3,2026-12-28T03:03:18Z,Gui Santos makes 23-foot three point jumper (Stephen Curry assists),3
+401910204,411,3,8:26,1654.0,63,62,True,2,2026-12-28T03:03:37Z,Rudy Gobert makes 2-foot dunk (Jaden McDaniels assists),1
+401910204,413,3,8:15,1665.0,63,62,False,0,2026-12-28T03:03:48Z,Brandin Podziemski misses 24-foot three point step back jumpshot,1
+401910204,414,3,8:12,1668.0,63,62,False,0,2026-12-28T03:03:52Z,LaMelo Ball defensive rebound,1
+401910204,415,3,8:06,1674.0,63,62,False,0,2026-12-28T03:03:58Z,LaMelo Ball misses 25-foot three point pullup jump shot,1
+401910204,416,3,8:04,1676.0,63,62,False,0,2026-12-28T03:04:00Z,Gui Santos defensive rebound,1
+401910204,417,3,7:57,1683.0,66,62,True,3,2026-12-28T03:04:07Z,Draymond Green makes 25-foot three point jumper (Gui Santos assists),4
+401910204,419,3,7:29,1711.0,66,62,False,0,2026-12-28T03:04:34Z,"Ayo Dosunmu bad pass
+turnover (Draymond Green steals)",4
+401910204,421,3,7:24,1716.0,66,62,False,0,2026-12-28T03:04:39Z,Stephen Curry misses running pullup jump shot,4
+401910204,422,3,7:22,1718.0,66,62,False,0,2026-12-28T03:04:42Z,Trey Lyles defensive rebound,4
+401910204,423,3,7:15,1725.0,66,62,False,0,2026-12-28T03:04:49Z,Draymond Green blocks Jaden McDaniels 's 5-foot driving floating jump shot,4
+401910204,424,3,7:13,1727.0,66,62,False,0,2026-12-28T03:04:51Z,Timberwolves offensive team rebound,4
+401910204,430,3,7:13,1727.0,66,62,False,0,2026-12-28T03:05:03Z,Gary Payton II enters the game for Draymond Green,4
+401910204,431,3,7:13,1727.0,66,62,False,0,2026-12-28T03:05:03Z,Will Richard enters the game for Gui Santos,4
+401910204,432,3,7:13,1727.0,66,62,False,0,2026-12-28T03:05:03Z,Al Horford enters the game for Brandin Podziemski,4
+401910204,435,3,7:13,1727.0,66,62,False,0,2026-12-28T03:05:03Z,Cody Williams enters the game for LaMelo Ball,4
+401910204,436,3,7:13,1727.0,66,62,False,0,2026-12-28T03:05:03Z,Zyon Pullin enters the game for Trey Lyles,4
+401910204,437,3,7:02,1738.0,66,62,False,0,2026-12-28T03:05:44Z,Stephen Curry blocks Ayo Dosunmu 's 14-foot pullup jump shot,4
+401910204,438,3,7:02,1738.0,66,62,False,0,2026-12-28T03:05:44Z,Timberwolves offensive team rebound,4
+401910204,441,3,6:59,1741.0,66,62,False,0,2026-12-28T03:05:59Z,Al Horford blocks Cody Williams 's 5-foot layup,4
+401910204,442,3,6:58,1742.0,66,62,False,0,2026-12-28T03:06:05Z,Timberwolves offensive team rebound,4
+401910204,444,3,6:58,1742.0,66,62,False,0,2026-12-28T03:06:05Z,shot clock turnover ,4
+401910204,445,3,6:44,1756.0,66,62,False,0,2026-12-28T03:06:25Z,Stephen Curry misses two point shot,4
+401910204,446,3,6:42,1758.0,66,62,False,0,2026-12-28T03:06:26Z,Cody Williams defensive rebound,4
+401910204,447,3,6:31,1769.0,66,62,False,0,2026-12-28T03:06:37Z,Ayo Dosunmu lost ball turnover (Stephen Curry steals),4
+401910204,449,3,6:27,1773.0,68,62,True,2,2026-12-28T03:06:42Z,Yaxel Lendeborg makes running layup (Stephen Curry assists),6
+401910204,451,3,6:14,1786.0,68,62,False,0,2026-12-28T03:06:55Z,Jaden McDaniels misses 25-foot jump bank shot,6
+401910204,452,3,6:10,1790.0,68,62,False,0,2026-12-28T03:06:58Z,Stephen Curry defensive rebound,6
+401910204,453,3,6:07,1793.0,68,62,False,0,2026-12-28T03:07:01Z,Stephen Curry misses 26-foot running jump shot,6
+401910204,454,3,6:05,1795.0,68,62,False,0,2026-12-28T03:07:04Z,Jaden McDaniels defensive rebound,6
+401910204,455,3,5:59,1801.0,68,65,True,3,2026-12-28T03:07:10Z,Cody Williams makes 23-foot running jump shot (Ayo Dosunmu assists),3
+401910204,457,3,5:42,1818.0,71,65,True,3,2026-12-28T03:07:26Z,Stephen Curry makes 27-foot three point jumper (Will Richard assists),6
+401910204,459,3,5:21,1839.0,71,67,True,2,2026-12-28T03:07:48Z,Jaden McDaniels makes two point shot (Zyon Pullin assists),4
+401910204,461,3,5:21,1839.0,71,67,False,0,2026-12-28T03:07:48Z,Warriors Full timeout,4
+401910204,463,3,5:21,1839.0,71,67,False,0,2026-12-28T03:10:08Z,Gui Santos enters the game for Yaxel Lendeborg,4
+401910204,467,3,5:21,1839.0,71,67,False,0,2026-12-28T03:10:08Z,Trey Lyles enters the game for Rudy Gobert,4
+401910204,468,3,5:21,1839.0,71,67,False,0,2026-12-28T03:10:08Z,LaMelo Ball enters the game for Jaden McDaniels,4
+401910204,469,3,5:21,1839.0,71,67,False,0,2026-12-28T03:10:08Z,Johni Broome enters the game for Ayo Dosunmu,4
+401910204,470,3,5:06,1854.0,71,67,False,0,2026-12-28T03:11:16Z,Stephen Curry misses 27-foot three point jumper,4
+401910204,471,3,5:04,1856.0,71,67,False,0,2026-12-28T03:11:19Z,Gui Santos offensive rebound,4
+401910204,472,3,4:51,1869.0,73,67,True,2,2026-12-28T03:11:31Z,Stephen Curry makes 3-foot two point shot,6
+401910204,473,3,4:31,1889.0,73,67,False,0,2026-12-28T03:11:51Z,LaMelo Ball misses two point shot,6
+401910204,474,3,4:30,1890.0,73,67,False,0,2026-12-28T03:11:52Z,Gary Payton II defensive rebound,6
+401910204,475,3,4:25,1895.0,73,67,False,0,2026-12-28T03:11:57Z,Gui Santos misses 26-foot running jump shot,6
+401910204,476,3,4:24,1896.0,73,67,False,0,2026-12-28T03:11:58Z,LaMelo Ball defensive rebound,6
+401910204,477,3,4:17,1903.0,73,67,False,0,2026-12-28T03:12:06Z,Cody Williams misses two point shot,6
+401910204,478,3,4:15,1905.0,73,67,False,0,2026-12-28T03:12:08Z,Cody Williams offensive rebound,6
+401910204,479,3,4:12,1908.0,73,67,False,0,2026-12-28T03:12:10Z,"Cody Williams bad pass
+turnover (Al Horford steals)",6
+401910204,485,3,4:02,1918.0,73,67,False,0,2026-12-28T03:12:25Z,Charles Bassey enters the game for Stephen Curry,6
+401910204,486,3,4:02,1918.0,73,67,False,0,2026-12-28T03:12:25Z,Brandon Williams enters the game for Al Horford,6
+401910204,487,3,4:02,1918.0,73,67,False,0,2026-12-28T03:12:25Z,Brandin Podziemski enters the game for Will Richard,6
+401910204,489,3,4:02,1918.0,73,67,False,0,2026-12-28T03:12:25Z,Jaden McDaniels enters the game for Trey Lyles,6
+401910204,490,3,3:55,1925.0,73,67,False,0,2026-12-28T03:12:51Z,Brandon Williams misses 18-foot pullup jump shot,6
+401910204,491,3,3:53,1927.0,73,67,False,0,2026-12-28T03:12:53Z,Gary Payton II offensive rebound,6
+401910204,492,3,3:50,1930.0,73,67,False,0,2026-12-28T03:12:56Z,Brandon Williams steps out of bounds turnover,6
+401910204,493,3,3:44,1936.0,73,69,True,2,2026-12-28T03:13:13Z,Zyon Pullin makes driving layup,4
+401910204,494,3,3:44,1936.0,73,69,False,0,2026-12-28T03:13:13Z,Brandon Williams shooting foul,4
+401910204,497,3,3:44,1936.0,73,69,False,0,2026-12-28T03:13:32Z,Trey Lyles enters the game for Jaden McDaniels,4
+401910204,498,3,3:44,1936.0,73,69,False,0,2026-12-28T03:13:44Z,Zyon Pullin misses free throw 1 of 1,4
+401910204,499,3,3:44,1936.0,73,69,False,0,2026-12-28T03:13:46Z,Gui Santos defensive rebound,4
+401910204,500,3,3:23,1957.0,73,69,False,0,2026-12-28T03:14:05Z,Brandin Podziemski misses 25-foot three point jumper,4
+401910204,501,3,3:21,1959.0,73,69,False,0,2026-12-28T03:14:07Z,Charles Bassey offensive rebound,4
+401910204,502,3,3:16,1964.0,73,69,False,0,2026-12-28T03:14:12Z,Johni Broome blocks Gui Santos 's 5-foot driving layup,4
+401910204,503,3,3:16,1964.0,73,69,False,0,2026-12-28T03:14:12Z,Timberwolves defensive team rebound,4
+401910204,638,3,2:53,1987.0,73,69,False,0,2026-12-28T03:14:45Z,Brandon Williams blocks LaMelo Ball 's 4-foot driving layup,4
+401910204,640,3,2:53,1987.0,73,69,False,0,2026-12-28T03:14:45Z,Charles Bassey defensive rebound,4
+401910204,509,3,2:46,1994.0,73,69,False,0,2026-12-28T03:14:52Z,Gary Payton II misses running layup,4
+401910204,510,3,2:45,1995.0,73,69,False,0,2026-12-28T03:14:53Z,Zyon Pullin defensive rebound,4
+401910204,511,3,2:43,1997.0,73,69,False,0,2026-12-28T03:14:55Z,Gui Santos blocks Zyon Pullin 's 2-foot running layup,4
+401910204,512,3,2:42,1998.0,73,69,False,0,2026-12-28T03:14:56Z,Johni Broome offensive rebound,4
+401910204,514,3,2:40,2000.0,73,71,True,2,2026-12-28T03:15:00Z,Johni Broome makes two point shot,2
+401910204,515,3,2:21,2019.0,73,71,False,0,2026-12-28T03:15:19Z,Brandin Podziemski misses two point shot,2
+401910204,516,3,2:20,2020.0,73,71,False,0,2026-12-28T03:15:19Z,Timberwolves defensive team rebound,2
+401910204,519,3,2:20,2020.0,73,71,False,0,2026-12-28T03:15:31Z,Georges Niang enters the game for Gary Payton II,2
+401910204,520,3,2:02,2038.0,73,71,False,0,2026-12-28T03:16:01Z,LaMelo Ball misses 24-foot fade away jump shot,2
+401910204,521,3,2:00,2040.0,73,71,False,0,2026-12-28T03:16:03Z,Cody Williams offensive rebound,2
+401910204,522,3,1:57,2043.0,73,73,True,2,2026-12-28T03:16:07Z,Cody Williams makes dunk,0
+401910204,523,3,1:46,2054.0,73,73,False,0,2026-12-28T03:16:18Z,Brandon Williams misses two point shot,0
+401910204,524,3,1:45,2055.0,73,73,False,0,2026-12-28T03:16:19Z,LaMelo Ball defensive rebound,0
+401910204,525,3,1:39,2061.0,73,75,True,2,2026-12-28T03:16:25Z,Trey Lyles makes running layup (LaMelo Ball assists),-2
+401910204,527,3,1:23,2077.0,75,75,True,2,2026-12-28T03:16:41Z,Charles Bassey makes 15-foot floating jump shot (Brandon Williams assists),0
+401910204,529,3,1:04,2096.0,75,77,True,2,2026-12-28T03:17:00Z,LaMelo Ball makes 10-foot driving floating jump shot (Zyon Pullin assists),-2
+401910204,531,3,50.1,2109.9,75,77,False,0,2026-12-28T03:17:15Z,"Brandon Williams bad pass
+turnover (Zyon Pullin steals)",-2
+401910204,533,3,36.5,2123.5,75,79,True,2,2026-12-28T03:17:29Z,LaMelo Ball makes 14-foot driving floating jump shot,-4
+401910204,534,3,22.7,2137.3,75,79,False,0,2026-12-28T03:17:46Z,Brandin Podziemski misses 27-foot three point pullup jump shot,-4
+401910204,535,3,21.1,2138.9,75,79,False,0,2026-12-28T03:17:47Z,Trey Lyles defensive rebound,-4
+401910204,536,3,7.6,2152.4,75,79,False,0,2026-12-28T03:18:01Z,Zyon Pullin misses 26-foot three point jumper,-4
+401910204,537,3,5.2,2154.8,75,79,False,0,2026-12-28T03:18:03Z,Brandon Williams defensive rebound,-4
+401910204,538,3,0.8,2159.2,75,79,False,0,2026-12-28T03:18:08Z,Trey Lyles blocks Brandon Williams 's 4-foot running layup,-4
+401910204,539,3,0.1,2159.9,75,79,False,0,2026-12-28T03:18:08Z,Warriors offensive team rebound,-4
+401910204,541,3,0.0,2160.0,75,79,False,0,2026-12-28T03:18:08Z,End of the 3rd Quarter,-4
+401910204,549,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Stephen Curry enters the game for Charles Bassey,-4
+401910204,550,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Yaxel Lendeborg enters the game for Brandon Williams,-4
+401910204,551,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Gary Payton II enters the game for Brandin Podziemski,-4
+401910204,552,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Will Richard enters the game for Gui Santos,-4
+401910204,553,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Draymond Green enters the game for Georges Niang,-4
+401910204,557,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Ayo Dosunmu enters the game for LaMelo Ball,-4
+401910204,558,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Isaiah Evans enters the game for Johni Broome,-4
+401910204,559,4,12:00,2160.0,75,79,False,0,2026-12-28T03:20:57Z,Rudy Gobert enters the game for Cody Williams,-4
+401910204,561,4,11:38,2182.0,75,79,False,0,2026-12-28T03:21:19Z,Trey Lyles out of bounds bad pass turnover,-4
+401910204,562,4,11:30,2190.0,78,79,True,3,2026-12-28T03:21:35Z,Yaxel Lendeborg makes 23-foot three point jumper (Gary Payton II assists),-1
+401910204,564,4,11:00,2220.0,78,79,False,0,2026-12-28T03:22:05Z,Isaiah Evans misses 22-foot three point jumper,-1
+401910204,565,4,10:55,2225.0,78,79,False,0,2026-12-28T03:22:10Z,Will Richard defensive rebound,-1
+401910204,566,4,10:40,2240.0,80,79,True,2,2026-12-28T03:22:25Z,Yaxel Lendeborg makes layup (Will Richard assists),1
+401910204,568,4,10:25,2255.0,80,79,False,0,2026-12-28T03:22:40Z,Trey Lyles misses 23-foot three point jumper,1
+401910204,569,4,10:23,2257.0,80,79,False,0,2026-12-28T03:22:42Z,Stephen Curry defensive rebound,1
+401910204,570,4,10:17,2263.0,80,79,False,0,2026-12-28T03:22:48Z,Ayo Dosunmu blocks Yaxel Lendeborg 's 2-foot running layup,1
+401910204,571,4,10:16,2264.0,80,79,False,0,2026-12-28T03:22:49Z,Trey Lyles defensive rebound,1
+401910204,690,4,10:09,2271.0,80,79,False,0,2026-12-28T03:22:56Z,Rudy Gobert misses alley oop layup,1
+401910204,691,4,10:09,2271.0,80,79,False,0,2026-12-28T03:22:56Z,Stephen Curry defensive rebound,1
+401910204,575,4,10:04,2276.0,82,79,True,2,2026-12-28T03:23:01Z,Yaxel Lendeborg makes running layup (Stephen Curry assists),3
+401910204,577,4,10:04,2276.0,82,79,False,0,2026-12-28T03:23:01Z,Timberwolves Full timeout,3
+401910204,579,4,10:04,2276.0,82,79,False,0,2026-12-28T03:25:26Z,Jaden McDaniels enters the game for Zyon Pullin,3
+401910204,580,4,9:44,2296.0,82,82,True,3,2026-12-28T03:26:20Z,Trey Lyles makes 23-foot three point jumper (Jaden McDaniels assists),0
+401910204,582,4,9:21,2319.0,84,82,True,2,2026-12-28T03:26:43Z,Yaxel Lendeborg makes 5-foot driving floating jump shot,2
+401910204,583,4,9:08,2332.0,84,82,False,0,2026-12-28T03:26:56Z,Ayo Dosunmu misses 25-foot three point pullup jump shot,2
+401910204,584,4,9:06,2334.0,84,82,False,0,2026-12-28T03:26:58Z,Isaiah Evans offensive rebound,2
+401910204,585,4,9:05,2335.0,84,82,False,0,2026-12-28T03:26:59Z,Draymond Green shooting foul,2
+401910204,587,4,9:05,2335.0,84,83,True,1,2026-12-28T03:27:25Z,Isaiah Evans makes free throw 1 of 2,1
+401910204,592,4,9:05,2335.0,84,83,False,0,2026-12-28T03:27:26Z,Brandon Williams enters the game for Stephen Curry,1
+401910204,593,4,9:05,2335.0,84,83,False,0,2026-12-28T03:27:26Z,Al Horford enters the game for Gary Payton II,1
+401910204,594,4,9:05,2335.0,84,83,False,0,2026-12-28T03:27:26Z,Georges Niang enters the game for Will Richard,1
+401910204,595,4,9:05,2335.0,84,83,False,0,2026-12-28T03:27:26Z,Brandin Podziemski enters the game for Draymond Green,1
+401910204,596,4,9:05,2335.0,84,84,True,1,2026-12-28T03:27:52Z,Isaiah Evans makes free throw 2 of 2,0
+401910204,597,4,8:48,2352.0,86,84,True,2,2026-12-28T03:28:13Z,Brandin Podziemski makes 7-foot floating jump shot (Al Horford assists),2
+401910204,599,4,8:36,2364.0,86,86,True,2,2026-12-28T03:28:25Z,Isaiah Evans makes driving layup (Trey Lyles assists),0
+401910204,601,4,8:26,2374.0,86,86,False,0,2026-12-28T03:28:35Z,Al Horford misses 24-foot three point jumper,0
+401910204,602,4,8:24,2376.0,86,86,False,0,2026-12-28T03:28:37Z,Yaxel Lendeborg offensive rebound,0
+401910204,603,4,8:11,2389.0,86,86,False,0,2026-12-28T03:28:50Z,Brandon Williams misses 24-foot three point jumper,0
+401910204,604,4,8:10,2390.0,86,86,False,0,2026-12-28T03:28:51Z,Brandon Williams offensive rebound,0
+401910204,605,4,8:05,2395.0,86,86,False,0,2026-12-28T03:28:56Z,Georges Niang misses 24-foot three point jumper,0
+401910204,606,4,8:04,2396.0,86,86,False,0,2026-12-28T03:28:57Z,Trey Lyles defensive rebound,0
+401910204,607,4,7:51,2409.0,86,86,False,0,2026-12-28T03:29:10Z,Ayo Dosunmu misses 25-foot three point jumper,0
+401910204,608,4,7:49,2411.0,86,86,False,0,2026-12-28T03:29:12Z,Isaiah Evans offensive rebound,0
+401910204,609,4,7:46,2414.0,86,89,True,3,2026-12-28T03:29:15Z,Jaden McDaniels makes 26-foot three point jumper (Isaiah Evans assists),-3
+401910204,611,4,7:36,2424.0,86,89,False,0,2026-12-28T03:29:25Z,Ayo Dosunmu shooting foul,-3
+401910204,613,4,7:36,2424.0,87,89,True,1,2026-12-28T03:29:56Z,Brandon Williams makes free throw 1 of 2,-2
+401910204,615,4,7:36,2424.0,87,89,False,0,2026-12-28T03:29:59Z,LaMelo Ball enters the game for Trey Lyles,-2
+401910204,616,4,7:36,2424.0,88,89,True,1,2026-12-28T03:30:23Z,Brandon Williams makes free throw 2 of 2,-1
+401910204,617,4,7:26,2434.0,88,89,False,0,2026-12-28T03:30:37Z,Georges Niang personal foul,-1
+401910204,619,4,7:21,2439.0,88,89,False,0,2026-12-28T03:31:07Z,Isaiah Evans misses 23-foot three point jumper,-1
+401910204,620,4,7:20,2440.0,88,89,False,0,2026-12-28T03:31:08Z,Brandon Williams defensive rebound,-1
+401910204,621,4,7:13,2447.0,90,89,True,2,2026-12-28T03:31:14Z,Georges Niang makes running layup (Brandon Williams assists),1
+401910204,623,4,6:53,2467.0,90,91,True,2,2026-12-28T03:31:34Z,Jaden McDaniels makes driving layup (Ayo Dosunmu assists),-1
+401910204,625,4,6:31,2489.0,90,91,False,0,2026-12-28T03:31:56Z,Ayo Dosunmu blocks Brandon Williams 's 6-foot layup,-1
+401910204,626,4,6:30,2490.0,90,91,False,0,2026-12-28T03:31:57Z,Isaiah Evans defensive rebound,-1
+401910204,628,4,6:26,2494.0,90,91,False,0,2026-12-28T03:32:01Z,Al Horford shooting foul,-1
+401910204,630,4,6:26,2494.0,90,92,True,1,2026-12-28T03:32:33Z,Rudy Gobert makes free throw 1 of 2,-2
+401910204,631,4,6:26,2494.0,90,93,True,1,2026-12-28T03:32:53Z,Rudy Gobert makes free throw 2 of 2,-3
+401910204,632,4,6:02,2518.0,90,93,False,0,2026-12-28T03:33:18Z,Yaxel Lendeborg misses 10-foot two point shot,-3
+401910204,633,4,5:59,2521.0,90,93,False,0,2026-12-28T03:33:21Z,Rudy Gobert defensive rebound,-3
+401910204,634,4,5:50,2530.0,90,93,False,0,2026-12-28T03:33:30Z,Jaden McDaniels misses 8-foot pullup jump shot,-3
+401910204,635,4,5:48,2532.0,90,93,False,0,2026-12-28T03:33:32Z,Ayo Dosunmu offensive rebound,-3
+401910204,637,4,5:37,2543.0,90,93,False,0,2026-12-28T03:33:43Z,Timberwolves Full timeout,-3
+401910204,645,4,5:37,2543.0,90,93,False,0,2026-12-28T03:36:29Z,Gary Payton II enters the game for Brandon Williams,-3
+401910204,646,4,5:37,2543.0,90,93,False,0,2026-12-28T03:36:29Z,Gui Santos enters the game for Al Horford,-3
+401910204,647,4,5:37,2543.0,90,93,False,0,2026-12-28T03:36:29Z,Stephen Curry enters the game for Georges Niang,-3
+401910204,648,4,5:37,2543.0,90,93,False,0,2026-12-28T03:36:29Z,Draymond Green enters the game for Yaxel Lendeborg,-3
+401910204,649,4,5:33,2547.0,90,93,False,0,2026-12-28T03:37:15Z,"Isaiah Evans bad pass
+turnover (Draymond Green steals)",-3
+401910204,651,4,5:23,2557.0,90,93,False,0,2026-12-28T03:37:25Z,Brandin Podziemski misses 25-foot three point jumper,-3
+401910204,652,4,5:20,2560.0,90,93,False,0,2026-12-28T03:37:29Z,Rudy Gobert defensive rebound,-3
+401910204,653,4,5:11,2569.0,90,95,True,2,2026-12-28T03:37:37Z,LaMelo Ball makes 5-foot two point shot,-5
+401910204,654,4,5:11,2569.0,90,95,False,0,2026-12-28T03:37:37Z,Draymond Green shooting foul,-5
+401910204,656,4,5:11,2569.0,90,95,False,0,2026-12-28T03:37:37Z,Warriors Full timeout,-5
+401910204,657,4,5:11,2569.0,90,96,True,1,2026-12-28T03:40:29Z,LaMelo Ball makes free throw 1 of 1,-6
+401910204,658,4,4:57,2583.0,93,96,True,3,2026-12-28T03:40:46Z,Stephen Curry makes 25-foot three point step back jumpshot,-3
+401910204,659,4,4:40,2600.0,93,96,False,0,2026-12-28T03:41:03Z,"LaMelo Ball bad pass
+turnover (Gary Payton II steals)",-3
+401910204,661,4,4:37,2603.0,93,96,False,0,2026-12-28T03:41:06Z,Stephen Curry misses running pullup jump shot,-3
+401910204,662,4,4:35,2605.0,93,96,False,0,2026-12-28T03:41:09Z,Isaiah Evans defensive rebound,-3
+401910204,663,4,4:20,2620.0,93,99,True,3,2026-12-28T03:41:23Z,LaMelo Ball makes 30-foot three point step back jumpshot,-6
+401910204,664,4,4:09,2631.0,93,99,False,0,2026-12-28T03:41:34Z,Stephen Curry misses 16-foot pullup jump shot,-6
+401910204,665,4,4:07,2633.0,93,99,False,0,2026-12-28T03:41:37Z,Gary Payton II offensive rebound,-6
+401910204,666,4,4:04,2636.0,95,99,True,2,2026-12-28T03:41:39Z,Gary Payton II makes two point shot,-4
+401910204,667,4,3:52,2648.0,95,101,True,2,2026-12-28T03:41:51Z,Jaden McDaniels makes 7-foot turnaround jump shot (LaMelo Ball assists),-6
+401910204,669,4,3:36,2664.0,98,101,True,3,2026-12-28T03:42:08Z,Gui Santos makes 24-foot three point jumper (Gary Payton II assists),-3
+401910204,671,4,3:15,2685.0,98,101,False,0,2026-12-28T03:42:29Z,Ayo Dosunmu misses 6-foot floating jump shot,-3
+401910204,672,4,3:13,2687.0,98,101,False,0,2026-12-28T03:42:30Z,Rudy Gobert offensive rebound,-3
+401910204,673,4,3:13,2687.0,98,101,False,0,2026-12-28T03:42:30Z,Brandin Podziemski shooting foul,-3
+401910204,675,4,3:13,2687.0,98,101,False,0,2026-12-28T03:43:08Z,Rudy Gobert misses free throw 1 of 2,-3
+401910204,676,4,3:13,2687.0,98,101,False,0,2026-12-28T03:43:08Z,Timberwolves offensive team rebound,-3
+401910204,678,4,3:13,2687.0,98,101,False,0,2026-12-28T03:43:22Z,Yaxel Lendeborg enters the game for Gary Payton II,-3
+401910204,679,4,3:13,2687.0,98,101,False,0,2026-12-28T03:43:36Z,Rudy Gobert misses free throw 2 of 2,-3
+401910204,680,4,3:13,2687.0,98,101,False,0,2026-12-28T03:43:39Z,Yaxel Lendeborg defensive rebound,-3
+401910204,681,4,2:59,2701.0,98,101,False,0,2026-12-28T03:43:50Z,Rudy Gobert shooting foul,-3
+401910204,683,4,2:59,2701.0,99,101,True,1,2026-12-28T03:44:28Z,Yaxel Lendeborg makes free throw 1 of 2,-2
+401910204,685,4,2:59,2701.0,99,101,False,0,2026-12-28T03:44:30Z,Gary Payton II enters the game for Gui Santos,-2
+401910204,686,4,2:59,2701.0,100,101,True,1,2026-12-28T03:44:51Z,Yaxel Lendeborg makes free throw 2 of 2,-1
+401910204,687,4,2:43,2717.0,100,101,False,0,2026-12-28T03:45:10Z,Ayo Dosunmu misses 26-foot three point jumper,-1
+401910204,688,4,2:40,2720.0,100,101,False,0,2026-12-28T03:45:13Z,Stephen Curry defensive rebound,-1
+401910204,689,4,2:29,2731.0,100,101,False,0,2026-12-28T03:45:24Z,Warriors Full timeout,-1
+401910204,694,4,2:29,2731.0,100,101,False,0,2026-12-28T03:46:14Z,Brandon Williams enters the game for Stephen Curry,-1
+401910204,695,4,2:29,2731.0,100,101,False,0,2026-12-28T03:46:14Z,Gui Santos enters the game for Gary Payton II,-1
+401910204,696,4,2:25,2735.0,100,101,False,0,2026-12-28T03:47:35Z,LaMelo Ball personal foul,-1
+401910204,699,4,2:25,2735.0,100,101,False,0,2026-12-28T03:47:48Z,Al Horford enters the game for Draymond Green,-1
+401910204,700,4,2:25,2735.0,100,101,False,0,2026-12-28T03:47:48Z,Timberwolves Full timeout,-1
+401910204,701,4,2:25,2735.0,100,101,False,0,2026-12-28T03:47:59Z,(02:25) [Timberwolves] COACH'S CHALLENGE (CALL STANDS) [Timberwolves] charged with a timeout,-1
+401910204,703,4,2:25,2735.0,100,101,False,0,2026-12-28T03:51:26Z,Stephen Curry enters the game for Brandon Williams,-1
+401910204,704,4,2:12,2748.0,100,101,False,0,2026-12-28T03:51:55Z,Al Horford misses 24-foot three point jumper,-1
+401910204,705,4,2:10,2750.0,100,101,False,0,2026-12-28T03:51:57Z,Yaxel Lendeborg offensive rebound,-1
+401910204,706,4,2:02,2758.0,100,101,False,0,2026-12-28T03:52:05Z,Brandin Podziemski misses 23-foot three point jumper,-1
+401910204,707,4,1:59,2761.0,100,101,False,0,2026-12-28T03:52:07Z,Rudy Gobert defensive rebound,-1
+401910204,708,4,1:40,2780.0,100,101,False,0,2026-12-28T03:52:26Z,LaMelo Ball misses 27-foot three point step back jumpshot,-1
+401910204,709,4,1:37,2783.0,100,101,False,0,2026-12-28T03:52:29Z,Gui Santos defensive rebound,-1
+401910204,710,4,1:30,2790.0,100,101,False,0,2026-12-28T03:52:36Z,Stephen Curry misses 28-foot three point jumper,-1
+401910204,711,4,1:27,2793.0,100,101,False,0,2026-12-28T03:52:40Z,Gui Santos offensive rebound,-1
+401910204,712,4,1:15,2805.0,100,101,False,0,2026-12-28T03:52:52Z,Stephen Curry misses 12-foot fade away jump shot,-1
+401910204,713,4,1:14,2806.0,100,101,False,0,2026-12-28T03:52:53Z,Brandin Podziemski offensive rebound,-1
+401910204,714,4,1:14,2806.0,100,101,False,0,2026-12-28T03:52:53Z,Brandin Podziemski misses tip shot,-1
+401910204,715,4,1:13,2807.0,100,101,False,0,2026-12-28T03:52:58Z,Warriors offensive team rebound,-1
+401910204,716,4,1:13,2807.0,100,101,False,0,2026-12-28T03:52:58Z,shot clock turnover ,-1
+401910204,719,4,1:13,2807.0,100,101,False,0,2026-12-28T03:53:06Z,Gary Payton II enters the game for Al Horford,-1
+401910204,720,4,1:13,2807.0,100,101,False,0,2026-12-28T03:53:06Z,Draymond Green enters the game for Stephen Curry,-1
+401910204,721,4,56.7,2823.3,100,104,True,3,2026-12-28T03:53:39Z,Ayo Dosunmu makes 29-foot three pointer,-4
+401910204,722,4,50.4,2829.6,100,104,False,0,2026-12-28T03:53:49Z,Warriors Full timeout,-4
+401910204,724,4,50.4,2829.6,100,104,False,0,2026-12-28T03:55:01Z,Stephen Curry enters the game for Gary Payton II,-4
+401910204,725,4,47.6,2832.4,103,104,True,3,2026-12-28T03:55:41Z,Yaxel Lendeborg makes 23-foot three point jumper (Brandin Podziemski assists),-1
+401910204,727,4,34.4,2845.6,103,104,False,0,2026-12-28T03:56:01Z,Yaxel Lendeborg blocks LaMelo Ball 's 8-foot driving layup,-1
+401910204,728,4,33.5,2846.5,103,104,False,0,2026-12-28T03:56:02Z,Yaxel Lendeborg defensive rebound,-1
+401910204,730,4,26.3,2853.7,103,104,False,0,2026-12-28T03:56:09Z,Yaxel Lendeborg misses running pullup jump shot,-1
+401910204,731,4,25.5,2854.5,103,104,False,0,2026-12-28T03:56:10Z,Yaxel Lendeborg offensive rebound,-1
+401910204,732,4,25.5,2854.5,103,104,False,0,2026-12-28T03:56:10Z,LaMelo Ball shooting foul,-1
+401910204,734,4,25.5,2854.5,104,104,True,1,2026-12-28T03:56:41Z,Yaxel Lendeborg makes free throw 1 of 2,0
+401910204,736,4,25.5,2854.5,104,104,False,0,2026-12-28T03:56:50Z,Gary Payton II enters the game for Gui Santos,0
+401910204,737,4,25.5,2854.5,105,104,True,1,2026-12-28T03:57:06Z,Yaxel Lendeborg makes free throw 2 of 2,1
+401910204,738,4,7.3,2872.7,105,104,False,0,2026-12-28T03:57:25Z,Ayo Dosunmu misses 18-foot pullup jump shot,1
+401910204,739,4,5.2,2874.8,105,104,False,0,2026-12-28T03:57:27Z,Yaxel Lendeborg defensive rebound,1
+401910204,740,4,2.2,2877.8,105,104,False,0,2026-12-28T03:57:30Z,"Yaxel Lendeborg bad pass
+turnover (Ayo Dosunmu steals)",1
+401910204,742,4,1.1,2878.9,105,104,False,0,2026-12-28T03:57:31Z,Ayo Dosunmu misses heave jump shot,1
+401910204,743,4,0.1,2879.9,105,104,False,0,2026-12-28T03:57:33Z,Timberwolves offensive team rebound,1
+401910204,744,4,0.0,2880.0,105,104,False,0,2026-12-28T03:57:33Z,End of the 4th Quarter,1
+401910204,745,4,0.0,2880.0,105,104,False,0,2026-12-28T03:57:33Z,End of Game,1

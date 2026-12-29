@@ -1,0 +1,26 @@
+{
+  "game_id": "401909456",
+  "home": "BOS",
+  "away": "SA",
+  "home_score": 94,
+  "away_score": 84,
+  "home_linescores": [
+    28,
+    25,
+    18,
+    23
+  ],
+  "away_linescores": [
+    21,
+    19,
+    19,
+    25
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909456",
+  "n_plays": 481,
+  "slug": "nba_cup_final_SA_at_BOS",
+  "file": "math448-numerical-analysis/data/pbp/401909456_nba_cup_final_SA_at_BOS.csv",
+  "retrieved_utc": "2026-12-28T19:16:19+00:00",
+  "date": "2026-12-11",
+  "is_cup_final": true
+}

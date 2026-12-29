@@ -1,0 +1,48 @@
+{
+  "retrieved_utc": "2026-12-29T06:02:05+00:00",
+  "cutoff_date": "2026-12-28",
+  "season": "2026-27",
+  "espn_season_year": 2027,
+  "n_d1_teams": 365,
+  "n_conferences": 32,
+  "n_d1_vs_d1_final_games": 2245,
+  "n_dropped": 558,
+  "drop_reasons": {
+    "non_d1_opponent": 551,
+    "STATUS_POSTPONED": 4,
+    "STATUS_CANCELED": 3
+  },
+  "non_d1_policy": "Drop any final game in which either team is absent from the ESPN D-I standings list.",
+  "scoreboard_url_template": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={dates}&groups=50&limit=400",
+  "standings_url": "https://site.api.espn.com/apis/v2/sports/basketball/mens-college-basketball/standings",
+  "rankings_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/rankings",
+  "rankings_available": [
+    {
+      "id": "1",
+      "name": "AP Top 25",
+      "shortName": "AP Poll",
+      "week": "8",
+      "seasonType": 2
+    },
+    {
+      "id": "2",
+      "name": "Coaches Poll",
+      "shortName": "Coaches Poll",
+      "week": "9",
+      "seasonType": 2
+    }
+  ],
+  "rankings_retrieved": [
+    {
+      "id": "2",
+      "name": "Coaches Poll",
+      "date": "2026-12-28T08:00Z",
+      "lastUpdated": "2026-12-28T21:01Z",
+      "n": 25
+    }
+  ],
+  "ap_net_note": "ESPN availableRankings listed AP Top 25 and Coaches Poll, but the public rankings payload returned only the Coaches Poll. NET was not present. Rank comparisons use the verified Coaches Poll and win percentage. AP and NET ranks were not invented.",
+  "games_sha256": "14b4216830f3ef06311086ed0f06041fb3421f6edc779323a22989583608ab9e",
+  "first_game_date": "2026-11-01",
+  "last_game_date": "2026-12-28"
+}

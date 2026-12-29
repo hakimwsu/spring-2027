@@ -1,0 +1,481 @@
+game_id,sequence,period,clock,elapsed_seconds,home_score,away_score,scoring_play,score_value,wallclock,text,margin_home
+401909312,4,1,12:00,0.0,0,0,False,0,2026-11-21T03:13:05Z,Alperen Sengun vs. Nikola Jokic (Aaron Gordon gains possession),0
+401909312,7,1,11:41,19.0,3,0,True,3,2026-11-21T03:13:24Z,Cameron Johnson makes 25-foot three point jumper (Nikola Jokic assists),3
+401909312,9,1,11:22,38.0,3,2,True,2,2026-11-21T03:13:42Z,Amen Thompson makes driving layup (Alperen Sengun assists),1
+401909312,11,1,11:11,49.0,3,2,False,0,2026-11-21T03:13:53Z,Aaron Gordon misses 25-foot three point pullup jump shot,1
+401909312,12,1,11:11,49.0,3,2,False,0,2026-11-21T03:13:57Z,Jabari Smith Jr. defensive rebound,1
+401909312,13,1,10:58,62.0,3,5,True,3,2026-11-21T03:14:06Z,Jabari Smith Jr. makes 23-foot three point jumper (Alperen Sengun assists),-2
+401909312,15,1,10:46,74.0,3,5,False,0,2026-11-21T03:14:19Z,Amen Thompson shooting foul,-2
+401909312,17,1,10:46,74.0,4,5,True,1,2026-11-21T03:14:49Z,Jamal Murray makes free throw 1 of 2,-1
+401909312,18,1,10:46,74.0,4,5,False,0,2026-11-21T03:14:50Z,Jamal Murray misses free throw 2 of 2,-1
+401909312,19,1,10:46,74.0,4,5,False,0,2026-11-21T03:15:09Z,Alperen Sengun defensive rebound,-1
+401909312,20,1,10:38,82.0,4,5,False,0,2026-11-21T03:15:15Z,Jamal Murray shooting foul,-1
+401909312,22,1,10:38,82.0,4,6,True,1,2026-11-21T03:15:40Z,Amen Thompson makes free throw 1 of 2,-2
+401909312,23,1,10:38,82.0,4,7,True,1,2026-11-21T03:15:57Z,Amen Thompson makes free throw 2 of 2,-3
+401909312,25,1,10:15,105.0,6,7,True,2,2026-11-21T03:16:35Z,Nikola Jokic makes 5-foot driving floating jump shot (Cameron Johnson assists),-1
+401909312,27,1,10:02,118.0,6,9,True,2,2026-11-21T03:16:48Z,Kevin Durant makes 10-foot pullup jump shot (Alperen Sengun assists),-3
+401909312,29,1,9:50,130.0,6,9,False,0,2026-11-21T03:16:59Z,Kevin Durant shooting foul,-3
+401909312,31,1,9:50,130.0,7,9,True,1,2026-11-21T03:17:28Z,Aaron Gordon makes free throw 1 of 2,-2
+401909312,32,1,9:50,130.0,8,9,True,1,2026-11-21T03:17:49Z,Aaron Gordon makes free throw 2 of 2,-1
+401909312,34,1,9:50,130.0,8,9,False,0,2026-11-21T03:17:28Z,Marcus Smart enters the game for Amen Thompson,-1
+401909312,35,1,9:34,146.0,8,11,True,2,2026-11-21T03:18:07Z,Kevin Durant makes driving dunk,-3
+401909312,36,1,9:20,160.0,11,11,True,3,2026-11-21T03:18:22Z,Jamal Murray makes 27-foot three point jumper (Nikola Jokic assists),0
+401909312,38,1,9:09,171.0,11,11,False,0,2026-11-21T03:18:32Z,Fred VanVleet misses 27-foot three point jumper,0
+401909312,39,1,9:09,171.0,11,11,False,0,2026-11-21T03:18:35Z,Aaron Gordon defensive rebound,0
+401909312,40,1,8:57,183.0,13,11,True,2,2026-11-21T03:18:45Z,Aaron Gordon makes 13-foot step back jumpshot,2
+401909312,42,1,8:34,206.0,13,11,False,0,2026-11-21T03:19:21Z,Kevin Durant lost ball turnover (Cameron Johnson steals),2
+401909312,44,1,8:29,211.0,15,11,True,2,2026-11-21T03:19:26Z,Christian Braun makes running layup (Cameron Johnson assists),4
+401909312,46,1,8:16,224.0,15,14,True,3,2026-11-21T03:19:39Z,Jabari Smith Jr. makes 26-foot three point jumper (Fred VanVleet assists),1
+401909312,48,1,8:00,240.0,15,14,False,0,2026-11-21T03:19:55Z,Cameron Johnson lost ball turnover (Alperen Sengun steals),1
+401909312,50,1,7:54,246.0,15,14,False,0,2026-11-21T03:20:01Z,Fred VanVleet misses running pullup jump shot,1
+401909312,51,1,7:54,246.0,15,14,False,0,2026-11-21T03:20:04Z,Alperen Sengun offensive rebound,1
+401909312,52,1,7:48,252.0,15,16,True,2,2026-11-21T03:20:07Z,Fred VanVleet makes 3-foot layup (Marcus Smart assists),-1
+401909312,54,1,7:33,267.0,17,16,True,2,2026-11-21T03:20:22Z,Christian Braun makes layup (Nikola Jokic assists),1
+401909312,56,1,7:24,276.0,17,19,True,3,2026-11-21T03:20:30Z,Alperen Sengun makes 25-foot three point jumper (Fred VanVleet assists),-2
+401909312,58,1,7:05,295.0,17,19,False,0,2026-11-21T03:20:49Z,Cameron Johnson misses 23-foot three point jumper,-2
+401909312,59,1,7:05,295.0,17,19,False,0,2026-11-21T03:20:52Z,Rockets defensive team rebound,-2
+401909312,62,1,7:03,297.0,17,19,False,0,2026-11-21T03:20:52Z,Amen Thompson enters the game for Marcus Smart,-2
+401909312,63,1,6:49,311.0,17,19,False,0,2026-11-21T03:21:18Z,Alperen Sengun out of bounds lost ball turnover,-2
+401909312,64,1,6:49,311.0,17,19,False,0,2026-11-21T03:21:18Z,Nuggets Full timeout,-2
+401909312,67,1,6:49,311.0,17,19,False,0,2026-11-21T03:21:18Z,Steven Adams enters the game for Jabari Smith Jr.,-2
+401909312,68,1,6:49,311.0,17,19,False,0,2026-11-21T03:21:18Z,Tari Eason enters the game for Alperen Sengun,-2
+401909312,69,1,6:37,323.0,20,19,True,3,2026-11-21T03:25:11Z,Christian Braun makes 23-foot three point jumper (Cameron Johnson assists),1
+401909312,71,1,6:22,338.0,20,21,True,2,2026-11-21T03:25:26Z,Amen Thompson makes 1-foot alley oop dunk (Steven Adams assists),-1
+401909312,73,1,6:05,355.0,20,21,False,0,2026-11-21T03:25:43Z,Jamal Murray out of bounds bad pass turnover,-1
+401909312,74,1,5:48,372.0,20,21,False,0,2026-11-21T03:26:09Z,Amen Thompson misses 24-foot three point jumper,-1
+401909312,75,1,5:48,372.0,20,21,False,0,2026-11-21T03:26:12Z,Jamal Murray defensive rebound,-1
+401909312,76,1,5:31,389.0,20,21,False,0,2026-11-21T03:26:26Z,Nikola Jokic misses 4-foot two point shot,-1
+401909312,77,1,5:31,389.0,20,21,False,0,2026-11-21T03:26:27Z,Amen Thompson defensive rebound,-1
+401909312,78,1,5:27,393.0,20,21,False,0,2026-11-21T03:26:30Z,"Amen Thompson bad pass
+turnover (Cameron Johnson steals)",-1
+401909312,80,1,5:24,396.0,20,21,False,0,2026-11-21T03:26:33Z,Cameron Johnson misses 26-foot three point pullup jump shot,-1
+401909312,81,1,5:24,396.0,20,21,False,0,2026-11-21T03:26:34Z,Nikola Jokic offensive rebound,-1
+401909312,82,1,5:21,399.0,20,21,False,0,2026-11-21T03:26:36Z,Steven Adams shooting foul,-1
+401909312,84,1,5:21,399.0,20,21,False,0,2026-11-21T03:26:36Z,Cameron Johnson misses free throw 1 of 2,-1
+401909312,85,1,5:21,399.0,20,21,False,0,2026-11-21T03:26:36Z,Nuggets offensive team rebound,-1
+401909312,86,1,5:21,399.0,21,21,True,1,2026-11-21T03:27:25Z,Cameron Johnson makes free throw 2 of 2,0
+401909312,87,1,5:05,415.0,21,21,False,0,2026-11-21T03:27:44Z,Kevin Durant misses 14-foot pullup jump shot,0
+401909312,88,1,5:05,415.0,21,21,False,0,2026-11-21T03:27:46Z,Cameron Johnson defensive rebound,0
+401909312,89,1,4:54,426.0,24,21,True,3,2026-11-21T03:27:55Z,Aaron Gordon makes 23-foot three point jumper (Jamal Murray assists),3
+401909312,91,1,4:27,453.0,24,21,False,0,2026-11-21T03:28:22Z,Fred VanVleet misses driving layup,3
+401909312,92,1,4:27,453.0,24,21,False,0,2026-11-21T03:28:26Z,Rockets offensive team rebound,3
+401909312,93,1,4:26,454.0,24,21,False,0,2026-11-21T03:28:26Z,shot clock turnover ,3
+401909312,95,1,4:26,454.0,24,21,False,0,2026-11-21T03:28:26Z,DeMar DeRozan enters the game for Cameron Johnson,3
+401909312,97,1,4:26,454.0,24,21,False,0,2026-11-21T03:28:26Z,Marcus Smart enters the game for Amen Thompson,3
+401909312,98,1,4:19,461.0,24,21,False,0,2026-11-21T03:28:56Z,"Nikola Jokic bad pass
+turnover (Fred VanVleet steals)",3
+401909312,100,1,4:11,469.0,24,23,True,2,2026-11-21T03:29:04Z,Kevin Durant makes 16-foot pullup jump shot (Fred VanVleet assists),1
+401909312,102,1,3:50,490.0,26,23,True,2,2026-11-21T03:29:25Z,DeMar DeRozan makes 16-foot jumper (Nikola Jokic assists),3
+401909312,104,1,3:35,505.0,26,26,True,3,2026-11-21T03:29:40Z,Fred VanVleet makes 25-foot three pointer,0
+401909312,105,1,3:23,517.0,26,26,False,0,2026-11-21T03:29:52Z,Aaron Gordon misses 28-foot three point jumper,0
+401909312,106,1,3:23,517.0,26,26,False,0,2026-11-21T03:29:54Z,Tari Eason defensive rebound,0
+401909312,107,1,3:08,532.0,26,26,False,0,2026-11-21T03:30:07Z,Fred VanVleet misses 16-foot pullup jump shot,0
+401909312,108,1,3:08,532.0,26,26,False,0,2026-11-21T03:30:09Z,Jamal Murray defensive rebound,0
+401909312,109,1,3:00,540.0,26,26,False,0,2026-11-21T03:30:15Z,Christian Braun misses running pullup jump shot,0
+401909312,110,1,3:00,540.0,26,26,False,0,2026-11-21T03:30:16Z,Steven Adams defensive rebound,0
+401909312,111,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Aaron Gordon personal foul,0
+401909312,113,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Rockets Full timeout,0
+401909312,116,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Trevon Brazile enters the game for Aaron Gordon,0
+401909312,117,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Spencer Jones enters the game for Christian Braun,0
+401909312,121,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Alperen Sengun enters the game for Fred VanVleet,0
+401909312,122,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Jabari Smith Jr. enters the game for Steven Adams,0
+401909312,123,1,2:49,551.0,26,26,False,0,2026-11-21T03:30:26Z,Reed Sheppard enters the game for Kevin Durant,0
+401909312,124,1,2:36,564.0,26,26,False,0,2026-11-21T03:34:12Z,Marcus Smart misses 27-foot three point pullup jump shot,0
+401909312,125,1,2:36,564.0,26,26,False,0,2026-11-21T03:34:17Z,Rockets offensive team rebound,0
+401909312,126,1,2:35,565.0,26,26,False,0,2026-11-21T03:34:17Z,shot clock turnover ,0
+401909312,127,1,2:22,578.0,26,26,False,0,2026-11-21T03:34:39Z,Trevon Brazile misses 25-foot three point jumper,0
+401909312,128,1,2:22,578.0,26,26,False,0,2026-11-21T03:34:41Z,Marcus Smart defensive rebound,0
+401909312,129,1,2:12,588.0,26,26,False,0,2026-11-21T03:34:49Z,Alperen Sengun out of bounds bad pass turnover,0
+401909312,131,1,2:00,600.0,28,26,True,2,2026-11-21T03:35:24Z,Trevon Brazile makes 2-foot reverse layup (Jamal Murray assists),2
+401909312,133,1,1:46,614.0,28,26,False,0,2026-11-21T03:35:38Z,Marcus Smart misses 18-foot pullup jump shot,2
+401909312,134,1,1:46,614.0,28,26,False,0,2026-11-21T03:35:40Z,Nikola Jokic defensive rebound,2
+401909312,135,1,1:30,630.0,31,26,True,3,2026-11-21T03:35:55Z,Spencer Jones makes 25-foot three point jumper (Jamal Murray assists),5
+401909312,137,1,1:19,641.0,31,26,False,0,2026-11-21T03:36:05Z,DeMar DeRozan personal foul,5
+401909312,139,1,1:04,656.0,31,29,True,3,2026-11-21T03:36:38Z,Marcus Smart makes 24-foot three point jumper (Alperen Sengun assists),2
+401909312,141,1,42.6,677.4,31,29,False,0,2026-11-21T03:37:01Z,Jamal Murray misses 16-foot step back jumpshot,2
+401909312,142,1,42.6,677.4,31,29,False,0,2026-11-21T03:37:02Z,Jabari Smith Jr. defensive rebound,2
+401909312,143,1,30.1,689.9,31,31,True,2,2026-11-21T03:37:13Z,Alperen Sengun makes 5-foot two point shot (Jabari Smith Jr. assists),0
+401909312,145,1,9.0,711.0,31,31,False,0,2026-11-21T03:37:37Z,Alperen Sengun blocks DeMar DeRozan 's 5-foot driving layup,0
+401909312,146,1,9.0,711.0,31,31,False,0,2026-11-21T03:37:38Z,Reed Sheppard defensive rebound,0
+401909312,148,1,4.6,715.4,31,33,True,2,2026-11-21T03:37:41Z,Tari Eason makes 1-foot dunk (Jabari Smith Jr. assists),-2
+401909312,150,1,0.1,719.9,31,33,False,0,2026-11-21T03:37:49Z,Jamal Murray misses heave jump shot,-2
+401909312,151,1,0.1,719.9,31,33,False,0,2026-11-21T03:37:49Z,Nuggets offensive team rebound,-2
+401909312,152,1,0.0,720.0,31,33,False,0,2026-11-21T03:37:49Z,End of the 1st Quarter,-2
+401909312,155,2,12:00,720.0,31,33,False,0,2026-11-21T03:41:29Z,Marvin Bagley III enters the game for Jamal Murray,-2
+401909312,156,2,12:00,720.0,31,33,False,0,2026-11-21T03:41:29Z,Tyus Jones enters the game for Nikola Jokic,-2
+401909312,158,2,12:00,720.0,31,33,False,0,2026-11-21T03:41:29Z,Bogdan Bogdanovic enters the game for Tari Eason,-2
+401909312,160,2,11:50,730.0,31,33,False,0,2026-11-21T03:41:39Z,"Marcus Smart bad pass
+turnover (Marvin Bagley III steals)",-2
+401909312,162,2,11:43,737.0,33,33,True,2,2026-11-21T03:41:46Z,DeMar DeRozan makes running layup (Tyus Jones assists),0
+401909312,164,2,11:33,747.0,33,35,True,2,2026-11-21T03:41:57Z,Jabari Smith Jr. makes 5-foot two point shot (Alperen Sengun assists),-2
+401909312,166,2,11:33,747.0,33,35,False,0,2026-11-21T03:41:57Z,Marvin Bagley III shooting foul,-2
+401909312,168,2,11:33,747.0,33,36,True,1,2026-11-21T03:41:57Z,Jabari Smith Jr. makes free throw 1 of 1,-3
+401909312,169,2,11:20,760.0,33,36,False,0,2026-11-21T03:42:44Z,Bogdan Bogdanovic personal foul,-3
+401909312,171,2,11:13,767.0,33,36,False,0,2026-11-21T03:43:06Z,DeMar DeRozan misses 17-foot pullup jump shot,-3
+401909312,172,2,11:13,767.0,33,36,False,0,2026-11-21T03:43:07Z,Marvin Bagley III offensive rebound,-3
+401909312,173,2,11:11,769.0,33,36,False,0,2026-11-21T03:43:07Z,Marvin Bagley III misses two point shot,-3
+401909312,174,2,11:11,769.0,33,36,False,0,2026-11-21T03:43:09Z,Trevon Brazile offensive rebound,-3
+401909312,175,2,11:09,771.0,35,36,True,2,2026-11-21T03:43:09Z,Trevon Brazile makes tip in dunk,-1
+401909312,176,2,10:53,787.0,35,36,False,0,2026-11-21T03:43:26Z,DeMar DeRozan shooting foul,-1
+401909312,178,2,10:53,787.0,35,36,False,0,2026-11-21T03:43:26Z,Alperen Sengun misses free throw 1 of 2,-1
+401909312,179,2,10:53,787.0,35,36,False,0,2026-11-21T03:43:26Z,Rockets offensive team rebound,-1
+401909312,180,2,10:53,787.0,35,37,True,1,2026-11-21T03:44:15Z,Alperen Sengun makes free throw 2 of 2,-2
+401909312,181,2,10:38,802.0,35,37,False,0,2026-11-21T03:44:32Z,DeMar DeRozan misses 26-foot three point jumper,-2
+401909312,182,2,10:38,802.0,35,37,False,0,2026-11-21T03:44:34Z,Nuggets offensive team rebound,-2
+401909312,184,2,10:34,806.0,38,37,True,3,2026-11-21T03:44:49Z,Marvin Bagley III makes 24-foot three point jumper (Tyus Jones assists),1
+401909312,186,2,10:20,820.0,38,37,False,0,2026-11-21T03:45:04Z,Marcus Smart misses 26-foot three point pullup jump shot,1
+401909312,187,2,10:20,820.0,38,37,False,0,2026-11-21T03:45:05Z,Marvin Bagley III defensive rebound,1
+401909312,188,2,10:11,829.0,38,37,False,0,2026-11-21T03:45:13Z,Spencer Jones misses 25-foot three point jumper,1
+401909312,189,2,10:11,829.0,38,37,False,0,2026-11-21T03:45:15Z,Alperen Sengun defensive rebound,1
+401909312,190,2,9:54,846.0,38,39,True,2,2026-11-21T03:45:29Z,Alperen Sengun makes driving layup,-1
+401909312,191,2,9:36,864.0,40,39,True,2,2026-11-21T03:45:48Z,Marvin Bagley III makes 14-foot jumper (Tyus Jones assists),1
+401909312,193,2,9:16,884.0,40,39,False,0,2026-11-21T03:46:07Z,Marcus Smart misses 24-foot three point step back jumpshot,1
+401909312,194,2,9:16,884.0,40,39,False,0,2026-11-21T03:46:10Z,Alperen Sengun offensive rebound,1
+401909312,195,2,9:11,889.0,40,41,True,2,2026-11-21T03:46:13Z,Alperen Sengun makes two point shot,-1
+401909312,196,2,9:01,899.0,40,41,False,0,2026-11-21T03:46:23Z,"Tyus Jones bad pass
+turnover (Bogdan Bogdanovic steals)",-1
+401909312,198,2,9:00,900.0,40,41,False,0,2026-11-21T03:46:23Z,Tyus Jones transition take foul,-1
+401909312,200,2,9:00,900.0,40,42,True,1,2026-11-21T03:46:57Z,Jabari Smith Jr. makes free throw 1 of 1,-2
+401909312,203,2,9:00,900.0,40,42,False,0,2026-11-21T03:46:57Z,Amen Thompson enters the game for Marcus Smart,-2
+401909312,205,2,8:44,916.0,40,42,False,0,2026-11-21T03:47:37Z,"Amen Thompson bad pass
+turnover (DeMar DeRozan steals)",-2
+401909312,207,2,8:34,926.0,40,42,False,0,2026-11-21T03:47:47Z,Jabari Smith Jr. shooting foul,-2
+401909312,209,2,8:34,926.0,41,42,True,1,2026-11-21T03:48:15Z,DeMar DeRozan makes free throw 1 of 2,-1
+401909312,210,2,8:34,926.0,42,42,True,1,2026-11-21T03:48:31Z,DeMar DeRozan makes free throw 2 of 2,0
+401909312,211,2,8:22,938.0,42,42,False,0,2026-11-21T03:48:46Z,Marvin Bagley III personal foul,0
+401909312,214,2,8:22,938.0,42,42,False,0,2026-11-21T03:48:46Z,Cameron Johnson enters the game for Trevon Brazile,0
+401909312,216,2,8:22,938.0,42,42,False,0,2026-11-21T03:48:46Z,Tari Eason enters the game for Jabari Smith Jr.,0
+401909312,217,2,8:16,944.0,42,42,False,0,2026-11-21T03:49:17Z,Marvin Bagley III blocks Alperen Sengun 's 4-foot two point shot,0
+401909312,218,2,8:16,944.0,42,42,False,0,2026-11-21T03:49:18Z,Tari Eason offensive rebound,0
+401909312,220,2,8:11,949.0,42,42,False,0,2026-11-21T03:49:21Z,Tari Eason out of bounds bad pass turnover,0
+401909312,221,2,8:02,958.0,44,42,True,2,2026-11-21T03:49:42Z,Tyus Jones makes 5-foot two point shot,2
+401909312,222,2,7:53,967.0,44,42,False,0,2026-11-21T03:49:51Z,Bogdan Bogdanovic misses 25-foot three point pullup jump shot,2
+401909312,223,2,7:53,967.0,44,42,False,0,2026-11-21T03:49:52Z,Marvin Bagley III defensive rebound,2
+401909312,224,2,7:40,980.0,44,42,False,0,2026-11-21T03:50:04Z,Marvin Bagley III misses 25-foot three point jumper,2
+401909312,225,2,7:40,980.0,44,42,False,0,2026-11-21T03:50:06Z,Bogdan Bogdanovic defensive rebound,2
+401909312,226,2,7:25,995.0,44,42,False,0,2026-11-21T03:50:19Z,Reed Sheppard misses 26-foot three point pullup jump shot,2
+401909312,227,2,7:25,995.0,44,42,False,0,2026-11-21T03:50:20Z,Rockets offensive team rebound,2
+401909312,228,2,7:24,996.0,44,42,False,0,2026-11-21T03:50:20Z,Marvin Bagley III loose ball foul,2
+401909312,230,2,7:24,996.0,44,43,True,1,2026-11-21T03:50:50Z,Alperen Sengun makes free throw 1 of 2,1
+401909312,231,2,7:24,996.0,44,44,True,1,2026-11-21T03:51:07Z,Alperen Sengun makes free throw 2 of 2,0
+401909312,232,2,7:07,1013.0,46,44,True,2,2026-11-21T03:51:27Z,DeMar DeRozan makes 13-foot pullup jump shot (Cameron Johnson assists),2
+401909312,234,2,7:07,1013.0,46,44,False,0,2026-11-21T03:51:27Z,Bogdan Bogdanovic shooting foul,2
+401909312,238,2,7:07,1013.0,46,44,False,0,2026-11-21T03:51:27Z,Kevin Durant enters the game for Reed Sheppard,2
+401909312,239,2,7:07,1013.0,46,44,False,0,2026-11-21T03:51:27Z,Fred VanVleet enters the game for Bogdan Bogdanovic,2
+401909312,240,2,7:07,1013.0,47,44,True,1,2026-11-21T03:51:27Z,DeMar DeRozan makes free throw 1 of 1,3
+401909312,241,2,6:56,1024.0,47,44,False,0,2026-11-21T03:52:30Z,"Fred VanVleet bad pass
+turnover (Marvin Bagley III steals)",3
+401909312,243,2,6:47,1033.0,47,44,False,0,2026-11-21T03:52:40Z,Spencer Jones misses 23-foot three point jumper,3
+401909312,244,2,6:47,1033.0,47,44,False,0,2026-11-21T03:52:42Z,Alperen Sengun defensive rebound,3
+401909312,245,2,6:41,1039.0,47,46,True,2,2026-11-21T03:52:47Z,Amen Thompson makes two point shot (Kevin Durant assists),1
+401909312,247,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Spencer Jones shooting foul,1
+401909312,249,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Nuggets Full timeout,1
+401909312,252,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Aaron Gordon enters the game for Marvin Bagley III,1
+401909312,253,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Nikola Jokic enters the game for Spencer Jones,1
+401909312,255,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Steven Adams enters the game for Alperen Sengun,1
+401909312,256,2,6:40,1040.0,47,46,False,0,2026-11-21T03:52:48Z,Amen Thompson misses free throw 1 of 1,1
+401909312,257,2,6:40,1040.0,47,46,False,0,2026-11-21T03:56:42Z,Tyus Jones defensive rebound,1
+401909312,258,2,6:23,1057.0,50,46,True,3,2026-11-21T03:56:54Z,Tyus Jones makes 27-foot three point jumper (DeMar DeRozan assists),4
+401909312,260,2,5:58,1082.0,50,46,False,0,2026-11-21T03:57:19Z,DeMar DeRozan shooting foul,4
+401909312,262,2,5:58,1082.0,50,47,True,1,2026-11-21T03:57:44Z,Steven Adams makes free throw 1 of 2,3
+401909312,263,2,5:58,1082.0,50,48,True,1,2026-11-21T03:58:06Z,Steven Adams makes free throw 2 of 2,2
+401909312,265,2,5:58,1082.0,50,48,False,0,2026-11-21T03:57:44Z,Jamal Murray enters the game for DeMar DeRozan,2
+401909312,266,2,5:46,1094.0,50,48,False,0,2026-11-21T03:58:23Z,Cameron Johnson misses driving layup,2
+401909312,267,2,5:46,1094.0,50,48,False,0,2026-11-21T03:58:24Z,Steven Adams defensive rebound,2
+401909312,268,2,5:36,1104.0,50,50,True,2,2026-11-21T03:58:33Z,Tari Eason makes 1-foot driving dunk (Kevin Durant assists),0
+401909312,270,2,5:20,1120.0,50,50,False,0,2026-11-21T03:58:49Z,Cameron Johnson misses 26-foot three point jumper,0
+401909312,271,2,5:20,1120.0,50,50,False,0,2026-11-21T03:58:51Z,Amen Thompson defensive rebound,0
+401909312,272,2,5:05,1135.0,50,50,False,0,2026-11-21T03:59:03Z,Jamal Murray shooting foul,0
+401909312,274,2,5:05,1135.0,50,51,True,1,2026-11-21T03:59:40Z,Kevin Durant makes free throw 1 of 2,-1
+401909312,275,2,5:05,1135.0,50,52,True,1,2026-11-21T04:00:06Z,Kevin Durant makes free throw 2 of 2,-2
+401909312,277,2,5:05,1135.0,50,52,False,0,2026-11-21T03:59:40Z,Christian Braun enters the game for Tyus Jones,-2
+401909312,278,2,4:56,1144.0,50,52,False,0,2026-11-21T04:00:18Z,Jamal Murray misses driving layup,-2
+401909312,279,2,4:56,1144.0,50,52,False,0,2026-11-21T04:00:19Z,Amen Thompson defensive rebound,-2
+401909312,280,2,4:45,1155.0,50,54,True,2,2026-11-21T04:00:30Z,Amen Thompson makes 7-foot driving floating jump shot (Kevin Durant assists),-4
+401909312,282,2,4:32,1168.0,50,54,False,0,2026-11-21T04:00:43Z,Aaron Gordon misses 25-foot three point jumper,-4
+401909312,283,2,4:32,1168.0,50,54,False,0,2026-11-21T04:00:45Z,Tari Eason defensive rebound,-4
+401909312,284,2,4:20,1180.0,50,54,False,0,2026-11-21T04:00:55Z,Steven Adams misses 6-foot floating jump shot,-4
+401909312,285,2,4:20,1180.0,50,54,False,0,2026-11-21T04:00:56Z,Nikola Jokic defensive rebound,-4
+401909312,286,2,4:13,1187.0,52,54,True,2,2026-11-21T04:01:01Z,Cameron Johnson makes running layup (Nikola Jokic assists),-2
+401909312,288,2,3:54,1206.0,52,54,False,0,2026-11-21T04:01:20Z,Fred VanVleet misses 26-foot three point pullup jump shot,-2
+401909312,289,2,3:54,1206.0,52,54,False,0,2026-11-21T04:01:23Z,Nuggets defensive team rebound,-2
+401909312,290,2,3:51,1209.0,52,54,False,0,2026-11-21T04:01:23Z,Amen Thompson loose ball foul,-2
+401909312,292,2,3:36,1224.0,52,54,False,0,2026-11-21T04:01:53Z,Jamal Murray misses driving floating jump shot,-2
+401909312,293,2,3:36,1224.0,52,54,False,0,2026-11-21T04:01:54Z,Amen Thompson defensive rebound,-2
+401909312,294,2,3:15,1245.0,52,54,False,0,2026-11-21T04:02:14Z,Kevin Durant lost ball turnover (Christian Braun steals),-2
+401909312,296,2,3:12,1248.0,52,54,False,0,2026-11-21T04:02:17Z,Fred VanVleet shooting foul,-2
+401909312,298,2,3:12,1248.0,53,54,True,1,2026-11-21T04:02:47Z,Christian Braun makes free throw 1 of 2,-1
+401909312,299,2,3:12,1248.0,54,54,True,1,2026-11-21T04:03:11Z,Christian Braun makes free throw 2 of 2,0
+401909312,303,2,3:12,1248.0,54,54,False,0,2026-11-21T04:02:47Z,Jabari Smith Jr. enters the game for Tari Eason,0
+401909312,304,2,3:12,1248.0,54,54,False,0,2026-11-21T04:02:47Z,Alperen Sengun enters the game for Amen Thompson,0
+401909312,305,2,3:12,1248.0,54,54,False,0,2026-11-21T04:02:47Z,Marcus Smart enters the game for Steven Adams,0
+401909312,306,2,3:07,1253.0,54,54,False,0,2026-11-21T04:03:19Z,Fred VanVleet offensive foul,0
+401909312,308,2,3:07,1253.0,54,54,False,0,2026-11-21T04:03:19Z,Fred VanVleet offensive foul turnover,0
+401909312,309,2,2:55,1265.0,54,54,False,0,2026-11-21T04:03:46Z,Jamal Murray misses driving layup,0
+401909312,310,2,2:55,1265.0,54,54,False,0,2026-11-21T04:03:47Z,Kevin Durant defensive rebound,0
+401909312,311,2,2:48,1272.0,54,54,False,0,2026-11-21T04:03:53Z,Kevin Durant lost ball turnover (Christian Braun steals),0
+401909312,313,2,2:28,1292.0,57,54,True,3,2026-11-21T04:04:13Z,Cameron Johnson makes 24-foot three point jumper (Jamal Murray assists),3
+401909312,315,2,2:13,1307.0,57,56,True,2,2026-11-21T04:04:28Z,Fred VanVleet makes driving layup,1
+401909312,316,2,1:50,1330.0,60,56,True,3,2026-11-21T04:04:51Z,Christian Braun makes 24-foot three point jumper (Aaron Gordon assists),4
+401909312,318,2,1:24,1356.0,60,56,False,0,2026-11-21T04:05:17Z,Alperen Sengun misses 25-foot three point jumper,4
+401909312,319,2,1:24,1356.0,60,56,False,0,2026-11-21T04:05:19Z,Fred VanVleet offensive rebound,4
+401909312,320,2,1:16,1364.0,60,56,False,0,2026-11-21T04:05:25Z,Cameron Johnson personal foul,4
+401909312,322,2,1:16,1364.0,60,56,False,0,2026-11-21T04:05:25Z,Rockets Full timeout,4
+401909312,323,2,1:16,1364.0,60,57,True,1,2026-11-21T04:09:17Z,Alperen Sengun makes free throw 1 of 2,3
+401909312,325,2,1:16,1364.0,60,57,False,0,2026-11-21T04:09:17Z,Alperen Sengun misses free throw 2 of 2,3
+401909312,326,2,1:16,1364.0,60,57,False,0,2026-11-21T04:09:37Z,Christian Braun defensive rebound,3
+401909312,327,2,52.1,1387.9,60,57,False,0,2026-11-21T04:09:59Z,Nikola Jokic misses 26-foot three point jumper,3
+401909312,328,2,52.1,1387.9,60,57,False,0,2026-11-21T04:10:01Z,Marcus Smart defensive rebound,3
+401909312,329,2,32.7,1407.3,60,57,False,0,2026-11-21T04:10:19Z,Jabari Smith Jr. lost ball turnover (Christian Braun steals),3
+401909312,331,2,28.8,1411.2,60,57,False,0,2026-11-21T04:10:22Z,Marcus Smart blocks Cameron Johnson 's 8-foot running layup,3
+401909312,332,2,28.8,1411.2,60,57,False,0,2026-11-21T04:10:22Z,Rockets defensive team rebound,3
+401909312,338,2,21.0,1419.0,60,57,False,0,2026-11-21T04:10:56Z,(00:21) [Rockets] COACH'S CHALLENGE (CALL REPLAYCENTER),3
+401909312,339,2,8.1,1431.9,60,59,True,2,2026-11-21T04:14:48Z,Alperen Sengun makes 4-foot driving floating jump shot (Fred VanVleet assists),1
+401909312,341,2,8.1,1431.9,60,59,False,0,2026-11-21T04:14:48Z,Aaron Gordon shooting foul,1
+401909312,343,2,8.1,1431.9,60,60,True,1,2026-11-21T04:14:50Z,Alperen Sengun makes free throw 1 of 1,0
+401909312,345,2,8.1,1431.9,60,60,False,0,2026-11-21T04:14:48Z,Amen Thompson enters the game for Kevin Durant,0
+401909312,346,2,0.3,1439.7,62,60,True,2,2026-11-21T04:15:41Z,Aaron Gordon makes 1-foot dunk (Jamal Murray assists),2
+401909312,348,2,0.0,1440.0,62,60,False,0,2026-11-21T04:15:44Z,End of the 2nd Quarter,2
+401909312,350,3,12:00,1440.0,62,60,False,0,2026-11-21T04:32:01Z,Kevin Durant enters the game for Marcus Smart,2
+401909312,352,3,11:42,1458.0,62,62,True,2,2026-11-21T04:32:18Z,Kevin Durant makes 10-foot two point shot (Alperen Sengun assists),0
+401909312,354,3,11:18,1482.0,64,62,True,2,2026-11-21T04:32:43Z,Christian Braun makes driving layup (Nikola Jokic assists),2
+401909312,356,3,11:03,1497.0,64,65,True,3,2026-11-21T04:32:57Z,Fred VanVleet makes 26-foot three pointer,-1
+401909312,358,3,10:48,1512.0,66,65,True,2,2026-11-21T04:33:12Z,Cameron Johnson makes 21-foot pullup jump shot (Aaron Gordon assists),1
+401909312,360,3,10:36,1524.0,66,67,True,2,2026-11-21T04:33:24Z,Fred VanVleet makes 18-foot pullup jump shot,-1
+401909312,361,3,10:20,1540.0,68,67,True,2,2026-11-21T04:33:40Z,Cameron Johnson makes 1-foot reverse layup (Jamal Murray assists),1
+401909312,363,3,10:12,1548.0,68,67,False,0,2026-11-21T04:33:49Z,Christian Braun personal foul,1
+401909312,365,3,10:00,1560.0,68,70,True,3,2026-11-21T04:34:18Z,Jabari Smith Jr. makes 24-foot three point jumper (Alperen Sengun assists),-2
+401909312,367,3,9:38,1582.0,71,70,True,3,2026-11-21T04:34:40Z,Nikola Jokic makes 25-foot three point jumper (Christian Braun assists),1
+401909312,369,3,9:23,1597.0,71,70,False,0,2026-11-21T04:34:55Z,Nikola Jokic shooting foul,1
+401909312,371,3,9:23,1597.0,71,71,True,1,2026-11-21T04:35:21Z,Alperen Sengun makes free throw 1 of 2,0
+401909312,372,3,9:23,1597.0,71,72,True,1,2026-11-21T04:35:39Z,Alperen Sengun makes free throw 2 of 2,-1
+401909312,373,3,9:09,1611.0,73,72,True,2,2026-11-21T04:35:57Z,Nikola Jokic makes 12-foot jumper (Cameron Johnson assists),1
+401909312,375,3,8:52,1628.0,73,72,False,0,2026-11-21T04:36:14Z,Christian Braun blocks Fred VanVleet 's 7-foot driving floating jump shot,1
+401909312,376,3,8:52,1628.0,73,72,False,0,2026-11-21T04:36:15Z,Christian Braun defensive rebound,1
+401909312,378,3,8:47,1633.0,75,72,True,2,2026-11-21T04:36:19Z,Cameron Johnson makes running dunk (Nikola Jokic assists),3
+401909312,380,3,8:27,1653.0,75,74,True,2,2026-11-21T04:36:39Z,Fred VanVleet makes 16-foot pullup jump shot,1
+401909312,381,3,8:13,1667.0,77,74,True,2,2026-11-21T04:36:54Z,Jamal Murray makes driving layup,3
+401909312,382,3,8:13,1667.0,77,74,False,0,2026-11-21T04:36:54Z,Alperen Sengun shooting foul,3
+401909312,384,3,8:13,1667.0,78,74,True,1,2026-11-21T04:36:54Z,Jamal Murray makes free throw 1 of 1,4
+401909312,385,3,8:04,1676.0,78,76,True,2,2026-11-21T04:37:34Z,Amen Thompson makes 2-foot layup (Fred VanVleet assists),2
+401909312,387,3,8:04,1676.0,78,76,False,0,2026-11-21T04:37:34Z,Nikola Jokic shooting foul,2
+401909312,389,3,8:04,1676.0,78,76,False,0,2026-11-21T04:37:34Z,Amen Thompson misses free throw 1 of 1,2
+401909312,390,3,8:04,1676.0,78,76,False,0,2026-11-21T04:38:09Z,Christian Braun defensive rebound,2
+401909312,391,3,7:49,1691.0,78,76,False,0,2026-11-21T04:38:20Z,Jamal Murray back court turnover,2
+401909312,392,3,7:36,1704.0,78,78,True,2,2026-11-21T04:38:48Z,Kevin Durant makes 1-foot driving dunk (Alperen Sengun assists),0
+401909312,394,3,7:23,1717.0,78,78,False,0,2026-11-21T04:39:01Z,Christian Braun misses 22-foot pullup jump shot,0
+401909312,395,3,7:23,1717.0,78,78,False,0,2026-11-21T04:39:02Z,Kevin Durant defensive rebound,0
+401909312,396,3,7:02,1738.0,78,78,False,0,2026-11-21T04:39:21Z,Alperen Sengun misses layup,0
+401909312,397,3,7:02,1738.0,78,78,False,0,2026-11-21T04:39:22Z,Cameron Johnson defensive rebound,0
+401909312,399,3,6:50,1750.0,78,78,False,0,2026-11-21T04:39:34Z,Nikola Jokic misses 11-foot turnaround jump shot,0
+401909312,400,3,6:50,1750.0,78,78,False,0,2026-11-21T04:39:36Z,Alperen Sengun defensive rebound,0
+401909312,401,3,6:43,1757.0,78,80,True,2,2026-11-21T04:39:40Z,Amen Thompson makes 1-foot dunk (Kevin Durant assists),-2
+401909312,403,3,6:43,1757.0,78,80,False,0,2026-11-21T04:39:41Z,Nuggets Full timeout,-2
+401909312,404,3,6:31,1769.0,78,80,False,0,2026-11-21T04:43:24Z,Cameron Johnson misses 26-foot three point jumper,-2
+401909312,405,3,6:31,1769.0,78,80,False,0,2026-11-21T04:43:26Z,Alperen Sengun defensive rebound,-2
+401909312,406,3,6:09,1791.0,78,82,True,2,2026-11-21T04:43:46Z,Amen Thompson makes alley oop layup (Fred VanVleet assists),-4
+401909312,408,3,5:59,1801.0,80,82,True,2,2026-11-21T04:43:56Z,Aaron Gordon makes 15-foot turnaround jump shot,-2
+401909312,409,3,5:36,1824.0,80,84,True,2,2026-11-21T04:44:20Z,Amen Thompson makes 10-foot floating jump shot (Alperen Sengun assists),-4
+401909312,411,3,5:20,1840.0,82,84,True,2,2026-11-21T04:44:35Z,Nikola Jokic makes 3-foot two point shot (Cameron Johnson assists),-2
+401909312,413,3,5:04,1856.0,82,84,False,0,2026-11-21T04:44:51Z,Fred VanVleet misses 25-foot three point step back jumpshot,-2
+401909312,414,3,5:04,1856.0,82,84,False,0,2026-11-21T04:44:53Z,Christian Braun defensive rebound,-2
+401909312,415,3,4:55,1865.0,85,84,True,3,2026-11-21T04:45:00Z,Christian Braun makes 25-foot running pullup jump shot,1
+401909312,416,3,4:36,1884.0,85,86,True,2,2026-11-21T04:45:19Z,Jabari Smith Jr. makes two point shot (Fred VanVleet assists),-1
+401909312,418,3,4:26,1894.0,87,86,True,2,2026-11-21T04:45:30Z,Aaron Gordon makes driving layup,1
+401909312,419,3,4:26,1894.0,87,86,False,0,2026-11-21T04:45:30Z,Fred VanVleet shooting foul,1
+401909312,422,3,4:26,1894.0,87,86,False,0,2026-11-21T04:45:30Z,DeMar DeRozan enters the game for Cameron Johnson,1
+401909312,426,3,4:26,1894.0,87,86,False,0,2026-11-21T04:45:30Z,Steven Adams enters the game for Jabari Smith Jr.,1
+401909312,427,3,4:26,1894.0,87,86,False,0,2026-11-21T04:45:30Z,Tari Eason enters the game for Alperen Sengun,1
+401909312,428,3,4:26,1894.0,87,86,False,0,2026-11-21T04:45:30Z,Marcus Smart enters the game for Amen Thompson,1
+401909312,429,3,4:26,1894.0,88,86,True,1,2026-11-21T04:45:30Z,Aaron Gordon makes free throw 1 of 1,2
+401909312,430,3,4:07,1913.0,88,88,True,2,2026-11-21T04:46:33Z,Fred VanVleet makes 13-foot fade away jump shot (Steven Adams assists),0
+401909312,432,3,3:55,1925.0,91,88,True,3,2026-11-21T04:46:45Z,Nikola Jokic makes 25-foot three pointer (Jamal Murray assists),3
+401909312,433,3,3:44,1936.0,91,88,False,0,2026-11-21T04:46:56Z,Nikola Jokic shooting foul,3
+401909312,435,3,3:44,1936.0,91,88,False,0,2026-11-21T04:46:56Z,Fred VanVleet misses free throw 1 of 2,3
+401909312,436,3,3:44,1936.0,91,88,False,0,2026-11-21T04:46:56Z,Rockets offensive team rebound,3
+401909312,437,3,3:44,1936.0,91,89,True,1,2026-11-21T04:47:52Z,Fred VanVleet makes free throw 2 of 2,2
+401909312,439,3,3:44,1936.0,91,89,False,0,2026-11-21T04:46:56Z,Spencer Jones enters the game for Aaron Gordon,2
+401909312,440,3,3:25,1955.0,91,89,False,0,2026-11-21T04:48:16Z,DeMar DeRozan misses 11-foot pullup jump shot,2
+401909312,441,3,3:25,1955.0,91,89,False,0,2026-11-21T04:48:17Z,Kevin Durant defensive rebound,2
+401909312,442,3,3:17,1963.0,91,91,True,2,2026-11-21T04:48:26Z,Fred VanVleet makes driving layup,0
+401909312,443,3,3:17,1963.0,91,91,False,0,2026-11-21T04:48:26Z,Spencer Jones shooting foul,0
+401909312,445,3,3:17,1963.0,91,92,True,1,2026-11-21T04:48:26Z,Fred VanVleet makes free throw 1 of 1,-1
+401909312,446,3,3:03,1977.0,93,92,True,2,2026-11-21T04:49:13Z,Nikola Jokic makes 6-foot driving floating jump shot (Spencer Jones assists),1
+401909312,448,3,2:37,2003.0,93,92,False,0,2026-11-21T04:49:39Z,Fred VanVleet misses 15-foot fade away jump shot,1
+401909312,449,3,2:37,2003.0,93,92,False,0,2026-11-21T04:49:41Z,Nikola Jokic defensive rebound,1
+401909312,450,3,2:35,2005.0,93,92,False,0,2026-11-21T04:49:41Z,Steven Adams personal foul,1
+401909312,452,3,2:35,2005.0,93,92,False,0,2026-11-21T04:49:41Z,Rockets Full timeout,1
+401909312,455,3,2:35,2005.0,93,92,False,0,2026-11-21T04:49:41Z,Alperen Sengun enters the game for Steven Adams,1
+401909312,456,3,2:35,2005.0,93,92,False,0,2026-11-21T04:49:41Z,Reed Sheppard enters the game for Fred VanVleet,1
+401909312,458,3,2:25,2015.0,93,92,False,0,2026-11-21T04:53:32Z,Jamal Murray misses 26-foot three point pullup jump shot,1
+401909312,459,3,2:25,2015.0,93,92,False,0,2026-11-21T04:53:34Z,Reed Sheppard defensive rebound,1
+401909312,460,3,2:17,2023.0,93,92,False,0,2026-11-21T04:53:40Z,Marcus Smart out of bounds bad pass turnover,1
+401909312,461,3,2:07,2033.0,95,92,True,2,2026-11-21T04:53:56Z,Nikola Jokic makes 6-foot floating jump shot (Christian Braun assists),3
+401909312,463,3,1:48,2052.0,95,92,False,0,2026-11-21T04:54:16Z,Kevin Durant misses 16-foot fade away jump shot,3
+401909312,464,3,1:48,2052.0,95,92,False,0,2026-11-21T04:54:18Z,Alperen Sengun offensive rebound,3
+401909312,465,3,1:41,2059.0,95,92,False,0,2026-11-21T04:54:23Z,Jamal Murray shooting foul,3
+401909312,467,3,1:41,2059.0,95,93,True,1,2026-11-21T04:54:48Z,Kevin Durant makes free throw 1 of 2,2
+401909312,468,3,1:41,2059.0,95,94,True,1,2026-11-21T04:55:10Z,Kevin Durant makes free throw 2 of 2,1
+401909312,470,3,1:41,2059.0,95,94,False,0,2026-11-21T04:54:48Z,Tyus Jones enters the game for Jamal Murray,1
+401909312,471,3,1:31,2069.0,97,94,True,2,2026-11-21T04:55:24Z,Nikola Jokic makes 5-foot driving floating jump shot (Christian Braun assists),3
+401909312,473,3,1:20,2080.0,97,94,False,0,2026-11-21T04:55:36Z,Spencer Jones personal foul,3
+401909312,475,3,1:20,2080.0,97,94,False,0,2026-11-21T04:55:36Z,Alperen Sengun misses free throw 1 of 2,3
+401909312,476,3,1:20,2080.0,97,94,False,0,2026-11-21T04:55:36Z,Rockets offensive team rebound,3
+401909312,477,3,1:20,2080.0,97,95,True,1,2026-11-21T04:56:29Z,Alperen Sengun makes free throw 2 of 2,2
+401909312,478,3,1:06,2094.0,99,95,True,2,2026-11-21T04:56:46Z,Nikola Jokic makes 5-foot turnaround jump shot (DeMar DeRozan assists),4
+401909312,480,3,52.9,2107.1,99,98,True,3,2026-11-21T04:57:01Z,Tari Eason makes 24-foot three point jumper (Marcus Smart assists),1
+401909312,482,3,43.7,2116.3,99,98,False,0,2026-11-21T04:57:15Z,Christian Braun misses 26-foot three point pullup jump shot,1
+401909312,483,3,43.7,2116.3,99,98,False,0,2026-11-21T04:57:18Z,Tari Eason defensive rebound,1
+401909312,484,3,32.2,2127.8,99,100,True,2,2026-11-21T04:57:27Z,Alperen Sengun makes driving layup,-1
+401909312,486,3,27.2,2132.8,99,100,False,0,2026-11-21T04:57:35Z,Alperen Sengun personal foul,-1
+401909312,489,3,27.2,2132.8,99,100,False,0,2026-11-21T04:57:35Z,Jamal Murray enters the game for Christian Braun,-1
+401909312,491,3,27.2,2132.8,99,100,False,0,2026-11-21T04:57:35Z,Amen Thompson enters the game for Reed Sheppard,-1
+401909312,492,3,13.0,2147.0,99,100,False,0,2026-11-21T04:58:16Z,Nikola Jokic out of bounds lost ball turnover,-1
+401909312,493,3,2.2,2157.8,99,102,True,2,2026-11-21T04:58:33Z,Alperen Sengun makes driving dunk,-3
+401909312,495,3,0.1,2159.9,99,102,False,0,2026-11-21T04:58:42Z,Nikola Jokic misses heave jump shot,-3
+401909312,496,3,0.1,2159.9,99,102,False,0,2026-11-21T04:58:42Z,Nuggets offensive team rebound,-3
+401909312,497,3,0.0,2160.0,99,102,False,0,2026-11-21T04:58:42Z,End of the 3rd Quarter,-3
+401909312,500,4,12:00,2160.0,99,102,False,0,2026-11-21T05:02:22Z,Marvin Bagley III enters the game for Nikola Jokic,-3
+401909312,501,4,12:00,2160.0,99,102,False,0,2026-11-21T05:02:22Z,Trevon Brazile enters the game for Jamal Murray,-3
+401909312,504,4,12:00,2160.0,99,102,False,0,2026-11-21T05:02:22Z,Jabari Smith Jr. enters the game for Kevin Durant,-3
+401909312,505,4,12:00,2160.0,99,102,False,0,2026-11-21T05:02:22Z,Reed Sheppard enters the game for Amen Thompson,-3
+401909312,507,4,11:48,2172.0,99,102,False,0,2026-11-21T05:02:34Z,"Tyus Jones bad pass
+turnover (Marcus Smart steals)",-3
+401909312,509,4,11:44,2176.0,99,102,False,0,2026-11-21T05:02:38Z,Tyus Jones shooting foul,-3
+401909312,511,4,11:44,2176.0,99,103,True,1,2026-11-21T05:03:24Z,Jabari Smith Jr. makes free throw 1 of 2,-4
+401909312,512,4,11:44,2176.0,99,104,True,1,2026-11-21T05:03:43Z,Jabari Smith Jr. makes free throw 2 of 2,-5
+401909312,513,4,11:28,2192.0,99,104,False,0,2026-11-21T05:04:02Z,Tari Eason blocks DeMar DeRozan 's 10-foot pullup jump shot,-5
+401909312,514,4,11:28,2192.0,99,104,False,0,2026-11-21T05:04:03Z,Tari Eason defensive rebound,-5
+401909312,516,4,11:22,2198.0,99,104,False,0,2026-11-21T05:04:08Z,Marcus Smart misses 26-foot running jump shot,-5
+401909312,517,4,11:22,2198.0,99,104,False,0,2026-11-21T05:04:11Z,Trevon Brazile defensive rebound,-5
+401909312,518,4,11:08,2212.0,101,104,True,2,2026-11-21T05:04:22Z,DeMar DeRozan makes driving layup,-3
+401909312,519,4,10:48,2232.0,101,106,True,2,2026-11-21T05:04:42Z,Alperen Sengun makes 1-foot driving dunk,-5
+401909312,520,4,10:35,2245.0,101,106,False,0,2026-11-21T05:04:55Z,Marvin Bagley III misses 6-foot turnaround jump shot,-5
+401909312,521,4,10:35,2245.0,101,106,False,0,2026-11-21T05:04:56Z,Marvin Bagley III offensive rebound,-5
+401909312,522,4,10:33,2247.0,103,106,True,2,2026-11-21T05:04:57Z,Marvin Bagley III makes dunk,-3
+401909312,523,4,10:14,2266.0,103,106,False,0,2026-11-21T05:05:16Z,Alperen Sengun misses 3-foot hook shot,-3
+401909312,524,4,10:14,2266.0,103,106,False,0,2026-11-21T05:05:17Z,Trevon Brazile defensive rebound,-3
+401909312,525,4,9:58,2282.0,103,106,False,0,2026-11-21T05:05:32Z,DeMar DeRozan lost ball turnover (Reed Sheppard steals),-3
+401909312,527,4,9:54,2286.0,103,106,False,0,2026-11-21T05:05:36Z,Trevon Brazile blocks Reed Sheppard 's 3-foot running layup,-3
+401909312,528,4,9:54,2286.0,103,106,False,0,2026-11-21T05:05:37Z,Tyus Jones defensive rebound,-3
+401909312,530,4,9:46,2294.0,103,106,False,0,2026-11-21T05:05:44Z,Marcus Smart blocks Trevon Brazile's running layup,-3
+401909312,531,4,9:46,2294.0,103,106,False,0,2026-11-21T05:05:46Z,Marvin Bagley III offensive rebound,-3
+401909312,533,4,9:41,2299.0,106,106,True,3,2026-11-21T05:05:49Z,Marvin Bagley III makes 23-foot three point jumper (Tyus Jones assists),0
+401909312,535,4,9:20,2320.0,106,106,False,0,2026-11-21T05:06:10Z,Alperen Sengun misses 8-foot two point shot,0
+401909312,536,4,9:20,2320.0,106,106,False,0,2026-11-21T05:06:12Z,Tyus Jones defensive rebound,0
+401909312,537,4,9:08,2332.0,106,106,False,0,2026-11-21T05:06:22Z,Tyus Jones misses 24-foot three point pullup jump shot,0
+401909312,538,4,9:08,2332.0,106,106,False,0,2026-11-21T05:06:24Z,Tari Eason defensive rebound,0
+401909312,539,4,8:55,2345.0,106,108,True,2,2026-11-21T05:06:35Z,Jabari Smith Jr. makes 1-foot two point shot (Tari Eason assists),-2
+401909312,541,4,8:55,2345.0,106,108,False,0,2026-11-21T05:06:35Z,Marvin Bagley III shooting foul,-2
+401909312,543,4,8:55,2345.0,106,108,False,0,2026-11-21T05:06:35Z,Jabari Smith Jr. misses free throw 1 of 1,-2
+401909312,544,4,8:55,2345.0,106,108,False,0,2026-11-21T05:07:14Z,Trevon Brazile defensive rebound,-2
+401909312,545,4,8:44,2356.0,106,108,False,0,2026-11-21T05:07:23Z,DeMar DeRozan misses 20-foot pullup jump shot,-2
+401909312,546,4,8:44,2356.0,106,108,False,0,2026-11-21T05:07:25Z,Jabari Smith Jr. defensive rebound,-2
+401909312,547,4,8:37,2363.0,106,108,False,0,2026-11-21T05:07:30Z,Trevon Brazile blocks Tari Eason 's 4-foot running layup,-2
+401909312,548,4,8:37,2363.0,106,108,False,0,2026-11-21T05:07:31Z,DeMar DeRozan defensive rebound,-2
+401909312,550,4,8:32,2368.0,106,108,False,0,2026-11-21T05:07:35Z,Reed Sheppard shooting foul,-2
+401909312,552,4,8:32,2368.0,107,108,True,1,2026-11-21T05:08:06Z,DeMar DeRozan makes free throw 1 of 2,-1
+401909312,553,4,8:32,2368.0,108,108,True,1,2026-11-21T05:08:25Z,DeMar DeRozan makes free throw 2 of 2,0
+401909312,554,4,8:14,2386.0,108,108,False,0,2026-11-21T05:08:46Z,Reed Sheppard misses 20-foot pullup jump shot,0
+401909312,555,4,8:14,2386.0,108,108,False,0,2026-11-21T05:08:49Z,Alperen Sengun offensive rebound,0
+401909312,556,4,8:06,2394.0,108,108,False,0,2026-11-21T05:08:55Z,Tari Eason misses 23-foot three point jumper,0
+401909312,557,4,8:06,2394.0,108,108,False,0,2026-11-21T05:08:56Z,Alperen Sengun offensive rebound,0
+401909312,558,4,7:58,2402.0,108,108,False,0,2026-11-21T05:09:03Z,Alperen Sengun misses two point shot,0
+401909312,559,4,7:58,2402.0,108,108,False,0,2026-11-21T05:09:04Z,Marvin Bagley III defensive rebound,0
+401909312,560,4,7:54,2406.0,108,108,False,0,2026-11-21T05:09:07Z,Trevon Brazile misses running layup,0
+401909312,561,4,7:54,2406.0,108,108,False,0,2026-11-21T05:09:09Z,Jabari Smith Jr. defensive rebound,0
+401909312,562,4,7:47,2413.0,108,108,False,0,2026-11-21T05:09:14Z,Reed Sheppard misses 24-foot running jump shot,0
+401909312,563,4,7:47,2413.0,108,108,False,0,2026-11-21T05:09:17Z,Alperen Sengun offensive rebound,0
+401909312,564,4,7:41,2419.0,108,108,False,0,2026-11-21T05:09:19Z,DeMar DeRozan shooting foul,0
+401909312,566,4,7:41,2419.0,108,109,True,1,2026-11-21T05:09:19Z,Alperen Sengun makes free throw 1 of 2,-1
+401909312,567,4,7:41,2419.0,108,109,False,0,2026-11-21T05:09:19Z,Alperen Sengun misses free throw 2 of 2,-1
+401909312,569,4,7:41,2419.0,108,109,False,0,2026-11-21T05:09:19Z,Amen Thompson enters the game for Reed Sheppard,-1
+401909312,570,4,7:41,2419.0,108,109,False,0,2026-11-21T05:10:23Z,DeMar DeRozan defensive rebound,-1
+401909312,571,4,7:38,2422.0,108,109,False,0,2026-11-21T05:10:23Z,Tari Eason personal foul,-1
+401909312,574,4,7:38,2422.0,108,109,False,0,2026-11-21T05:10:23Z,Steven Adams enters the game for Alperen Sengun,-1
+401909312,575,4,7:17,2443.0,108,109,False,0,2026-11-21T05:11:15Z,DeMar DeRozan misses 18-foot step back jumpshot,-1
+401909312,576,4,7:17,2443.0,108,109,False,0,2026-11-21T05:11:17Z,Amen Thompson defensive rebound,-1
+401909312,577,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Spencer Jones shooting foul,-1
+401909312,579,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Amen Thompson misses free throw 1 of 2,-1
+401909312,580,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Rockets offensive team rebound,-1
+401909312,581,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Amen Thompson misses free throw 2 of 2,-1
+401909312,582,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Nuggets Full timeout,-1
+401909312,586,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Nikola Jokic enters the game for Marvin Bagley III,-1
+401909312,587,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Jamal Murray enters the game for Trevon Brazile,-1
+401909312,588,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Aaron Gordon enters the game for Tyus Jones,-1
+401909312,591,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Fred VanVleet enters the game for Jabari Smith Jr.,-1
+401909312,592,4,7:01,2459.0,108,109,False,0,2026-11-21T05:11:32Z,Kevin Durant enters the game for Marcus Smart,-1
+401909312,593,4,7:01,2459.0,108,109,False,0,2026-11-21T05:15:59Z,Spencer Jones defensive rebound,-1
+401909312,594,4,6:44,2476.0,108,109,False,0,2026-11-21T05:16:12Z,Jamal Murray misses 20-foot pullup jump shot,-1
+401909312,595,4,6:44,2476.0,108,109,False,0,2026-11-21T05:16:14Z,Kevin Durant defensive rebound,-1
+401909312,596,4,6:20,2500.0,108,109,False,0,2026-11-21T05:16:36Z,Amen Thompson misses 2-foot reverse layup,-1
+401909312,597,4,6:20,2500.0,108,109,False,0,2026-11-21T05:16:37Z,Amen Thompson offensive rebound,-1
+401909312,598,4,6:17,2503.0,108,111,True,2,2026-11-21T05:16:39Z,Amen Thompson makes 6-foot floating jump shot,-3
+401909312,599,4,6:00,2520.0,108,111,False,0,2026-11-21T05:16:56Z,Tari Eason shooting foul,-3
+401909312,601,4,6:00,2520.0,109,111,True,1,2026-11-21T05:17:21Z,DeMar DeRozan makes free throw 1 of 2,-2
+401909312,602,4,6:00,2520.0,110,111,True,1,2026-11-21T05:17:37Z,DeMar DeRozan makes free throw 2 of 2,-1
+401909312,603,4,5:43,2537.0,110,113,True,2,2026-11-21T05:17:57Z,Amen Thompson makes 1-foot alley oop dunk (Fred VanVleet assists),-3
+401909312,605,4,5:33,2547.0,110,113,False,0,2026-11-21T05:18:07Z,Nikola Jokic out of bounds lost ball turnover,-3
+401909312,607,4,5:33,2547.0,110,113,False,0,2026-11-21T05:18:08Z,Christian Braun enters the game for Spencer Jones,-3
+401909312,608,4,5:10,2570.0,110,115,True,2,2026-11-21T05:18:45Z,Fred VanVleet makes 20-foot pullup jump shot,-5
+401909312,609,4,5:00,2580.0,110,115,False,0,2026-11-21T05:18:56Z,Kevin Durant personal foul,-5
+401909312,612,4,5:00,2580.0,110,115,False,0,2026-11-21T05:18:56Z,Cameron Johnson enters the game for DeMar DeRozan,-5
+401909312,615,4,5:00,2580.0,110,115,False,0,2026-11-21T05:18:56Z,Jabari Smith Jr. enters the game for Steven Adams,-5
+401909312,616,4,5:00,2580.0,110,115,False,0,2026-11-21T05:18:56Z,Alperen Sengun enters the game for Tari Eason,-5
+401909312,617,4,4:57,2583.0,110,115,False,0,2026-11-21T05:19:25Z,Kevin Durant personal foul,-5
+401909312,619,4,4:57,2583.0,111,115,True,1,2026-11-21T05:19:56Z,Aaron Gordon makes free throw 1 of 2,-4
+401909312,620,4,4:57,2583.0,112,115,True,1,2026-11-21T05:20:16Z,Aaron Gordon makes free throw 2 of 2,-3
+401909312,621,4,4:43,2597.0,112,115,False,0,2026-11-21T05:20:33Z,Jabari Smith Jr. misses 23-foot three point jumper,-3
+401909312,622,4,4:43,2597.0,112,115,False,0,2026-11-21T05:20:35Z,Nikola Jokic defensive rebound,-3
+401909312,623,4,4:34,2606.0,112,115,False,0,2026-11-21T05:20:42Z,Alperen Sengun kicked ball violation,-3
+401909312,624,4,4:29,2611.0,114,115,True,2,2026-11-21T05:21:03Z,Cameron Johnson makes 2-foot layup (Nikola Jokic assists),-1
+401909312,626,4,4:05,2635.0,114,115,False,0,2026-11-21T05:21:27Z,Fred VanVleet misses 10-foot fade away jump shot,-1
+401909312,627,4,4:05,2635.0,114,115,False,0,2026-11-21T05:21:29Z,Nuggets defensive team rebound,-1
+401909312,629,4,3:51,2649.0,116,115,True,2,2026-11-21T05:21:52Z,Jamal Murray makes 17-foot pullup jump shot (Nikola Jokic assists),1
+401909312,631,4,3:35,2665.0,116,115,False,0,2026-11-21T05:22:08Z,Kevin Durant misses 26-foot three point jumper,1
+401909312,632,4,3:35,2665.0,116,115,False,0,2026-11-21T05:22:10Z,Cameron Johnson defensive rebound,1
+401909312,633,4,3:20,2680.0,116,115,False,0,2026-11-21T05:22:23Z,Alperen Sengun shooting foul,1
+401909312,635,4,3:20,2680.0,117,115,True,1,2026-11-21T05:22:54Z,Nikola Jokic makes free throw 1 of 2,2
+401909312,636,4,3:20,2680.0,118,115,True,1,2026-11-21T05:26:36Z,Nikola Jokic makes free throw 2 of 2,3
+401909312,637,4,3:20,2680.0,118,115,False,0,2026-11-21T05:22:54Z,Rockets Full timeout,3
+401909312,638,4,3:04,2696.0,118,115,False,0,2026-11-21T05:26:58Z,"Jabari Smith Jr. bad pass
+turnover (Christian Braun steals)",3
+401909312,640,4,3:02,2698.0,120,115,True,2,2026-11-21T05:27:00Z,Christian Braun makes 2-foot driving dunk,5
+401909312,641,4,2:43,2717.0,120,117,True,2,2026-11-21T05:27:20Z,Jabari Smith Jr. makes dunk (Alperen Sengun assists),3
+401909312,643,4,2:24,2736.0,122,117,True,2,2026-11-21T05:27:39Z,Jamal Murray makes 13-foot fade away jump shot (Nikola Jokic assists),5
+401909312,645,4,2:12,2748.0,122,117,False,0,2026-11-21T05:27:50Z,Christian Braun personal foul,5
+401909312,647,4,2:12,2748.0,122,117,False,0,2026-11-21T05:27:50Z,Fred VanVleet misses free throw 1 of 2,5
+401909312,648,4,2:12,2748.0,122,117,False,0,2026-11-21T05:27:50Z,Rockets offensive team rebound,5
+401909312,649,4,2:12,2748.0,122,117,False,0,2026-11-21T05:27:50Z,Fred VanVleet misses free throw 2 of 2,5
+401909312,650,4,2:12,2748.0,122,117,False,0,2026-11-21T05:28:41Z,Aaron Gordon defensive rebound,5
+401909312,651,4,2:01,2759.0,122,117,False,0,2026-11-21T05:28:50Z,Jabari Smith Jr. personal foul,5
+401909312,653,4,2:01,2759.0,123,117,True,1,2026-11-21T05:29:15Z,Nikola Jokic makes free throw 1 of 2,6
+401909312,654,4,2:01,2759.0,124,117,True,1,2026-11-21T05:29:30Z,Nikola Jokic makes free throw 2 of 2,7
+401909312,655,4,1:51,2769.0,124,119,True,2,2026-11-21T05:29:45Z,Alperen Sengun makes dunk (Fred VanVleet assists),5
+401909312,657,4,1:33,2787.0,124,119,False,0,2026-11-21T05:30:06Z,Fred VanVleet shooting foul,5
+401909312,659,4,1:33,2787.0,125,119,True,1,2026-11-21T05:33:17Z,Jamal Murray makes free throw 1 of 3,6
+401909312,660,4,1:33,2787.0,125,119,False,0,2026-11-21T05:30:41Z,(01:33) [Rockets] COACH'S CHALLENGE (REPLAY SUPPORTS CALL) [Rockets] charged with a timeout,6
+401909312,661,4,1:33,2787.0,125,119,False,0,2026-11-21T05:30:06Z,Rockets Full timeout,6
+401909312,662,4,1:33,2787.0,126,119,True,1,2026-11-21T05:33:38Z,Jamal Murray makes free throw 2 of 3,7
+401909312,663,4,1:33,2787.0,127,119,True,1,2026-11-21T05:33:54Z,Jamal Murray makes free throw 3 of 3,8
+401909312,664,4,1:19,2801.0,127,121,True,2,2026-11-21T05:34:17Z,Kevin Durant makes 13-foot step back jumpshot,6
+401909312,665,4,58.9,2821.1,127,121,False,0,2026-11-21T05:34:40Z,Nikola Jokic misses two point shot,6
+401909312,666,4,58.9,2821.1,127,121,False,0,2026-11-21T05:34:41Z,Nikola Jokic offensive rebound,6
+401909312,667,4,57.7,2822.3,127,121,False,0,2026-11-21T05:34:41Z,Nikola Jokic misses tip shot,6
+401909312,668,4,57.7,2822.3,127,121,False,0,2026-11-21T05:34:41Z,Nikola Jokic offensive rebound,6
+401909312,669,4,57.3,2822.7,129,121,True,2,2026-11-21T05:34:45Z,Nikola Jokic makes two point shot,8
+401909312,670,4,48.4,2831.6,129,121,False,0,2026-11-21T05:34:54Z,Alperen Sengun misses 8-foot two point shot,8
+401909312,671,4,48.4,2831.6,129,121,False,0,2026-11-21T05:34:56Z,Aaron Gordon defensive rebound,8
+401909312,672,4,28.4,2851.6,129,121,False,0,2026-11-21T05:35:14Z,Nikola Jokic lost ball turnover (Amen Thompson steals),8
+401909312,674,4,23.3,2856.7,129,121,False,0,2026-11-21T05:35:19Z,Fred VanVleet misses running pullup jump shot,8
+401909312,675,4,23.3,2856.7,129,121,False,0,2026-11-21T05:35:20Z,Christian Braun defensive rebound,8
+401909312,676,4,15.8,2864.2,129,121,False,0,2026-11-21T05:35:27Z,Amen Thompson personal foul,8
+401909312,678,4,15.8,2864.2,130,121,True,1,2026-11-21T05:36:06Z,Cameron Johnson makes free throw 1 of 2,9
+401909312,679,4,15.8,2864.2,131,121,True,1,2026-11-21T05:36:22Z,Cameron Johnson makes free throw 2 of 2,10
+401909312,680,4,12.2,2867.8,131,121,False,0,2026-11-21T05:36:30Z,Fred VanVleet misses 32-foot three point pullup jump shot,10
+401909312,681,4,12.2,2867.8,131,121,False,0,2026-11-21T05:36:32Z,Nuggets defensive team rebound,10
+401909312,683,4,1.5,2878.5,133,121,True,2,2026-11-21T05:36:51Z,Aaron Gordon makes alley oop layup (Nikola Jokic assists),12
+401909312,685,4,0.0,2880.0,133,124,True,3,2026-11-21T05:36:54Z,Fred VanVleet makes 51-foot three pointer (Jabari Smith Jr. assists),9
+401909312,687,4,0.0,2880.0,133,124,False,0,2026-11-21T05:36:54Z,(00:00) [Rockets] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL),9
+401909312,688,4,0.0,2880.0,133,124,False,0,2026-11-21T05:36:54Z,End of the 4th Quarter,9
+401909312,689,4,0.0,2880.0,133,124,False,0,2026-11-21T05:36:54Z,End of Game,9

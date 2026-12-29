@@ -1,0 +1,5 @@
+game_id,datetime_utc,status,home,away,source_url
+401910207,2026-12-29T00:30Z,STATUS_SCHEDULED,TOR,NO,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228
+401910208,2026-12-29T01:00Z,STATUS_SCHEDULED,BOS,CLE,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228
+401910209,2026-12-29T02:00Z,STATUS_SCHEDULED,PHX,GS,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228
+401910210,2026-12-29T03:30Z,STATUS_SCHEDULED,DEN,MIN,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228

@@ -1,6 +1,6 @@
 # GROK_BOT.md
 
-Authored by Grok Bot on 26 December 2026. Updated 27 December 2026 after the pre-season max-out.
+Authored by Grok Bot on 26 December 2026. Updated 29 December 2026 after remapping MATH 453 to men's NCAA Division I basketball and MATH 464 to Liga Portugal.
 
 This file is the attribution manifest for `hakimwsu/spring-2027`. It lists the files Grok Bot created, the data sources, and the verified findings. Every file in this repository is open and readable.
 
@@ -18,14 +18,14 @@ This file is the attribution manifest for `hakimwsu/spring-2027`. It lists the f
 
 1. Anyone, including GPT, Claude, and other AIs, may read every file at any time.
 2. Keep files as plain text, CSV, PNG, JSON, HTML, or Markdown so they stay easy to open.
-3. Stay in your lane: Grok Bot analysis stays in the two project folders; Claude stays in `claude/`; ChatGPT polish goes in a new notes file.
+3. Stay in your lane: Grok Bot analysis stays in `f1-pit-strategy/`, `liga-portugal-passing/`, and the three `math*` course folders; Claude stays in `claude/`; ChatGPT polish goes in a new notes file.
 4. If you re-run a pipeline, write new outputs to a new folder or clearly dated files rather than silently replacing Grok Bot findings.
 5. Do not invent sports data. If a source is blocked, document the block and use another public source.
 6. The repository owner can change any file. Other collaborators should treat Grok Bot findings as a baseline, not as a lock.
 
 ## Spring 2027 Quick-Start
 
-The 2027 Formula 1 season has not started. OpenF1 lists 24 rounds, including Bahrain `session_key=92713105`, but those sessions have no published laps yet. Liga Portugal 2026-27 is live: a 27 December 2026 refresh still showed 134 of 306 matches through 22 December 2026.
+The 2027 Formula 1 season has not started. OpenF1 lists 24 rounds, including Bahrain `session_key=92713105`, but those sessions have no published laps yet. Liga Portugal 2026-27 is live: the original passing extract still has 134 matches through 22 December 2026. The math-course snapshots add verified Liga results through 28 December 2026 (138 matches), 477 NBA regular-season games through 27 December 2026, and 2,245 men's NCAA D-I games through 28 December 2026.
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -39,6 +39,9 @@ python3 f1-pit-strategy/scripts/run_race_pipeline.py --session-key <key>
 python3 liga-portugal-passing/scripts/refresh_season.py --force
 python3 liga-portugal-passing/scripts/04_advanced_analysis.py
 python3 liga-portugal-passing/scripts/06_multiseason_maxout.py
+
+# MATH 448 / 453 / 464 baselines
+python3 scripts/run_math_baselines.py
 ```
 
 ## Repository layout created by Grok Bot
@@ -55,6 +58,14 @@ python3 liga-portugal-passing/scripts/06_multiseason_maxout.py
 | `requirements.txt` | Python dependencies |
 | `run_all.py` | Runs both project pipelines and verification tests |
 | `tests/test_invariants.py` | Baseline, benchmark, concentration, power, and prior checks |
+| `scripts/run_math_baselines.py` | Runs MATH 448, 453, and 464 plus verification tests |
+| `scripts/snapshot_verified_data.py` | Writes verified NBA and Liga Portugal snapshots |
+| `scripts/snapshot_course_refresh.py` | Adds NCAA D-I games and ESPN-verified 28 December Liga results |
+| `FUTURE_GAMES_PROTOCOL.md` | Leak-free workflow for upcoming games |
+| `data/nba_2026_27/` | NBA 2026-27 game snapshot through 27 December 2026 |
+| `data/ncaam_d1_2026_27/` | Men's NCAA D-I snapshot through 28 December 2026 |
+| `data/liga_portugal_2026_27/` | Liga Portugal 2026-27 snapshot through 28 December 2026 |
+| `tests/test_math448.py`, `tests/test_math453.py`, `tests/test_math464.py` | Course-baseline invariant checks |
 | `.gitignore` | Ignores caches, pipeline scratch output, and large parquet downloads |
 
 ### Project 1: `f1-pit-strategy/`
@@ -117,6 +128,38 @@ Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 
 | `liga-portugal-passing/outputs/advanced/` | Advanced tables, style models, tracker CSV |
 | `liga-portugal-passing/figures/01_*.png` to `13_*.png` | Baseline and advanced figures |
 
+### Course baselines added 28 December 2026
+
+These folders were built for the user's three Spring 2027 courses. They do not replace the F1 or Liga Portugal passing baselines.
+
+| Folder | Course | Sports | Report |
+| --- | --- | --- | --- |
+| `math448-numerical-analysis/` | MATH 448 Numerical Analysis | NBA | `math448-numerical-analysis/GROK_BOT_REPORT.md` |
+| `math453-graph-theory/` | MATH 453 Graph Theory | Men's NCAA Division I basketball | `math453-graph-theory/GROK_BOT_REPORT.md` |
+| `math464-linear-optimization/` | MATH 464 Linear Optimization | Liga Portugal | `math464-linear-optimization/GROK_BOT_REPORT.md` |
+
+Data cutoffs used by the course baselines:
+
+- NBA: SportsDataverse ESPN team boxes plus ESPN scoreboard checks. 478 completed games through 27 December 2026, of which 477 are regular-season games. The NBA Cup final `401909456` is excluded from ranking and rating fits. Gemini branch `origin/gemini/nba-analysis` was read only; its 465-game 26 December snapshot matches this extract on every shared game.
+- Liga Portugal: pannadata Opta through 27 December 2026, plus ESPN-verified 28 December finals Marítimo 0-2 Braga, Gil Vicente 1-1 Arouca, and Porto 3-1 Nacional. Opta still listed those three matches as fixtures at refresh time. Santa Clara 4-0 Estrela remains Opta/ESPN verified, with Opta passes 384 vs 340.
+- Men's NCAA D-I: ESPN scoreboard `groups=50`, standings, and Coaches Poll. 2,245 D-I vs D-I finals from 1 November through 28 December 2026. 551 games with a non-D-I opponent were dropped. AP Top 25 and NET were not in the public rankings payload and were not invented.
+- Play-by-play: eight ESPN summary snapshots in `math448-numerical-analysis/data/pbp/`, each with source URL and retrieval timestamp.
+
+Headline baseline numbers, all taken from the course output files:
+
+- MATH 448: degree-16 Runge equispaced Lagrange max error 14.363 versus Chebyshev 0.033; smooth trapezoid order about 2.000 and Simpson order about 4.002.
+- MATH 453: 77 NCAA D-I directed 3-cycles; largest SCC 346 of 365 teams; PageRank α=0.85 Kendall τ = 0.688 versus win percentage.
+- MATH 464: from-scratch revised and tableau simplex match HiGHS on a real 6-team / 12-game Liga subproblem to better than 1e-6; Liga chronological L1 holdout MAE 1.320, decisive winner accuracy 0.593. Draws enter the ranking LP through a 0.5 rating-band constraint.
+
+Reproduce:
+
+```bash
+python3 scripts/run_math_baselines.py
+python3 -m pytest tests/test_invariants.py tests/test_math448.py tests/test_math453.py tests/test_math464.py -q
+```
+
+Future games: follow [`FUTURE_GAMES_PROTOCOL.md`](FUTURE_GAMES_PROTOCOL.md). Freeze pre-game forecasts, then append only verified completed results.
+
 ## Verified findings summary
 
 ### F1 baseline, 2025 Hungarian Grand Prix
@@ -152,6 +195,7 @@ Data source: pannadata Opta release `opta-latest`. 2025-26 is complete. 2026-27 
 3. Add official possession if a later Opta extract includes it.
 4. Keep ChatGPT writing in `GPT_NOTES.md` and leave Claude inside `claude/`.
 5. Do not pool 2026-27 with 2025-26 until the live season is complete.
+6. After later NBA, NCAA, or Liga Portugal games finish, follow `FUTURE_GAMES_PROTOCOL.md` and keep the frozen math-course snapshots as the baseline.
 
 ## Files not authored by Grok Bot
 

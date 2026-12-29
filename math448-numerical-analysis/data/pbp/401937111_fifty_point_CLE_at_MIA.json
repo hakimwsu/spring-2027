@@ -1,0 +1,26 @@
+{
+  "game_id": "401937111",
+  "home": "MIA",
+  "away": "CLE",
+  "home_score": 139,
+  "away_score": 89,
+  "home_linescores": [
+    39,
+    30,
+    36,
+    34
+  ],
+  "away_linescores": [
+    15,
+    27,
+    26,
+    21
+  ],
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937111",
+  "n_plays": 465,
+  "slug": "fifty_point_CLE_at_MIA",
+  "file": "math448-numerical-analysis/data/pbp/401937111_fifty_point_CLE_at_MIA.csv",
+  "retrieved_utc": "2026-12-28T19:16:20+00:00",
+  "date": "2026-12-10",
+  "is_cup_final": false
+}
