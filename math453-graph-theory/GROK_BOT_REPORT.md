@@ -1,73 +1,61 @@
-# MATH 453 Graph Theory — circular wins and rankings
+# MATH 453 Graph Theory — men's NCAA Division I basketball
 
-Authored by Grok Bot. Results use verified 2026-27 match snapshots only.
+Authored by Grok Bot. Results use verified 2026-27 ESPN men's D-I results only.
 
-## Data cutoffs
+## Data cutoff and opponent policy
 
-- NBA regular season: **477** games through **2026-12-27**, Cup final excluded
-- Liga Portugal: **135** played matches through **2026-12-27Z**, including Santa Clara 4-0 Estrela on 27 December 2026
-- Matches still in progress on 28 December 2026 were excluded
+- Completed D-I vs D-I games: **2245** from **2026-11-01** through **2026-12-28**
+- D-I teams in the ESPN standings list: **365** across **32** conferences
+- Dropped non-D-I opponent games: **551**. Games with a non-D-I opponent were dropped rather than grouped.
+- Source: `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={dates}&groups=50&limit=400`
+- AP Top 25 and NET were not present in the public ESPN rankings payload at retrieval. Rank comparisons use the verified Coaches Poll Week 9 and win percentage. Those missing ranks were not invented.
 
-## Circular wins
+## Circular wins and connectivity
 
-- NBA directed 3-cycles: **515**. Largest SCC size: **30** of 30 teams. SCC count: **1**.
-- Liga Portugal directed 3-cycles: **29**. Largest SCC size: **16** of 18 teams. SCC count: **3**.
-- NBA minimum unweighted feedback-arc upsets: **103** of 367 unique directed wins.
-- Liga Portugal minimum unweighted feedback-arc upsets: **11** of 103 unique directed wins.
+- Directed 3-cycles: **77**
+- Strongly connected components: **20**; largest SCC size **346**
+- Greedy feedback-arc upsets under win-percentage order: **409** of 2228 unique directed wins
+- Exact full-graph minimum feedback arc set was not computed: 365 teams make the linear-order MILP impractical. Exact FAS was computed inside each conference.
 
-Sample NBA Condorcet cycles, written as A ≻ B when A beat B:
+Sample Condorcet cycles, written as A ≻ B when A beat B:
 
-- ATL ≻ BKN ≻ CHA ≻ ATL
-- ATL ≻ BKN ≻ CHI ≻ ATL
-- ATL ≻ BKN ≻ IND ≻ ATL
-- ATL ≻ BKN ≻ NO ≻ ATL
-- ATL ≻ BKN ≻ OKC ≻ ATL
-- ATL ≻ BOS ≻ CHA ≻ ATL
-- ATL ≻ BOS ≻ CHI ≻ ATL
-- ATL ≻ DEN ≻ BOS ≻ ATL
-- ATL ≻ DET ≻ BOS ≻ ATL
-- ATL ≻ BOS ≻ MIA ≻ ATL
-- ATL ≻ ORL ≻ BOS ≻ ATL
-- ATL ≻ DET ≻ CHA ≻ ATL
+- Air Force Falcons ≻ Army Black Knights ≻ UTSA Roadrunners ≻ Air Force Falcons
+- American University Eagles ≻ Radford Highlanders ≻ UMass Lowell River Hawks ≻ American University Eagles
+- American University Eagles ≻ Towson Tigers ≻ Pennsylvania Quakers ≻ American University Eagles
+- Ball State Cardinals ≻ Southern Indiana Screaming Eagles ≻ Indiana State Sycamores ≻ Ball State Cardinals
+- Binghamton Bearcats ≻ Niagara Purple Eagles ≻ Delaware State Hornets ≻ Binghamton Bearcats
+- Binghamton Bearcats ≻ Niagara Purple Eagles ≻ Duquesne Dukes ≻ Binghamton Bearcats
+- Boston College Eagles ≻ UCF Knights ≻ Georgia Bulldogs ≻ Boston College Eagles
+- Brown Bears ≻ Bryant Bulldogs ≻ Siena Saints ≻ Brown Bears
+- Bryant Bulldogs ≻ Iona Gaels ≻ Marist Red Foxes ≻ Bryant Bulldogs
+- Bryant Bulldogs ≻ Iona Gaels ≻ Quinnipiac Bobcats ≻ Bryant Bulldogs
+- Bryant Bulldogs ≻ Siena Saints ≻ Quinnipiac Bobcats ≻ Bryant Bulldogs
+- Bucknell Bison ≻ Hofstra Pride ≻ Columbia Lions ≻ Bucknell Bison
 
-Sample Liga Portugal Condorcet cycles:
+## Rankings
 
-- Académico de Viseu ≻ Gil Vicente ≻ Alverca ≻ Académico de Viseu
-- Académico de Viseu ≻ Sporting CP ≻ Alverca ≻ Académico de Viseu
-- Académico de Viseu ≻ Vitória Guimarães ≻ Alverca ≻ Académico de Viseu
-- Académico de Viseu ≻ Estoril ≻ Santa Clara ≻ Académico de Viseu
-- Académico de Viseu ≻ Estrela ≻ Nacional ≻ Académico de Viseu
-- Académico de Viseu ≻ Estrela ≻ Sporting Braga ≻ Académico de Viseu
-- Académico de Viseu ≻ Gil Vicente ≻ Santa Clara ≻ Académico de Viseu
-- Académico de Viseu ≻ Gil Vicente ≻ Sporting Braga ≻ Académico de Viseu
-- Académico de Viseu ≻ Rio Ave ≻ Nacional ≻ Académico de Viseu
-- Académico de Viseu ≻ Sporting CP ≻ Nacional ≻ Académico de Viseu
-- Académico de Viseu ≻ Vitória Guimarães ≻ Nacional ≻ Académico de Viseu
-- Académico de Viseu ≻ Sporting CP ≻ Sporting Braga ≻ Académico de Viseu
+- PageRank α=0.85 vs win percentage: Kendall τ = **0.688**, Spearman ρ = **0.870**
+- PageRank α=0.75 vs win percentage: Kendall τ = **0.708**
+- PageRank α=0.95 vs win percentage: Kendall τ = **0.659**
+- PageRank α=0.85 vs Coaches Poll Top 25, using each team's global PageRank rank: Kendall τ = **0.027**, Spearman ρ = **0.070**
+- PageRank α=0.85 vs Coaches Poll Top 25, re-ranked inside the poll: Kendall τ = **0.027**, Spearman ρ = **0.070**
+- HITS authority vs win percentage: Kendall τ = **0.756**
+- PageRank top 5: LSU Tigers, Houston Cougars, Louisville Cardinals, Utah State Aggies, Texas Tech Red Raiders
+- The Coaches Poll comparison is weak at this cutoff because conference play has barely started and PageRank follows the sparse win graph rather than résumé narratives. Win percentage remains the broader ranking check.
 
-## Rankings versus official tables
+## Conference structure
 
-- NBA PageRank α=0.85: Kendall τ = 0.770, Spearman ρ = 0.907
-- NBA PageRank α=0.75: Kendall τ = 0.770, Spearman ρ = 0.907
-- NBA PageRank α=0.95: Kendall τ = 0.752, Spearman ρ = 0.893
-- NBA Markov stationary: Kendall τ = 0.770, Spearman ρ = 0.907
-- NBA HITS authority: Kendall τ = 0.867, Spearman ρ = 0.966
-- Liga PageRank α=0.85: Kendall τ = 0.752, Spearman ρ = 0.899
-- Liga Markov stationary: Kendall τ = 0.752, Spearman ρ = 0.899
-- Liga HITS authority: Kendall τ = 0.922, Spearman ρ = 0.981
-
-## Passing network
-
-- Team-season mean HHI range: **0.091** to **0.107**
-- Santa Clara vs Estrela Opta passes remain **384 vs 340** in the snapshot used for match-level pass share.
+- Intra-conference games: **166** (0.074 of kept games)
+- Non-conference D-I games / bridges: **2079**
+- Distinct conference-pair bridges: **570**
 
 ## Figures
 
-- `figures/01_nba_cycle_participation.png`
-- `figures/02_liga_cycle_participation.png`
-- `figures/03_nba_pagerank_vs_standings.png`
-- `figures/04_liga_pagerank_vs_standings.png`
-- `figures/05_liga_passing_concentration.png`
+- `figures/01_cycle_participation.png`
+- `figures/02_pagerank_vs_winpct.png`
+- `figures/03_pagerank_vs_coaches_poll.png`
+- `figures/04_conference_games.png`
+- `figures/05_conference_fas.png`
 
 ## Reproduce
 

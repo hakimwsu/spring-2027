@@ -19,7 +19,7 @@ The original baseline still uses the dry 2025 Hungarian Grand Prix. The research
 
 Folders: [`math448-numerical-analysis/`](math448-numerical-analysis/), [`math453-graph-theory/`](math453-graph-theory/), [`math464-linear-optimization/`](math464-linear-optimization/)
 
-These are the Spring 2027 math-course baselines on verified 2026-27 NBA and Liga Portugal results. Start with [`FUTURE_GAMES_PROTOCOL.md`](FUTURE_GAMES_PROTOCOL.md) before appending later games.
+These are the Spring 2027 math-course baselines: MATH 448 on NBA score progressions, MATH 453 on men's NCAA Division I basketball graphs, and MATH 464 on Liga Portugal linear ratings. Start with [`FUTURE_GAMES_PROTOCOL.md`](FUTURE_GAMES_PROTOCOL.md) before appending later games.
 
 ```bash
 python3 scripts/run_math_baselines.py

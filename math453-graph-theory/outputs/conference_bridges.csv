@@ -1,0 +1,571 @@
+away_conference,home_conference,n_games
+Southwestern Athletic Conference,Southeastern Conference,24
+Atlantic Coast Conference,Southeastern Conference,21
+Southeastern Conference,Atlantic Coast Conference,20
+America East Conference,Metro Conference,19
+Metro Conference,America East Conference,19
+Southwestern Athletic Conference,Big Ten Conference,15
+Mid-American Conference,Sun Belt Conference,14
+Southern Conference,Atlantic Coast Conference,14
+West Coast Conference,Mountain West Conference,14
+Metro Conference,Big East Conference,13
+Northeast Conference,Atlantic Coast Conference,13
+Big Sky Conference,Pac-12 Conference,13
+Mid-Eastern Athletic Conference,Atlantic 10 Conference,13
+Big Sky Conference,Big 12 Conference,13
+Big 12 Conference,Southeastern Conference,13
+Coastal Athletic Association,Atlantic Coast Conference,12
+Sun Belt Conference,Southeastern Conference,12
+Southern Conference,Big South Conference,12
+American Conference,Atlantic 10 Conference,12
+Southeastern Conference,Big Ten Conference,12
+Southeastern Conference,Big 12 Conference,12
+Atlantic Coast Conference,Big East Conference,11
+Big Ten Conference,Big 12 Conference,11
+Ivy League,Patriot League,11
+Big East Conference,Big Ten Conference,11
+West Coast Conference,Big West Conference,11
+Atlantic Sun Conference,United Athletic Conference,11
+Big South Conference,Southern Conference,11
+Patriot League,Atlantic 10 Conference,10
+Southwestern Athletic Conference,Atlantic Coast Conference,10
+Southwestern Athletic Conference,Big 12 Conference,10
+Big Sky Conference,Mountain West Conference,10
+Big South Conference,Atlantic Coast Conference,10
+Southwestern Athletic Conference,American Conference,10
+Atlantic Coast Conference,Big 12 Conference,10
+Mid-Eastern Athletic Conference,Coastal Athletic Association,10
+Northeast Conference,Big East Conference,9
+Big 12 Conference,Big Ten Conference,9
+America East Conference,Atlantic 10 Conference,9
+Northeast Conference,Big Ten Conference,9
+Ohio Valley Conference,Missouri Valley Conference,9
+Coastal Athletic Association,Ivy League,9
+Southland Conference,Pac-12 Conference,9
+Horizon League,Big Ten Conference,9
+Horizon League,Southeastern Conference,9
+Sun Belt Conference,Atlantic Coast Conference,9
+Northeast Conference,Atlantic 10 Conference,9
+Big Ten Conference,Big East Conference,9
+Big Sky Conference,West Coast Conference,9
+Big West Conference,West Coast Conference,9
+Horizon League,Mid-American Conference,9
+Southwestern Athletic Conference,Sun Belt Conference,9
+Mountain West Conference,West Coast Conference,9
+America East Conference,Patriot League,9
+America East Conference,Northeast Conference,9
+Big Sky Conference,Big West Conference,9
+Southwestern Athletic Conference,Mountain West Conference,8
+Ohio Valley Conference,Big Ten Conference,8
+Metro Conference,Big Ten Conference,8
+Atlantic Sun Conference,Southeastern Conference,8
+Atlantic Sun Conference,Big 12 Conference,8
+Big West Conference,Pac-12 Conference,8
+Pac-12 Conference,Big 12 Conference,8
+Atlantic 10 Conference,American Conference,8
+Big West Conference,Big Sky Conference,8
+Atlantic Coast Conference,Big Ten Conference,8
+Ohio Valley Conference,Southeastern Conference,8
+Big West Conference,Mountain West Conference,8
+Metro Conference,Patriot League,8
+American Conference,Sun Belt Conference,8
+United Athletic Conference,Atlantic Sun Conference,8
+Atlantic 10 Conference,Coastal Athletic Association,8
+Missouri Valley Conference,American Conference,8
+Big 12 Conference,Atlantic Coast Conference,8
+Southland Conference,Southeastern Conference,7
+America East Conference,Big East Conference,7
+Patriot League,Atlantic Coast Conference,7
+Mid-Eastern Athletic Conference,Atlantic Coast Conference,7
+Southland Conference,Big 12 Conference,7
+Horizon League,Atlantic 10 Conference,7
+Atlantic Sun Conference,Big Ten Conference,7
+Mid-Eastern Athletic Conference,Big South Conference,7
+Big South Conference,Southeastern Conference,7
+Mid-American Conference,Atlantic Coast Conference,7
+Southland Conference,American Conference,7
+Horizon League,Big 12 Conference,7
+Patriot League,Ivy League,7
+United Athletic Conference,Southeastern Conference,7
+Patriot League,Metro Conference,7
+Southland Conference,United Athletic Conference,7
+Coastal Athletic Association,American Conference,7
+Southland Conference,Mountain West Conference,7
+Big Ten Conference,Atlantic Coast Conference,7
+Ivy League,Atlantic 10 Conference,7
+Southwestern Athletic Conference,Pac-12 Conference,7
+Northeast Conference,Metro Conference,7
+Big East Conference,Atlantic Coast Conference,7
+Ohio Valley Conference,Summit League,7
+Big 12 Conference,Big East Conference,7
+Conference USA,American Conference,7
+United Athletic Conference,Big 12 Conference,6
+Patriot League,Big Ten Conference,6
+Atlantic Sun Conference,Atlantic Coast Conference,6
+America East Conference,Big Ten Conference,6
+Big West Conference,Big 12 Conference,6
+Horizon League,Summit League,6
+Sun Belt Conference,American Conference,6
+Southland Conference,Sun Belt Conference,6
+Horizon League,Missouri Valley Conference,6
+Mountain West Conference,Big West Conference,6
+Coastal Athletic Association,Atlantic 10 Conference,6
+Patriot League,Coastal Athletic Association,6
+Big South Conference,Sun Belt Conference,6
+West Coast Conference,Big 12 Conference,6
+Ivy League,America East Conference,6
+Mid-American Conference,Horizon League,6
+Big East Conference,Southeastern Conference,6
+Horizon League,Ohio Valley Conference,6
+Sun Belt Conference,Southland Conference,6
+Summit League,Big Sky Conference,6
+Northeast Conference,Missouri Valley Conference,6
+Patriot League,America East Conference,6
+Coastal Athletic Association,Mid-Eastern Athletic Conference,6
+Coastal Athletic Association,Sun Belt Conference,6
+Patriot League,Big East Conference,5
+Metro Conference,Atlantic Coast Conference,5
+Big South Conference,Atlantic 10 Conference,5
+Big South Conference,American Conference,5
+United Athletic Conference,Mountain West Conference,5
+Coastal Athletic Association,Patriot League,5
+Big Sky Conference,Big Ten Conference,5
+Summit League,Big 12 Conference,5
+Metro Conference,Southeastern Conference,5
+Coastal Athletic Association,Big 12 Conference,5
+Conference USA,Sun Belt Conference,5
+Horizon League,Big East Conference,5
+Sun Belt Conference,Big 12 Conference,5
+Conference USA,Big 12 Conference,5
+Coastal Athletic Association,Big Ten Conference,5
+Missouri Valley Conference,Big Ten Conference,5
+Summit League,Pac-12 Conference,5
+Big East Conference,Big 12 Conference,5
+Mid-Eastern Athletic Conference,Big East Conference,5
+Metro Conference,Atlantic 10 Conference,5
+Ivy League,Coastal Athletic Association,5
+American Conference,Conference USA,5
+America East Conference,Atlantic Coast Conference,5
+Conference USA,Missouri Valley Conference,5
+Coastal Athletic Association,Southeastern Conference,5
+Pac-12 Conference,Mountain West Conference,5
+Atlantic 10 Conference,West Coast Conference,5
+Northeast Conference,Southeastern Conference,4
+Atlantic 10 Conference,Big 12 Conference,4
+Southern Conference,Atlantic 10 Conference,4
+Summit League,United Athletic Conference,4
+American Conference,Southland Conference,4
+Big Sky Conference,Atlantic Coast Conference,4
+Big South Conference,Atlantic Sun Conference,4
+Southern Conference,Big 12 Conference,4
+Atlantic 10 Conference,Pac-12 Conference,4
+Mid-American Conference,Big Ten Conference,4
+Conference USA,Big Ten Conference,4
+Missouri Valley Conference,Summit League,4
+Southern Conference,American Conference,4
+Conference USA,Pac-12 Conference,4
+Southwestern Athletic Conference,Missouri Valley Conference,4
+Southwestern Athletic Conference,Big East Conference,4
+American Conference,Southeastern Conference,4
+Southern Conference,Sun Belt Conference,4
+Southland Conference,Summit League,4
+Missouri Valley Conference,Conference USA,4
+Sun Belt Conference,Pac-12 Conference,4
+Sun Belt Conference,Conference USA,4
+Mid-Eastern Athletic Conference,Southern Conference,4
+West Coast Conference,Conference USA,4
+Metro Conference,Ivy League,4
+Conference USA,Mountain West Conference,4
+Coastal Athletic Association,Metro Conference,4
+Southland Conference,Atlantic Coast Conference,4
+Metro Conference,Northeast Conference,4
+America East Conference,Coastal Athletic Association,4
+Big Sky Conference,Summit League,4
+Coastal Athletic Association,America East Conference,4
+Pac-12 Conference,Big Ten Conference,4
+Pac-12 Conference,American Conference,4
+Big West Conference,Big Ten Conference,4
+Big Ten Conference,Southeastern Conference,4
+Mountain West Conference,Big 12 Conference,4
+Atlantic Sun Conference,American Conference,4
+Sun Belt Conference,Coastal Athletic Association,4
+Atlantic 10 Conference,Conference USA,4
+Metro Conference,Mid-Eastern Athletic Conference,4
+West Coast Conference,Pac-12 Conference,4
+Southwestern Athletic Conference,Atlantic 10 Conference,4
+Southwestern Athletic Conference,West Coast Conference,4
+Northeast Conference,Patriot League,4
+Coastal Athletic Association,Big South Conference,4
+Ivy League,Northeast Conference,4
+Big South Conference,Mid-Eastern Athletic Conference,4
+Mountain West Conference,Pac-12 Conference,4
+American Conference,Big 12 Conference,3
+America East Conference,Ivy League,3
+Big South Conference,Big East Conference,3
+Patriot League,Big 12 Conference,3
+Summit League,Big Ten Conference,3
+Missouri Valley Conference,West Coast Conference,3
+Ohio Valley Conference,American Conference,3
+Ohio Valley Conference,Big 12 Conference,3
+Ivy League,Metro Conference,3
+Atlantic Sun Conference,Ohio Valley Conference,3
+Ohio Valley Conference,Conference USA,3
+Big Ten Conference,Pac-12 Conference,3
+Metro Conference,Big 12 Conference,3
+Mid-Eastern Athletic Conference,Ivy League,3
+American Conference,Missouri Valley Conference,3
+Summit League,West Coast Conference,3
+Atlantic Sun Conference,West Coast Conference,3
+Ivy League,Big Ten Conference,3
+Horizon League,American Conference,3
+Missouri Valley Conference,Mid-American Conference,3
+United Athletic Conference,West Coast Conference,3
+United Athletic Conference,Conference USA,3
+Horizon League,Atlantic Coast Conference,3
+Atlantic 10 Conference,Metro Conference,3
+West Coast Conference,Missouri Valley Conference,3
+Ohio Valley Conference,Atlantic Coast Conference,3
+Big West Conference,Summit League,3
+Ohio Valley Conference,Atlantic Sun Conference,3
+Ohio Valley Conference,Horizon League,3
+Summit League,Big West Conference,3
+Sun Belt Conference,Big Ten Conference,3
+Summit League,Atlantic Coast Conference,3
+American Conference,Atlantic Coast Conference,3
+Patriot League,Northeast Conference,3
+United Athletic Conference,Atlantic Coast Conference,3
+Missouri Valley Conference,Atlantic 10 Conference,3
+America East Conference,Mid-American Conference,3
+Atlantic 10 Conference,Mountain West Conference,3
+West Coast Conference,American Conference,3
+Coastal Athletic Association,Southern Conference,3
+Mid-American Conference,Coastal Athletic Association,3
+Horizon League,Pac-12 Conference,3
+Atlantic 10 Conference,Missouri Valley Conference,3
+Southland Conference,West Coast Conference,3
+Atlantic Sun Conference,Horizon League,3
+Metro Conference,Coastal Athletic Association,3
+Mid-Eastern Athletic Conference,Conference USA,3
+Mid-American Conference,Missouri Valley Conference,3
+United Athletic Conference,American Conference,3
+Mid-Eastern Athletic Conference,American Conference,3
+Big South Conference,Coastal Athletic Association,3
+Patriot League,Conference USA,3
+Atlantic 10 Conference,Atlantic Coast Conference,3
+Mid-American Conference,Atlantic 10 Conference,3
+Big West Conference,Atlantic Coast Conference,3
+Coastal Athletic Association,Missouri Valley Conference,3
+Mountain West Conference,American Conference,3
+Summit League,Horizon League,3
+Coastal Athletic Association,Horizon League,3
+American Conference,Pac-12 Conference,3
+Sun Belt Conference,Atlantic Sun Conference,3
+Mid-American Conference,Mountain West Conference,3
+Conference USA,Coastal Athletic Association,3
+Big 12 Conference,Pac-12 Conference,3
+Sun Belt Conference,Summit League,3
+Southland Conference,Atlantic 10 Conference,3
+Ohio Valley Conference,United Athletic Conference,3
+Northeast Conference,Mid-Eastern Athletic Conference,3
+Pac-12 Conference,West Coast Conference,3
+Southwestern Athletic Conference,Ohio Valley Conference,3
+Big East Conference,Atlantic 10 Conference,3
+Summit League,Ohio Valley Conference,3
+Mid-Eastern Athletic Conference,Big 12 Conference,3
+Mid-Eastern Athletic Conference,Southeastern Conference,2
+Southern Conference,Southeastern Conference,2
+United Athletic Conference,Big East Conference,2
+Mountain West Conference,Horizon League,2
+Missouri Valley Conference,Ohio Valley Conference,2
+Coastal Athletic Association,West Coast Conference,2
+Northeast Conference,American Conference,2
+United Athletic Conference,Atlantic 10 Conference,2
+Coastal Athletic Association,Big East Conference,2
+Summit League,Big South Conference,2
+Horizon League,Southwestern Athletic Conference,2
+Conference USA,Southeastern Conference,2
+Southern Conference,Big Ten Conference,2
+Northeast Conference,Southland Conference,2
+Mid-Eastern Athletic Conference,Patriot League,2
+Atlantic 10 Conference,Southeastern Conference,2
+Southern Conference,Coastal Athletic Association,2
+Ivy League,Big 12 Conference,2
+Atlantic Sun Conference,Conference USA,2
+Coastal Athletic Association,Mid-American Conference,2
+Southern Conference,Mountain West Conference,2
+Southland Conference,Ohio Valley Conference,2
+Southwestern Athletic Conference,Southland Conference,2
+Big East Conference,Pac-12 Conference,2
+American Conference,Big Ten Conference,2
+Northeast Conference,Ivy League,2
+Northeast Conference,Coastal Athletic Association,2
+Summit League,Atlantic Sun Conference,2
+Big East Conference,American Conference,2
+Southern Conference,Missouri Valley Conference,2
+Mountain West Conference,Atlantic Coast Conference,2
+West Coast Conference,Sun Belt Conference,2
+Atlantic 10 Conference,Big East Conference,2
+Ohio Valley Conference,Sun Belt Conference,2
+American Conference,West Coast Conference,2
+Summit League,American Conference,2
+Metro Conference,Mid-American Conference,2
+Summit League,Atlantic 10 Conference,2
+Big Sky Conference,Big South Conference,2
+Atlantic Sun Conference,Southwestern Athletic Conference,2
+Northeast Conference,West Coast Conference,2
+Southwestern Athletic Conference,Big West Conference,2
+Atlantic Coast Conference,Mountain West Conference,2
+Big Sky Conference,Southeastern Conference,2
+Conference USA,Atlantic Sun Conference,2
+Southwestern Athletic Conference,United Athletic Conference,2
+Horizon League,Southern Conference,2
+Summit League,Missouri Valley Conference,2
+United Athletic Conference,Big South Conference,2
+Summit League,Patriot League,2
+American Conference,Mid-American Conference,2
+Northeast Conference,Big 12 Conference,2
+Atlantic Sun Conference,Southern Conference,2
+Sun Belt Conference,Horizon League,2
+Horizon League,Atlantic Sun Conference,2
+Southern Conference,Atlantic Sun Conference,2
+Missouri Valley Conference,Horizon League,2
+Mid-American Conference,Ohio Valley Conference,2
+Mid-Eastern Athletic Conference,Sun Belt Conference,2
+United Athletic Conference,Mid-American Conference,2
+Southern Conference,Big East Conference,2
+United Athletic Conference,Sun Belt Conference,2
+Coastal Athletic Association,Northeast Conference,2
+Mountain West Conference,Southeastern Conference,2
+Ivy League,Atlantic Coast Conference,2
+Mountain West Conference,Conference USA,2
+Missouri Valley Conference,Atlantic Coast Conference,2
+Sun Belt Conference,Southwestern Athletic Conference,2
+United Athletic Conference,Southland Conference,2
+Conference USA,Atlantic 10 Conference,2
+Ohio Valley Conference,Coastal Athletic Association,2
+Southland Conference,Southwestern Athletic Conference,2
+Atlantic 10 Conference,Big Ten Conference,2
+Mountain West Conference,Atlantic 10 Conference,2
+Northeast Conference,America East Conference,2
+Mid-Eastern Athletic Conference,Horizon League,2
+American Conference,Ohio Valley Conference,2
+Atlantic 10 Conference,Sun Belt Conference,2
+Patriot League,Mountain West Conference,2
+United Athletic Conference,Southern Conference,2
+Atlantic 10 Conference,Big South Conference,2
+Mid-American Conference,Conference USA,2
+Ohio Valley Conference,Southern Conference,2
+Summit League,Mountain West Conference,2
+United Athletic Conference,Summit League,2
+Atlantic Coast Conference,Pac-12 Conference,2
+Southeastern Conference,Big East Conference,2
+Atlantic Sun Conference,Southland Conference,2
+Ivy League,Conference USA,2
+West Coast Conference,Summit League,2
+Big Ten Conference,West Coast Conference,2
+Big South Conference,Patriot League,2
+Summit League,Conference USA,2
+Pac-12 Conference,Sun Belt Conference,2
+Conference USA,Summit League,2
+Ohio Valley Conference,Big South Conference,2
+Sun Belt Conference,Southern Conference,2
+Sun Belt Conference,Big South Conference,2
+West Coast Conference,Atlantic Coast Conference,2
+Mid-Eastern Athletic Conference,Big Ten Conference,2
+Pac-12 Conference,Missouri Valley Conference,2
+Missouri Valley Conference,Big 12 Conference,2
+Southern Conference,Conference USA,2
+Southwestern Athletic Conference,Mid-Eastern Athletic Conference,2
+Conference USA,United Athletic Conference,2
+America East Conference,Mid-Eastern Athletic Conference,2
+American Conference,Ivy League,2
+America East Conference,Southeastern Conference,2
+Ohio Valley Conference,Atlantic 10 Conference,2
+Conference USA,West Coast Conference,2
+Pac-12 Conference,Big Sky Conference,2
+Southwestern Athletic Conference,Atlantic Sun Conference,2
+West Coast Conference,Big Sky Conference,2
+Patriot League,Southeastern Conference,2
+Metro Conference,West Coast Conference,2
+Conference USA,Big South Conference,1
+Summit League,Big East Conference,1
+Atlantic Coast Conference,Southwestern Athletic Conference,1
+Horizon League,Mountain West Conference,1
+American Conference,Mountain West Conference,1
+West Coast Conference,Big Ten Conference,1
+Big South Conference,West Coast Conference,1
+Metro Conference,Sun Belt Conference,1
+Southern Conference,Southwestern Athletic Conference,1
+West Coast Conference,Ivy League,1
+Atlantic Sun Conference,Big West Conference,1
+Horizon League,West Coast Conference,1
+Big West Conference,American Conference,1
+American Conference,Big East Conference,1
+Mid-Eastern Athletic Conference,Southwestern Athletic Conference,1
+Mid-American Conference,Big East Conference,1
+American Conference,Horizon League,1
+Atlantic Sun Conference,Mid-American Conference,1
+Pac-12 Conference,Big West Conference,1
+Pac-12 Conference,Big South Conference,1
+Mid-Eastern Athletic Conference,Metro Conference,1
+Sun Belt Conference,Patriot League,1
+Southland Conference,Missouri Valley Conference,1
+Missouri Valley Conference,Southern Conference,1
+Horizon League,Big West Conference,1
+Conference USA,Southern Conference,1
+Mid-Eastern Athletic Conference,Northeast Conference,1
+Missouri Valley Conference,Atlantic Sun Conference,1
+Pac-12 Conference,Southland Conference,1
+Big South Conference,Conference USA,1
+Pac-12 Conference,Atlantic 10 Conference,1
+Big South Conference,United Athletic Conference,1
+Northeast Conference,Big West Conference,1
+Summit League,Southwestern Athletic Conference,1
+Southern Conference,Patriot League,1
+Sun Belt Conference,Mid-Eastern Athletic Conference,1
+Big West Conference,Ohio Valley Conference,1
+Mid-Eastern Athletic Conference,America East Conference,1
+Atlantic Sun Conference,Mid-Eastern Athletic Conference,1
+Missouri Valley Conference,Mid-Eastern Athletic Conference,1
+Big 12 Conference,Atlantic 10 Conference,1
+Sun Belt Conference,Mountain West Conference,1
+Southwestern Athletic Conference,Big South Conference,1
+Southeastern Conference,Pac-12 Conference,1
+Atlantic Coast Conference,American Conference,1
+Northeast Conference,Sun Belt Conference,1
+Summit League,Northeast Conference,1
+United Athletic Conference,Missouri Valley Conference,1
+Big West Conference,Sun Belt Conference,1
+Atlantic Sun Conference,Missouri Valley Conference,1
+Mid-American Conference,Patriot League,1
+Atlantic Coast Conference,Ivy League,1
+Ohio Valley Conference,Mid-American Conference,1
+Sun Belt Conference,West Coast Conference,1
+Big Ten Conference,Mountain West Conference,1
+United Athletic Conference,Big Ten Conference,1
+Missouri Valley Conference,Southland Conference,1
+American Conference,Big West Conference,1
+America East Conference,Ohio Valley Conference,1
+Conference USA,Big West Conference,1
+Southland Conference,Conference USA,1
+Mid-American Conference,Metro Conference,1
+Summit League,Metro Conference,1
+Big Ten Conference,Missouri Valley Conference,1
+Pac-12 Conference,Atlantic Coast Conference,1
+Ohio Valley Conference,Northeast Conference,1
+West Coast Conference,Mid-American Conference,1
+Ivy League,Mid-Eastern Athletic Conference,1
+Missouri Valley Conference,Sun Belt Conference,1
+Horizon League,Mid-Eastern Athletic Conference,1
+Ohio Valley Conference,Big West Conference,1
+America East Conference,Big 12 Conference,1
+Atlantic Sun Conference,Sun Belt Conference,1
+Horizon League,Conference USA,1
+Sun Belt Conference,Missouri Valley Conference,1
+Ohio Valley Conference,Metro Conference,1
+Big South Conference,Big Ten Conference,1
+Southland Conference,Big West Conference,1
+American Conference,Atlantic Sun Conference,1
+Big West Conference,Conference USA,1
+Southern Conference,West Coast Conference,1
+Ivy League,Missouri Valley Conference,1
+Big Sky Conference,Sun Belt Conference,1
+Big South Conference,Mid-American Conference,1
+Mountain West Conference,Coastal Athletic Association,1
+Southland Conference,Big Sky Conference,1
+Missouri Valley Conference,Southeastern Conference,1
+Sun Belt Conference,Big West Conference,1
+Horizon League,Southland Conference,1
+United Athletic Conference,Big Sky Conference,1
+Southern Conference,Big West Conference,1
+Big Sky Conference,Conference USA,1
+Northeast Conference,Ohio Valley Conference,1
+Sun Belt Conference,Ivy League,1
+Big Sky Conference,Horizon League,1
+Summit League,Coastal Athletic Association,1
+Atlantic Coast Conference,Atlantic 10 Conference,1
+Big Ten Conference,Atlantic 10 Conference,1
+Ivy League,Horizon League,1
+Southwestern Athletic Conference,Summit League,1
+Patriot League,American Conference,1
+Atlantic Sun Conference,Big East Conference,1
+Atlantic 10 Conference,Patriot League,1
+Southeastern Conference,West Coast Conference,1
+Patriot League,Big West Conference,1
+Missouri Valley Conference,Pac-12 Conference,1
+Atlantic 10 Conference,Ivy League,1
+Ivy League,Mountain West Conference,1
+Big West Conference,Big South Conference,1
+Summit League,Ivy League,1
+Big Sky Conference,Missouri Valley Conference,1
+Atlantic Sun Conference,Ivy League,1
+Southern Conference,Horizon League,1
+Southern Conference,United Athletic Conference,1
+Patriot League,West Coast Conference,1
+Ivy League,Sun Belt Conference,1
+Metro Conference,Missouri Valley Conference,1
+Big South Conference,America East Conference,1
+Atlantic 10 Conference,Mid-American Conference,1
+United Athletic Conference,Southwestern Athletic Conference,1
+Ohio Valley Conference,Southland Conference,1
+Southwestern Athletic Conference,Conference USA,1
+Mid-Eastern Athletic Conference,West Coast Conference,1
+West Coast Conference,United Athletic Conference,1
+Ivy League,Big East Conference,1
+Southwestern Athletic Conference,Southern Conference,1
+United Athletic Conference,Pac-12 Conference,1
+Mountain West Conference,Summit League,1
+Northeast Conference,Big South Conference,1
+Atlantic Sun Conference,Big South Conference,1
+Ohio Valley Conference,Southwestern Athletic Conference,1
+Missouri Valley Conference,Northeast Conference,1
+Big South Conference,Ohio Valley Conference,1
+West Coast Conference,Ohio Valley Conference,1
+Missouri Valley Conference,Coastal Athletic Association,1
+Summit League,Southeastern Conference,1
+Atlantic Coast Conference,Mid-American Conference,1
+Atlantic Sun Conference,Pac-12 Conference,1
+Mountain West Conference,United Athletic Conference,1
+Coastal Athletic Association,Conference USA,1
+Big South Conference,Summit League,1
+Big West Conference,Missouri Valley Conference,1
+Atlantic 10 Conference,Mid-Eastern Athletic Conference,1
+Mid-Eastern Athletic Conference,Missouri Valley Conference,1
+Missouri Valley Conference,Big West Conference,1
+Pac-12 Conference,Big East Conference,1
+Conference USA,Big East Conference,1
+Mid-American Conference,Big South Conference,1
+Sun Belt Conference,Atlantic 10 Conference,1
+Missouri Valley Conference,United Athletic Conference,1
+Atlantic Sun Conference,Summit League,1
+Ivy League,Big West Conference,1
+Big South Conference,Pac-12 Conference,1
+Patriot League,Mid-Eastern Athletic Conference,1
+Patriot League,Atlantic Sun Conference,1
+West Coast Conference,Southland Conference,1
+Atlantic Sun Conference,Metro Conference,1
+Big South Conference,Mountain West Conference,1
+Southeastern Conference,Conference USA,1
+United Athletic Conference,Ohio Valley Conference,1
+Metro Conference,American Conference,1
+Horizon League,United Athletic Conference,1
+Southeastern Conference,American Conference,1
+Ivy League,American Conference,1
+Big Sky Conference,Coastal Athletic Association,1
+Northeast Conference,Mid-American Conference,1
+West Coast Conference,Atlantic 10 Conference,1
+Northeast Conference,Summit League,1
+Horizon League,Ivy League,1
+America East Conference,Horizon League,1
+Conference USA,America East Conference,1
+Mid-American Conference,Summit League,1
+Mid-Eastern Athletic Conference,Mountain West Conference,1
+Patriot League,Big South Conference,1
+Summit League,Mid-Eastern Athletic Conference,1
+Mid-American Conference,Southeastern Conference,1
+America East Conference,Mountain West Conference,1
+Big South Conference,Horizon League,1
+Ivy League,West Coast Conference,1
+American Conference,Coastal Athletic Association,1
+Northeast Conference,Pac-12 Conference,1
+Pac-12 Conference,Southeastern Conference,1

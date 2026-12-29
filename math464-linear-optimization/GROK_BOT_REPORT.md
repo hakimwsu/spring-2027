@@ -1,45 +1,50 @@
-# MATH 464 Linear Optimization — LP team ratings
+# MATH 464 Linear Optimization — Liga Portugal LP ratings
 
-Authored by Grok Bot. Ratings use verified completed 2026-27 results only.
+Authored by Grok Bot. Ratings use verified completed 2026-27 Liga Portugal results only.
 
-## Data cutoffs
+## Data cutoff
 
-- NBA: **477** regular-season games through **2026-12-27**, Cup final excluded
-- Liga Portugal: **135** played matches through **2026-12-27Z**
+- Played matches: **138** through **2026-12-28**
+- 27 December: Santa Clara 4-0 Estrela, verified by Opta and ESPN
+- 28 December ESPN full-time results added after Opta still listed them as fixtures: Marítimo 0-2 Sporting Braga, Gil Vicente 1-1 Arouca, Porto 3-1 Nacional
+- 29 December scheduled matches were excluded
+
+## Draws in the ranking LP
+
+Decisive matches use the soft-margin constraint r_winner - r_loser + s >= 1. Draws use |r_home - r_away| <= 0.5 + s. The objective minimizes the sum of win and draw slacks, so a draw pulls the two ratings together instead of inventing a winner.
 
 ## Simplex versus HiGHS
 
 - Liga subproblem: **6** teams, **12** games
-- Liga HiGHS L1 objective: **13.800000**
-- Liga revised simplex status `optimal`, objective abs diff **7.105e-15**, rating max diff **8.882e-16**
-- Liga tableau simplex status `optimal`, objective abs diff **1.776e-15**, rating max diff **2.220e-15**
-- NBA subproblem: **6** teams, **12** games, revised objective abs diff **0.000e+00**, tableau objective abs diff **5.684e-14**
+- HiGHS L1 objective: **13.800000**
+- Revised simplex status `optimal`, objective abs diff **7.105e-15**, rating max diff **8.882e-16**
+- Tableau simplex status `optimal`, objective abs diff **1.776e-15**, rating max diff **2.220e-15**
 
 ## Full-league ratings
 
-- NBA L1 home advantage: **0.750**; L1 objective **4972.500**; L∞ t **32.750**
-- Liga L1 home advantage: **-0.000**; L1 objective **142.000**; L∞ t **2.667**
-- NBA top L1 team: **HOU**; Liga top L1 team: **Benfica**
-- NBA ranking-LP violations: **214**; Liga ranking-LP violations: **23**
-- NBA L∞ binding games: **28**; Liga L∞ binding games: **22**
+- L1 home advantage: **-0.000**; L1 objective **143.000**; L∞ t **2.667**
+- Top L1 team: **Benfica**
+- Ranking-LP win violations: **55**; draw-band violations: **11**; draws in sample: **33**
+- L∞ binding games: **23**
 
 ## Chronological out-of-sample baseline
 
-- NBA train cutoff date **2026-12-04**, train 327, test 150
-- NBA L1 MAE **12.776**, winner accuracy **0.573**
-- NBA L2 MAE **12.691**, winner accuracy **0.587**
-- Liga train cutoff date **2026-11-07Z**, train 93, test 42
-- Liga L1 MAE **1.369**, winner accuracy **0.567**
-- Liga L2 MAE **1.275**, winner accuracy **0.633**
+- Train cutoff date **2026-11-08Z**, train 98, test 40
+- L1 MAE **1.320**, decisive winner accuracy **0.593**
+- L∞ MAE **1.227**, decisive winner accuracy **0.815**
+- L2 MAE **1.182**, decisive winner accuracy **0.704**
 
-These holdout scores are the frozen baseline for later live forecasts. Future games must be appended only after kickoff/tipoff, and pre-game forecasts must be written before the result is known.
+## Passing context
+
+- Opta player-match passing remains available for **135** matches through 27 December 2026. The three 28 December matches do not yet have Opta passing rows.
+
+These holdout scores are the frozen baseline for later live forecasts. Future matches must be appended only after kickoff, and pre-match forecasts must be written before the result is known.
 
 ## Figures
 
-- `figures/01_nba_l1_ratings.png`
-- `figures/02_liga_l1_ratings.png`
-- `figures/03_oos_mae.png`
-- `figures/04_oos_winner_accuracy.png`
+- `figures/01_liga_l1_ratings.png`
+- `figures/02_oos_mae.png`
+- `figures/03_oos_winner_accuracy.png`
 
 ## Reproduce
 

@@ -121,43 +121,81 @@ def linf_highs(A: np.ndarray, y: np.ndarray) -> dict:
     }
 
 
-def ranking_lp_highs(games: pd.DataFrame, teams: list[str], home_col: str, away_col: str, home_score: str, away_score: str) -> dict:
+def ranking_lp_highs(
+    games: pd.DataFrame,
+    teams: list[str],
+    home_col: str,
+    away_col: str,
+    home_score: str,
+    away_score: str,
+    draw_band: float = 0.5,
+) -> dict:
+    """Soft-margin ranking LP. Wins want a rating gap of 1; draws want |r_h-r_a| <= draw_band."""
     index = {t: i for i, t in enumerate(teams)}
     n = len(teams)
     decisive = []
+    draws = []
     for row in games.itertuples(index=False):
         hs = float(getattr(row, home_score))
         aws = float(getattr(row, away_score))
+        home = getattr(row, home_col)
+        away = getattr(row, away_col)
         if hs == aws:
+            draws.append((home, away))
             continue
-        winner = getattr(row, home_col) if hs > aws else getattr(row, away_col)
-        loser = getattr(row, away_col) if hs > aws else getattr(row, home_col)
+        winner = home if hs > aws else away
+        loser = away if hs > aws else home
         decisive.append((winner, loser))
-    m = len(decisive)
-    nvar = n + m
+    n_win = len(decisive)
+    n_draw = len(draws)
+    nvar = n + n_win + n_draw
     c = np.zeros(nvar)
     c[n:] = 1.0
-    A_ub = np.zeros((m, nvar))
-    b_ub = -np.ones(m)
+    rows = []
+    rhs = []
     for k, (winner, loser) in enumerate(decisive):
+        row = np.zeros(nvar)
         # -(r_w - r_l + s) <= -1
-        A_ub[k, index[winner]] = -1.0
-        A_ub[k, index[loser]] = 1.0
-        A_ub[k, n + k] = -1.0
+        row[index[winner]] = -1.0
+        row[index[loser]] = 1.0
+        row[n + k] = -1.0
+        rows.append(row)
+        rhs.append(-1.0)
+    for k, (home, away) in enumerate(draws):
+        slack = n + n_win + k
+        row1 = np.zeros(nvar)
+        row1[index[home]] = 1.0
+        row1[index[away]] = -1.0
+        row1[slack] = -1.0
+        rows.append(row1)
+        rhs.append(draw_band)
+        row2 = np.zeros(nvar)
+        row2[index[home]] = -1.0
+        row2[index[away]] = 1.0
+        row2[slack] = -1.0
+        rows.append(row2)
+        rhs.append(draw_band)
+    A_ub = np.vstack(rows) if rows else np.zeros((0, nvar))
+    b_ub = np.asarray(rhs, dtype=float)
     A_eq = np.zeros((1, nvar))
     A_eq[0, :n] = 1.0
-    bounds = [(None, None)] * n + [(0, None)] * m
+    bounds = [(None, None)] * n + [(0, None)] * (n_win + n_draw)
     result = linprog(c, A_ub=A_ub, b_ub=b_ub, A_eq=A_eq, b_eq=[0.0], bounds=bounds, method="highs")
     if not result.success:
         raise RuntimeError(f"ranking LP failed: {result.message}")
     ratings = result.x[:n]
     ratings = ratings - ratings.mean()
-    slacks = result.x[n:]
+    win_slacks = result.x[n : n + n_win]
+    draw_slacks = result.x[n + n_win :]
     return {
         "ratings": ratings,
         "objective": float(result.fun),
-        "n_violations": int(np.sum(slacks > 1e-8)),
-        "method": "soft_margin_ranking",
+        "n_violations": int(np.sum(win_slacks > 1e-8)),
+        "n_draw_violations": int(np.sum(draw_slacks > 1e-8)),
+        "n_decisive": n_win,
+        "n_draws": n_draw,
+        "draw_band": draw_band,
+        "method": "soft_margin_ranking_with_draws",
         "success": True,
     }
 

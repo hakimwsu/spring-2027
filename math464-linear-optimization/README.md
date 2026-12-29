@@ -1,8 +1,8 @@
-# MATH 464 Linear Optimization — LP team ratings
+# MATH 464 Linear Optimization — Liga Portugal LP ratings
 
 Authored by Grok Bot.
 
-This folder fits L1, L-infinity, Massey L2, and soft-margin ranking models, and checks a from-scratch simplex solver against HiGHS.
+This folder fits L1, L-infinity, Massey L2, and draw-aware ranking models for Liga Portugal, and checks a from-scratch simplex solver against HiGHS.
 
 ```bash
 python3 math464-linear-optimization/scripts/run_all.py

@@ -1,35 +1,35 @@
 {
-  "cutoff": "2026-11-07Z",
-  "n_train": 93,
-  "n_test": 42,
+  "cutoff": "2026-11-08Z",
+  "n_train": 98,
+  "n_test": 40,
   "L1": {
-    "n_test": 42,
-    "n_decisive": 30,
-    "mae": 1.3690476190476208,
-    "rmse": 1.6797108594721235,
-    "winner_accuracy": 0.5666666666666667,
-    "home_win_rate": 0.38095238095238093,
-    "mean_predicted_margin": -0.3452380952381025,
-    "mean_actual_margin": 0.14285714285714285
+    "n_test": 40,
+    "n_decisive": 27,
+    "mae": 1.3199999999999998,
+    "rmse": 1.5924823389915506,
+    "winner_accuracy": 0.5925925925925926,
+    "home_win_rate": 0.4,
+    "mean_predicted_margin": -0.11499999999999991,
+    "mean_actual_margin": 0.225
   },
   "Linf": {
-    "n_test": 42,
-    "n_decisive": 30,
-    "mae": 1.4430014430014433,
-    "rmse": 1.726535373361881,
-    "winner_accuracy": 0.7333333333333333,
-    "home_win_rate": 0.38095238095238093,
-    "mean_predicted_margin": -0.08427128427128461,
-    "mean_actual_margin": 0.14285714285714285
+    "n_test": 40,
+    "n_decisive": 27,
+    "mae": 1.2265151515151513,
+    "rmse": 1.5260140917647065,
+    "winner_accuracy": 0.8148148148148148,
+    "home_win_rate": 0.4,
+    "mean_predicted_margin": 0.05303030303030287,
+    "mean_actual_margin": 0.225
   },
   "L2": {
-    "n_test": 42,
-    "n_decisive": 30,
-    "mae": 1.2750989470007486,
-    "rmse": 1.5373642286223388,
-    "winner_accuracy": 0.6333333333333333,
-    "home_win_rate": 0.38095238095238093,
-    "mean_predicted_margin": -0.22545988150117693,
-    "mean_actual_margin": 0.14285714285714285
+    "n_test": 40,
+    "n_decisive": 27,
+    "mae": 1.1820801046467466,
+    "rmse": 1.4595155826010366,
+    "winner_accuracy": 0.7037037037037037,
+    "home_win_rate": 0.4,
+    "mean_predicted_margin": -0.00011318958856854633,
+    "mean_actual_margin": 0.225
   }
 }

@@ -1,3671 +1,730 @@
 {
-  "nba": {
-    "league": "NBA",
-    "n_teams": 30,
-    "n_games": 477,
-    "n_decisive_wins": 477,
-    "n_draws": 0,
-    "n_directed_3_cycles": 515,
-    "cycles": [
-      [
-        "ATL",
-        "BKN",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "BKN",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "BKN",
-        "IND"
-      ],
-      [
-        "ATL",
-        "BKN",
-        "NO"
-      ],
-      [
-        "ATL",
-        "BKN",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "BOS",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "BOS",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "BOS"
-      ],
-      [
-        "ATL",
-        "DET",
-        "BOS"
-      ],
-      [
-        "ATL",
-        "BOS",
-        "MIA"
-      ],
-      [
-        "ATL",
-        "ORL",
-        "BOS"
-      ],
-      [
-        "ATL",
-        "DET",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "CHA",
-        "MIA"
-      ],
-      [
-        "ATL",
-        "NY",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "CHA",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "PHI",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "POR",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "WSH",
-        "CHA"
-      ],
-      [
-        "ATL",
-        "CLE",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "DET",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "NY",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "PHI",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "WSH",
-        "CHI"
-      ],
-      [
-        "ATL",
-        "CLE",
-        "IND"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "HOU"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "IND"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "LAL"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "NO"
-      ],
-      [
-        "ATL",
-        "DEN",
-        "PHX"
-      ],
-      [
-        "ATL",
-        "DET",
-        "MIA"
-      ],
-      [
-        "ATL",
-        "DET",
-        "NO"
-      ],
-      [
-        "ATL",
-        "DET",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "DET",
-        "SA"
-      ],
-      [
-        "ATL",
-        "NY",
-        "HOU"
-      ],
-      [
-        "ATL",
-        "OKC",
-        "HOU"
-      ],
-      [
-        "ATL",
-        "IND",
-        "MIA"
-      ],
-      [
-        "ATL",
-        "MIL",
-        "IND"
-      ],
-      [
-        "ATL",
-        "IND",
-        "NO"
-      ],
-      [
-        "ATL",
-        "NY",
-        "IND"
-      ],
-      [
-        "ATL",
-        "IND",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "PHI",
-        "IND"
-      ],
-      [
-        "ATL",
-        "IND",
-        "PHX"
-      ],
-      [
-        "ATL",
-        "POR",
-        "IND"
-      ],
-      [
-        "ATL",
-        "WSH",
-        "IND"
-      ],
-      [
-        "ATL",
-        "PHI",
-        "LAL"
-      ],
-      [
-        "ATL",
-        "POR",
-        "LAL"
-      ],
-      [
-        "ATL",
-        "PHI",
-        "MIA"
-      ],
-      [
-        "ATL",
-        "MIL",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "MIL",
-        "SA"
-      ],
-      [
-        "ATL",
-        "NY",
-        "NO"
-      ],
-      [
-        "ATL",
-        "OKC",
-        "NO"
-      ],
-      [
-        "ATL",
-        "POR",
-        "NO"
-      ],
-      [
-        "ATL",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "ATL",
-        "POR",
-        "OKC"
-      ],
-      [
-        "ATL",
-        "OKC",
-        "SA"
-      ],
-      [
-        "ATL",
-        "POR",
-        "PHX"
-      ],
-      [
-        "ATL",
-        "POR",
-        "SA"
-      ],
-      [
-        "BKN",
-        "DET",
-        "BOS"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "CHA"
-      ],
-      [
-        "BKN",
-        "CHA",
-        "CLE"
-      ],
-      [
-        "BKN",
-        "DET",
-        "CHA"
-      ],
-      [
-        "BKN",
-        "CHA",
-        "OKC"
-      ],
-      [
-        "BKN",
-        "CHA",
-        "ORL"
-      ],
-      [
-        "BKN",
-        "CHA",
-        "PHI"
-      ],
-      [
-        "BKN",
-        "POR",
-        "CHA"
-      ],
-      [
-        "BKN",
-        "CHA",
-        "TOR"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "CHA"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "CLE"
-      ],
-      [
-        "BKN",
-        "DET",
-        "CHI"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "IND"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "MIN"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "NY"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "ORL"
-      ],
-      [
-        "BKN",
-        "CHI",
-        "SA"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "CHI"
-      ],
-      [
-        "BKN",
-        "DET",
-        "CLE"
-      ],
-      [
-        "BKN",
-        "IND",
-        "CLE"
-      ],
-      [
-        "BKN",
-        "OKC",
-        "CLE"
-      ],
-      [
-        "BKN",
-        "IND",
-        "DET"
-      ],
-      [
-        "BKN",
-        "DET",
-        "MEM"
-      ],
-      [
-        "BKN",
-        "DET",
-        "OKC"
-      ],
-      [
-        "BKN",
-        "DET",
-        "ORL"
-      ],
-      [
-        "BKN",
-        "DET",
-        "PHI"
-      ],
-      [
-        "BKN",
-        "DET",
-        "SA"
-      ],
-      [
-        "BKN",
-        "IND",
-        "MEM"
-      ],
-      [
-        "BKN",
-        "MIL",
-        "IND"
-      ],
-      [
-        "BKN",
-        "IND",
-        "NY"
-      ],
-      [
-        "BKN",
-        "IND",
-        "OKC"
-      ],
-      [
-        "BKN",
-        "POR",
-        "IND"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "IND"
-      ],
-      [
-        "BKN",
-        "NO",
-        "MEM"
-      ],
-      [
-        "BKN",
-        "OKC",
-        "MEM"
-      ],
-      [
-        "BKN",
-        "MIL",
-        "NY"
-      ],
-      [
-        "BKN",
-        "MIL",
-        "OKC"
-      ],
-      [
-        "BKN",
-        "MIL",
-        "SA"
-      ],
-      [
-        "BKN",
-        "MIL",
-        "TOR"
-      ],
-      [
-        "BKN",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "NY"
-      ],
-      [
-        "BKN",
-        "POR",
-        "OKC"
-      ],
-      [
-        "BKN",
-        "OKC",
-        "SA"
-      ],
-      [
-        "BKN",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "ORL"
-      ],
-      [
-        "BKN",
-        "POR",
-        "PHI"
-      ],
-      [
-        "BKN",
-        "POR",
-        "SA"
-      ],
-      [
-        "BKN",
-        "WSH",
-        "TOR"
-      ],
-      [
-        "BOS",
-        "CHA",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "CHI",
-        "HOU"
-      ],
-      [
-        "BOS",
-        "CHI",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "CHI",
-        "SA"
-      ],
-      [
-        "BOS",
-        "DAL",
-        "DEN"
-      ],
-      [
-        "BOS",
-        "DAL",
-        "GS"
-      ],
-      [
-        "BOS",
-        "DAL",
-        "HOU"
-      ],
-      [
-        "BOS",
-        "DAL",
-        "SAC"
-      ],
-      [
-        "BOS",
-        "DET",
-        "DEN"
-      ],
-      [
-        "BOS",
-        "PHI",
-        "DEN"
-      ],
-      [
-        "BOS",
-        "POR",
-        "DEN"
-      ],
-      [
-        "BOS",
-        "TOR",
-        "DEN"
-      ],
-      [
-        "BOS",
-        "MIA",
-        "DET"
-      ],
-      [
-        "BOS",
-        "NY",
-        "DET"
-      ],
-      [
-        "BOS",
-        "DET",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "ORL",
-        "DET"
-      ],
-      [
-        "BOS",
-        "PHI",
-        "DET"
-      ],
-      [
-        "BOS",
-        "DET",
-        "SA"
-      ],
-      [
-        "BOS",
-        "TOR",
-        "DET"
-      ],
-      [
-        "BOS",
-        "POR",
-        "GS"
-      ],
-      [
-        "BOS",
-        "TOR",
-        "GS"
-      ],
-      [
-        "BOS",
-        "UTAH",
-        "GS"
-      ],
-      [
-        "BOS",
-        "MIA",
-        "HOU"
-      ],
-      [
-        "BOS",
-        "NY",
-        "HOU"
-      ],
-      [
-        "BOS",
-        "TOR",
-        "HOU"
-      ],
-      [
-        "BOS",
-        "MIA",
-        "SAC"
-      ],
-      [
-        "BOS",
-        "MIL",
-        "SA"
-      ],
-      [
-        "BOS",
-        "PHI",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "ORL",
-        "SAC"
-      ],
-      [
-        "BOS",
-        "TOR",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "WSH",
-        "ORL"
-      ],
-      [
-        "BOS",
-        "POR",
-        "SA"
-      ],
-      [
-        "BOS",
-        "POR",
-        "SAC"
-      ],
-      [
-        "BOS",
-        "UTAH",
-        "SAC"
-      ],
-      [
-        "CHA",
-        "CLE",
-        "CHI"
-      ],
-      [
-        "CHA",
-        "MIA",
-        "CHI"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "CHI"
-      ],
-      [
-        "CHA",
-        "TOR",
-        "CHI"
-      ],
-      [
-        "CHA",
-        "WSH",
-        "CHI"
-      ],
-      [
-        "CHA",
-        "CLE",
-        "NY"
-      ],
-      [
-        "CHA",
-        "CLE",
-        "PHI"
-      ],
-      [
-        "CHA",
-        "CLE",
-        "WSH"
-      ],
-      [
-        "CHA",
-        "MIA",
-        "DET"
-      ],
-      [
-        "CHA",
-        "ORL",
-        "DET"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "DET"
-      ],
-      [
-        "CHA",
-        "TOR",
-        "DET"
-      ],
-      [
-        "CHA",
-        "MIA",
-        "LAC"
-      ],
-      [
-        "CHA",
-        "OKC",
-        "LAC"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "LAC"
-      ],
-      [
-        "CHA",
-        "LAC",
-        "PHX"
-      ],
-      [
-        "CHA",
-        "TOR",
-        "LAC"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "LAL"
-      ],
-      [
-        "CHA",
-        "OKC",
-        "MEM"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "MEM"
-      ],
-      [
-        "CHA",
-        "MIA",
-        "NY"
-      ],
-      [
-        "CHA",
-        "MIA",
-        "WSH"
-      ],
-      [
-        "CHA",
-        "ORL",
-        "NY"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "NY"
-      ],
-      [
-        "CHA",
-        "WSH",
-        "NY"
-      ],
-      [
-        "CHA",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "CHA",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "CHA",
-        "OKC",
-        "WSH"
-      ],
-      [
-        "CHA",
-        "ORL",
-        "PHI"
-      ],
-      [
-        "CHA",
-        "ORL",
-        "TOR"
-      ],
-      [
-        "CHA",
-        "ORL",
-        "WSH"
-      ],
-      [
-        "CHA",
-        "PHI",
-        "TOR"
-      ],
-      [
-        "CHA",
-        "WSH",
-        "POR"
-      ],
-      [
-        "CHA",
-        "TOR",
-        "WSH"
-      ],
-      [
-        "CHA",
-        "WSH",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "CLE",
-        "DAL"
-      ],
-      [
-        "CHI",
-        "IND",
-        "CLE"
-      ],
-      [
-        "CHI",
-        "MIA",
-        "CLE"
-      ],
-      [
-        "CHI",
-        "CLE",
-        "NY"
-      ],
-      [
-        "CHI",
-        "NY",
-        "CLE"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "CLE"
-      ],
-      [
-        "CHI",
-        "CLE",
-        "PHI"
-      ],
-      [
-        "CHI",
-        "SA",
-        "CLE"
-      ],
-      [
-        "CHI",
-        "CLE",
-        "WSH"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "DAL"
-      ],
-      [
-        "CHI",
-        "MIN",
-        "DAL"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "DAL"
-      ],
-      [
-        "CHI",
-        "SA",
-        "DAL"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "DEN"
-      ],
-      [
-        "CHI",
-        "IND",
-        "DET"
-      ],
-      [
-        "CHI",
-        "MIA",
-        "DET"
-      ],
-      [
-        "CHI",
-        "NY",
-        "DET"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "DET"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "PHI"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "SA"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "HOU",
-        "WSH"
-      ],
-      [
-        "CHI",
-        "IND",
-        "MIA"
-      ],
-      [
-        "CHI",
-        "IND",
-        "NY"
-      ],
-      [
-        "CHI",
-        "IND",
-        "WSH"
-      ],
-      [
-        "CHI",
-        "MIN",
-        "MIA"
-      ],
-      [
-        "CHI",
-        "MIA",
-        "NY"
-      ],
-      [
-        "CHI",
-        "MIA",
-        "WSH"
-      ],
-      [
-        "CHI",
-        "MIL",
-        "NY"
-      ],
-      [
-        "CHI",
-        "MIL",
-        "SA"
-      ],
-      [
-        "CHI",
-        "MIL",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "MIN",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "NY"
-      ],
-      [
-        "CHI",
-        "SA",
-        "NY"
-      ],
-      [
-        "CHI",
-        "NY",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "PHI"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "TOR"
-      ],
-      [
-        "CHI",
-        "ORL",
-        "WSH"
-      ],
-      [
-        "CHI",
-        "SA",
-        "TOR"
-      ],
-      [
-        "CLE",
-        "DAL",
-        "GS"
-      ],
-      [
-        "CLE",
-        "DAL",
-        "IND"
-      ],
-      [
-        "CLE",
-        "DAL",
-        "MIA"
-      ],
-      [
-        "CLE",
-        "DAL",
-        "OKC"
-      ],
-      [
-        "CLE",
-        "IND",
-        "DET"
-      ],
-      [
-        "CLE",
-        "NY",
-        "DET"
-      ],
-      [
-        "CLE",
-        "ORL",
-        "DET"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "DET"
-      ],
-      [
-        "CLE",
-        "IND",
-        "GS"
-      ],
-      [
-        "CLE",
-        "UTAH",
-        "GS"
-      ],
-      [
-        "CLE",
-        "IND",
-        "MEM"
-      ],
-      [
-        "CLE",
-        "IND",
-        "MIA"
-      ],
-      [
-        "CLE",
-        "MIL",
-        "IND"
-      ],
-      [
-        "CLE",
-        "IND",
-        "NY"
-      ],
-      [
-        "CLE",
-        "NY",
-        "IND"
-      ],
-      [
-        "CLE",
-        "IND",
-        "OKC"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "IND"
-      ],
-      [
-        "CLE",
-        "WSH",
-        "IND"
-      ],
-      [
-        "CLE",
-        "MIN",
-        "MEM"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "MEM"
-      ],
-      [
-        "CLE",
-        "MIN",
-        "MIA"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "MIA"
-      ],
-      [
-        "CLE",
-        "MIL",
-        "NY"
-      ],
-      [
-        "CLE",
-        "MIL",
-        "OKC"
-      ],
-      [
-        "CLE",
-        "MIL",
-        "SA"
-      ],
-      [
-        "CLE",
-        "MIN",
-        "OKC"
-      ],
-      [
-        "CLE",
-        "MIN",
-        "ORL"
-      ],
-      [
-        "CLE",
-        "ORL",
-        "NY"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "NY"
-      ],
-      [
-        "CLE",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "CLE",
-        "WSH",
-        "NY"
-      ],
-      [
-        "CLE",
-        "ORL",
-        "PHI"
-      ],
-      [
-        "CLE",
-        "PHI",
-        "ORL"
-      ],
-      [
-        "CLE",
-        "WSH",
-        "ORL"
-      ],
-      [
-        "DAL",
-        "DEN",
-        "HOU"
-      ],
-      [
-        "DAL",
-        "DEN",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "GS",
-        "MIN"
-      ],
-      [
-        "DAL",
-        "GS",
-        "ORL"
-      ],
-      [
-        "DAL",
-        "GS",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "MIA",
-        "HOU"
-      ],
-      [
-        "DAL",
-        "OKC",
-        "HOU"
-      ],
-      [
-        "DAL",
-        "HOU",
-        "PHI"
-      ],
-      [
-        "DAL",
-        "PHX",
-        "HOU"
-      ],
-      [
-        "DAL",
-        "HOU",
-        "SA"
-      ],
-      [
-        "DAL",
-        "LAC",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "MIA",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "MIL",
-        "SA"
-      ],
-      [
-        "DAL",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "DAL",
-        "PHX",
-        "MIN"
-      ],
-      [
-        "DAL",
-        "SAC",
-        "MIN"
-      ],
-      [
-        "DAL",
-        "OKC",
-        "SA"
-      ],
-      [
-        "DAL",
-        "OKC",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "PHX",
-        "ORL"
-      ],
-      [
-        "DAL",
-        "POR",
-        "PHI"
-      ],
-      [
-        "DAL",
-        "PHX",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "POR",
-        "SA"
-      ],
-      [
-        "DAL",
-        "POR",
-        "SAC"
-      ],
-      [
-        "DAL",
-        "UTAH",
-        "SAC"
-      ],
-      [
-        "DEN",
-        "IND",
-        "DET"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "DET"
-      ],
-      [
-        "DEN",
-        "PHX",
-        "DET"
-      ],
-      [
-        "DEN",
-        "TOR",
-        "DET"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "GS"
-      ],
-      [
-        "DEN",
-        "IND",
-        "GS"
-      ],
-      [
-        "DEN",
-        "LAC",
-        "GS"
-      ],
-      [
-        "DEN",
-        "GS",
-        "LAL"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "GS"
-      ],
-      [
-        "DEN",
-        "MEM",
-        "GS"
-      ],
-      [
-        "DEN",
-        "NO",
-        "GS"
-      ],
-      [
-        "DEN",
-        "GS",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "PHX",
-        "GS"
-      ],
-      [
-        "DEN",
-        "POR",
-        "GS"
-      ],
-      [
-        "DEN",
-        "TOR",
-        "GS"
-      ],
-      [
-        "DEN",
-        "UTAH",
-        "GS"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "LAL"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "OKC"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "PHI"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "PHX",
-        "HOU"
-      ],
-      [
-        "DEN",
-        "HOU",
-        "TOR"
-      ],
-      [
-        "DEN",
-        "TOR",
-        "HOU"
-      ],
-      [
-        "DEN",
-        "IND",
-        "OKC"
-      ],
-      [
-        "DEN",
-        "IND",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "LAC",
-        "OKC"
-      ],
-      [
-        "DEN",
-        "LAC",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "OKC"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "POR"
-      ],
-      [
-        "DEN",
-        "POR",
-        "LAL"
-      ],
-      [
-        "DEN",
-        "LAL",
-        "TOR"
-      ],
-      [
-        "DEN",
-        "UTAH",
-        "LAL"
-      ],
-      [
-        "DEN",
-        "MEM",
-        "POR"
-      ],
-      [
-        "DEN",
-        "MEM",
-        "TOR"
-      ],
-      [
-        "DEN",
-        "POR",
-        "OKC"
-      ],
-      [
-        "DEN",
-        "POR",
-        "PHI"
-      ],
-      [
-        "DEN",
-        "POR",
-        "PHX"
-      ],
-      [
-        "DEN",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "DET",
-        "MIA",
-        "IND"
-      ],
-      [
-        "DET",
-        "MIL",
-        "IND"
-      ],
-      [
-        "DET",
-        "PHI",
-        "IND"
-      ],
-      [
-        "DET",
-        "POR",
-        "IND"
-      ],
-      [
-        "DET",
-        "WSH",
-        "IND"
-      ],
-      [
-        "DET",
-        "PHI",
-        "LAL"
-      ],
-      [
-        "DET",
-        "POR",
-        "LAL"
-      ],
-      [
-        "DET",
-        "SA",
-        "LAL"
-      ],
-      [
-        "DET",
-        "MEM",
-        "MIA"
-      ],
-      [
-        "DET",
-        "MEM",
-        "TOR"
-      ],
-      [
-        "DET",
-        "MIA",
-        "NY"
-      ],
-      [
-        "DET",
-        "PHI",
-        "MIA"
-      ],
-      [
-        "DET",
-        "MIL",
-        "NY"
-      ],
-      [
-        "DET",
-        "MIL",
-        "TOR"
-      ],
-      [
-        "DET",
-        "ORL",
-        "NY"
-      ],
-      [
-        "DET",
-        "PHI",
-        "NY"
-      ],
-      [
-        "DET",
-        "SA",
-        "NY"
-      ],
-      [
-        "DET",
-        "WSH",
-        "NY"
-      ],
-      [
-        "DET",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "DET",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "DET",
-        "ORL",
-        "PHI"
-      ],
-      [
-        "DET",
-        "PHI",
-        "ORL"
-      ],
-      [
-        "DET",
-        "ORL",
-        "TOR"
-      ],
-      [
-        "DET",
-        "WSH",
-        "ORL"
-      ],
-      [
-        "DET",
-        "POR",
-        "PHI"
-      ],
-      [
-        "DET",
-        "PHI",
-        "TOR"
-      ],
-      [
-        "DET",
-        "POR",
-        "PHX"
-      ],
-      [
-        "DET",
-        "SA",
-        "PHX"
-      ],
-      [
-        "DET",
-        "SA",
-        "TOR"
-      ],
-      [
-        "DET",
-        "WSH",
-        "TOR"
-      ],
-      [
-        "GS",
-        "MIA",
-        "HOU"
-      ],
-      [
-        "GS",
-        "MIN",
-        "HOU"
-      ],
-      [
-        "GS",
-        "PHX",
-        "HOU"
-      ],
-      [
-        "GS",
-        "LAL",
-        "IND"
-      ],
-      [
-        "GS",
-        "MIA",
-        "IND"
-      ],
-      [
-        "GS",
-        "MIL",
-        "IND"
-      ],
-      [
-        "GS",
-        "LAL",
-        "LAC"
-      ],
-      [
-        "GS",
-        "MIA",
-        "LAC"
-      ],
-      [
-        "GS",
-        "MIN",
-        "LAC"
-      ],
-      [
-        "GS",
-        "LAC",
-        "NO"
-      ],
-      [
-        "GS",
-        "NO",
-        "LAC"
-      ],
-      [
-        "GS",
-        "LAC",
-        "PHX"
-      ],
-      [
-        "GS",
-        "PHX",
-        "LAC"
-      ],
-      [
-        "GS",
-        "LAL",
-        "MEM"
-      ],
-      [
-        "GS",
-        "LAL",
-        "NO"
-      ],
-      [
-        "GS",
-        "LAL",
-        "PHX"
-      ],
-      [
-        "GS",
-        "LAL",
-        "POR"
-      ],
-      [
-        "GS",
-        "LAL",
-        "TOR"
-      ],
-      [
-        "GS",
-        "LAL",
-        "UTAH"
-      ],
-      [
-        "GS",
-        "MIN",
-        "MEM"
-      ],
-      [
-        "GS",
-        "NO",
-        "MEM"
-      ],
-      [
-        "GS",
-        "PHX",
-        "MEM"
-      ],
-      [
-        "GS",
-        "MIA",
-        "UTAH"
-      ],
-      [
-        "GS",
-        "MIL",
-        "SA"
-      ],
-      [
-        "GS",
-        "MIL",
-        "TOR"
-      ],
-      [
-        "GS",
-        "MIN",
-        "NO"
-      ],
-      [
-        "GS",
-        "MIN",
-        "PHX"
-      ],
-      [
-        "GS",
-        "MIN",
-        "POR"
-      ],
-      [
-        "GS",
-        "MIN",
-        "TOR"
-      ],
-      [
-        "GS",
-        "MIN",
-        "UTAH"
-      ],
-      [
-        "GS",
-        "PHX",
-        "NO"
-      ],
-      [
-        "GS",
-        "SAC",
-        "NO"
-      ],
-      [
-        "GS",
-        "NO",
-        "UTAH"
-      ],
-      [
-        "GS",
-        "ORL",
-        "TOR"
-      ],
-      [
-        "GS",
-        "ORL",
-        "UTAH"
-      ],
-      [
-        "GS",
-        "PHX",
-        "UTAH"
-      ],
-      [
-        "HOU",
-        "IND",
-        "MIA"
-      ],
-      [
-        "HOU",
-        "IND",
-        "NY"
-      ],
-      [
-        "HOU",
-        "IND",
-        "OKC"
-      ],
-      [
-        "HOU",
-        "IND",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "LAC",
-        "OKC"
-      ],
-      [
-        "HOU",
-        "LAC",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "LAL",
-        "MIA"
-      ],
-      [
-        "HOU",
-        "LAL",
-        "MIN"
-      ],
-      [
-        "HOU",
-        "LAL",
-        "OKC"
-      ],
-      [
-        "HOU",
-        "LAL",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "LAL",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "MEM",
-        "MIA"
-      ],
-      [
-        "HOU",
-        "MEM",
-        "MIN"
-      ],
-      [
-        "HOU",
-        "MEM",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "PHI",
-        "MIA"
-      ],
-      [
-        "HOU",
-        "MIL",
-        "NY"
-      ],
-      [
-        "HOU",
-        "MIL",
-        "OKC"
-      ],
-      [
-        "HOU",
-        "MIL",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "HOU",
-        "PHX",
-        "MIN"
-      ],
-      [
-        "HOU",
-        "SA",
-        "MIN"
-      ],
-      [
-        "HOU",
-        "PHI",
-        "NY"
-      ],
-      [
-        "HOU",
-        "SA",
-        "NY"
-      ],
-      [
-        "HOU",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "HOU",
-        "WSH",
-        "NY"
-      ],
-      [
-        "HOU",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "PHI",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "SA",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "HOU",
-        "SA",
-        "TOR"
-      ],
-      [
-        "HOU",
-        "WSH",
-        "TOR"
-      ],
-      [
-        "IND",
-        "UTAH",
-        "LAL"
-      ],
-      [
-        "IND",
-        "MEM",
-        "MIA"
-      ],
-      [
-        "IND",
-        "MEM",
-        "MIL"
-      ],
-      [
-        "IND",
-        "MEM",
-        "POR"
-      ],
-      [
-        "IND",
-        "MEM",
-        "WSH"
-      ],
-      [
-        "IND",
-        "MIA",
-        "MIL"
-      ],
-      [
-        "IND",
-        "MIA",
-        "NY"
-      ],
-      [
-        "IND",
-        "MIA",
-        "WSH"
-      ],
-      [
-        "IND",
-        "NY",
-        "MIL"
-      ],
-      [
-        "IND",
-        "PHX",
-        "MIL"
-      ],
-      [
-        "IND",
-        "UTAH",
-        "MIL"
-      ],
-      [
-        "IND",
-        "WSH",
-        "MIL"
-      ],
-      [
-        "IND",
-        "NY",
-        "POR"
-      ],
-      [
-        "IND",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "IND",
-        "WSH",
-        "NY"
-      ],
-      [
-        "IND",
-        "OKC",
-        "WSH"
-      ],
-      [
-        "IND",
-        "WSH",
-        "POR"
-      ],
-      [
-        "LAC",
-        "NO",
-        "MEM"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "MEM"
-      ],
-      [
-        "LAC",
-        "PHX",
-        "MEM"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "LAC",
-        "PHX",
-        "MIN"
-      ],
-      [
-        "LAC",
-        "SAC",
-        "MIN"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "NO"
-      ],
-      [
-        "LAC",
-        "PHX",
-        "NO"
-      ],
-      [
-        "LAC",
-        "SAC",
-        "NO"
-      ],
-      [
-        "LAC",
-        "NO",
-        "UTAH"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "SA"
-      ],
-      [
-        "LAC",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "LAC",
-        "PHX",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "MEM",
-        "POR"
-      ],
-      [
-        "LAL",
-        "MEM",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "MIA",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "MIL",
-        "SA"
-      ],
-      [
-        "LAL",
-        "MIN",
-        "POR"
-      ],
-      [
-        "LAL",
-        "MIN",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "NO",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "OKC",
-        "SA"
-      ],
-      [
-        "LAL",
-        "POR",
-        "PHI"
-      ],
-      [
-        "LAL",
-        "PHX",
-        "UTAH"
-      ],
-      [
-        "LAL",
-        "POR",
-        "SA"
-      ],
-      [
-        "LAL",
-        "POR",
-        "UTAH"
-      ],
-      [
-        "MEM",
-        "MIA",
-        "OKC"
-      ],
-      [
-        "MEM",
-        "MIL",
-        "OKC"
-      ],
-      [
-        "MEM",
-        "MIL",
-        "SA"
-      ],
-      [
-        "MEM",
-        "MIN",
-        "NO"
-      ],
-      [
-        "MEM",
-        "MIN",
-        "OKC"
-      ],
-      [
-        "MEM",
-        "MIN",
-        "PHX"
-      ],
-      [
-        "MEM",
-        "SAC",
-        "MIN"
-      ],
-      [
-        "MEM",
-        "POR",
-        "NO"
-      ],
-      [
-        "MEM",
-        "SAC",
-        "NO"
-      ],
-      [
-        "MEM",
-        "UTAH",
-        "NO"
-      ],
-      [
-        "MEM",
-        "POR",
-        "OKC"
-      ],
-      [
-        "MEM",
-        "POR",
-        "PHI"
-      ],
-      [
-        "MEM",
-        "POR",
-        "PHX"
-      ],
-      [
-        "MEM",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "MEM",
-        "POR",
-        "SA"
-      ],
-      [
-        "MIA",
-        "NY",
-        "MIN"
-      ],
-      [
-        "MIA",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "MIA",
-        "SAC",
-        "MIN"
-      ],
-      [
-        "MIL",
-        "NY",
-        "MIN"
-      ],
-      [
-        "MIL",
-        "OKC",
-        "MIN"
-      ],
-      [
-        "MIL",
-        "SA",
-        "MIN"
-      ],
-      [
-        "MIL",
-        "NY",
-        "POR"
-      ],
-      [
-        "MIL",
-        "SA",
-        "NY"
-      ],
-      [
-        "MIL",
-        "NY",
-        "TOR"
-      ],
-      [
-        "MIL",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "MIL",
-        "OKC",
-        "SA"
-      ],
-      [
-        "MIL",
-        "OKC",
-        "TOR"
-      ],
-      [
-        "MIL",
-        "OKC",
-        "WSH"
-      ],
-      [
-        "MIL",
-        "TOR",
-        "ORL"
-      ],
-      [
-        "MIL",
-        "SA",
-        "PHX"
-      ],
-      [
-        "MIL",
-        "SA",
-        "POR"
-      ],
-      [
-        "MIL",
-        "SA",
-        "TOR"
-      ],
-      [
-        "MIL",
-        "SA",
-        "UTAH"
-      ],
-      [
-        "MIL",
-        "TOR",
-        "WSH"
-      ],
-      [
-        "MIN",
-        "NO",
-        "SAC"
-      ],
-      [
-        "MIN",
-        "ORL",
-        "NY"
-      ],
-      [
-        "MIN",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "MIN",
-        "OKC",
-        "PHX"
-      ],
-      [
-        "MIN",
-        "POR",
-        "OKC"
-      ],
-      [
-        "MIN",
-        "OKC",
-        "SA"
-      ],
-      [
-        "MIN",
-        "OKC",
-        "SAC"
-      ],
-      [
-        "MIN",
-        "ORL",
-        "SAC"
-      ],
-      [
-        "MIN",
-        "POR",
-        "PHX"
-      ],
-      [
-        "MIN",
-        "PHX",
-        "SAC"
-      ],
-      [
-        "MIN",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "MIN",
-        "POR",
-        "SA"
-      ],
-      [
-        "MIN",
-        "POR",
-        "SAC"
-      ],
-      [
-        "MIN",
-        "UTAH",
-        "SAC"
-      ],
-      [
-        "NO",
-        "UTAH",
-        "NY"
-      ],
-      [
-        "NO",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "NO",
-        "UTAH",
-        "SAC"
-      ],
-      [
-        "NY",
-        "TOR",
-        "ORL"
-      ],
-      [
-        "NY",
-        "POR",
-        "PHI"
-      ],
-      [
-        "NY",
-        "POR",
-        "SA"
-      ],
-      [
-        "NY",
-        "POR",
-        "UTAH"
-      ],
-      [
-        "NY",
-        "TOR",
-        "WSH"
-      ],
-      [
-        "OKC",
-        "SA",
-        "POR"
-      ],
-      [
-        "OKC",
-        "WSH",
-        "POR"
-      ],
-      [
-        "ORL",
-        "PHI",
-        "TOR"
-      ],
-      [
-        "ORL",
-        "UTAH",
-        "PHX"
-      ],
-      [
-        "ORL",
-        "TOR",
-        "WSH"
-      ],
-      [
-        "ORL",
-        "WSH",
-        "TOR"
-      ]
+  "cutoff": "2026-12-28",
+  "first_date": "2026-11-01",
+  "n_games": 2245,
+  "n_teams": 365,
+  "n_conferences": 32,
+  "n_dropped_non_d1": 551,
+  "source_note": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={dates}&groups=50&limit=400",
+  "n_directed_3_cycles": 77,
+  "n_scc": 20,
+  "largest_scc": 346,
+  "n_unique_wins": 2228,
+  "greedy_fas_upsets": 409,
+  "sample_cycles": [
+    [
+      "Air Force Falcons",
+      "Army Black Knights",
+      "UTSA Roadrunners"
     ],
-    "scc": [
-      [
-        "ATL",
-        "BKN",
-        "BOS",
-        "CHA",
-        "CHI",
-        "CLE",
-        "DAL",
-        "DEN",
-        "DET",
-        "GS",
-        "HOU",
-        "IND",
-        "LAC",
-        "LAL",
-        "MEM",
-        "MIA",
-        "MIL",
-        "MIN",
-        "NO",
-        "NY",
-        "OKC",
-        "ORL",
-        "PHI",
-        "PHX",
-        "POR",
-        "SA",
-        "SAC",
-        "TOR",
-        "UTAH",
-        "WSH"
-      ]
+    [
+      "American University Eagles",
+      "Radford Highlanders",
+      "UMass Lowell River Hawks"
     ],
-    "n_scc": 1,
-    "largest_scc": 30,
-    "condensation_edges": [],
-    "correlations": {
-      "pagerank_0.75": {
-        "n": 30,
-        "kendall_tau": 0.7701149425287357,
-        "kendall_pvalue": 6.9946007521658696e-12,
-        "spearman_rho": 0.907007786429366,
-        "spearman_pvalue": 4.9772523036515885e-12
-      },
-      "pagerank_0.85": {
-        "n": 30,
-        "kendall_tau": 0.7701149425287357,
-        "kendall_pvalue": 6.9946007521658696e-12,
-        "spearman_rho": 0.907007786429366,
-        "spearman_pvalue": 4.9772523036515885e-12
-      },
-      "pagerank_0.95": {
-        "n": 30,
-        "kendall_tau": 0.7517241379310345,
-        "kendall_pvalue": 3.4514772832318665e-11,
-        "spearman_rho": 0.89321468298109,
-        "spearman_pvalue": 3.1614691837248236e-11
-      },
-      "markov_stationary": {
-        "n": 30,
-        "kendall_tau": 0.7701149425287357,
-        "kendall_pvalue": 6.9946007521658696e-12,
-        "spearman_rho": 0.907007786429366,
-        "spearman_pvalue": 4.9772523036515885e-12
-      },
-      "hits_authority": {
-        "n": 30,
-        "kendall_tau": 0.8666666666666667,
-        "kendall_pvalue": 1.3350440651830224e-16,
-        "spearman_rho": 0.9657397107897663,
-        "spearman_pvalue": 6.095692715051944e-18
-      },
-      "margin_eigenvector": {
-        "n": 30,
-        "kendall_tau": 0.7839080459770115,
-        "kendall_pvalue": 1.9518944949315258e-12,
-        "spearman_rho": 0.9167964404894325,
-        "spearman_pvalue": 1.1157173815784795e-12
-      },
-      "fas_order": {
-        "n": 30,
-        "kendall_tau": 0.6367816091954024,
-        "kendall_pvalue": 9.500345430462604e-08,
-        "spearman_rho": 0.8024471635150167,
-        "spearman_pvalue": 9.638750094697752e-08
-      }
-    },
-    "fas": {
-      "n_unique_wins": 367,
-      "min_upsets": 103,
-      "order": [
-        "HOU",
-        "SA",
-        "ATL",
-        "BOS",
-        "PHI",
-        "NY",
-        "LAL",
-        "MIN",
-        "DAL",
-        "POR",
-        "IND",
-        "OKC",
-        "TOR",
-        "PHX",
-        "DET",
-        "DEN",
-        "MEM",
-        "GS",
-        "CHI",
-        "CHA",
-        "ORL",
-        "MIA",
-        "CLE",
-        "BKN",
-        "WSH",
-        "NO",
-        "UTAH",
-        "LAC",
-        "SAC",
-        "MIL"
-      ],
-      "upsets": [
-        {
-          "loser": "ATL",
-          "winner": "BOS"
-        },
-        {
-          "loser": "ATL",
-          "winner": "CHA"
-        },
-        {
-          "loser": "ATL",
-          "winner": "CHI"
-        },
-        {
-          "loser": "ATL",
-          "winner": "IND"
-        },
-        {
-          "loser": "ATL",
-          "winner": "LAL"
-        },
-        {
-          "loser": "ATL",
-          "winner": "MIA"
-        },
-        {
-          "loser": "ATL",
-          "winner": "NO"
-        },
-        {
-          "loser": "ATL",
-          "winner": "OKC"
-        },
-        {
-          "loser": "ATL",
-          "winner": "PHX"
-        },
-        {
-          "loser": "BOS",
-          "winner": "DEN"
-        },
-        {
-          "loser": "BOS",
-          "winner": "DET"
-        },
-        {
-          "loser": "BOS",
-          "winner": "GS"
-        },
-        {
-          "loser": "BOS",
-          "winner": "ORL"
-        },
-        {
-          "loser": "BOS",
-          "winner": "SAC"
-        },
-        {
-          "loser": "CHA",
-          "winner": "BKN"
-        },
-        {
-          "loser": "CHA",
-          "winner": "LAC"
-        },
-        {
-          "loser": "CHA",
-          "winner": "WSH"
-        },
-        {
-          "loser": "CHI",
-          "winner": "BKN"
-        },
-        {
-          "loser": "CHI",
-          "winner": "CLE"
-        },
-        {
-          "loser": "CHI",
-          "winner": "MIA"
-        },
-        {
-          "loser": "CHI",
-          "winner": "WSH"
-        },
-        {
-          "loser": "DAL",
-          "winner": "CLE"
-        },
-        {
-          "loser": "DAL",
-          "winner": "ORL"
-        },
-        {
-          "loser": "DAL",
-          "winner": "SAC"
-        },
-        {
-          "loser": "DEN",
-          "winner": "GS"
-        },
-        {
-          "loser": "DET",
-          "winner": "BKN"
-        },
-        {
-          "loser": "DET",
-          "winner": "MIA"
-        },
-        {
-          "loser": "DET",
-          "winner": "ORL"
-        },
-        {
-          "loser": "GS",
-          "winner": "LAC"
-        },
-        {
-          "loser": "GS",
-          "winner": "NO"
-        },
-        {
-          "loser": "GS",
-          "winner": "UTAH"
-        },
-        {
-          "loser": "HOU",
-          "winner": "CHI"
-        },
-        {
-          "loser": "HOU",
-          "winner": "DAL"
-        },
-        {
-          "loser": "HOU",
-          "winner": "DEN"
-        },
-        {
-          "loser": "HOU",
-          "winner": "MIA"
-        },
-        {
-          "loser": "HOU",
-          "winner": "MIN"
-        },
-        {
-          "loser": "HOU",
-          "winner": "NY"
-        },
-        {
-          "loser": "HOU",
-          "winner": "OKC"
-        },
-        {
-          "loser": "HOU",
-          "winner": "PHX"
-        },
-        {
-          "loser": "HOU",
-          "winner": "TOR"
-        },
-        {
-          "loser": "IND",
-          "winner": "BKN"
-        },
-        {
-          "loser": "IND",
-          "winner": "CHI"
-        },
-        {
-          "loser": "IND",
-          "winner": "CLE"
-        },
-        {
-          "loser": "IND",
-          "winner": "DEN"
-        },
-        {
-          "loser": "IND",
-          "winner": "MIA"
-        },
-        {
-          "loser": "IND",
-          "winner": "MIL"
-        },
-        {
-          "loser": "IND",
-          "winner": "WSH"
-        },
-        {
-          "loser": "LAL",
-          "winner": "DEN"
-        },
-        {
-          "loser": "LAL",
-          "winner": "GS"
-        },
-        {
-          "loser": "LAL",
-          "winner": "POR"
-        },
-        {
-          "loser": "LAL",
-          "winner": "UTAH"
-        },
-        {
-          "loser": "MEM",
-          "winner": "NO"
-        },
-        {
-          "loser": "MIN",
-          "winner": "CHI"
-        },
-        {
-          "loser": "MIN",
-          "winner": "CLE"
-        },
-        {
-          "loser": "MIN",
-          "winner": "GS"
-        },
-        {
-          "loser": "MIN",
-          "winner": "MEM"
-        },
-        {
-          "loser": "MIN",
-          "winner": "OKC"
-        },
-        {
-          "loser": "MIN",
-          "winner": "PHX"
-        },
-        {
-          "loser": "MIN",
-          "winner": "SAC"
-        },
-        {
-          "loser": "NO",
-          "winner": "LAC"
-        },
-        {
-          "loser": "NO",
-          "winner": "SAC"
-        },
-        {
-          "loser": "NO",
-          "winner": "UTAH"
-        },
-        {
-          "loser": "NY",
-          "winner": "CHI"
-        },
-        {
-          "loser": "NY",
-          "winner": "CLE"
-        },
-        {
-          "loser": "NY",
-          "winner": "IND"
-        },
-        {
-          "loser": "NY",
-          "winner": "MIA"
-        },
-        {
-          "loser": "NY",
-          "winner": "MIL"
-        },
-        {
-          "loser": "NY",
-          "winner": "ORL"
-        },
-        {
-          "loser": "NY",
-          "winner": "UTAH"
-        },
-        {
-          "loser": "NY",
-          "winner": "WSH"
-        },
-        {
-          "loser": "OKC",
-          "winner": "BKN"
-        },
-        {
-          "loser": "OKC",
-          "winner": "CHA"
-        },
-        {
-          "loser": "OKC",
-          "winner": "DET"
-        },
-        {
-          "loser": "OKC",
-          "winner": "LAC"
-        },
-        {
-          "loser": "OKC",
-          "winner": "MIA"
-        },
-        {
-          "loser": "OKC",
-          "winner": "MIL"
-        },
-        {
-          "loser": "ORL",
-          "winner": "CLE"
-        },
-        {
-          "loser": "ORL",
-          "winner": "WSH"
-        },
-        {
-          "loser": "PHI",
-          "winner": "CHA"
-        },
-        {
-          "loser": "PHI",
-          "winner": "CLE"
-        },
-        {
-          "loser": "PHI",
-          "winner": "DET"
-        },
-        {
-          "loser": "PHI",
-          "winner": "ORL"
-        },
-        {
-          "loser": "PHI",
-          "winner": "POR"
-        },
-        {
-          "loser": "PHX",
-          "winner": "DEN"
-        },
-        {
-          "loser": "PHX",
-          "winner": "GS"
-        },
-        {
-          "loser": "PHX",
-          "winner": "LAC"
-        },
-        {
-          "loser": "PHX",
-          "winner": "UTAH"
-        },
-        {
-          "loser": "POR",
-          "winner": "BKN"
-        },
-        {
-          "loser": "POR",
-          "winner": "DEN"
-        },
-        {
-          "loser": "POR",
-          "winner": "DET"
-        },
-        {
-          "loser": "POR",
-          "winner": "MEM"
-        },
-        {
-          "loser": "POR",
-          "winner": "WSH"
-        },
-        {
-          "loser": "SA",
-          "winner": "CHI"
-        },
-        {
-          "loser": "SA",
-          "winner": "DET"
-        },
-        {
-          "loser": "SA",
-          "winner": "MIL"
-        },
-        {
-          "loser": "SA",
-          "winner": "OKC"
-        },
-        {
-          "loser": "SA",
-          "winner": "POR"
-        },
-        {
-          "loser": "TOR",
-          "winner": "CHA"
-        },
-        {
-          "loser": "TOR",
-          "winner": "DEN"
-        },
-        {
-          "loser": "TOR",
-          "winner": "MEM"
-        },
-        {
-          "loser": "TOR",
-          "winner": "MIL"
-        },
-        {
-          "loser": "TOR",
-          "winner": "ORL"
-        },
-        {
-          "loser": "TOR",
-          "winner": "WSH"
-        }
-      ],
-      "success": true
-    },
-    "official": {
-      "SA": 1,
-      "LAL": 2,
-      "BOS": 3,
-      "HOU": 4,
-      "PHI": 5,
-      "MEM": 6,
-      "MIN": 7,
-      "DAL": 8,
-      "MIA": 9,
-      "DEN": 10,
-      "DET": 11,
-      "ATL": 12,
-      "OKC": 13,
-      "ORL": 14,
-      "POR": 15,
-      "GS": 16,
-      "NY": 17,
-      "PHX": 18,
-      "CLE": 19,
-      "IND": 20,
-      "CHA": 21,
-      "CHI": 22,
-      "TOR": 23,
-      "BKN": 24,
-      "WSH": 25,
-      "UTAH": 26,
-      "NO": 27,
-      "LAC": 28,
-      "MIL": 29,
-      "SAC": 30
-    },
-    "pagerank": {
-      "0.75": {
-        "ATL": 0.040074330425140685,
-        "BKN": 0.022997239169936984,
-        "BOS": 0.043840156030054894,
-        "CHA": 0.028419569366235107,
-        "CHI": 0.03502969333851675,
-        "CLE": 0.02978385587530214,
-        "DAL": 0.036331329803227626,
-        "DEN": 0.03692447198863621,
-        "DET": 0.045636246411654854,
-        "GS": 0.035748096416321526,
-        "HOU": 0.052465001788402486,
-        "IND": 0.0292636805326829,
-        "LAC": 0.01582127961723428,
-        "LAL": 0.04244604060699335,
-        "MEM": 0.03326759925529773,
-        "MIA": 0.037305312572680265,
-        "MIL": 0.020384105117465207,
-        "MIN": 0.037675044325901234,
-        "NO": 0.01713476130045458,
-        "NY": 0.03248767653605882,
-        "OKC": 0.03892313652399509,
-        "ORL": 0.03364959709406271,
-        "PHI": 0.04156311261002133,
-        "PHX": 0.03233587579185391,
-        "POR": 0.0384166951849138,
-        "SA": 0.04923363681796123,
-        "SAC": 0.017789217193480228,
-        "TOR": 0.02708688878117871,
-        "UTAH": 0.0230540965211702,
-        "WSH": 0.0249122530031652
-      },
-      "0.85": {
-        "ATL": 0.041261952107428355,
-        "BKN": 0.021433900318255615,
-        "BOS": 0.04535938628205895,
-        "CHA": 0.02770604803862509,
-        "CHI": 0.035682513110453916,
-        "CLE": 0.02917376147338415,
-        "DAL": 0.036759613559041227,
-        "DEN": 0.03740014992852872,
-        "DET": 0.047613007323922034,
-        "GS": 0.03601961939995652,
-        "HOU": 0.05549424120144905,
-        "IND": 0.028626068139584106,
-        "LAC": 0.013367111495763207,
-        "LAL": 0.04331933056120561,
-        "MEM": 0.03262411504001642,
-        "MIA": 0.0379549872644798,
-        "MIL": 0.018892671936503944,
-        "MIN": 0.03807201537785999,
-        "NO": 0.014697180137327022,
-        "NY": 0.03248125214340451,
-        "OKC": 0.039711590861849354,
-        "ORL": 0.03363437215295118,
-        "PHI": 0.042585167884245004,
-        "PHX": 0.03230268279924172,
-        "POR": 0.03923302297229426,
-        "SA": 0.050979350673961324,
-        "SAC": 0.015856422266281093,
-        "TOR": 0.026425274050367424,
-        "UTAH": 0.021606643060801057,
-        "WSH": 0.023726548438759234
-      },
-      "0.95": {
-        "ATL": 0.04253140229397125,
-        "BKN": 0.019828444732242226,
-        "BOS": 0.04694246402680087,
-        "CHA": 0.026992625016714684,
-        "CHI": 0.036436181212996605,
-        "CLE": 0.028541485318323668,
-        "DAL": 0.03720459944560321,
-        "DEN": 0.037861790857775975,
-        "DET": 0.04965102872568316,
-        "GS": 0.036266328343151716,
-        "HOU": 0.058614690078268646,
-        "IND": 0.027962870159878986,
-        "LAC": 0.010882850598973823,
-        "LAL": 0.044089274464746,
-        "MEM": 0.03182454426935142,
-        "MIA": 0.03866961439065418,
-        "MIL": 0.017445020666953408,
-        "MIN": 0.03842681033709673,
-        "NO": 0.012187543612937661,
-        "NY": 0.032517907170724974,
-        "OKC": 0.04049154637299985,
-        "ORL": 0.03362324252688545,
-        "PHI": 0.04358829744767158,
-        "PHX": 0.032293650563376096,
-        "POR": 0.040048880026504745,
-        "SA": 0.05262999498339053,
-        "SAC": 0.013959457909734435,
-        "TOR": 0.025821238578504692,
-        "UTAH": 0.020117985563629117,
-        "WSH": 0.02254823030445441
-      }
-    }
-  },
-  "liga": {
-    "league": "Liga Portugal",
-    "n_teams": 18,
-    "n_games": 135,
-    "n_decisive_wins": 103,
-    "n_draws": 32,
-    "n_directed_3_cycles": 29,
-    "cycles": [
-      [
-        "Acad\u00e9mico de Viseu",
-        "Gil Vicente",
-        "Alverca"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Sporting CP",
-        "Alverca"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Vit\u00f3ria Guimar\u00e3es",
-        "Alverca"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Estoril",
-        "Santa Clara"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Estrela",
-        "Nacional"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Estrela",
-        "Sporting Braga"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Gil Vicente",
-        "Santa Clara"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Gil Vicente",
-        "Sporting Braga"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Rio Ave",
-        "Nacional"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Sporting CP",
-        "Nacional"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Vit\u00f3ria Guimar\u00e3es",
-        "Nacional"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Sporting CP",
-        "Sporting Braga"
-      ],
-      [
-        "Alverca",
-        "Famalic\u00e3o",
-        "Arouca"
-      ],
-      [
-        "Alverca",
-        "Nacional",
-        "Sporting Braga"
-      ],
-      [
-        "Arouca",
-        "Estrela",
-        "Sporting Braga"
-      ],
-      [
-        "Arouca",
-        "Mar\u00edtimo",
-        "Famalic\u00e3o"
-      ],
-      [
-        "Arouca",
-        "Nacional",
-        "Sporting Braga"
-      ],
-      [
-        "Casa Pia",
-        "Estoril",
-        "Santa Clara"
-      ],
-      [
-        "Casa Pia",
-        "Estrela",
-        "Gil Vicente"
-      ],
-      [
-        "Casa Pia",
-        "Estrela",
-        "Nacional"
-      ],
-      [
-        "Estoril",
-        "Santa Clara",
-        "Moreirense"
-      ],
-      [
-        "Estoril",
-        "Santa Clara",
-        "Rio Ave"
-      ],
-      [
-        "Estrela",
-        "Gil Vicente",
-        "Moreirense"
-      ],
-      [
-        "Estrela",
-        "Gil Vicente",
-        "Santa Clara"
-      ],
-      [
-        "Famalic\u00e3o",
-        "Nacional",
-        "Mar\u00edtimo"
-      ],
-      [
-        "Famalic\u00e3o",
-        "Rio Ave",
-        "Mar\u00edtimo"
-      ],
-      [
-        "Famalic\u00e3o",
-        "Nacional",
-        "Sporting Braga"
-      ],
-      [
-        "Nacional",
-        "Sporting Braga",
-        "Rio Ave"
-      ],
-      [
-        "Nacional",
-        "Sporting Braga",
-        "Vit\u00f3ria Guimar\u00e3es"
-      ]
+    [
+      "American University Eagles",
+      "Towson Tigers",
+      "Pennsylvania Quakers"
     ],
-    "scc": [
-      [
-        "Porto"
-      ],
-      [
-        "Benfica"
-      ],
-      [
-        "Acad\u00e9mico de Viseu",
-        "Alverca",
-        "Arouca",
-        "Casa Pia",
-        "Estoril",
-        "Estrela",
-        "Famalic\u00e3o",
-        "Gil Vicente",
-        "Mar\u00edtimo",
-        "Moreirense",
-        "Nacional",
-        "Rio Ave",
-        "Santa Clara",
-        "Sporting Braga",
-        "Sporting CP",
-        "Vit\u00f3ria Guimar\u00e3es"
-      ]
+    [
+      "Ball State Cardinals",
+      "Southern Indiana Screaming Eagles",
+      "Indiana State Sycamores"
     ],
-    "n_scc": 3,
-    "largest_scc": 16,
-    "condensation_edges": [
-      [
-        1,
-        0
-      ],
-      [
-        2,
-        0
-      ],
-      [
-        2,
-        1
-      ]
+    [
+      "Binghamton Bearcats",
+      "Niagara Purple Eagles",
+      "Delaware State Hornets"
     ],
-    "correlations": {
-      "pagerank_0.75": {
-        "n": 18,
-        "kendall_tau": 0.7647058823529412,
-        "kendall_pvalue": 8.041769435285658e-07,
-        "spearman_rho": 0.9050567595459237,
-        "spearman_pvalue": 2.455885947367799e-07
-      },
-      "pagerank_0.85": {
-        "n": 18,
-        "kendall_tau": 0.7516339869281047,
-        "kendall_pvalue": 1.4423930789510103e-06,
-        "spearman_rho": 0.8988648090815273,
-        "spearman_pvalue": 3.990236717256899e-07
-      },
-      "pagerank_0.95": {
-        "n": 18,
-        "kendall_tau": 0.7385620915032681,
-        "kendall_pvalue": 2.5215800485929758e-06,
-        "spearman_rho": 0.8844169246646028,
-        "spearman_pvalue": 1.1079209990776838e-06
-      },
-      "markov_stationary": {
-        "n": 18,
-        "kendall_tau": 0.7516339869281047,
-        "kendall_pvalue": 1.4423930789510103e-06,
-        "spearman_rho": 0.8988648090815273,
-        "spearman_pvalue": 3.990236717256899e-07
-      },
-      "hits_authority": {
-        "n": 18,
-        "kendall_tau": 0.9215686274509804,
-        "kendall_pvalue": 2.9255087036301376e-11,
-        "spearman_rho": 0.981424148606811,
-        "spearman_pvalue": 6.7256397024705e-13
-      },
-      "margin_eigenvector": {
-        "n": 18,
-        "kendall_tau": 0.803921568627451,
-        "kendall_pvalue": 1.1687968125486227e-07,
-        "spearman_rho": 0.9277605779153767,
-        "spearman_pvalue": 2.967922277250077e-08
-      },
-      "fas_order": {
-        "n": 18,
-        "kendall_tau": 0.7254901960784316,
-        "kendall_pvalue": 4.304368320665909e-06,
-        "spearman_rho": 0.8617131062951496,
-        "spearman_pvalue": 4.317684006760915e-06
-      }
-    },
-    "fas": {
-      "n_unique_wins": 103,
-      "min_upsets": 11,
-      "order": [
-        "Porto",
-        "Sporting CP",
-        "Benfica",
-        "Gil Vicente",
-        "Sporting Braga",
-        "Santa Clara",
-        "Arouca",
-        "Vit\u00f3ria Guimar\u00e3es",
-        "Alverca",
-        "Famalic\u00e3o",
-        "Rio Ave",
-        "Nacional",
-        "Moreirense",
-        "Mar\u00edtimo",
-        "Casa Pia",
-        "Acad\u00e9mico de Viseu",
-        "Estrela",
-        "Estoril"
-      ],
-      "upsets": [
-        {
-          "loser": "Arouca",
-          "winner": "Famalic\u00e3o"
-        },
-        {
-          "loser": "Famalic\u00e3o",
-          "winner": "Mar\u00edtimo"
-        },
-        {
-          "loser": "Gil Vicente",
-          "winner": "Acad\u00e9mico de Viseu"
-        },
-        {
-          "loser": "Gil Vicente",
-          "winner": "Estrela"
-        },
-        {
-          "loser": "Nacional",
-          "winner": "Estrela"
-        },
-        {
-          "loser": "Rio Ave",
-          "winner": "Acad\u00e9mico de Viseu"
-        },
-        {
-          "loser": "Santa Clara",
-          "winner": "Estoril"
-        },
-        {
-          "loser": "Sporting Braga",
-          "winner": "Estrela"
-        },
-        {
-          "loser": "Sporting Braga",
-          "winner": "Nacional"
-        },
-        {
-          "loser": "Sporting CP",
-          "winner": "Acad\u00e9mico de Viseu"
-        },
-        {
-          "loser": "Vit\u00f3ria Guimar\u00e3es",
-          "winner": "Acad\u00e9mico de Viseu"
-        }
-      ],
-      "success": true
-    },
-    "official": {
-      "Porto": 1,
-      "Benfica": 2,
-      "Sporting CP": 3,
-      "Santa Clara": 4,
-      "Gil Vicente": 5,
-      "Sporting Braga": 6,
-      "Arouca": 7,
-      "Acad\u00e9mico de Viseu": 8,
-      "Alverca": 9,
-      "Famalic\u00e3o": 10,
-      "Nacional": 11,
-      "Moreirense": 12,
-      "Vit\u00f3ria Guimar\u00e3es": 13,
-      "Estrela": 14,
-      "Rio Ave": 15,
-      "Casa Pia": 16,
-      "Mar\u00edtimo": 17,
-      "Estoril": 18
-    },
-    "pagerank": {
-      "0.75": {
-        "Acad\u00e9mico de Viseu": 0.06936626733100248,
-        "Alverca": 0.046013602091049634,
-        "Arouca": 0.045290004342303965,
-        "Benfica": 0.09182874964086557,
-        "Casa Pia": 0.028538836507008808,
-        "Estoril": 0.03615531321926722,
-        "Estrela": 0.043474559420509734,
-        "Famalic\u00e3o": 0.04524239112628141,
-        "Gil Vicente": 0.06138301095446371,
-        "Mar\u00edtimo": 0.029500014319540042,
-        "Moreirense": 0.03367268695616789,
-        "Nacional": 0.046430528122826054,
-        "Porto": 0.17472745481573324,
-        "Rio Ave": 0.03069204453580648,
-        "Santa Clara": 0.059944454852213135,
-        "Sporting Braga": 0.05830030839743756,
-        "Sporting CP": 0.06652934852769549,
-        "Vit\u00f3ria Guimar\u00e3es": 0.032910424839827646
-      },
-      "0.85": {
-        "Acad\u00e9mico de Viseu": 0.07124465485481536,
-        "Alverca": 0.04492380372353267,
-        "Arouca": 0.04336002648258482,
-        "Benfica": 0.09513376169453615,
-        "Casa Pia": 0.025493148981384155,
-        "Estoril": 0.03431053395999525,
-        "Estrela": 0.042612081205482585,
-        "Famalic\u00e3o": 0.04415555774968483,
-        "Gil Vicente": 0.061626246332161225,
-        "Mar\u00edtimo": 0.026366447208874304,
-        "Moreirense": 0.03069196051926598,
-        "Nacional": 0.0455085369714011,
-        "Porto": 0.19205144714239375,
-        "Rio Ave": 0.02764427134682109,
-        "Santa Clara": 0.05967566298213532,
-        "Sporting Braga": 0.058222987220066295,
-        "Sporting CP": 0.06679596235536377,
-        "Vit\u00f3ria Guimar\u00e3es": 0.030182909269501186
-      },
-      "0.95": {
-        "Acad\u00e9mico de Viseu": 0.07305906920887521,
-        "Alverca": 0.04390398751655251,
-        "Arouca": 0.04137179529136442,
-        "Benfica": 0.09811974871864133,
-        "Casa Pia": 0.022610434010940268,
-        "Estoril": 0.03259344937689646,
-        "Estrela": 0.04189814490584219,
-        "Famalic\u00e3o": 0.043133051542374956,
-        "Gil Vicente": 0.06174131844149057,
-        "Mar\u00edtimo": 0.023342268377811455,
-        "Moreirense": 0.027759329156275072,
-        "Nacional": 0.04467508665579567,
-        "Porto": 0.2093703486384989,
-        "Rio Ave": 0.024693329849199315,
-        "Santa Clara": 0.05925969431187202,
-        "Sporting Braga": 0.05807499131631911,
-        "Sporting CP": 0.06683860221704678,
-        "Vit\u00f3ria Guimar\u00e3es": 0.027555350464203855
-      }
-    }
-  },
-  "nba_pagerank_085_top5": [
-    "HOU",
-    "SA",
-    "DET",
-    "BOS",
-    "LAL"
+    [
+      "Binghamton Bearcats",
+      "Niagara Purple Eagles",
+      "Duquesne Dukes"
+    ],
+    [
+      "Boston College Eagles",
+      "UCF Knights",
+      "Georgia Bulldogs"
+    ],
+    [
+      "Brown Bears",
+      "Bryant Bulldogs",
+      "Siena Saints"
+    ],
+    [
+      "Bryant Bulldogs",
+      "Iona Gaels",
+      "Marist Red Foxes"
+    ],
+    [
+      "Bryant Bulldogs",
+      "Iona Gaels",
+      "Quinnipiac Bobcats"
+    ],
+    [
+      "Bryant Bulldogs",
+      "Siena Saints",
+      "Quinnipiac Bobcats"
+    ],
+    [
+      "Bucknell Bison",
+      "Hofstra Pride",
+      "Columbia Lions"
+    ]
   ],
-  "liga_pagerank_085_top5": [
-    "Porto",
-    "Benfica",
-    "Acad\u00e9mico de Viseu",
-    "Sporting CP",
-    "Gil Vicente"
+  "corr_winpct": {
+    "n": 365,
+    "kendall_tau": 0.6876411259972902,
+    "kendall_pvalue": 1.2216935743925018e-85,
+    "spearman_rho": 0.8703407753261785,
+    "spearman_pvalue": 1.0210656956281635e-113
+  },
+  "corr_winpct_075": {
+    "n": 365,
+    "kendall_tau": 0.7076622008128857,
+    "kendall_pvalue": 1.3810600103075512e-90,
+    "spearman_rho": 0.8849645750611392,
+    "spearman_pvalue": 1.5236949366477398e-122
+  },
+  "corr_winpct_095": {
+    "n": 365,
+    "kendall_tau": 0.6593707662200812,
+    "kendall_pvalue": 6.782675680602536e-79,
+    "spearman_rho": 0.8483284512478316,
+    "spearman_pvalue": 2.80010854091985e-102
+  },
+  "corr_poll": {
+    "n": 25,
+    "kendall_tau": 0.02666666666666666,
+    "kendall_pvalue": 0.8715144058186618,
+    "spearman_rho": 0.06999999999999999,
+    "spearman_pvalue": 0.739519673869998
+  },
+  "corr_poll_within_top25": {
+    "n": 25,
+    "kendall_tau": 0.02666666666666666,
+    "kendall_pvalue": 0.8715144058186618,
+    "spearman_rho": 0.06999999999999999,
+    "spearman_pvalue": 0.739519673869998
+  },
+  "corr_hits": {
+    "n": 365,
+    "kendall_tau": 0.7563751317175974,
+    "kendall_pvalue": 3.2684743789373706e-103,
+    "spearman_rho": 0.9216201943127613,
+    "spearman_pvalue": 2.7583229777224888e-151
+  },
+  "pagerank_top5": [
+    "LSU Tigers",
+    "Houston Cougars",
+    "Louisville Cardinals",
+    "Utah State Aggies",
+    "Texas Tech Red Raiders"
+  ],
+  "n_intra_conference": 166,
+  "n_nonconference": 2079,
+  "intra_share": 0.07394209354120267,
+  "n_conference_bridges": 570,
+  "conference_table": [
+    {
+      "conference": "America East Conference",
+      "n_teams": 9,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.32442002442002443
+    },
+    {
+      "conference": "American Conference",
+      "n_teams": 13,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.5615986577525038
+    },
+    {
+      "conference": "Atlantic 10 Conference",
+      "n_teams": 14,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.7132391418105705
+    },
+    {
+      "conference": "Atlantic Coast Conference",
+      "n_teams": 18,
+      "n_intra_games": 1,
+      "mean_win_percent": 0.757020757020757
+    },
+    {
+      "conference": "Atlantic Sun Conference",
+      "n_teams": 8,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.2825403762903763
+    },
+    {
+      "conference": "Big 12 Conference",
+      "n_teams": 16,
+      "n_intra_games": 3,
+      "mean_win_percent": 0.7518419080919081
+    },
+    {
+      "conference": "Big East Conference",
+      "n_teams": 11,
+      "n_intra_games": 10,
+      "mean_win_percent": 0.7017982017982018
+    },
+    {
+      "conference": "Big Sky Conference",
+      "n_teams": 11,
+      "n_intra_games": 10,
+      "mean_win_percent": 0.2615702479338843
+    },
+    {
+      "conference": "Big South Conference",
+      "n_teams": 9,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.3325193325193325
+    },
+    {
+      "conference": "Big Ten Conference",
+      "n_teams": 18,
+      "n_intra_games": 19,
+      "mean_win_percent": 0.7070614570614571
+    },
+    {
+      "conference": "Big West Conference",
+      "n_teams": 12,
+      "n_intra_games": 12,
+      "mean_win_percent": 0.4300925925925925
+    },
+    {
+      "conference": "Coastal Athletic Association",
+      "n_teams": 13,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.44315172007479703
+    },
+    {
+      "conference": "Conference USA",
+      "n_teams": 10,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.5076767676767677
+    },
+    {
+      "conference": "Horizon League",
+      "n_teams": 12,
+      "n_intra_games": 12,
+      "mean_win_percent": 0.33770257520257524
+    },
+    {
+      "conference": "Ivy League",
+      "n_teams": 8,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.44583333333333336
+    },
+    {
+      "conference": "Metro Conference",
+      "n_teams": 13,
+      "n_intra_games": 13,
+      "mean_win_percent": 0.35808422346883884
+    },
+    {
+      "conference": "Mid-American Conference",
+      "n_teams": 12,
+      "n_intra_games": 23,
+      "mean_win_percent": 0.5275252525252525
+    },
+    {
+      "conference": "Mid-Eastern Athletic Conference",
+      "n_teams": 8,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.16481435231435232
+    },
+    {
+      "conference": "Missouri Valley Conference",
+      "n_teams": 11,
+      "n_intra_games": 11,
+      "mean_win_percent": 0.5066448702812338
+    },
+    {
+      "conference": "Mountain West Conference",
+      "n_teams": 10,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.6697902097902098
+    },
+    {
+      "conference": "Northeast Conference",
+      "n_teams": 9,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.29064639064639064
+    },
+    {
+      "conference": "Ohio Valley Conference",
+      "n_teams": 9,
+      "n_intra_games": 1,
+      "mean_win_percent": 0.25841750841750843
+    },
+    {
+      "conference": "Pac-12 Conference",
+      "n_teams": 9,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.685026085026085
+    },
+    {
+      "conference": "Patriot League",
+      "n_teams": 10,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.34813519813519817
+    },
+    {
+      "conference": "Southeastern Conference",
+      "n_teams": 16,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.7997939560439561
+    },
+    {
+      "conference": "Southern Conference",
+      "n_teams": 11,
+      "n_intra_games": 15,
+      "mean_win_percent": 0.44931129476584014
+    },
+    {
+      "conference": "Southland Conference",
+      "n_teams": 12,
+      "n_intra_games": 23,
+      "mean_win_percent": 0.39218975468975464
+    },
+    {
+      "conference": "Southwestern Athletic Conference",
+      "n_teams": 12,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.10382395382395383
+    },
+    {
+      "conference": "Summit League",
+      "n_teams": 8,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.4120650183150183
+    },
+    {
+      "conference": "Sun Belt Conference",
+      "n_teams": 14,
+      "n_intra_games": 13,
+      "mean_win_percent": 0.4477724656296084
+    },
+    {
+      "conference": "United Athletic Conference",
+      "n_teams": 9,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.3560606060606061
+    },
+    {
+      "conference": "West Coast Conference",
+      "n_teams": 10,
+      "n_intra_games": 0,
+      "mean_win_percent": 0.5816849816849816
+    }
+  ],
+  "scc": [
+    [
+      "Vanderbilt Commodores"
+    ],
+    [
+      "Texas Longhorns"
+    ],
+    [
+      "LSU Tigers"
+    ],
+    [
+      "Houston Cougars"
+    ],
+    [
+      "High Point Panthers"
+    ],
+    [
+      "Indiana Hoosiers"
+    ],
+    [
+      "Abilene Christian Wildcats",
+      "Air Force Falcons",
+      "Akron Zips",
+      "Alabama A&M Bulldogs",
+      "Alabama Crimson Tide",
+      "Alabama State Hornets",
+      "American University Eagles",
+      "App State Mountaineers",
+      "Arizona State Sun Devils",
+      "Arizona Wildcats",
+      "Arkansas Razorbacks",
+      "Arkansas State Red Wolves",
+      "Army Black Knights",
+      "Auburn Tigers",
+      "Austin Peay Governors",
+      "BYU Cougars",
+      "Ball State Cardinals",
+      "Baylor Bears",
+      "Bellarmine Knights",
+      "Belmont Bruins",
+      "Bethune-Cookman Wildcats",
+      "Binghamton Bearcats",
+      "Boise State Broncos",
+      "Boston College Eagles",
+      "Boston University Terriers",
+      "Bowling Green Falcons",
+      "Bradley Braves",
+      "Brown Bears",
+      "Bryant Bulldogs",
+      "Bucknell Bison",
+      "Buffalo Bulls",
+      "Butler Bulldogs",
+      "Cal Poly Mustangs",
+      "Cal State Bakersfield Roadrunners",
+      "Cal State Fullerton Titans",
+      "Cal State Northridge Matadors",
+      "California Baptist Lancers",
+      "California Golden Bears",
+      "Campbell Fighting Camels",
+      "Canisius Golden Griffins",
+      "Central Arkansas Bears",
+      "Central Connecticut Blue Devils",
+      "Central Michigan Chippewas",
+      "Charleston Cougars",
+      "Charleston Southern Buccaneers",
+      "Charlotte 49ers",
+      "Chattanooga Mocs",
+      "Chicago State Cougars",
+      "Cincinnati Bearcats",
+      "Clemson Tigers",
+      "Cleveland State Vikings",
+      "Coastal Carolina Chanticleers",
+      "Colgate Raiders",
+      "Colorado Buffaloes",
+      "Colorado State Rams",
+      "Columbia Lions",
+      "Coppin State Eagles",
+      "Cornell Big Red",
+      "Creighton Bluejays",
+      "Dartmouth Big Green",
+      "Davidson Wildcats",
+      "Dayton Flyers",
+      "DePaul Blue Demons",
+      "Delaware Blue Hens",
+      "Delaware State Hornets",
+      "Denver Pioneers",
+      "Detroit Mercy Titans",
+      "Drake Bulldogs",
+      "Drexel Dragons",
+      "Duke Blue Devils",
+      "Duquesne Dukes",
+      "East Carolina Pirates",
+      "East Tennessee State Buccaneers",
+      "East Texas A&M Lions",
+      "Eastern Kentucky Colonels",
+      "Eastern Michigan Eagles",
+      "Eastern Washington Eagles",
+      "Elon Phoenix",
+      "Evansville Purple Aces",
+      "Fairfield Stags",
+      "Fairleigh Dickinson Knights",
+      "Florida Atlantic Owls",
+      "Florida Gators",
+      "Florida Gulf Coast Eagles",
+      "Florida International Panthers",
+      "Florida State Seminoles",
+      "Fordham Rams",
+      "Fresno State Bulldogs",
+      "Furman Paladins",
+      "George Mason Patriots",
+      "George Washington Revolutionaries",
+      "Georgetown Hoyas",
+      "Georgia Bulldogs",
+      "Georgia Southern Eagles",
+      "Georgia State Panthers",
+      "Georgia Tech Yellow Jackets",
+      "Gonzaga Bulldogs",
+      "Grambling Tigers",
+      "Grand Canyon Lopes",
+      "Green Bay Phoenix",
+      "Harvard Crimson",
+      "Hawai'i Rainbow Warriors",
+      "Hofstra Pride",
+      "Holy Cross Crusaders",
+      "Houston Christian Huskies",
+      "Howard Bison",
+      "IU Indianapolis Jaguars",
+      "Idaho State Bengals",
+      "Idaho Vandals",
+      "Illinois Fighting Illini",
+      "Illinois State Redbirds",
+      "Incarnate Word Cardinals",
+      "Indiana State Sycamores",
+      "Iona Gaels",
+      "Iowa Hawkeyes",
+      "Iowa State Cyclones",
+      "Jackson State Tigers",
+      "Jacksonville Dolphins",
+      "Jacksonville State Gamecocks",
+      "James Madison Dukes",
+      "Kansas City Roos",
+      "Kansas Jayhawks",
+      "Kansas State Wildcats",
+      "Kennesaw State Owls",
+      "Kent State Golden Flashes",
+      "Kentucky Wildcats",
+      "LSU New Orleans Privateers",
+      "La Salle Explorers",
+      "Lafayette Leopards",
+      "Lamar Cardinals",
+      "Le Moyne Dolphins",
+      "Lehigh Mountain Hawks",
+      "Liberty Flames",
+      "Lindenwood Lions",
+      "Lipscomb Bisons",
+      "Little Rock Trojans",
+      "Long Beach State Beach",
+      "Long Island University Sharks",
+      "Longwood Lancers",
+      "Louisiana Ragin' Cajuns",
+      "Louisiana Tech Bulldogs",
+      "Louisville Cardinals",
+      "Loyola Chicago Ramblers",
+      "Loyola Maryland Greyhounds",
+      "Loyola Marymount Lions",
+      "Maine Black Bears",
+      "Manhattan Jaspers",
+      "Marist Red Foxes",
+      "Marquette Golden Eagles",
+      "Marshall Thundering Herd",
+      "Maryland Terrapins",
+      "Massachusetts Minutemen",
+      "McNeese Cowboys",
+      "Memphis Tigers",
+      "Mercer Bears",
+      "Mercyhurst Lakers",
+      "Merrimack Warriors",
+      "Miami (OH) RedHawks",
+      "Miami Hurricanes",
+      "Michigan State Spartans",
+      "Michigan Wolverines",
+      "Middle Tennessee Blue Raiders",
+      "Milwaukee Panthers",
+      "Minnesota Golden Gophers",
+      "Mississippi State Bulldogs",
+      "Missouri State Bears",
+      "Missouri Tigers",
+      "Monmouth Hawks",
+      "Montana Grizzlies",
+      "Montana State Bobcats",
+      "Morehead State Eagles",
+      "Morgan State Bears",
+      "Mount St. Mary's Mountaineers",
+      "Murray State Racers",
+      "NC State Wolfpack",
+      "NJIT Highlanders",
+      "Navy Midshipmen",
+      "Nebraska Cornhuskers",
+      "Nevada Wolf Pack",
+      "New Hampshire Wildcats",
+      "New Haven Chargers",
+      "New Mexico Lobos",
+      "New Mexico State Aggies",
+      "Niagara Purple Eagles",
+      "Nicholls Colonels",
+      "North Alabama Lions",
+      "North Carolina A&T Aggies",
+      "North Carolina Tar Heels",
+      "North Dakota Fighting Hawks",
+      "North Dakota State Bison",
+      "North Florida Ospreys",
+      "North Texas Mean Green",
+      "Northeastern Huskies",
+      "Northern Arizona Lumberjacks",
+      "Northern Colorado Bears",
+      "Northern Illinois Huskies",
+      "Northern Iowa Panthers",
+      "Northern Kentucky Norse",
+      "Northwestern State Demons",
+      "Northwestern Wildcats",
+      "Notre Dame Fighting Irish",
+      "Oakland Golden Grizzlies",
+      "Ohio Bobcats",
+      "Ohio State Buckeyes",
+      "Oklahoma Sooners",
+      "Oklahoma State Cowboys",
+      "Old Dominion Monarchs",
+      "Ole Miss Rebels",
+      "Omaha Mavericks",
+      "Oral Roberts Golden Eagles",
+      "Oregon Ducks",
+      "Oregon State Beavers",
+      "Pacific Tigers",
+      "Penn State Nittany Lions",
+      "Pennsylvania Quakers",
+      "Pepperdine Waves",
+      "Pittsburgh Panthers",
+      "Portland Pilots",
+      "Portland State Vikings",
+      "Presbyterian Blue Hose",
+      "Princeton Tigers",
+      "Providence Friars",
+      "Purdue Boilermakers",
+      "Purdue Fort Wayne Mastodons",
+      "Queens University Royals",
+      "Quinnipiac Bobcats",
+      "Radford Highlanders",
+      "Rhode Island Rams",
+      "Rice Owls",
+      "Richmond Spiders",
+      "Rider Broncs",
+      "Robert Morris Colonials",
+      "Rutgers Scarlet Knights",
+      "SE Louisiana Lions",
+      "SIU Edwardsville Cougars",
+      "SMU Mustangs",
+      "Sacramento State Hornets",
+      "Sacred Heart Pioneers",
+      "Saint Joseph's Hawks",
+      "Saint Louis Billikens",
+      "Saint Mary's Gaels",
+      "Saint Peter's Peacocks",
+      "Sam Houston Bearkats",
+      "Samford Bulldogs",
+      "San Diego State Aztecs",
+      "San Diego Toreros",
+      "San Francisco Dons",
+      "San Jos\u00e9 State Spartans",
+      "Santa Clara Broncos",
+      "Seattle U Redhawks",
+      "Seton Hall Pirates",
+      "Siena Saints",
+      "South Alabama Jaguars",
+      "South Carolina Gamecocks",
+      "South Carolina State Bulldogs",
+      "South Carolina Upstate Spartans",
+      "South Dakota Coyotes",
+      "South Dakota State Jackrabbits",
+      "South Florida Bulls",
+      "Southeast Missouri State Redhawks",
+      "Southern Illinois Salukis",
+      "Southern Indiana Screaming Eagles",
+      "Southern Miss Golden Eagles",
+      "St. Bonaventure Bonnies",
+      "St. John's Red Storm",
+      "St. Thomas Tommies",
+      "Stanford Cardinal",
+      "Stephen F. Austin Lumberjacks",
+      "Stetson Hatters",
+      "Stonehill Skyhawks",
+      "Stony Brook Seawolves",
+      "Syracuse Orange",
+      "TCU Horned Frogs",
+      "Tarleton State Texans",
+      "Temple Owls",
+      "Tennessee State Tigers",
+      "Tennessee Tech Golden Eagles",
+      "Tennessee Volunteers",
+      "Texas A&M Aggies",
+      "Texas A&M-Corpus Christi Islanders",
+      "Texas Southern Tigers",
+      "Texas State Bobcats",
+      "Texas Tech Red Raiders",
+      "The Citadel Bulldogs",
+      "Toledo Rockets",
+      "Towson Tigers",
+      "Troy Trojans",
+      "Tulane Green Wave",
+      "Tulsa Golden Hurricane",
+      "UAB Blazers",
+      "UAlbany Great Danes",
+      "UC Davis Aggies",
+      "UC Irvine Anteaters",
+      "UC Riverside Highlanders",
+      "UC San Diego Tritons",
+      "UC Santa Barbara Gauchos",
+      "UCF Knights",
+      "UCLA Bruins",
+      "UConn Huskies",
+      "UIC Flames",
+      "UL Monroe Warhawks",
+      "UMBC Retrievers",
+      "UMass Lowell River Hawks",
+      "UNC Asheville Bulldogs",
+      "UNC Greensboro Spartans",
+      "UNC Wilmington Seahawks",
+      "UNLV Rebels",
+      "USC Trojans",
+      "UT Arlington Mavericks",
+      "UT Martin Skyhawks",
+      "UT Rio Grande Valley Vaqueros",
+      "UTEP Miners",
+      "UTSA Roadrunners",
+      "Utah State Aggies",
+      "Utah Tech Trailblazers",
+      "Utah Utes",
+      "Utah Valley Wolverines",
+      "VCU Rams",
+      "VMI Keydets",
+      "Valparaiso Beacons",
+      "Vermont Catamounts",
+      "Villanova Wildcats",
+      "Virginia Cavaliers",
+      "Virginia Tech Hokies",
+      "Wagner Seahawks",
+      "Wake Forest Demon Deacons",
+      "Washington Huskies",
+      "Washington State Cougars",
+      "Weber State Wildcats",
+      "West Florida Argonauts",
+      "West Georgia Wolves",
+      "West Virginia Mountaineers",
+      "Western Carolina Catamounts",
+      "Western Illinois Leathernecks",
+      "Western Kentucky Hilltoppers",
+      "Western Michigan Broncos",
+      "Wichita State Shockers",
+      "William & Mary Tribe",
+      "Winthrop Eagles",
+      "Wisconsin Badgers",
+      "Wofford Terriers",
+      "Wright State Raiders",
+      "Wyoming Cowboys",
+      "Xavier Musketeers",
+      "Yale Bulldogs",
+      "Youngstown State Penguins"
+    ],
+    [
+      "Alcorn State Braves"
+    ],
+    [
+      "Eastern Illinois Panthers"
+    ],
+    [
+      "Arkansas-Pine Bluff Golden Lions"
+    ],
+    [
+      "Hampton Pirates"
+    ],
+    [
+      "Norfolk State Spartans"
+    ],
+    [
+      "Florida A&M Rattlers"
+    ],
+    [
+      "Gardner-Webb Runnin' Bulldogs"
+    ],
+    [
+      "Maryland Eastern Shore Hawks"
+    ],
+    [
+      "Mississippi Valley State Delta Devils"
+    ],
+    [
+      "North Carolina Central Eagles"
+    ],
+    [
+      "Prairie View A&M Panthers"
+    ],
+    [
+      "Southern Jaguars"
+    ],
+    [
+      "Southern Utah Thunderbirds"
+    ]
   ]
 }

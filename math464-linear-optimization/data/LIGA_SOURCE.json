@@ -1,7 +1,7 @@
 {
   "retrieved_utc": "2026-12-28T19:16:20+00:00",
-  "liga_cutoff_date": "2026-12-27Z",
-  "n_played": 135,
+  "liga_cutoff_date": "2026-12-28",
+  "n_played": 138,
   "n_scheduled": 306,
   "n_player_match_rows": 6130,
   "n_matches_with_player_stats": 135,
@@ -60,5 +60,43 @@
       "note": "In-progress or scheduled at snapshot time; excluded from baseline fits."
     }
   ],
-  "note": "Baseline fits use completed Opta matches only. Matches still in progress on 2026-12-28 are listed and excluded to prevent leakage."
+  "note": "Baseline fits use completed Opta matches only. Matches still in progress on 2026-12-28 are listed and excluded to prevent leakage.",
+  "retrieved_utc_refresh": "2026-12-29T06:02:05+00:00",
+  "opta_played_at_refresh": 135,
+  "espn_verified_28_dec": [
+    "Mar\u00edtimo 0-2 Sporting Braga",
+    "Gil Vicente 1-1 Arouca",
+    "Porto 3-1 Nacional"
+  ],
+  "opta_lag_note": "On 29 December 2026 the pannadata Opta fixtures release still listed the three 28 December matches as Fixture. Those scores were taken from ESPN full-time scoreboards and cross-checked against ESPN standings.",
+  "scheduled_29_dec_excluded": [
+    {
+      "espn_id": "401885357",
+      "datetime_utc": "2026-12-29T18:45Z",
+      "status": "STATUS_SCHEDULED",
+      "detail": "Tue, December 29th at 1:45 PM EST",
+      "home_espn": "Casa Pia",
+      "away_espn": "FC Famalicao",
+      "home": "Casa Pia",
+      "away": "FC Famalicao",
+      "home_score": 0,
+      "away_score": 0,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229",
+      "completed": false
+    },
+    {
+      "espn_id": "401885350",
+      "datetime_utc": "2026-12-29T20:45Z",
+      "status": "STATUS_SCHEDULED",
+      "detail": "Tue, December 29th at 3:45 PM EST",
+      "home_espn": "Benfica",
+      "away_espn": "Sporting CP",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "home_score": 0,
+      "away_score": 0,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229",
+      "completed": false
+    }
+  ]
 }

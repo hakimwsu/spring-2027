@@ -557,30 +557,17 @@ def copy_course_data() -> None:
     nba_regular = pd.read_csv(NBA_DIR / "games_regular_season.csv")
     liga_played = pd.read_csv(LIGA_DIR / "matches_played.csv")
     liga_players = pd.read_csv(LIGA_DIR / "player_match_passing.csv")
-    for dest in (
-        ROOT / "math448-numerical-analysis" / "data",
-        ROOT / "math453-graph-theory" / "data",
-        ROOT / "math464-linear-optimization" / "data",
-    ):
-        dest.mkdir(parents=True, exist_ok=True)
-        nba_games.to_csv(dest / "nba_games.csv", index=False)
-        nba_regular.to_csv(dest / "nba_games_regular_season.csv", index=False)
-        liga_played.to_csv(dest / "liga_matches_played.csv", index=False)
-        (dest / "NBA_SOURCE.json").write_text((NBA_DIR / "SOURCE.json").read_text())
-        (dest / "LIGA_SOURCE.json").write_text((LIGA_DIR / "SOURCE.json").read_text())
-    liga_players.to_csv(ROOT / "math453-graph-theory" / "data" / "liga_player_match_passing.csv", index=False)
-    pd.read_csv(NBA_DIR / "espn_standings.csv").to_csv(
-        ROOT / "math453-graph-theory" / "data" / "nba_espn_standings.csv", index=False
-    )
-    pd.read_csv(LIGA_DIR / "espn_standings.csv").to_csv(
-        ROOT / "math453-graph-theory" / "data" / "liga_espn_standings.csv", index=False
-    )
-    pd.read_csv(NBA_DIR / "espn_standings.csv").to_csv(
-        ROOT / "math464-linear-optimization" / "data" / "nba_espn_standings.csv", index=False
-    )
-    pd.read_csv(LIGA_DIR / "espn_standings.csv").to_csv(
-        ROOT / "math464-linear-optimization" / "data" / "liga_espn_standings.csv", index=False
-    )
+    dest_448 = ROOT / "math448-numerical-analysis" / "data"
+    dest_448.mkdir(parents=True, exist_ok=True)
+    nba_games.to_csv(dest_448 / "nba_games.csv", index=False)
+    nba_regular.to_csv(dest_448 / "nba_games_regular_season.csv", index=False)
+    (dest_448 / "NBA_SOURCE.json").write_text((NBA_DIR / "SOURCE.json").read_text())
+    dest_464 = ROOT / "math464-linear-optimization" / "data"
+    dest_464.mkdir(parents=True, exist_ok=True)
+    liga_played.to_csv(dest_464 / "liga_matches_played.csv", index=False)
+    liga_players.to_csv(dest_464 / "liga_player_match_passing.csv", index=False)
+    (dest_464 / "LIGA_SOURCE.json").write_text((LIGA_DIR / "SOURCE.json").read_text())
+    pd.read_csv(LIGA_DIR / "espn_standings.csv").to_csv(dest_464 / "liga_espn_standings.csv", index=False)
 
 
 def main() -> None:

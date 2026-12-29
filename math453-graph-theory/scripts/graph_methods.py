@@ -142,18 +142,37 @@ def directed_triangles(graph: dict[str, dict[str, float]]) -> list[tuple[str, st
     cycles = []
     seen = set()
     nodes = sorted(graph)
-    for a, b, c in combinations(nodes, 3):
-        triples = [
-            (a, b, c),
-            (a, c, b),
-        ]
-        for x, y, z in triples:
-            if y in graph[x] and z in graph[y] and x in graph[z]:
-                rotated = min([(x, y, z), (y, z, x), (z, x, y)])
-                if rotated not in seen:
-                    seen.add(rotated)
-                    cycles.append(rotated)
-    return cycles
+    index = {node: i for i, node in enumerate(nodes)}
+    for a in nodes:
+        ia = index[a]
+        for b in graph[a]:
+            if index[b] <= ia:
+                continue
+            for c in graph[b]:
+                if index[c] <= ia or c == a:
+                    continue
+                if a in graph[c]:
+                    rotated = min([(a, b, c), (b, c, a), (c, a, b)])
+                    if rotated not in seen:
+                        seen.add(rotated)
+                        cycles.append(rotated)
+        # The opposite orientation a -> c -> b -> a is captured when the start node is the smallest label.
+    # Also catch cycles whose middle labels are ordered the other way by scanning reverse edges.
+    rev = reverse_graph(graph)
+    for a in nodes:
+        ia = index[a]
+        for b in rev[a]:
+            if index[b] <= ia:
+                continue
+            for c in rev[b]:
+                if index[c] <= ia or c == a:
+                    continue
+                if a in rev[c]:
+                    rotated = min([(a, c, b), (c, b, a), (b, a, c)])
+                    if rotated not in seen:
+                        seen.add(rotated)
+                        cycles.append(rotated)
+    return sorted(cycles)
 
 
 def cycle_participation(teams: list[str], cycles: list[tuple[str, str, str]]) -> pd.DataFrame:
