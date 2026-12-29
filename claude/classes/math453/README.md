@@ -135,12 +135,12 @@ The Rockets already stand out from the 0.2 they started with.
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 27.
+Through December 28.
 
 |  | NBA | Portugal |
 | --- | --- | --- |
-| Games with a winner | 477 | 103 |
-| Circles of three | 501 of 4,060 trios | 29 of 816 trios |
+| Games with a winner | 481 | 105 |
+| Circles of three | 509 of 4,060 trios | 29 of 816 trios |
 | Groups where everyone can reach everyone | 1 | 3 |
 | Most wins needed to link two teams | 3 | some pairs have no link |
 | Upsets no ranking can avoid | 115 | 11 |
