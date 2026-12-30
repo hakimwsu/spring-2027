@@ -128,11 +128,11 @@ For a 1-point difference the number is four times larger: about 1,375 games, or 
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 28, home teams have won by +1.2 points on average this season, over 480 games.
+Through December 29, home teams have won by +1.2 points on average this season, over 489 games.
 
 | Average home margin | Ten seasons | This season | Games |
 | --- | --- | --- | --- |
-| Both rested | +2.0 | +0.1 | 345 |
+| Both rested | +2.0 | +0.2 | 354 |
 | Only visitors tired | +4.2 | +7.1 | 62 |
 | Only home team tired | -0.5 | +2.0 | 48 |
 | Both tired | +2.6 | -0.4 | 25 |

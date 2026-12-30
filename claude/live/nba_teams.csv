@@ -1,31 +1,31 @@
 team,strength,won,played,top_passer,games_played,assists_per_36,also_top_scorer,assists_per_game,share_of_team_assists,with_him_won,with_him_lost,without_him_won,without_him_lost
-Celtics,8.523,24,32,Jayson Tatum,29,7.058,1,6.862,0.253,22,7,2,1
-Spurs,7.953,28,34,Stephon Castle,33,7.788,0,6.818,0.246,27,6,1,0
-Rockets,7.003,22,31,Alperen Sengun,28,7.816,1,7.250,0.253,21,7,1,2
-Timberwolves,4.778,22,34,LaMelo Ball,27,7.795,1,6.407,0.240,17,10,5,2
-Thunder,3.964,18,32,Shai Gilgeous-Alexander,30,5.381,1,5.167,0.219,17,13,1,1
-Pistons,3.793,19,32,Cade Cunningham,15,8.588,1,8.333,0.303,9,6,10,7
-Grizzlies,3.315,22,34,Cam Spencer,34,8.363,0,6.176,0.234,22,12,0,0
-Lakers,2.769,24,32,Luka Doncic,25,7.826,1,7.800,0.316,19,6,5,2
-Nuggets,1.909,18,31,Nikola Jokic,31,9.000,0,8.935,0.318,18,13,0,0
-Knicks,1.885,16,32,Jalen Brunson,31,6.164,1,6.065,0.227,16,15,0,1
-Hawks,1.768,18,31,Kingston Flemings,27,7.149,0,5.222,0.181,14,13,4,0
-Trail Blazers,1.463,17,32,Deni Avdija,30,6.701,0,6.267,0.251,16,14,1,1
-Mavericks,1.194,19,30,Cooper Flagg,29,8.340,1,8.172,0.303,19,10,0,1
-Magic,0.268,17,31,Franz Wagner,23,7.790,1,7.696,0.292,12,11,5,3
-Raptors,-0.072,13,32,Immanuel Quickley,29,7.949,0,7.103,0.258,12,17,1,2
-Heat,-0.150,20,32,Davion Mitchell,31,8.900,0,8.581,0.298,19,12,1,0
-Cavaliers,-0.332,15,33,James Harden,31,7.029,0,6.645,0.252,14,17,1,1
-Warriors,-0.352,16,33,Draymond Green,24,7.929,0,5.708,0.208,12,12,4,5
-Suns,-0.620,16,32,Devin Booker,32,5.015,1,4.906,0.196,16,16,0,0
-76ers,-0.797,21,32,LeBron James,24,7.127,0,6.500,0.253,15,9,6,2
-Pacers,-0.956,14,32,Andrew Nembhard,28,8.421,0,7.536,0.267,14,14,0,4
-Hornets,-2.086,13,31,Coby White,21,5.978,1,4.238,0.184,7,14,3,0
-Bulls,-2.719,13,31,Josh Giddey,29,11.120,0,8.862,0.309,12,17,1,1
-Nets,-4.393,12,32,Day'Ron Sharpe,31,5.507,0,3.968,0.160,11,20,1,0
-Jazz,-4.641,9,33,Keyonte George,32,7.660,1,7.281,0.271,9,23,0,1
-Clippers,-4.677,6,31,Darius Garland,28,7.799,1,6.786,0.261,6,22,0,3
-Pelicans,-5.663,8,34,Jeremiah Fears,34,6.085,0,5.265,0.232,8,26,0,0
-Wizards,-5.888,12,33,Trae Young,33,9.577,0,9.061,0.366,12,21,0,0
-Bucks,-7.808,5,33,Ryan Rollins,31,5.978,0,4.355,0.172,5,26,0,2
-Kings,-9.431,4,30,Darius Acuff Jr.,30,7.082,1,7.200,0.293,4,26,0,0
+Celtics,8.532,24,32,Jayson Tatum,29,7.058,1,6.862,0.253,22,7,2,1
+Spurs,8.247,29,35,Stephon Castle,34,7.847,0,6.853,0.246,28,6,1,0
+Rockets,6.583,22,32,Alperen Sengun,29,7.733,1,7.207,0.252,21,8,1,2
+Timberwolves,4.743,22,34,LaMelo Ball,27,7.795,1,6.407,0.240,17,10,5,2
+Thunder,3.905,19,33,Shai Gilgeous-Alexander,31,5.507,1,5.290,0.223,18,13,1,1
+Pistons,3.839,19,32,Cade Cunningham,15,8.588,1,8.333,0.303,9,6,10,7
+Lakers,3.197,25,33,Luka Doncic,26,7.918,1,7.885,0.315,20,6,5,2
+Grizzlies,2.990,22,35,Cam Spencer,35,8.367,0,6.229,0.237,22,13,0,0
+Knicks,1.912,16,32,Jalen Brunson,31,6.164,1,6.065,0.227,16,15,0,1
+Nuggets,1.908,18,31,Nikola Jokic,31,9.000,0,8.935,0.318,18,13,0,0
+Hawks,1.681,19,32,Kingston Flemings,28,7.103,0,5.214,0.181,15,13,4,0
+Trail Blazers,1.620,18,33,Ja Morant,17,6.746,0,5.765,0.226,8,9,10,6
+Mavericks,1.459,20,31,Cooper Flagg,30,8.389,1,8.233,0.306,20,10,0,1
+76ers,-0.037,22,33,LeBron James,25,7.413,0,6.680,0.257,16,9,6,2
+Raptors,-0.073,13,32,Immanuel Quickley,29,7.949,0,7.103,0.258,12,17,1,2
+Magic,-0.235,17,32,Franz Wagner,23,7.790,1,7.696,0.292,12,11,5,4
+Cavaliers,-0.319,15,33,James Harden,31,7.029,0,6.645,0.252,14,17,1,1
+Warriors,-0.380,16,33,Draymond Green,24,7.929,0,5.708,0.208,12,12,4,5
+Heat,-0.428,20,33,Davion Mitchell,32,8.895,0,8.594,0.299,19,13,1,0
+Suns,-0.662,16,32,Devin Booker,32,5.015,1,4.906,0.196,16,16,0,0
+Pacers,-0.979,15,33,Andrew Nembhard,29,8.471,0,7.586,0.268,15,14,0,4
+Hornets,-1.541,14,32,Coby White,21,5.978,1,4.238,0.184,7,14,4,0
+Bulls,-2.589,13,32,Josh Giddey,30,11.234,0,8.967,0.312,12,18,1,1
+Nets,-4.497,12,33,Day'Ron Sharpe,32,5.532,0,4.000,0.161,11,21,1,0
+Clippers,-4.605,6,32,Darius Garland,28,7.799,1,6.786,0.261,6,22,0,4
+Jazz,-4.625,9,33,Keyonte George,32,7.660,1,7.281,0.271,9,23,0,1
+Pelicans,-5.732,8,34,Jeremiah Fears,34,6.085,0,5.265,0.232,8,26,0,0
+Wizards,-5.890,12,33,Trae Young,33,9.577,0,9.061,0.366,12,21,0,0
+Bucks,-7.778,5,34,Ryan Rollins,31,5.978,0,4.355,0.172,5,26,0,3
+Kings,-10.247,4,31,Darius Acuff Jr.,31,7.053,1,7.129,0.292,4,27,0,0
