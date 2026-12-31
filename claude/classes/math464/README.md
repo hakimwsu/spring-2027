@@ -143,31 +143,31 @@ Every mix of the three is just as good. Least squares picks the middle one and m
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 29.
+Through December 30.
 
 **NBA, points**
 
 |  | Team | LP rating | Least squares |
 | --- | --- | --- | --- |
-| 1 | Celtics | +7.9 | +9.5 |
-| 2 | Rockets | +7.9 | +7.7 |
-| 3 | Pistons | +5.9 | +3.6 |
-| 4 | Spurs | +5.9 | +9.5 |
-| 5 | 76ers | +4.9 | +0.1 |
+| 1 | Celtics | +8.0 | +9.6 |
+| 2 | Rockets | +8.0 | +7.5 |
+| 3 | Spurs | +6.5 | +9.5 |
+| 4 | Pistons | +6.3 | +3.8 |
+| 5 | Grizzlies | +5.0 | +4.9 |
 
-193 simplex steps for 490 games. The result that fits worst: Hawks at Hornets on October 23.
+193 simplex steps for 496 games. The result that fits worst: Hawks at Hornets on October 23.
 
 **Portugal, chance value (about one goal each)**
 
 |  | Team | LP rating | Least squares |
 | --- | --- | --- | --- |
-| 1 | Benfica | +1.54 | +1.42 |
-| 2 | Porto | +0.94 | +0.89 |
-| 3 | Vitória SC | +0.70 | +0.68 |
-| 4 | Braga | +0.59 | +0.73 |
-| 5 | Sporting | +0.42 | +0.46 |
+| 1 | Benfica | +1.45 | +1.42 |
+| 2 | Porto | +0.97 | +0.89 |
+| 3 | Braga | +0.62 | +0.73 |
+| 4 | Vitória SC | +0.58 | +0.68 |
+| 5 | Sporting | +0.37 | +0.46 |
 
-106 simplex steps for 140 games. The result that fits worst: Académico de Viseu at Braga on December 22.
+111 simplex steps for 141 games. The result that fits worst: Académico de Viseu at Braga on December 22.
 <!-- end daily -->
 
 ## Run it

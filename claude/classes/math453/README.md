@@ -135,16 +135,16 @@ The Rockets already stand out from the 0.2 they started with.
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 29.
+Through December 30.
 
 |  | NBA | Portugal |
 | --- | --- | --- |
-| Games with a winner | 490 | 106 |
-| Circles of three | 522 of 4,060 trios | 29 of 816 trios |
+| Games with a winner | 496 | 106 |
+| Circles of three | 535 of 4,060 trios | 29 of 816 trios |
 | Groups where everyone can reach everyone | 1 | 3 |
 | Most wins needed to link two teams | 3 | some pairs have no link |
-| Upsets no ranking can avoid | 116 | 11 |
-| Top five by PageRank | Rockets, Spurs, Lakers, Pistons, Celtics | Porto, Benfica, Sporting, Académico de Viseu, Gil Vicente |
+| Upsets no ranking can avoid | 119 | 11 |
+| Top five by PageRank | Rockets, Spurs, Lakers, Celtics, Pistons | Porto, Benfica, Sporting, Académico de Viseu, Gil Vicente |
 
 Levels in Portugal, best first: Porto; then Benfica; then a group of 16. One win by any team in the bottom group over Porto would join every level into one.
 <!-- end daily -->

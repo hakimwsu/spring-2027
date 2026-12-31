@@ -143,13 +143,13 @@ Chebyshev works for any distribution, so it has to be more careful.
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 29, about 27% in the NBA and 28% in Portugal of the spread between teams is still luck. The best guess pulls each record toward average by that much. Top three and bottom two:
+Through December 30, about 27% in the NBA and 27% in Portugal of the spread between teams is still luck. The best guess pulls each record toward average by that much. Top three and bottom two:
 
 | NBA | Record | Wins now | Best guess of true strength |
 | --- | --- | --- | --- |
 | Spurs | 29–⁠6 | 83% | **74%** |
+| Celtics | 25–⁠8 | 76% | **69%** |
 | Lakers | 25–⁠8 | 76% | **69%** |
-| Celtics | 24–⁠8 | 75% | **68%** |
 | Bucks | 5–⁠29 | 15% | **24%** |
 | Kings | 4–⁠27 | 13% | **23%** |
 
@@ -159,7 +159,7 @@ Through December 29, about 27% in the NBA and 28% in Portugal of the spread betw
 | Benfica | 14–⁠1–⁠1 | 2.69 | **2.33** |
 | Sporting | 10–⁠3–⁠3 | 2.06 | **1.88** |
 | Marítimo | 2–⁠3–⁠10 | 0.60 | **0.82** |
-| Estoril | 1–⁠3–⁠10 | 0.43 | **0.71** |
+| Estoril | 1–⁠4–⁠10 | 0.47 | **0.72** |
 <!-- end daily -->
 
 ## Run it
