@@ -141,16 +141,19 @@ Take a game of length 1, so the variance of the lead grows by S² per game and e
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 30, the winner was behind on average in 93 of 496 NBA games (19%). The biggest steal: the Nuggets beat the Pelicans on October 24 after trailing by 11.2 on average.
+Through December 31, the winner was behind on average in 93 of 505 NBA games (18%). The biggest steal: the Nuggets beat the Pelicans on October 24 after trailing by 11.2 on average.
 
-| Games on December 30 | Won by | Winner's average lead |
+| Games on December 31 | Won by | Winner's average lead |
 | --- | --- | --- |
-| **Suns** over 76ers | 6 | -0.1 |
-| **Warriors** over Rockets | 1 | +0.5 |
-| **Knicks** over Jazz | 4 | +6.6 |
-| **Celtics** over Bulls | 15 | +6.7 |
-| **Pistons** over Pelicans | 18 | +8.2 |
-| **Raptors** over Wizards | 13 | +10.0 |
+| **Thunder** over Heat | 5 | +1.4 |
+| **Spurs** over Hornets | 22 | +3.0 |
+| **Nuggets** over Timberwolves | 9 | +4.8 |
+| **Lakers** over Pelicans | 5 | +8.7 |
+| **Hawks** over Bucks | 17 | +8.7 |
+| **Nets** over Kings | 24 | +8.8 |
+| **Cavaliers** over Clippers | 12 | +9.9 |
+| **Suns** over Knicks | 19 | +11.0 |
+| **Magic** over Pacers | 25 | +17.1 |
 
 All games: [nba_average_leads.csv](../../live/nba_average_leads.csv)
 <!-- end daily -->

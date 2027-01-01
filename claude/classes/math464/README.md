@@ -143,19 +143,19 @@ Every mix of the three is just as good. Least squares picks the middle one and m
 ## This season, updated daily
 
 <!-- daily: rewritten by live/update.py -->
-Through December 30.
+Through December 31.
 
 **NBA, points**
 
 |  | Team | LP rating | Least squares |
 | --- | --- | --- | --- |
-| 1 | Celtics | +8.0 | +9.6 |
-| 2 | Rockets | +8.0 | +7.5 |
-| 3 | Spurs | +6.5 | +9.5 |
-| 4 | Pistons | +6.3 | +3.8 |
-| 5 | Grizzlies | +5.0 | +4.9 |
+| 1 | Celtics | +8.4 | +9.7 |
+| 2 | Rockets | +8.4 | +7.5 |
+| 3 | Spurs | +6.4 | +9.7 |
+| 4 | Pistons | +6.4 | +3.9 |
+| 5 | Grizzlies | +5.4 | +4.9 |
 
-193 simplex steps for 496 games. The result that fits worst: Hawks at Hornets on October 23.
+208 simplex steps for 505 games. The result that fits worst: Cavaliers at Heat on December 10.
 
 **Portugal, chance value (about one goal each)**
 

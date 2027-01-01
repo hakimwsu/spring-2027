@@ -1,33 +1,40 @@
 # Live results
 
-Updated Thursday, December 31, 2026, 11:34 AM Pacific.
+Updated Friday, January 1, 2027, 11:34 AM Pacific.
 
 ## NBA
 
-**44 games since December 25**, when this project started. Every one is in [nba_games.csv](nba_games.csv).
+**53 games since December 25**, when this project started. Every one is in [nba_games.csv](nba_games.csv).
 
-### Next: Thursday, December 31
+### Next: Friday, January 1
 
 | Pacific | Visitors, then home | Forecast |
 | --- | --- | --- |
-| 12:00&nbsp;PM | Bucks<br>**Hawks** | 22%<br>**78%** |
-| 12:00&nbsp;PM | Clippers<br>**Cavaliers** | 35%<br>**65%** |
-| 12:00&nbsp;PM | Magic<br>**Pacers** | 48%<br>**52%** |
-| 1:00&nbsp;PM | Nuggets<br>**Timberwolves** | 38%<br>**62%** |
-| 3:00&nbsp;PM | **Nets**<br>Kings | **62%**<br>38% |
-| 5:00&nbsp;PM | **Lakers**<br>Pelicans | **77%**<br>23% |
-| 5:00&nbsp;PM | Heat<br>**Thunder** | 34%<br>**66%** |
-| 6:00&nbsp;PM | **Knicks**<br>Suns | **53%**<br>47% |
+| 2:00&nbsp;PM | **Spurs**<br>Wizards | **77%**<br>23% |
+| 4:30&nbsp;PM | Magic<br>**Pistons** | 29%<br>**71%** |
+| 4:30&nbsp;PM | Clippers<br>**Raptors** | 27%<br>**73%** |
+| 5:00&nbsp;PM | **76ers**<br>Bucks | **74%**<br>26% |
+| 5:30&nbsp;PM | Mavericks<br>**Rockets** | 33%<br>**67%** |
+| 6:30&nbsp;PM | **Celtics**<br>Jazz | **80%**<br>20% |
 
 Forecasts are saved before tip-off and never changed once a game starts.
 
-**Record so far: right on 16 of 19.** The Brier score is 0.145. Lower is better: a coin flip scores 0.250, and this model scored 0.214 over four past seasons.
+**Record so far: right on 22 of 28.** The Brier score is 0.152. Lower is better: a coin flip scores 0.250, and this model scored 0.214 over four past seasons.
 
 <details>
 <summary>How each forecast did</summary>
 
 | Game | Forecast |
 | --- | --- |
+| Knicks&nbsp;102<br>**Suns&nbsp;121** | Knicks&nbsp;53%&nbsp;✗ |
+| Heat&nbsp;109<br>**Thunder&nbsp;114** | Thunder&nbsp;66%&nbsp;✓ |
+| **Lakers&nbsp;116**<br>Pelicans&nbsp;111 | Lakers&nbsp;77%&nbsp;✓ |
+| **Nets&nbsp;129**<br>Kings&nbsp;105 | Nets&nbsp;62%&nbsp;✓ |
+| **Nuggets&nbsp;123**<br>Timberwolves&nbsp;114 | Timberwolves&nbsp;62%&nbsp;✗ |
+| **Magic&nbsp;135**<br>Pacers&nbsp;110 | Pacers&nbsp;52%&nbsp;✗ |
+| Clippers&nbsp;123<br>**Cavaliers&nbsp;135** | Cavaliers&nbsp;65%&nbsp;✓ |
+| Bucks&nbsp;111<br>**Hawks&nbsp;128** | Hawks&nbsp;78%&nbsp;✓ |
+| **Spurs&nbsp;115**<br>Hornets&nbsp;93 | Spurs&nbsp;72%&nbsp;✓ |
 | Rockets&nbsp;105<br>**Warriors&nbsp;106** | Rockets&nbsp;58%&nbsp;✗ |
 | **Knicks&nbsp;115**<br>Jazz&nbsp;111 | Knicks&nbsp;64%&nbsp;✓ |
 | 76ers&nbsp;117<br>**Suns&nbsp;123** | Suns&nbsp;60%&nbsp;✓ |
@@ -37,30 +44,38 @@ Forecasts are saved before tip-off and never changed once a game starts.
 | Rockets&nbsp;113<br>**Lakers&nbsp;131** | Rockets&nbsp;58%&nbsp;✗ |
 | **76ers&nbsp;128**<br>Kings&nbsp;85 | 76ers&nbsp;70%&nbsp;✓ |
 | Nets&nbsp;118<br>**Trail&nbsp;Blazers&nbsp;132** | Trail&nbsp;Blazers&nbsp;69%&nbsp;✓ |
-| Bucks&nbsp;104<br>**Thunder&nbsp;116** | Thunder&nbsp;82%&nbsp;✓ |
-| **Spurs&nbsp;123**<br>Grizzlies&nbsp;104 | Spurs&nbsp;59%&nbsp;✓ |
-| Heat&nbsp;99<br>**Mavericks&nbsp;115** | Mavericks&nbsp;57%&nbsp;✓ |
-| Clippers&nbsp;118<br>**Pacers&nbsp;120** | Pacers&nbsp;64%&nbsp;✓ |
-| Magic&nbsp;79<br>**Hornets&nbsp;102** | Magic&nbsp;53%&nbsp;✗ |
-| Bulls&nbsp;111<br>**Hawks&nbsp;112** | Hawks&nbsp;66%&nbsp;✓ |
-| **Timberwolves&nbsp;113**<br>Nuggets&nbsp;101 | Timberwolves&nbsp;53%&nbsp;✓ |
-| Warriors&nbsp;107<br>**Suns&nbsp;110** | Suns&nbsp;60%&nbsp;✓ |
-| Cavaliers&nbsp;120<br>**Celtics&nbsp;134** | Celtics&nbsp;82%&nbsp;✓ |
 
-The 1 before that are in nba_games.csv.
+The 10 before that are in nba_games.csv.
 
 </details>
 
-### Results: Wednesday, December 30
+### Results: Thursday, December 31
+
+| Game | Assists | Most assists |
+| --- | --- | --- |
+| **Spurs&nbsp;115**<br>Hornets&nbsp;93 | 31<br>20 | Castle 14<br>Reid 4 |
+| Bucks&nbsp;111<br>**Hawks&nbsp;128** | 30<br>34 | Dieng 8<br>Alexander-Walker 9 |
+| Clippers&nbsp;123<br>**Cavaliers&nbsp;135** | 25<br>29 | Wagler 6<br>Mitchell 9 |
+| **Magic&nbsp;135**<br>Pacers&nbsp;110 | 40<br>34 | Suggs 13<br>Nembhard 5 |
+| **Nuggets&nbsp;123**<br>Timberwolves&nbsp;114 | 28<br>32 | Murray 8<br>McDaniels 5 |
+| **Nets&nbsp;129**<br>Kings&nbsp;105 | 30<br>20 | Randle 5<br>Acuff Jr. 5 |
+| **Lakers&nbsp;116**<br>Pelicans&nbsp;111 | 26<br>17 | Doncic 11<br>McGowens 5 |
+| Heat&nbsp;109<br>**Thunder&nbsp;114** | 24<br>24 | Antetokounmpo 8<br>Gilgeous-Alexander 7 |
+| Knicks&nbsp;102<br>**Suns&nbsp;121** | 18<br>28 | Brunson 6<br>Booker 9 |
+
+<details>
+<summary>Wednesday, December 30: 6 games</summary>
 
 | Game | Assists | Most assists |
 | --- | --- | --- |
 | Pelicans&nbsp;97<br>**Pistons&nbsp;115** | 20<br>28 | Queen 6<br>Jenkins 7 |
 | Wizards&nbsp;100<br>**Raptors&nbsp;113** | 25<br>28 | Young 9<br>Shead 10 |
-| **Celtics&nbsp;115**<br>Bulls&nbsp;100 | 19<br>20 | Tatum 10<br>Giddey 6 |
+| **Celtics&nbsp;115**<br>Bulls&nbsp;100 | 19<br>20 | Tatum 10<br>Jones 6 |
 | 76ers&nbsp;117<br>**Suns&nbsp;123** | 20<br>24 | Maxey 8<br>Bridges 6 |
 | **Knicks&nbsp;115**<br>Jazz&nbsp;111 | 27<br>27 | Towns 8<br>George 11 |
 | Rockets&nbsp;105<br>**Warriors&nbsp;106** | 28<br>22 | Sengun 9<br>Cryer 4 |
+
+</details>
 
 <details>
 <summary>Tuesday, December 29: 9 games</summary>
@@ -142,8 +157,8 @@ The 1 before that are in nba_games.csv.
 
 ### What the passing says
 
-- **More assists, more wins.** Since December 25 the side with more assists has won 28 of 38 games, with 6 more level on assists. Over ten seasons it won 71%.
-- **Missing the top passer.** This season teams are 66–51 without him and finish 0.2 points above the forecast on average (95% range -2.1 to +2.5). That is too few games to be sure. Over ten seasons the cost was 2.2 points. [Full study](../nba/REPORT.md)
+- **More assists, more wins.** Since December 25 the side with more assists has won 35 of 46 games, with 7 more level on assists. Over ten seasons it won 71%.
+- **Missing the top passer.** This season teams are 67–53 without him and finish 0.2 points above the forecast on average (95% range -2.0 to +2.4). That is too few games to be sure. Over ten seasons the cost was 2.2 points. [Full study](../nba/REPORT.md)
 
 <details>
 <summary>Top passer on every team</summary>
@@ -152,34 +167,34 @@ The 1 before that are in nba_games.csv.
 | --- | --- | --- | --- | --- | --- |
 | Bulls | Josh Giddey | 8.9 | 31% | 12–19 | 1–1 |
 | Wizards | Trae Young | 9.1 | 37% | 12–22 |  |
-| Nuggets | Nikola Jokic | 8.9 | 32% | 18–13 |  |
-| Heat | Davion Mitchell | 8.6 | 30% | 19–13 | 1–0 |
+| Heat | Davion Mitchell | 8.5 | 30% | 19–14 | 1–0 |
+| Nuggets | Nikola Jokic | 8.8 | 31% | 19–13 |  |
 | Pistons | Cade Cunningham | 8.3 | 30% | 9–6 | 11–7 |
-| Pacers | Andrew Nembhard | 7.6 | 27% | 15–14 | 0–4 |
+| Pacers | Andrew Nembhard | 7.5 | 26% | 15–15 | 0–4 |
 | Mavericks | Cooper Flagg | 8.2 | 31% | 20–10 | 0–1 |
 | Grizzlies | Cam Spencer | 6.2 | 24% | 22–13 |  |
+| Spurs | Stephon Castle | 7.1 | 25% | 29–6 | 1–0 |
+| Lakers | Luka Doncic | 8.0 | 32% | 21–6 | 5–2 |
 | Raptors | Immanuel Quickley | 7.1 | 26% | 12–17 | 2–2 |
 | Warriors | Draymond Green | 5.7 | 21% | 12–12 | 5–5 |
-| Lakers | Luka Doncic | 7.9 | 32% | 20–6 | 5–2 |
-| Spurs | Stephon Castle | 6.9 | 25% | 28–6 | 1–0 |
-| Clippers | Darius Garland | 6.8 | 26% | 6–22 | 0–4 |
-| Timberwolves | LaMelo Ball | 6.4 | 24% | 17–10 | 5–2 |
 | Rockets | Alperen Sengun | 7.3 | 25% | 21–9 | 1–2 |
-| Magic | Franz Wagner | 7.7 | 29% | 12–11 | 5–4 |
+| Magic | Franz Wagner | 7.7 | 29% | 12–11 | 6–4 |
 | Jazz | Keyonte George | 7.4 | 28% | 9–24 | 0–1 |
+| Clippers | Darius Garland | 6.7 | 26% | 6–23 | 0–4 |
+| Timberwolves | LaMelo Ball | 6.3 | 24% | 17–11 | 5–2 |
 | 76ers | LeBron James | 6.7 | 26% | 16–9 | 6–3 |
 | Celtics | Jayson Tatum | 7.0 | 26% | 23–7 | 2–1 |
-| Hawks | Kingston Flemings | 5.2 | 18% | 15–13 | 4–0 |
-| Kings | Darius Acuff Jr. | 7.1 | 29% | 4–27 |  |
-| Cavaliers | James Harden | 6.6 | 25% | 14–17 | 1–1 |
+| Hawks | Kingston Flemings | 5.3 | 18% | 16–13 | 4–0 |
+| Kings | Darius Acuff Jr. | 7.1 | 29% | 4–28 |  |
+| Cavaliers | James Harden | 6.6 | 25% | 15–17 | 1–1 |
 | Trail Blazers | Ja Morant | 5.8 | 23% | 8–9 | 10–6 |
-| Knicks | Jalen Brunson | 6.1 | 23% | 17–15 | 0–1 |
-| Pelicans | Jeremiah Fears | 5.2 | 23% | 8–27 |  |
-| Bucks | Ryan Rollins | 4.4 | 17% | 5–26 | 0–3 |
-| Hornets | Coby White | 4.2 | 18% | 7–14 | 4–0 |
-| Nets | Day'Ron Sharpe | 4.0 | 16% | 11–21 | 1–0 |
-| Thunder | Shai Gilgeous-Alexander | 5.3 | 22% | 18–13 | 1–1 |
-| Suns | Devin Booker | 4.9 | 20% | 17–16 |  |
+| Knicks | Jalen Brunson | 6.1 | 23% | 17–16 | 0–1 |
+| Bucks | Ryan Rollins | 4.4 | 17% | 5–26 | 0–4 |
+| Hornets | Coby White | 4.2 | 18% | 7–14 | 4–1 |
+| Pelicans | Jeremiah Fears | 5.2 | 23% | 8–28 |  |
+| Nets | Day'Ron Sharpe | 4.0 | 16% | 12–21 | 1–0 |
+| Thunder | Shai Gilgeous-Alexander | 5.3 | 22% | 19–13 | 1–1 |
+| Suns | Devin Booker | 5.1 | 20% | 18–16 |  |
 
 </details>
 
@@ -196,6 +211,7 @@ The 1 before that are in nba_games.csv.
 | Jan&nbsp;2<br>12:30&nbsp;PM | **Sporting**<br>Draw<br>Santa&nbsp;Clara | **56%**<br>24%<br>20% |
 | Jan&nbsp;3<br>7:30&nbsp;AM | **Moreirense**<br>Draw<br>Académico&nbsp;de&nbsp;Viseu | **42%**<br>26%<br>33% |
 | Jan&nbsp;3<br>12:30&nbsp;PM | **Vitória&nbsp;SC**<br>Draw<br>Rio&nbsp;Ave | **67%**<br>20%<br>12% |
+| Jan&nbsp;4<br>12:15&nbsp;PM | **Estoril**<br>Draw<br>Marítimo | **46%**<br>25%<br>29% |
 
 Forecasts are saved before kickoff and never changed once a match starts.
 
@@ -280,11 +296,11 @@ The 2027 season opens with the Bahrain Grand Prix on Sunday, March 14. The forec
 
 | Class | Today |
 | --- | --- |
-| [MATH 448](../classes/math448/README.md)<br>Numerical Analysis | The winner was behind on average in 93 of 496 NBA games (19%) |
-| [MATH 453](../classes/math453/README.md)<br>Graph Theory | No ranking of the NBA can avoid 119 upsets, or 11 in Portugal |
+| [MATH 448](../classes/math448/README.md)<br>Numerical Analysis | The winner was behind on average in 93 of 505 NBA games (18%) |
+| [MATH 453](../classes/math453/README.md)<br>Graph Theory | No ranking of the NBA can avoid 121 upsets, or 11 in Portugal |
 | [MATH 464](../classes/math464/README.md)<br>Linear Optimization | The linear program rates the Celtics and Benfica highest |
-| [STAT 443](../classes/stat443/README.md)<br>Applied Probability | About 27% in the NBA and 27% in Portugal of the spread between teams is still luck |
-| [STAT 512](../classes/stat512/README.md)<br>Design and ANOVA | Home teams are +1.2 points better than their visitors this season |
+| [STAT 443](../classes/stat443/README.md)<br>Applied Probability | About 26% in the NBA and 27% in Portugal of the spread between teams is still luck |
+| [STAT 512](../classes/stat512/README.md)<br>Design and ANOVA | Home teams are +1.1 points better than their visitors this season |
 | [STAT 530](../classes/stat530/README.md)<br>Regression | The logistic model puts the chance of a two-stop race in Bahrain at 83% |
 
 ## How this page works
